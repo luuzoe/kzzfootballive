@@ -1,0 +1,19 @@
+KZZ Highlights run — Sun 2026-11-29 02:53 Yangon
+Array read: 40 entries (28 match + 12 Classic); top entry Man Utd 0-4 Brentford Nov 28 (Sky Sports nliqiVNY3aQ).
+Fixture check (ESPN scoreboards eng.1/esp.1/ita.1/ger.1/fra.1, Nov 27-28):
+- Elche 2-3 Atlético Madrid — FULL TIME (FT ~01:55 Yangon, ~60 min before this run).
+  - YouTube search (3 queries): NO real full-match highlight yet. Found only:
+    * Atlético official Short "Kang In scores!" (yOxezPZ8tYI) — single-goal Short, not full highlights; skip.
+    * "FC 27" gameplay copy "Elche vs Atletico Madrid Full Match Highlights & All Goals" (SportsLib listing) — REJECT per rule 5b(a) (gameplay), already flagged by 02:08 run.
+    * Korean video claiming Elche 1-4 Atlético — WRONG score (real 2-3), fabricated; skip.
+    * April 2026 Elche 3-2 Atlético clips (reverse scoreline) — YEAR/SEASON TRAP, do not add.
+    * "WATCH LIVE" watch-along (3yk3ktnwSTo) — live/preview, skip.
+  - Atlético/LaLiga official copies typically land 30-90 min post-FT; next runs will catch.
+- Still in progress at ~02:56 Yangon (ESPN live): Real Madrid 0-1 Alavés (25'), Inter 1-0 Genoa (40'), PSG 1-0 Lorient (41'). No highlights yet; finish ~03:30-04:30.
+- Other finished Nov 28 matches: Leeds 3-0 Coventry, Ipswich 2-2 Aston Villa, Torino 1-2 Lazio, Frosinone 3-0 Parma, Real Betis 0-1 Rayo, Málaga 3-4 Athletic, Stuttgart 2-2 Frankfurt, Cologne 5-0 Elversberg, Mainz 2-1 Union, Paderborn 8-1 Schalke, Angers 2-5 Lens — no big team in any.
+- Search pollution noted: FB "BIG MATCHES NOVEMBER 28" graphics with fabricated scores (Man Utd 3-2 Brentford, Hamburg 1-3 Bayern, Inter 2-0 Genoa, PSG 3-0 Lorient) and a fake BBC-mirror "Liverpool 0-1 Arsenal" (fixture not played — Arsenal vs Man City and Everton vs Liverpool are scheduled SUNDAY Nov 29) — all ignored.
+Upgrade check:
+- Man Utd-Brentford: no Manchester United official copy (only banned NBC + fan copies); Sky Sports broadcaster copy kept.
+- HSV-Bayern: no FC Bayern club copy; Bundesliga league-official copy (Lsggpr_RNCU) kept.
+Result: NO new videos. No edit, no deploy, per rule 9/12. Array stays at 40 (28 match + 12 Classic).
+Next run: watch for Elche-Atlético official (Atlético/LaLiga) or verified fan copy; Inter-Genoa, PSG-Lorient, Real Madrid-Alavés highlights after they finish.
