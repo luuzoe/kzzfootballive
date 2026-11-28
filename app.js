@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "GUdidQCDq1A", title: "Elche 2-3 Atlético de Madrid | ⚽ Grimaldo, Kang In & Julián Alvarez | HIGHLIGHTS, 26/27 LaLiga-MD14", channel: "Atlético de Madrid", date: "Nov 28, 2026" },
 { id: "8JW22ZoP_8o", title: "PSG - Lorient | 2-0 | Highlights | Ligue 1 2026/27", channel: "CHEFON FF", date: "Nov 28, 2026" },
 { id: "yghOtr1d6vo", title: "Real Madrid vs Alaves 1-2 Highlights and Goals | LALIGA 2026", channel: "Mike Brand", date: "Nov 28, 2026" },
 { id: "3ixBm9foRas", title: "Thuram Scores Twice in Inter Haul! | INTER-GENOA | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 28, 2026" },
@@ -942,7 +943,6 @@ async function renderHighlights() {
 { id: "ldXZdhBLMKk", title: "FC BARCELONA 3 vs 2 VILLARREAL | LALIGA 2026/27 MD13 🔵🔴", channel: "FC Barcelona", date: "Nov 22, 2026" },
 { id: "OlFHgiP3JJY", title: "A GIANT VICTORY | JUVENTUS 4-0 VENEZIA | HIGHLIGHTS SERIE A | WOLTEMADE, KOOP, KOLO & CABAL GOALS", channel: "Juventus", date: "Nov 22, 2026" },
 { id: "W8InB9bFuNE", title: "HIGHLIGHTS | Real Madrid 2-1 Celta | LaLiga", channel: "Real Madrid", date: "Nov 21, 2026" },
-{ id: "vkXFhnoCIgQ", title: "NAPOLI-TORINO 1-0 | HIGHLIGHTS SERIE A ENILIVE 2026/27", channel: "Torino FC", date: "Nov 21, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
