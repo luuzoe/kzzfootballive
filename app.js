@@ -916,7 +916,7 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "8JW22ZoP_8o", title: "PSG - Lorient | 2-0 | Highlights | Ligue 1 2026/27", channel: "CHEFON FF", date: "Nov 28, 2026" },
-{ id: "k43ggQQqD_g", title: "Jude Bellingham SENT OFF FOR DIVING in Real Madrid's loss | LaLiga Highlights | ESPN on Disney+", channel: "ESPN UK", date: "Nov 28, 2026" },
+{ id: "QJ3Cj16Gl_U", title: "HIGHLIGHTS | Real Madrid 1-2 Alavés | LaLiga", channel: "Real Madrid", date: "Nov 28, 2026" },
 { id: "3ixBm9foRas", title: "Thuram Scores Twice in Inter Haul! | INTER-GENOA | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 28, 2026" },
 { id: "GUdidQCDq1A", title: "Elche 2-3 Atlético de Madrid | ⚽ Grimaldo, Kang In & Julián Alvarez | HIGHLIGHTS, 26/27 LaLiga-MD14", channel: "Atlético de Madrid", date: "Nov 28, 2026" },
 { id: "nliqiVNY3aQ", title: "Bees DEMOLISH Man Utd in Pochettino's home debut | Man Utd 0-4 Brentford | Premier League Highlights", channel: "Sky Sports Premier League", date: "Nov 28, 2026" },
