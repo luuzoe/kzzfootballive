@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "UPe82zLmDYQ", title: "A FLYING START! 🚀 Elche vs. Atletico Madrid | LALIGA Highlights | ESPN FC", channel: "ESPN FC", date: "Nov 28, 2026" },
 { id: "nliqiVNY3aQ", title: "Bees DEMOLISH Man Utd in Pochettino's home debut | Man Utd 0-4 Brentford | Premier League Highlights", channel: "Sky Sports Premier League", date: "Nov 28, 2026" },
 { id: "Lsggpr_RNCU", title: "Massive Draw At Home! | HAMBURGER SV - FC BAYERN | Highlights | Matchday 11 – Bundesliga 2026/27", channel: "Bundesliga", date: "Nov 28, 2026" },
 { id: "500ohy7vj38", title: "Nottingham Forest 3-2 Chelsea | Premier League | Highlights 🎬", channel: "Nottingham Forest FC", date: "Nov 27, 2026" },
@@ -942,7 +943,6 @@ async function renderHighlights() {
 { id: "I7ooFa4RCvQ", title: "Madueke rescues point for Arsenal! | Newcastle 2-2 Arsenal | Premier League Highlights", channel: "Sky Sports Premier League", date: "Nov 21, 2026" },
 { id: "Cf34u3uz8aU", title: "12 VICTOIRES DE SUITE I LE RÉSUMÉ DE NICE - PSG", channel: "PSG - Paris Saint-Germain", date: "Nov 21, 2026" },
 { id: "t6qBkOKaXHk", title: "Moreira scores twice, Schick & Fernández add to the tally: 4–0 win over Paderborn | Highlights", channel: "Bayer 04 Leverkusen", date: "Nov 21, 2026" },
-{ id: "A3CwxZcK5rQ", title: "Nmecha did it again! | Gladbach v BVB | Highlights", channel: "Borussia Dortmund", date: "Nov 21, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
