@@ -1,0 +1,14 @@
+KZZ highlights run 2026-11-30 01:38 Yangon — NO NEW VIDEOS, no deploy.
+Array state: 40 entries (28 match + 12 Classic), top = Arsenal-Man City 2-2 (La2taTv fan, T3Faol8_hk0, Nov 29). All finished Nov 28-29 big-team matches already covered:
+  Nov 29: Arsenal 2-2 Man City (fan), Deportivo 1-5 Barcelona (LaLiga off.), Sunderland 0-2 Spurs (Sky), Sassuolo-Napoli (Serie A off.), Everton 1-1 Liverpool (Sky)
+  Nov 28: PSG 2-0 Lorient, Real 1-2 Alaves, Inter 4-0 Genoa, Elche 2-3 Atletico, Man Utd 0-4 Brentford, Hamburg-Bayern
+Candidates checked and REJECTED:
+  - miDYhvOHeVY (Footballia, fan) Arsenal-Man City 2-2 — oEmbed 200, 16:9, but same fan tier as held La2taTv copy; not an upgrade per rule 8. Skip.
+  - ErbibghzkSI (La2taTv) Arsenal-Man City 2-2 — same channel as held T3Faol8_hk0; duplicate. Skip.
+  - KWTioY9rZ4k Como-Juve 2-0 "CLASSIC HIGHLIGHTS SERIE A 2025/26" — last season's match, NOT Nov 29 2026 (year-trap class). Skip.
+  - T3Faol8_hk0 re-verified oEmbed 200, 16:9, author La2taTv — still embeddable.
+In progress (no highlights yet, catch in later runs):
+  - Dortmund 1-0 Leverkusen (KO 18:30 GMT Nov 29, ~39' at check)
+  - Como vs Juventus (KO 19:45 GMT Nov 29, just started)
+No official Arsenal/Man City club copy surfaced yet; watch for it in later runs (official would replace the fan copy).
+Do-not-readd list checked (highlights-do-not-readd.json); no candidate ID on it.
