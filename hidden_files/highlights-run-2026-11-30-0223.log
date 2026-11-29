@@ -1,0 +1,18 @@
+KZZ highlights run 2026-11-30 02:23 Yangon — NO NEW VIDEOS, no deploy.
+Array state: 40 entries (28 match + 12 Classic), top = Arsenal-Man City 2-2 (Sky Sports Premier League, B69WsfeEsRk, Nov 29). Live site verified: live app.js md5 e08931e0b07bbeef30fb85fba6e2601e == local; B69WsfeEsRk 1x, T3Faol8_hk0 0x, index.html app.js?v=628.
+Note: the 02:08 run's swap (Sky broadcaster B69WsfeEsRk in, La2taTv fan T3Faol8_hk0 out, v627->v628) left no run log in either hidden_files dir, but do-not-readd.json records T3Faol8_hk0 and the live array is correct, so no repair needed.
+Candidates checked and REJECTED:
+  - BzXsdz89tbw (Dollar VFX, fan) Arsenal-Man City 2-2 — lower tier than held Sky broadcaster copy; valid backup only.
+  - ErbibghzkSI (La2taTv) Arsenal-Man City 2-2 — partial clip (uploaded ~89', before FT). Skip.
+  - rzdYUnR1pko (Man City) "MATCHDAY LIVE!" — reaction/talk show, not highlights (rule 5b(a)). Skip.
+  - kD9CJPURYgY (USA SPORTS) Arsenal-Man City — same tier as held Sky at best, and USA Sports is NBC/Comcast-class (banned per rule 3); no upgrade. Skip.
+  - zImeu1qpvzA (Sky) "Full-time scenes & immediate reaction" — reaction, not highlights. Skip.
+  - Ohvl3-3GP7o (unknown fan) Arsenal-Man City — fan tier, lower than held Sky. Skip.
+  - B69WsfeEsRk re-verified this run: oEmbed 200, author "Sky Sports Premier League", 200x113 16:9 — still embeddable.
+In progress / not yet played (no full highlights exist yet; next runs catch them):
+  - Dortmund 1-0 Leverkusen (KO 19:30 CET Nov 29; ~83' at check, FT ~02:40 Yangon). Any clip now would be a partial — do not add early.
+  - Como vs Juventus (KO 19:45 UTC Nov 29 = 02:15 Yangon; LIVE 4' at check, FT ~04:10 Yangon).
+  - Cagliari vs AC Milan — Mon Nov 30, 19:45 UTC (not yet played).
+All other finished Nov 27-29 big-team matches already in array (Arsenal-Man City, Deportivo-Barcelona, Sunderland-Spurs, Sassuolo-Napoli, Everton-Liverpool, PSG-Lorient, Real-Alaves, Inter-Genoa, Elche-Atletico, Man Utd-Brentford, Hamburg-Bayern, Forest-Chelsea).
+Year-trap guard: the "Juventus 2-1 AC Milan" BBC-mirror result (bbclatestnews.pages.dev) is fabricated — real fixtures confirm Juve plays Como tonight and Milan plays Cagliari Nov 30. Ignored. KWTioY9rZ4k Como-Juve 2-0 "CLASSIC HIGHLIGHTS SERIE A 2025/26" (last season) still on do-not-readd — do not add when tonight's match finishes.
+Do-not-readd list checked (192 entries); no candidate ID on it.
