@@ -1,0 +1,35 @@
+KZZ highlights auto-update — Sun 2026-11-29 22:08 Yangon (15:38 UTC)
+Result: NO NEW VIDEOS — no change, no deploy (rule 9/12).
+
+Coverage check (ESPN scoreboard, 22:10 Yangon):
+- Everton 1-1 Liverpool FT — Sky Sports copy wigs3Uulr2c ALREADY in array (top entry,
+  oEmbed re-verified: 200, 16:9, author Sky Sports Premier League, allowed broadcaster);
+  live site confirmed containing it. No Liverpool FC / Everton club-official copy exists yet.
+- Sunderland 0-2 Spurs — Second Half (not finished).
+- Sassuolo 0-0 Napoli — Second Half (not finished).
+- Deportivo 1-2 Barcelona — First Half (not finished).
+- Arsenal-Man City — Scheduled, KO 23:00 Yangon.
+- Udinese-Fiorentina / Valencia-Osasuna FT — no big team, skipped.
+
+Upgrade check:
+- Everton-Liverpool: new copies found are BANNED — TNT Sports Football Z7bgmEO7EWk
+  (oEmbed author TNT Sports Football) and NBC Sports 0tNQcp_AkEQ (oEmbed author NBC Sports).
+  Both skipped per rule 3. Liverpool FC "Stadium Reaction" XWs9PaXOSaI is a reaction video —
+  rejected per rule 5b. No club-official copy to replace the Sky Sports broadcaster copy.
+- PSG-Lorient: still no PSG club-official / Ligue 1 official copy. Fan copies Sponitor
+  JKNsn4RM-4M and Cric7 Cool swiS0H9lDcM are tier 4, below held Sky Sports Football
+  broadcaster copy — no swap. beIN SPORTS USA Ld7UyiAztrA / -U72bGdXzrw remain banned.
+
+Traps seen this run (not added):
+- newzvia "Man City 3-2 Arsenal, Sat Nov 28 at Etihad" — fabricated; Sky Sports + ESPN
+  both show Arsenal-Man City scheduled Sun Nov 29 16:30 UK at Emirates. Ignore.
+- Liverpool FC Instagram reel DgS2VZ1FMSy — old fixture footage, wrong scoreline (2-1 vs 1-1).
+
+Array state: 40 entries (28 match highlights + 12 Classics), at cap, 0 duplicate IDs,
+no genuinely banned channel held (sweep false-positive: "Premier League" substring inside
+allowed "Sky Sports Premier League" channel name only).
+Note: no highlights-run logs exist between 20:23 and this run, though app.js was deployed
+at 21:41 Yangon with the Everton video — that deploy left no run log; live state verified
+correct regardless.
+Next watch: Sassuolo-Napoli / Sunderland-Spurs highlights after ~23:00; Deportivo-Barcelona
+after ~00:15 Nov 30; Arsenal-Man City after ~01:00 Nov 30.
