@@ -1,0 +1,14 @@
+KZZ highlights auto-update — Mon 2026-11-30 00:53 Yangon (17:53 UTC Nov 29)
+Result: NO NEW VIDEOS — no changes, no deploy (rule 9/12: stay silent).
+
+Checked:
+- Arsenal vs Man City — FT 2-2 JUST finished (~00:50 Yangon; Haaland 34', Havertz 40', Fernandez 48', Timber 83'). Confirmed via Sky Sports live page + The Times + Flashscore. NO full highlights video surfaced yet on YouTube: search returns only pre-match/live/watchalong/talk content and old 2024/2025-26 videos. Sky/club official copies normally take 30+ min post-FT.
+  - Footballia fan copy miDYhvOHeVY ("Arsenal vs Manchester City 1-2 Extended highlights") — STILL SKIPPED: title score 1-2 contradicts FT 2-2; published during the match, covers first half only (per 00:38 run oEmbed check). Cannot be full highlights of a finished match. Not added to do-not-readd (may be re-checked if re-titled/re-uploaded as a full 2-2 copy, but Sky/club official would outrank it anyway).
+  - Fabricated NOor ChaNnel "3-1"/"3-2" videos — NOT added (same class as do-not-readd OOVayShlKu0).
+- Roma vs Monza — STILL IN PROGRESS (FT ~01:20 Yangon). No highlights yet.
+- Dortmund vs Leverkusen — KO 01:00 Yangon Nov 30, not started. Como vs Juventus — KO 02:15, not started.
+- All other Nov 28-29 big-team matches already in array (28 match + 12 Classics = 40, at cap). Deportivo 1-5 Barcelona FT re-confirmed (Raphinha hat-trick; Sportradar/Flashscore/Reuters); held LaLiga official copy vs2MdiqjJkM is correct. Do-not-readd list checked — nothing re-added.
+
+Live sync verified: local app.js md5 042b09902fbedb579dac36e97e059cab == live luuzoe.github.io/kzzfootballive/app.js?v=626; vs2MdiqjJkM present 1x, APP_VERSION 118, miDYhvOHeVY 0x.
+Array state unchanged: 40 entries, 0 dupes, 12 Classics intact. node --check not needed (no edit).
+Next watch: Arsenal-Man City highlights after ~01:15; Roma-Monza after ~01:20; Dortmund-Leverkusen after ~03:00; Como-Juventus after ~04:15.
