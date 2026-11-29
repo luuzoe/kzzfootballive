@@ -1,0 +1,16 @@
+KZZ highlights run 2026-11-30 05:08 Yangon — NO NEW VIDEOS, no deploy.
+Array state: 40 entries (28 match + 12 Classic), top = Como-Juventus 3-0 (Dollar VFX fan, dKbtGMmKVSo, Nov 29).
+Live site verified: live app.js md5 837c7fb60375379c6335aec067245392 == local; dKbtGMmKVSo 1x, o3RiaLXHCbs 1x. (raw.githubusercontent.com/gh-pages 404 was my wrong branch — repo Pages branch is main; live site check is authoritative.)
+Como-Juventus entry verified this run (it landed at ~04:45 Yangon from the 04:38 run, which left no log file — bookkeeping gap only, live state correct): oEmbed 200, author "Dollar VFX", 200x113 16:9; thumbnail viewed — both badges + 3-0 score + HIGHLIGHTS graphic, real match photo, rule 5b(c) PASS. Real score confirmed Como 3-0 Juventus (Paz 45+1', Douvikas 63', 80'; Kolo Muani red 5').
+Candidates checked and REJECTED:
+  - No Serie A / Juventus / Como official full highlight of Como-Juve Nov 29 exists yet (only 2025/26 classic KWTioY9rZ4k — do-not-readd — and fan reaction N5_WsbojA5g "VA FAN KOLO" — talk, rule 5b(a)). No upgrade of the held Dollar VFX fan copy possible yet; next runs watch for Serie A official.
+  - kD9CJPURYgY (USA SPORTS) Arsenal-Man City — banned NBC/Comcast-class (rule 3), already rejected 02:23.
+  - Qvuo_RJERZw Arsenal-Man City — same NBC-desc copy; held Sky broadcaster copy is higher tier, no upgrade (rule 8).
+  - 417kjwgr5Qg unknown-fan Arsenal-Man City extended — fan tier, lower than held Sky broadcaster. Skip.
+  - Qfv8q2oScxM Arsenal-Man City post-match analysis — reaction/talk, rule 5b(a). Skip.
+  - s5igujXmp_Q "Liverpool vs Arsenal highlight 29/11/2026" — FABRICATED fixture (Liverpool played Everton, Arsenal played Man City on Nov 29). Skip; same class as fake-score traps.
+  - NBC Sports extended highlights (Arsenal-Man City, Everton-Liverpool) — banned channel (rule 3). Skip.
+Scores cross-checked: Leverkusen 2-1 Dortmund, Sassuolo 0-0 Napoli, Roma 4-0 Monza (Roma not a big team — skip), Barcelona 5-1 Deportivo — all covered matches already in array.
+Not yet played: Cagliari vs AC Milan — Mon Nov 30, 19:45 UTC.
+All other finished Nov 27-29 big-team matches already in array.
+Do-not-readd list checked (highlights-do-not-readd.json); no candidate ID on it.
