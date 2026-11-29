@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T08:58:36+06:30",
+ "updated": "2026-11-29T20:58:00+06:30",
  "summary": {
-  "resolved": 275,
-  "correct": 156,
-  "wrong": 119,
-  "accuracy_pct": 56.7,
+  "resolved": 290,
+  "correct": 164,
+  "wrong": 126,
+  "accuracy_pct": 56.6,
   "not_found": 4
  },
  "results": [
@@ -2543,8 +2543,8 @@
    "away": "Fiorentina",
    "league": "Serie A",
    "pick_en": "Fiorentina win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-0",
+   "outcome": "wrong"
   },
   {
    "date": "2026-11-29",
@@ -2552,8 +2552,8 @@
    "away": "Liverpool",
    "league": "Premier League",
    "pick_en": "Liverpool win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-1",
+   "outcome": "wrong"
   },
   {
    "date": "2026-11-29",
@@ -2561,8 +2561,8 @@
    "away": "Osasuna",
    "league": "La Liga",
    "pick_en": "Valencia win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-1",
+   "outcome": "wrong"
   },
   {
    "date": "2026-11-29",
@@ -2570,8 +2570,8 @@
    "away": "Napoli",
    "league": "Serie A",
    "pick_en": "Napoli win",
-   "score": null,
-   "outcome": "pending"
+   "score": "0-0",
+   "outcome": "wrong"
   },
   {
    "date": "2026-11-29",
@@ -2579,8 +2579,8 @@
    "away": "Marseille",
    "league": "Ligue 1",
    "pick_en": "Marseille win",
-   "score": null,
-   "outcome": "pending"
+   "score": "0-2",
+   "outcome": "correct"
   },
   {
    "date": "2026-11-29",
@@ -2588,8 +2588,8 @@
    "away": "Newcastle United",
    "league": "Premier League",
    "pick_en": "Brighton & Hove Albion win",
-   "score": null,
-   "outcome": "pending"
+   "score": "0-1",
+   "outcome": "wrong"
   },
   {
    "date": "2026-11-29",
@@ -2597,8 +2597,8 @@
    "away": "Hull City",
    "league": "Premier League",
    "pick_en": "Hull City win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-3",
+   "outcome": "correct"
   },
   {
    "date": "2026-11-29",
@@ -2606,8 +2606,8 @@
    "away": "AFC Bournemouth",
    "league": "Premier League",
    "pick_en": "AFC Bournemouth win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-2",
+   "outcome": "correct"
   },
   {
    "date": "2026-11-29",
@@ -2615,8 +2615,8 @@
    "away": "Tottenham Hotspur",
    "league": "Premier League",
    "pick_en": "Tottenham Hotspur win",
-   "score": null,
-   "outcome": "pending"
+   "score": "0-2",
+   "outcome": "correct"
   },
   {
    "date": "2026-11-29",
@@ -2624,8 +2624,8 @@
    "away": "RB Leipzig",
    "league": "Bundesliga",
    "pick_en": "Draw",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-2",
+   "outcome": "correct"
   },
   {
    "date": "2026-11-29",
@@ -2633,8 +2633,8 @@
    "away": "Barcelona",
    "league": "La Liga",
    "pick_en": "Barcelona win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-5",
+   "outcome": "correct"
   },
   {
    "date": "2026-11-29",
@@ -2642,8 +2642,8 @@
    "away": "Stade Rennais",
    "league": "Ligue 1",
    "pick_en": "Toulouse win",
-   "score": null,
-   "outcome": "pending"
+   "score": "3-2",
+   "outcome": "correct"
   },
   {
    "date": "2026-11-29",
@@ -2651,8 +2651,8 @@
    "away": "Manchester City",
    "league": "Premier League",
    "pick_en": "Arsenal win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-2",
+   "outcome": "wrong"
   },
   {
    "date": "2026-11-29",
@@ -2660,8 +2660,8 @@
    "away": "FC Augsburg",
    "league": "Bundesliga",
    "pick_en": "TSG Hoffenheim win",
-   "score": null,
-   "outcome": "pending"
+   "score": "0-4",
+   "outcome": "wrong"
   },
   {
    "date": "2026-11-29",
@@ -2669,8 +2669,8 @@
    "away": "Monza",
    "league": "Serie A",
    "pick_en": "Roma win",
-   "score": null,
-   "outcome": "pending"
+   "score": "4-0",
+   "outcome": "correct"
   }
  ]
 }
