@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "dKbtGMmKVSo", title: "Como vs Juventus 3-0 HIGHLIGHTS - Anastasios Douvikas Brace! & Nico Paz Goal - Serie A 2026/27", channel: "Dollar VFX", date: "Nov 29, 2026" },
 { id: "o3RiaLXHCbs", title: "Game Turned Upside Down! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | MD 11 \u2013 Bundesliga", channel: "Bundesliga", date: "Nov 29, 2026" },
 { id: "B69WsfeEsRk", title: "LATE CONTROVERSY in incident-packed affair! \U0001F621 | Arsenal 2-2 Man City | Premier League Highlights", channel: "Sky Sports Premier League", date: "Nov 29, 2026" },
 { id: "vs2MdiqjJkM", title: "RC DEPORTIVO 1 - 5 FC BARCELONA | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Nov 29, 2026" },
@@ -942,7 +943,6 @@ async function renderHighlights() {
 { id: "f6J5uTffqso", title: "HIGHLIGHTS | Real Madrid 5-1 PSV | Champions League", channel: "Real Madrid", date: "Nov 24, 2026" },
 { id: "2cevkeqlqac", title: "Manchester City vs Napoli | UEFA Champions League Highlights | Matchday 5 | 2026-2027", channel: "DAZN Football", date: "Nov 24, 2026" },
 { id: "UexQBOWojsU", title: "Getafe 0-3 Atlético de Madrid | ⚽ Álex Baena, Johnny & Grimaldo | HIGHLIGHTS, 2026/27 LaLiga - MD13", channel: "Atlético de Madrid", date: "Nov 22, 2026" },
-{ id: "REm065WrEL8", title: "INTER DENIED VICTORY IN THE 90TH MINUTE ⚽ | ATALANTA 4-4 INTER | HIGHLIGHTS", channel: "Inter", date: "Nov 22, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
