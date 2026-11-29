@@ -1,0 +1,15 @@
+KZZ highlights auto-update — Mon 2026-11-30 01:08 Yangon (18:38 UTC Nov 29)
+Result: NO NEW VIDEOS — no changes, no deploy (rule 9/12: stay silent).
+
+Checked:
+- Arsenal vs Man City 2-2 — FT confirmed (Haaland 34', Havertz 40', Fernandez 48', Timber 83'; Reuters + Sky + The Times). NO Sky/club official highlights copy surfaced yet on YouTube (search returns only live/watchalong/talk + old 2025/26 videos).
+  - True Gooner fan copy Ohvl3-3GP7o ("ARSENAL 2-2 MANCHESTER CITY MATCH HIGHLIGHTS & GOALS") — oEmbed 200, 200x113 16:9, author True Gooner (not banned). Thumbnail PASSES 5b(c): highlights graphic, both badges, 2-2, real match photo. BUT watch-page metadata says publishDate "Started streaming 7 minutes ago" (~01:03 Yangon) — it is a LIVE-STREAM-format upload, not a normal highlights VOD; duration/content unverifiable (YouTube returned LOGIN_REQUIRED for player data). Embedding a just-started live stream is unreliable. SKIPPED this run; re-check next runs — if it converts to a normal VOD, or once Sky/club official lands, add the best copy then. NOT added to do-not-readd (may become legit).
+  - Footballia fan copy miDYhvOHeVY — title now re-titled "Arsenal vs Manchester City 2-2 Extended highlights", oEmbed 200, 16:9, thumbnail PASSES 5b(c) (both badges, 2-2, real match photo). BUT per 00:38 run it was published DURING the match (first-half only, originally titled "1-2"); YouTube cannot replace video content, so it cannot contain the 83' Timber equaliser despite the new title. Incomplete highlights — SKIPPED. Not added to do-not-readd (00:38 run decision stands).
+- Roma vs Monza — NOT a big-team match (Roma is not in the rule-1 big-team list; Monza neither). Skipped per rule 1 regardless of score (Roma 3-0, FT ~01:20).
+- Dortmund vs Leverkusen — KO 01:00 Yangon Nov 30, in progress. Como vs Juventus — KO 02:15, not started.
+- All other Nov 28-29 big-team matches already in array (28 match + 12 Classics = 40, at cap). No other Nov 29 big-team fixture missed (Newcastle-Brighton, Bournemouth, Hull-Palace, Fulham all non-big).
+- Do-not-readd list checked — nothing re-added. Note appended to its notes array re: both Arsenal-Man City fan copies held this run.
+
+Live sync verified: local app.js md5 042b09902fbedb579dac36e97e059cab == live luuzoe.github.io/kzzfootballive/app.js?v=626; vs2MdiqjJkM present 1x, APP_VERSION 118, Ohvl3-3GP7o/miDYhvOHeVY 0x.
+Array state unchanged: 40 entries, 0 dupes, 12 Classics intact. node --check not needed (no edit).
+Next watch: Arsenal-Man City official highlights after ~01:30; Dortmund-Leverkusen after ~03:00; Como-Juventus after ~04:15.
