@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 118; // bump on every deploy
+const APP_VERSION = 119; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "dKbtGMmKVSo", title: "Como vs Juventus 3-0 HIGHLIGHTS - Anastasios Douvikas Brace! & Nico Paz Goal - Serie A 2026/27", channel: "Dollar VFX", date: "Nov 29, 2026" },
+{ id: "2anjAgq_ajE", title: "Paz and Douvikas Sink Juve | COMO-JUVENTUS | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 29, 2026" },
 { id: "o3RiaLXHCbs", title: "Game Turned Upside Down! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | MD 11 \u2013 Bundesliga", channel: "Bundesliga", date: "Nov 29, 2026" },
 { id: "B69WsfeEsRk", title: "LATE CONTROVERSY in incident-packed affair! \U0001F621 | Arsenal 2-2 Man City | Premier League Highlights", channel: "Sky Sports Premier League", date: "Nov 29, 2026" },
 { id: "vs2MdiqjJkM", title: "RC DEPORTIVO 1 - 5 FC BARCELONA | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Nov 29, 2026" },
