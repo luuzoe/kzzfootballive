@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "kQbxNJNK0kM", title: "Tottenham vs Sunderland 2-0 Extended Highlights • James Maddison brace ⚽⚽🤯🔥", channel: "Footballia", date: "Nov 29, 2026" },
+{ id: "co8MYsCdEJU", title: "Maddison scores direct from corner! 🎯 | Sunderland 0-2 Spurs | Premier League Highlights", channel: "Sky Sports Premier League", date: "Nov 29, 2026" },
 { id: "kUoMFxW18No", title: "The Neroverdi End Losing Streak | SASSUOLO-NAPOLI | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 29, 2026" },
 { id: "wigs3Uulr2c", title: "Frimpong own goal gives Toffees derby point! | Everton 1-1 Liverpool | Premier League highlights", channel: "Sky Sports Premier League", date: "Nov 29, 2026" },
 { id: "GjPIASEUb3g", title: "Mayulu and Dembele shine! | PSG 2-0 Lorient | Ligue 1 Highlights", channel: "Sky Sports Football", date: "Nov 28, 2026" },
