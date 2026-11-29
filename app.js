@@ -917,8 +917,8 @@ async function renderHighlights() {
   const videos = [
 { id: "2anjAgq_ajE", title: "Paz and Douvikas Sink Juve | COMO-JUVENTUS | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 29, 2026" },
 { id: "o3RiaLXHCbs", title: "Game Turned Upside Down! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | MD 11 \u2013 Bundesliga", channel: "Bundesliga", date: "Nov 29, 2026" },
-{ id: "B69WsfeEsRk", title: "LATE CONTROVERSY in incident-packed affair! \U0001F621 | Arsenal 2-2 Man City | Premier League Highlights", channel: "Sky Sports Premier League", date: "Nov 29, 2026" },
-{ id: "vs2MdiqjJkM", title: "RC DEPORTIVO 1 - 5 FC BARCELONA | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Nov 29, 2026" },
+{ id: "XDmHFmGl5zI", title: "HAVERTZ & TIMBER SCORE IN ENTERTAINING DRAW | HIGHLIGHTS | Arsenal vs Manchester City (2-2) | PL", channel: "Arsenal", date: "Nov 29, 2026" },
+{ id: "Oc5YPaVODYU", title: "DEPORTIVO 1 vs 5 FC BARCELONA | LALIGA 2026/27 MD14 \U0001F535\U0001F534", channel: "FC Barcelona", date: "Nov 29, 2026" },
 { id: "co8MYsCdEJU", title: "Maddison scores direct from corner! 🎯 | Sunderland 0-2 Spurs | Premier League Highlights", channel: "Sky Sports Premier League", date: "Nov 29, 2026" },
 { id: "kUoMFxW18No", title: "The Neroverdi End Losing Streak | SASSUOLO-NAPOLI | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 29, 2026" },
 { id: "wigs3Uulr2c", title: "Frimpong own goal gives Toffees derby point! | Everton 1-1 Liverpool | Premier League highlights", channel: "Sky Sports Premier League", date: "Nov 29, 2026" },
