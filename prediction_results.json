@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:07:09+06:30",
+ "updated": "2026-11-29T08:58:36+06:30",
  "summary": {
   "resolved": 275,
   "correct": 156,
@@ -2660,6 +2660,15 @@
    "away": "FC Augsburg",
    "league": "Bundesliga",
    "pick_en": "TSG Hoffenheim win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-11-29",
+   "home": "AS Roma",
+   "away": "Monza",
+   "league": "Serie A",
+   "pick_en": "Roma win",
    "score": null,
    "outcome": "pending"
   }
