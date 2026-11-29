@@ -1,0 +1,19 @@
+KZZ highlights auto-update — 2026-11-29 15:53 Yangon (run 1553)
+- No new videos. No edit, no deploy (rule 9/12).
+- Ground truth: site prediction_results.json (updated 2026-11-29 08:58) — all Nov 28 big-team
+  matches already in array (Real 1-2 Alaves, Elche 2-3 Atletico, Man Utd 0-4 Brentford,
+  Inter 4-0 Genoa, Hamburg-Bayern, PSG 2-0 Lorient, Forest 3-2 Chelsea Nov 27).
+  All Nov 29 fixtures still score=None (not played): Everton-Liverpool 18:30, Deportivo-Barcelona,
+  Sassuolo-Napoli, Sunderland-Spurs, Arsenal-Man City 23:00, Dortmund-Leverkusen, Como-Juventus.
+- Array verified unchanged: 40 videos (28 match + 12 Classic), newest Nov 28.
+- PSG-Lorient upgrade check: no PSG club-official / Ligue 1 official copy on YouTube; only
+  beIN SPORTS USA (Ld7UyiAztrA / -U72bGdXzrw — banned per rule 3 + prior-run practice) and
+  fan copies. CHEFON FF fan copy 8JW22ZoP_8o held; oEmbed re-checked 200, 16:9 (200x113).
+- Traps rejected this run (added to highlights-do-not-readd.json, now 126 traps):
+  * KzAvZLFdEJM "Atletico 1-0 Barcelona" (LALIGA EA SPORTS via hdjum) — no such Nov 2026
+    fixture; Barca plays Deportivo tonight, Atletico played Elche Nov 28. Stale/misdated.
+  * mJreDPYnhPs "Liverpool vs Everton 5-2" — fabricated; derby not yet played.
+  * nlDemuXNRzs "Barcelona 3-0 Getafe" — already in do-not-readd; no such Nov 28/29 fixture.
+  * Arsenal-Man City 3-1/4-1/5-1 fan videos (1nbPORsaIeQ, hDTWZT4y2z8) — already in
+    do-not-readd; fixture kicks off 23:00 Yangon tonight.
+- Next watch: Everton-Liverpool highlights after ~20:30 Yangon; Arsenal-Man City after ~01:00 Nov 30.
