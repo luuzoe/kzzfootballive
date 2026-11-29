@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 119; // bump on every deploy
+const APP_VERSION = 120; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -922,7 +922,7 @@ async function renderHighlights() {
 { id: "co8MYsCdEJU", title: "Maddison scores direct from corner! 🎯 | Sunderland 0-2 Spurs | Premier League Highlights", channel: "Sky Sports Premier League", date: "Nov 29, 2026" },
 { id: "kUoMFxW18No", title: "The Neroverdi End Losing Streak | SASSUOLO-NAPOLI | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 29, 2026" },
 { id: "wigs3Uulr2c", title: "Frimpong own goal gives Toffees derby point! | Everton 1-1 Liverpool | Premier League highlights", channel: "Sky Sports Premier League", date: "Nov 29, 2026" },
-{ id: "GjPIASEUb3g", title: "Mayulu and Dembele shine! | PSG 2-0 Lorient | Ligue 1 Highlights", channel: "Sky Sports Football", date: "Nov 28, 2026" },
+{ id: "I86iW6g7Olc", title: "PARIS SAINT-GERMAIN - FC LORIENT (2-0) | Week 12 - Ligue 1 McDonald's 26/27", channel: "Ligue 1 McDonald's", date: "Nov 28, 2026" },
 { id: "QJ3Cj16Gl_U", title: "HIGHLIGHTS | Real Madrid 1-2 Alavés | LaLiga", channel: "Real Madrid", date: "Nov 28, 2026" },
 { id: "80zNVuPha5o", title: "THURAM'S BRACE AND A NIGHT TO CELEBRATE AT SAN SIRO ⚽ | INTER 4-0 GENOA | EXTENDED HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Nov 28, 2026" },
 { id: "GUdidQCDq1A", title: "Elche 2-3 Atlético de Madrid | ⚽ Grimaldo, Kang In & Julián Alvarez | HIGHLIGHTS, 26/27 LaLiga-MD14", channel: "Atlético de Madrid", date: "Nov 28, 2026" },
