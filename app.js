@@ -917,7 +917,7 @@ async function renderHighlights() {
   const videos = [
 { id: "8JW22ZoP_8o", title: "PSG - Lorient | 2-0 | Highlights | Ligue 1 2026/27", channel: "CHEFON FF", date: "Nov 28, 2026" },
 { id: "QJ3Cj16Gl_U", title: "HIGHLIGHTS | Real Madrid 1-2 Alavés | LaLiga", channel: "Real Madrid", date: "Nov 28, 2026" },
-{ id: "3ixBm9foRas", title: "Thuram Scores Twice in Inter Haul! | INTER-GENOA | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 28, 2026" },
+{ id: "80zNVuPha5o", title: "THURAM'S BRACE AND A NIGHT TO CELEBRATE AT SAN SIRO ⚽ | INTER 4-0 GENOA | EXTENDED HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Nov 28, 2026" },
 { id: "GUdidQCDq1A", title: "Elche 2-3 Atlético de Madrid | ⚽ Grimaldo, Kang In & Julián Alvarez | HIGHLIGHTS, 26/27 LaLiga-MD14", channel: "Atlético de Madrid", date: "Nov 28, 2026" },
 { id: "q20Sfx_X3dw", title: "Manchester United 0-4 Brentford | History rewritten at Old Trafford 🤩 | Premier League Highlights", channel: "Brentford Football Club", date: "Nov 28, 2026" },
 { id: "Lsggpr_RNCU", title: "Massive Draw At Home! | HAMBURGER SV - FC BAYERN | Highlights | Matchday 11 – Bundesliga 2026/27", channel: "Bundesliga", date: "Nov 28, 2026" },
