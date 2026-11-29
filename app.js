@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 116; // bump on every deploy
+const APP_VERSION = 117; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -915,6 +915,8 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "kQbxNJNK0kM", title: "Tottenham vs Sunderland 2-0 Extended Highlights • James Maddison brace ⚽⚽🤯🔥", channel: "Footballia", date: "Nov 29, 2026" },
+{ id: "ptzID-vcFBU", title: "Sassuolo - Napoli | 0-0 | Highlights | Serie A 2026-27 | sassuolo napoli", channel: "Sponitor", date: "Nov 29, 2026" },
 { id: "wigs3Uulr2c", title: "Frimpong own goal gives Toffees derby point! | Everton 1-1 Liverpool | Premier League highlights", channel: "Sky Sports Premier League", date: "Nov 29, 2026" },
 { id: "GjPIASEUb3g", title: "Mayulu and Dembele shine! | PSG 2-0 Lorient | Ligue 1 Highlights", channel: "Sky Sports Football", date: "Nov 28, 2026" },
 { id: "QJ3Cj16Gl_U", title: "HIGHLIGHTS | Real Madrid 1-2 Alavés | LaLiga", channel: "Real Madrid", date: "Nov 28, 2026" },
@@ -941,8 +943,6 @@ async function renderHighlights() {
 { id: "WWmd2G4up14", title: "MILAN SHOW A SAN SIRO! 🔥 5 GOL E SPETTACOLO | Milan-Frosinone 5-1 | Highlights Serie A 2026/27", channel: "AC Milan", date: "Nov 22, 2026" },
 { id: "SC-a4uZlt70", title: "Extended Highlights: Liverpool 4-0 Man Utd | BIG Win in the Premier League!", channel: "Liverpool FC", date: "Nov 22, 2026" },
 { id: "ldXZdhBLMKk", title: "FC BARCELONA 3 vs 2 VILLARREAL | LALIGA 2026/27 MD13 🔵🔴", channel: "FC Barcelona", date: "Nov 22, 2026" },
-{ id: "OlFHgiP3JJY", title: "A GIANT VICTORY | JUVENTUS 4-0 VENEZIA | HIGHLIGHTS SERIE A | WOLTEMADE, KOOP, KOLO & CABAL GOALS", channel: "Juventus", date: "Nov 22, 2026" },
-{ id: "W8InB9bFuNE", title: "HIGHLIGHTS | Real Madrid 2-1 Celta | LaLiga", channel: "Real Madrid", date: "Nov 21, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
