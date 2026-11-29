@@ -1,0 +1,18 @@
+KZZ highlights auto-update — Mon 2026-11-30 00:08 Yangon (17:38 UTC Nov 29)
+Result: 1 NEW VIDEO ADDED + deployed (commit b6b63a9), live verified.
+
+Added (top of array):
+- vs2MdiqjJkM — "RC DEPORTIVO 1 - 5 FC BARCELONA | RESUMEN LALIGA EA SPORTS", channel LALIGA EA SPORTS (league official, tier 2), date Nov 29, 2026. oEmbed 200, 200x113 (16:9), author LALIGA EA SPORTS — not banned. Score Deportivo 1-5 Barcelona FT confirmed via Sportradar/Flashscore/Reuters (Yamal 2', Aubameyang 9', Olmo 20', Raphinha 50', 83', 90+1'). No FC Barcelona club-official copy surfaced in search; LaLiga copy is the best available. Not in do-not-readd list.
+
+Cap trim (40 max, 28 match + 12 Classics): dropped oldest non-Classic ldXZdhBLMKk (Barcelona 3-2 Villarreal, Nov 22). Array now 40 entries, 0 dupes, 12 Classics intact.
+
+Coverage check:
+- Arsenal-Man City — IN PROGRESS at 00:08 (Man City 2-1, ~50'); FT ~01:00. Highlights expected next runs.
+- Dortmund-Leverkusen — KO 19:30 CET = 01:00 Yangon Nov 30, NOT played yet. NOTE: search surfaced GolVolt "Leverkusen 1-2 Dortmund" dated 2025-11-29 — year-trap bait, ignored.
+- Everton-Liverpool: no Liverpool FC club-official YouTube copy (liverpoolfc.com hosts behind All Red registration only). Only new copies: TNT Sports Football Z7bgmEO7EWk (BANNED), NBC Sports 0tNQcp_AkEQ (BANNED), fan BNBY7fw4VBM (below held Sky Sports broadcaster copy), Liverpool FC Insider KqB1o0fBrIc (reaction/talk — rejected per 5b). Sky Sports copy wigs3Uulr2c kept.
+- Sunderland 0-2 Spurs FT confirmed (Maddison brace, incl. direct from corner); held Sky Sports copy co8MYsCdEJU is the same video. No Spurs club-official full highlights; single-goal clip V8_m_8J9Xe8 is Premier League channel (banned) anyway. Kept.
+- Sassuolo 0-0 Napoli FT confirmed — held Serie A official copy kUoMFxW18No is legit (added by an unlogged deploy after the 22:08 run, same as the Sunderland copy).
+
+Deploy: gh-pages-deploy.py, 3 files changed, commit b6b63a9. Bumped app.js?v=626, styles.css?v=604, CACHE kzz-v629 (sw.js STATICS aligned — it had lagged at v624/v602).
+Live verify: luuzoe.github.io/kzzfootballive/app.js?v=626 contains vs2MdiqjJkM, no ldXZdhBLMKk; index.html serves v626/v604. NOTE: raw.githubusercontent.com returned 404 for the branch file on first check and GitHub API was rate-limited (unauthenticated) — live Pages fetch is the authoritative verification and it passed; no re-deploy needed.
+Next watch: Arsenal-Man City highlights after ~01:00; Dortmund-Leverkusen after ~03:00.
