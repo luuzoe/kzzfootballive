@@ -1,0 +1,28 @@
+KZZ highlights auto-update — Sun 2026-11-29 18:08 Yangon (11:38 UTC)
+Result: NO NEW VIDEOS — no change, no deploy (rule 9/12).
+
+Coverage check (independent of 17:38 run, same conclusion):
+- Nov 28: all 6 big-team matches already in array (Real 1-2 Alaves, Elche 2-3 Atletico,
+  Man Utd 0-4 Brentford, Inter 4-0 Genoa, Hamburg 0-0 Bayern, PSG 2-0 Lorient).
+  Inter-Genoa re-verified: Inter official 80zNVuPha5o already held; Serie A official
+  3ixBm9foRas skipped per 1-per-match rule; fan copies PhS2bRx_I-g / l2F6EJyK9QE skipped.
+- Nov 29: NO big-team match finished yet. predictions.json: earliest KO 18:00 Yangon
+  (started 8 min before this run). Everton-Liverpool KO 12:00Z (18:30 Yangon) — not
+  started at run time. Arsenal-Man City 23:00 Yangon; Dortmund-Leverkusen 01:00 Nov 30;
+  Como-Juventus, Deportivo-Barcelona, Sassuolo-Napoli, Sunderland-Spurs all tonight.
+  NOTE: Arsenal-Man City search failed with upstream error this run (not retried per
+  instruction); 17:38 run already established its 23:00 Yangon KO, so no highlights
+  can exist yet regardless.
+
+Upgrade checks:
+- PSG-Lorient: re-searched — only beIN SPORTS USA (-U72bGdXzrw / Ld7UyiAztrA, BANNED
+  per rule 3, already in do-not-readd) and fan copies (Cric7 Cool swiS0H9lDcM, Sponitor
+  JKNsn4RM-4M). No PSG club-official / Ligue 1 official copy. CHEFON FF 8JW22ZoP_8o held.
+- No other Nov 28 match missing an official upgrade.
+
+Traps seen again (already in do-not-readd, not re-added):
+- "Liverpool vs Everton 5-2" (mJreDPYnhPs) — fabricated; derby not yet played.
+- Liverpool FC Instagram/Facebook derby reel (posted Nov 27/28) — pre-match hype, old footage.
+
+Array state: 40 entries (28 match highlights + 12 Classics), at cap, unchanged.
+Next watch: Everton-Liverpool highlights after ~20:30 Yangon; Arsenal-Man City after ~01:00 Nov 30.
