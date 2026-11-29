@@ -1,0 +1,6 @@
+KZZ Highlights run — Sun 2026-11-29 11:08 Yangon
+Array read: 40 entries (28 match + 12 Classic); top entry PSG-Lorient Nov 28 (fan CHEFON FF 8JW22ZoP_8o).
+Fixture check: all Nov 28 big-team matches FT and already in array (Real Madrid 1-2 Alavés, Inter 4-0 Genoa, PSG 2-0 Lorient, Atlético 3-2 Elche, Man Utd 0-4 Brentford, Bayern 0-0 Hamburg, Forest 3-2 Chelsea Nov 27). No Nov 29 match finished yet — Everton-Liverpool kicks off 12:00Z (18:30 Yangon), Spurs-Sunderland and Arsenal-Man City 16:30Z (23:00 Yangon).
+PSG-Lorient upgrade check: only new copies are beIN SPORTS USA (Ld7UyiAztrA extended, -U72bGdXzrw short; oEmbed 200, 200x113 16:9) and fan Sponitor (JKNsn4RM-4M). No PSG club-official video found. beIN USA NOT swapped in: rule 3 bans beIN Asia/Indonesia for Myanmar geo-blocking, the array has never contained any beIN video (grep count 0), and beIN USA's Myanmar playability is unverified — swapping a working fan copy for a possibly geo-blocked broadcaster copy would risk a regression. Fan copy CHEFON FF stays.
+Result: NO new videos. No edit, no deploy, per rule 9/12. Array stays at 40 (28 match + 12 Classic).
+Next run: watch for Everton-Liverpool, Spurs-Sunderland, Arsenal-Man City highlights after they finish (from ~19:00 Yangon onward).
