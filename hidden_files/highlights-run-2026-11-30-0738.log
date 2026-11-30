@@ -1,0 +1,17 @@
+KZZ highlights auto-update — Mon 2026-11-30 07:38 Yangon
+- Array before: 40 (28 match + 12 Classics), newest Nov 29.
+- All Nov 28-29 big-team matches already covered (Arsenal-Man City, Everton-Liverpool,
+  Sunderland-Spurs, Deportivo-Barcelona, Dortmund-Leverkusen, Sassuolo-Napoli, Como-Juve,
+  Inter-Genoa, Real-Alaves, Atletico-Elche, Man Utd-Brentford, Hamburg-Bayern, PSG-Lorient,
+  Forest-Chelsea). No NEW match to add.
+- ONE UPGRADE (rule 8, club official > broadcaster): Sunderland 0-2 Spurs — replaced Sky
+  Sports broadcaster copy co8MYsCdEJU (single-goal clip) with Sunderland AFC official
+  YMK5co0siMU (oEmbed 200, author "Sunderland AFC", 200x113 16:9). Still 1 per match, 40 total.
+- REJECTED: Liverpool FC official 9ER5bjZ4UO0 (Everton-Liverpool) — oEmbed HTTP 401
+  "Unauthorized" = embedding disabled; Sky copy wigs3Uulr2c held. NBC kD9CJPURYgY (banned);
+  Telemundo jvdEIrgv-oY + fan 417kjwgr5Qg (Arsenal-Man City) — lower tier than Arsenal official held.
+  All logged to highlights-do-not-readd.json notes.
+- Deploy: app.js?v=634, styles.css?v=612, sw.js CACHE kzz-v637, commit 61785e4.
+- Live verified: raw.githubusercontent.com/luuzoe/kzzfootballive/main/app.js — 40 videos,
+  YMK5co0siMU present, co8MYsCdEJU gone; remote HEAD 61785e4 matches deploy.
+  (Note: repo serves Pages from main branch, not gh-pages.)
