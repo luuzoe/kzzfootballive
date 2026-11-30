@@ -371,24 +371,24 @@
    },
    {
     "rank": 2,
+    "player": "Wout Weghorst",
+    "team": "ထွမ်တေး",
+    "goals": 9,
+    "pid": "177042"
+   },
+   {
+    "rank": 3,
     "player": "Sören Tengstedt",
     "team": "ဂိုးအဟက်အီးဂဲလ်",
     "goals": 9,
     "pid": "289301"
    },
    {
-    "rank": 3,
+    "rank": 4,
     "player": "Brynjólfur Willumsson",
     "team": "ဂရိုနင်ဂန်",
     "goals": 9,
     "pid": "289883"
-   },
-   {
-    "rank": 4,
-    "player": "Wout Weghorst",
-    "team": "ထွမ်တေး",
-    "goals": 9,
-    "pid": "177042"
    },
    {
     "rank": 5,
@@ -406,31 +406,31 @@
    },
    {
     "rank": 7,
+    "player": "Artem Stepanov",
+    "team": "ယူထရက်ချ်",
+    "goals": 8,
+    "pid": "390471"
+   },
+   {
+    "rank": 8,
     "player": "Rafik El Arguioui",
     "team": "ကမ်ဘူး",
     "goals": 7,
     "pid": "337056"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Ilyes Hamache",
     "team": "ကမ်ဘူး",
     "goals": 7,
     "pid": "323989"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Guus Til",
     "team": "ပီအက်စ်ဗီ",
     "goals": 7,
     "pid": "240965"
-   },
-   {
-    "rank": 10,
-    "player": "Ruben Van Bommel",
-    "team": "ပီအက်စ်ဗီ",
-    "goals": 7,
-    "pid": "340252"
    }
   ],
   "por.1": [
@@ -1063,24 +1063,24 @@
    },
    {
     "rank": 8,
+    "player": "Jacob Trenskow",
+    "team": "ဟီရန်ဗိန်း",
+    "assists": 4,
+    "pid": "308051"
+   },
+   {
+    "rank": 9,
     "player": "Rafik El Arguioui",
     "team": "ကမ်ဘူး",
     "assists": 4,
     "pid": "337056"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Mathis Suray",
     "team": "ဂိုးအဟက်အီးဂဲလ်",
     "assists": 4,
     "pid": "308091"
-   },
-   {
-    "rank": 10,
-    "player": "Ilyes Hamache",
-    "team": "ကမ်ဘူး",
-    "assists": 4,
-    "pid": "323989"
    }
   ],
   "por.1": [
