@@ -916,7 +916,7 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "2anjAgq_ajE", title: "Paz and Douvikas Sink Juve | COMO-JUVENTUS | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 29, 2026" },
-{ id: "o3RiaLXHCbs", title: "Game Turned Upside Down! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | MD 11 \u2013 Bundesliga", channel: "Bundesliga", date: "Nov 29, 2026" },
+{ id: "wgh6ax-RrVY", title: "Highlights: Leverkusen, led by 100-goal man Schick, defeat league leaders Dortmund", channel: "Bayer 04 Leverkusen", date: "Nov 29, 2026" },
 { id: "XDmHFmGl5zI", title: "HAVERTZ & TIMBER SCORE IN ENTERTAINING DRAW | HIGHLIGHTS | Arsenal vs Manchester City (2-2) | PL", channel: "Arsenal", date: "Nov 29, 2026" },
 { id: "Oc5YPaVODYU", title: "DEPORTIVO 1 vs 5 FC BARCELONA | LALIGA 2026/27 MD14 \U0001F535\U0001F534", channel: "FC Barcelona", date: "Nov 29, 2026" },
 { id: "YMK5co0siMU", title: "Sunderland AFC 0-2 Tottenham Hotspur | Premier League Highlights", channel: "Sunderland AFC", date: "Nov 29, 2026" },
