@@ -919,7 +919,7 @@ async function renderHighlights() {
 { id: "o3RiaLXHCbs", title: "Game Turned Upside Down! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | MD 11 \u2013 Bundesliga", channel: "Bundesliga", date: "Nov 29, 2026" },
 { id: "XDmHFmGl5zI", title: "HAVERTZ & TIMBER SCORE IN ENTERTAINING DRAW | HIGHLIGHTS | Arsenal vs Manchester City (2-2) | PL", channel: "Arsenal", date: "Nov 29, 2026" },
 { id: "Oc5YPaVODYU", title: "DEPORTIVO 1 vs 5 FC BARCELONA | LALIGA 2026/27 MD14 \U0001F535\U0001F534", channel: "FC Barcelona", date: "Nov 29, 2026" },
-{ id: "co8MYsCdEJU", title: "Maddison scores direct from corner! 🎯 | Sunderland 0-2 Spurs | Premier League Highlights", channel: "Sky Sports Premier League", date: "Nov 29, 2026" },
+{ id: "YMK5co0siMU", title: "Sunderland AFC 0-2 Tottenham Hotspur | Premier League Highlights", channel: "Sunderland AFC", date: "Nov 29, 2026" },
 { id: "kUoMFxW18No", title: "The Neroverdi End Losing Streak | SASSUOLO-NAPOLI | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 29, 2026" },
 { id: "wigs3Uulr2c", title: "Frimpong own goal gives Toffees derby point! | Everton 1-1 Liverpool | Premier League highlights", channel: "Sky Sports Premier League", date: "Nov 29, 2026" },
 { id: "I86iW6g7Olc", title: "PARIS SAINT-GERMAIN - FC LORIENT (2-0) | Week 12 - Ligue 1 McDonald's 26/27", channel: "Ligue 1 McDonald's", date: "Nov 28, 2026" },
