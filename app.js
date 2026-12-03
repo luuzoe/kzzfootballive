@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 121; // bump on every deploy
+const APP_VERSION = 122; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "Vf-EfiNfMMQ", title: "Tottenham Hotspur vs Fulham 1-1 extended highlights • PREMIER LEAGUE  Bergvall Goal 🔥", channel: "Footballia", date: "Dec 3, 2026" },
 { id: "mi8WX97CH0Q", title: "Extended Highlights 2026/27 | Cagliari-Milan 0-1 | DECIDE RABIOT", channel: "AC Milan", date: "Nov 30, 2026" },
 { id: "tWxsBjjSBqg", title: "LATE DRAMA AT THE GTECH! 🐝 Brentford 1-1 Arsenal | Dango Ouattara's HUGE Equaliser! | Highlights", channel: "Brentford Football Club", date: "Dec 2, 2026" },
 { id: "JlrQXI2ra9k", title: "Manchester City 2-0 Leeds United | Premier League highlights", channel: "Leeds United Official", date: "Dec 2, 2026" },
@@ -942,7 +943,6 @@ async function renderHighlights() {
 { id: "500ohy7vj38", title: "Nottingham Forest 3-2 Chelsea | Premier League | Highlights 🎬", channel: "Nottingham Forest FC", date: "Nov 27, 2026" },
 { id: "y_HwwB9pTp0", title: "EKHATOR’S FIRST JUVE GOAL IN A 4-1 WIN! | Juventus-Omonia | Highlights Europa League", channel: "Juventus", date: "Nov 26, 2026" },
 { id: "FrdskaTfTa8", title: "Highlights | LA RIMONTA DI ATENE! | Olympiacos-Milan 2-4 | Europa League", channel: "AC Milan", date: "Nov 26, 2026" },
-{ id: "U3VDGFgvt8w", title: "Tillman & Quansah secure the 2-0 win vs. Dinamo Zagreb | Highlights", channel: "Bayer 04 Leverkusen", date: "Nov 26, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
