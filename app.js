@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "JT44ix_uqSI", title: "Eintracht Frankfurt 5-2 Borussia Dortmund | Highlights", channel: "Borussia Dortmund", date: "Dec 2, 2026" },
 { id: "0iVmbSgs34o", title: "Juventus Sassuolo | 2-1 | Gli Highlights | Coppa Italia 2026/27", channel: "CHEFON FF", date: "Dec 3, 2026" },
 { id: "Vf-EfiNfMMQ", title: "Tottenham Hotspur vs Fulham 1-1 extended highlights • PREMIER LEAGUE  Bergvall Goal 🔥", channel: "Footballia", date: "Dec 3, 2026" },
 { id: "mi8WX97CH0Q", title: "Extended Highlights 2026/27 | Cagliari-Milan 0-1 | DECIDE RABIOT", channel: "AC Milan", date: "Nov 30, 2026" },
@@ -942,7 +943,6 @@ async function renderHighlights() {
 { id: "q20Sfx_X3dw", title: "Manchester United 0-4 Brentford | History rewritten at Old Trafford 🤩 | Premier League Highlights", channel: "Brentford Football Club", date: "Nov 28, 2026" },
 { id: "Lsggpr_RNCU", title: "Massive Draw At Home! | HAMBURGER SV - FC BAYERN | Highlights | Matchday 11 – Bundesliga 2026/27", channel: "Bundesliga", date: "Nov 28, 2026" },
 { id: "500ohy7vj38", title: "Nottingham Forest 3-2 Chelsea | Premier League | Highlights 🎬", channel: "Nottingham Forest FC", date: "Nov 27, 2026" },
-{ id: "y_HwwB9pTp0", title: "EKHATOR’S FIRST JUVE GOAL IN A 4-1 WIN! | Juventus-Omonia | Highlights Europa League", channel: "Juventus", date: "Nov 26, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
