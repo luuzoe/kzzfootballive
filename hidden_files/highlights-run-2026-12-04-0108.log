@@ -1,0 +1,10 @@
+KZZ Highlights run — Fri 2026-12-04 01:08 Yangon
+ESPN scoreboards checked: eng.1, esp.1, ita.1, ger.1, fra.1 + ita.coppa_italia, ger.dfb_pokal (Dec 3).
+Dec 3: no league matches in esp.1/ita.1/fra.1/ger.1. Two big-team fixtures still PRE (kickoff 20:00 UTC = 02:30 Yangon Dec 4): Tottenham-Fulham (eng.1), Juventus-Sassuolo (Coppa Italia). Next add expected after ~04:30 Yangon Dec 4.
+Frankfurt 5-2 Dortmund (DFB-Pokal, Dec 2) re-check:
+ - SMtqquCUrEM (DFB) — oEmbed still 401, SKIP.
+ - lXgteHKLVpc (Ziggo Sport) — oEmbed still 401, SKIP.
+ - NEW candidate 2okfiD9qJIM "DFB-POKAL: BVB-Debakel bei Eintracht Frankfurt! Neun-Tore-Spektakel zwischen Leverkusen und Leipzig!" (WELT Sport) — oEmbed 200, 16:9, but it is a TWO-match roundup/news video, not single-match highlights; SKIP per rule 1 (no roundups/compilations) and rule 5b(a) (talk/news format). Leverkusen-Leipzig already held as Xa3Wtb6aezE.
+Held copies spot-checked oEmbed 200: mi8WX97CH0Q (AC Milan), tWxsBjjSBqg (Brentford), JlrQXI2ra9k (Leeds United Official).
+RESULT: No new videos added. No deploy. Array unchanged (28 match + 12 Classic = 40).
+NOTE for later runs: re-check for an embeddable Frankfurt-Dortmund copy (Bundesliga/BVB/Eintracht official or fan) — do NOT re-add SMtqquCUrEM or lXgteHKLVpc unless oEmbed returns valid JSON; do NOT add 2okfiD9qJIM (roundup).
