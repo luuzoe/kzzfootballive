@@ -1,0 +1,11 @@
+KZZ Highlights run — Fri 2026-12-04 00:23 Yangon
+ESPN scoreboards checked: eng.1, esp.1, ita.1, ger.1, fra.1 (Dec 2-3) + ger.dfb_pokal, ita.coppa_italia, esp.copa_del_rey, fra.coupe_de_france (Dec 2-3).
+All Dec 2 big-team matches already in app.js (Brentford-Arsenal, Man City-Leeds, Liverpool-Sunderland, Chelsea-Palace, Newcastle-Man Utd, Barcelona-Atletico, Real Sociedad-Real Madrid, Leverkusen-Leipzig DFB-Pokal).
+NEW match found: Eintracht Frankfurt 5-2 Borussia Dortmund (DFB-Pokal R16, Dec 2) — NOT in array.
+Candidates checked via oEmbed (both HTTP 401 = embedding disabled, SKIP per rule 5 / 2026-10-23 lesson):
+ - SMtqquCUrEM "BVB-Hearts Broken By Hattrick! | Eintracht Frankfurt vs Borussia Dortmund | Highlights | DFB-Pokal" (DFB) — oEmbed 401 x2
+ - lXgteHKLVpc "PRACHTIGE GOALS... | Frankfurt vs Dortmund | DFB-Pokal" (Ziggo Sport) — oEmbed 401 x2
+ - F9tsfuMSlE4 is a LIVE full-match stream, not highlights — skip.
+Other Dec 3 fixtures not yet played: Tottenham-Fulham, Juventus-Sassuolo (Coppa Italia). Copa del Rey Dec 3: no big teams.
+RESULT: No new videos added. No deploy. Array unchanged (28 match + 12 Classic = 40).
+NOTE for later runs: re-check for an embeddable Frankfurt-Dortmund copy (Bundesliga/BVB/Eintracht official or fan) — do NOT re-add SMtqquCUrEM or lXgteHKLVpc unless oEmbed returns valid JSON.
