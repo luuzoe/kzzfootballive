@@ -916,7 +916,7 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "JT44ix_uqSI", title: "Eintracht Frankfurt 5-2 Borussia Dortmund | Highlights", channel: "Borussia Dortmund", date: "Dec 2, 2026" },
-{ id: "0iVmbSgs34o", title: "Juventus Sassuolo | 2-1 | Gli Highlights | Coppa Italia 2026/27", channel: "CHEFON FF", date: "Dec 3, 2026" },
+{ id: "3lTe6CwIn4o", title: "Highlights Coppa Italia | Juventus 2-1 Sassuolo | DOUGLAS LUIZ & KOLO MUANI'S GOALS", channel: "Juventus", date: "Dec 3, 2026" },
 { id: "DWj6G0JWc_k", title: "Bergvall leveller after controversial disallowed goal | Spurs 1-1 Fulham | Premier League Highlights", channel: "Sky Sports Premier League", date: "Dec 3, 2026" },
 { id: "mi8WX97CH0Q", title: "Extended Highlights 2026/27 | Cagliari-Milan 0-1 | DECIDE RABIOT", channel: "AC Milan", date: "Nov 30, 2026" },
 { id: "tWxsBjjSBqg", title: "LATE DRAMA AT THE GTECH! 🐝 Brentford 1-1 Arsenal | Dango Ouattara's HUGE Equaliser! | Highlights", channel: "Brentford Football Club", date: "Dec 2, 2026" },
