@@ -1,0 +1,8 @@
+KZZ highlights run 2026-12-04 05:08 Yangon — SWAPPED + DEPLOYED (commit b3dcb76).
+- SWAPPED: Tottenham 1-1 Fulham (Dec 3, EPL) fan copy Footballia Vf-EfiNfMMQ → broadcaster Sky Sports Premier League DWj6G0JWc_k ("Bergvall leveller after controversial disallowed goal | Spurs 1-1 Fulham | Premier League Highlights"). oEmbed 200, author 'Sky Sports Premier League' (not banned), 16:9 (200x113), real highlight, correct match (Muniz 21', Bergvall 60'). Rule 8: broadcaster outranks fan. Not in do-not-readd (checked). No Tottenham club-official copy exists yet (only the 2024 trap fQkmim2tjOA, rejected 04:38 run).
+- NO SWAP for Juventus-Sassuolo 2-1 (Coppa Italia, Dec 3): only new copy surfaced is Dollar VFX _lPTHjNjqig — same fan tier as current CHEFON FF 0iVmbSgs34o, so keep existing. No Serie A/Juventus official copy yet; CBS Golazo clips are banned. NOTE: Dollar VFX has a reversed-score-thumbnail history (tJPhiMgJyQo) — if it ever becomes the held copy, eyeball its thumbnail.
+- Dec 4 evening fixtures (Bayern-Paderborn DFB-Pokal, Toulouse-PSG Ligue 1, Bologna-Roma Serie A) not yet played at run time — check later runs.
+- Array: still 40 (28 match + 12 Classic), no dupes, node --check OK. Displaced Vf-EfiNfMMQ added to highlights-do-not-readd.json (now 205 entries).
+- Versions: app.js?v=640->641, styles.css?v=618->619, sw.js CACHE kzz-v643->kzz-v644.
+- Deploy: gh-pages-deploy.py, 3 files changed, commit b3dcb76, live at https://luuzoe.github.io/kzzfootballive/
+- Live verify: live app.js?v=641 md5 identical to local (17fe103e2371228d3902a126a5096ba3); DWj6G0JWc_k present, Vf-EfiNfMMQ absent; index.html app.js?v=641; sw.js kzz-v644.
