@@ -1,0 +1,6 @@
+KZZ highlights run 2026-12-04 06:08 Yangon — NO NEW VIDEOS, no deploy.
+- Man City-Leeds: Man City official copy xOC1zR6wsB4 surfaced — oEmbed 401 Unauthorized = embedding DISABLED, REJECT (same class as HMsCeoinwlA). Held Leeds United Official copy JlrQXI2ra9k re-verified valid (oEmbed 200, 16:9, author 'Leeds United Official'). xOC1zR6wsB4 added to highlights-do-not-readd.json. Other new copies all lower tier than held club-official (Sky Sports _SU3kzPwNQc, Telemundo u6pKnrGv6s0, fan copies) — no swap per rule 8.
+- Spurs-Fulham: only held Sky Sports copy DWj6G0JWc_k + post-match analysis PdpCFbClSyY (REJECT per rule 5b) + fan cameo clip 6WV0fg44N68 (reject). No Tottenham club-official copy yet.
+- Juventus-Sassuolo: array holds Juventus official 3lTe6CwIn4o — re-verified valid (oEmbed 200, 16:9, author 'Juventus'). NOTE: 05:23/05:38 run logs wrongly state the held copy is CHEFON FF 0iVmbSgs34o with "no Juventus official copy yet" — the array already holds the best-tier official copy; logs were stale/wrong, array state is correct.
+- Dec 4 evening fixtures (Bayern-Paderborn DFB-Pokal, Toulouse-PSG Ligue 1, Bologna-Roma Serie A) not yet played (00:45 CET) — check later runs.
+- Array unchanged: 40 (28 match + 12 Classic), no dupes. No deploy, no version bump.
