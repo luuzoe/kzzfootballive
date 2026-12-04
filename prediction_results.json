@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T08:56:54+06:30",
+ "updated": "2026-12-04T08:56:12+06:30",
  "summary": {
-  "resolved": 295,
-  "correct": 165,
-  "wrong": 130,
-  "accuracy_pct": 55.9,
+  "resolved": 298,
+  "correct": 167,
+  "wrong": 131,
+  "accuracy_pct": 56.0,
   "not_found": 4
  },
  "results": [
@@ -2715,6 +2715,33 @@
    "league": "La Liga",
    "pick_en": "Real Sociedad win",
    "score": "2-4",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Lecce",
+   "away": "Atalanta",
+   "league": "Serie A",
+   "pick_en": "Atalanta win",
+   "score": "1-2",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Cagliari",
+   "away": "AC Milan",
+   "league": "Serie A",
+   "pick_en": "AC Milan win",
+   "score": "0-1",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Espanyol",
+   "away": "Getafe",
+   "league": "La Liga",
+   "pick_en": "Espanyol win",
+   "score": "0-0",
    "outcome": "wrong"
   }
  ]
