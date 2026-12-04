@@ -921,7 +921,7 @@ async function renderHighlights() {
 { id: "mi8WX97CH0Q", title: "Extended Highlights 2026/27 | Cagliari-Milan 0-1 | DECIDE RABIOT", channel: "AC Milan", date: "Nov 30, 2026" },
 { id: "tWxsBjjSBqg", title: "LATE DRAMA AT THE GTECH! 🐝 Brentford 1-1 Arsenal | Dango Ouattara's HUGE Equaliser! | Highlights", channel: "Brentford Football Club", date: "Dec 2, 2026" },
 { id: "JlrQXI2ra9k", title: "Manchester City 2-0 Leeds United | Premier League highlights", channel: "Leeds United Official", date: "Dec 2, 2026" },
-{ id: "gE41D9YN3iw", title: "Liverpool 2-1 Sunderland AFC | Premier League Highlights", channel: "Sunderland AFC", date: "Dec 2, 2026" },
+{ id: "e0OCuntUIPo", title: "Extended Highlights: Liverpool 2-1 Sunderland | Wirtz & Barcola deliver Anfield win!", channel: "Liverpool FC", date: "Dec 2, 2026" },
 { id: "4n0TIK2XJ3Q", title: "Chelsea 2-1 Crystal Palace | HIGHLIGHTS | Premier League 2026/27", channel: "Chelsea Football Club", date: "Dec 2, 2026" },
 { id: "ByF7wk7r4pc", title: "Barnes brace condemns Man Utd to another defeat | Newcastle 2-1 Man Utd | Premier League Highlights", channel: "Sky Sports Premier League", date: "Dec 2, 2026" },
 { id: "lajmOdxotDQ", title: "FC BARCELONA 2 vs 1 ATLETICO MADRID | LALIGA 2026/27 MD23 🔵🔴", channel: "FC Barcelona", date: "Dec 2, 2026" },
