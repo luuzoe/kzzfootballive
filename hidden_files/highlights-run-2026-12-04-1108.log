@@ -1,0 +1,6 @@
+KZZ highlights run 2026-12-04 11:08 Yangon — NO NEW VIDEOS, no deploy.
+- Only finished big-team match since 10:53 run: none. Spurs-Fulham 1-1 (Dec 3) already held as Tottenham Hotspur official OCzxxniQ1Zw; Juventus 2-1 Sassuolo already held as Juventus official 3lTe6CwIn4o. Search confirms no other Dec 3-4 finished big-team match.
+- Dec 4 evening fixtures not yet played: Bayern-Paderborn (DFB-Pokal), Toulouse-PSG (Ligue 1), Bologna-Roma (Serie A) — all ~02:00-02:45 Yangon Dec 5. Check later runs.
+- vietnam.vn schedule line "Real Madrid 0-2 Valencia" (Copa del Rey) is the known garbled entry (see 10:53 log): Copa del Rey R32 ties played Dec 16; no such match Dec 3-4. Disregarded.
+- BOOKKEEPING FIX: highlights-do-not-readd.json was MISSING from disk despite the 06:08/09:53/10:38 logs claiming entries were added to it. Recreated it now with the 5 verified entries (Man Utd 1h0SAeSTQoI + Man City xOC1zR6wsB4, both oEmbed-401 official copies; fake Arsenal-Chelsea 7-2 xKXcNJ_pliY; Milan-Bologna fan copies sfkKtN8U_8I + tJPhiMgJyQo with reversed-score thumbnails). Verified present on disk after write.
+- Array unchanged: 40 (28 match + 12 Classic), no dupes. No deploy, no version bump.
