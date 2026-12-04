@@ -1,0 +1,7 @@
+KZZ highlights run 2026-12-05 02:08 Yangon — NO NEW VIDEOS, no deploy.
+- No finished big-team match since 11:53 run (Dec 4). All Dec 2-3 finished big-team matches already held (28 match + 12 Classic = 40).
+- Dec 4 evening fixtures only just kicking off at run time: Bayern-Paderborn (Bundesliga, KO 19:30 UTC = 02:00 Yangon Dec 5), Toulouse-PSG (Ligue 1, KO 19:45 UTC = 02:15 Yangon Dec 5). FT ~04:00-04:15 Yangon — check later runs. Bologna-Roma (19:45 UTC) has no big team.
+- Search surfaced only pre-match/live content for both matches: Bayern live watchalong (U5ft7hn9sQo, live-score stream, not highlights) and Toulouse-PSG live watchalong (53NbSm2Qi5c) + prediction video (5W0dvJCCAVw) — all skipped, none are post-FT highlights.
+- Trap avoided: ligatoday "PSG 3-1 Toulouse" result is the Apr 3, 2026 fixture, NOT Dec 4, 2026 — do not treat as tonight's score.
+- Do-not-readd guard verified present on disk (219 removed entries, 213 with IDs) before searching.
+- No array change, no dupes, no deploy, no version bump.
