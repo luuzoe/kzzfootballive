@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 122; // bump on every deploy
+const APP_VERSION = 123; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -928,7 +928,7 @@ async function renderHighlights() {
 { id: "qqE2spMQXY8", title: "HIGHLIGHTS | Real Sociedad 0-4 Real Madrid | LaLiga", channel: "Real Madrid", date: "Dec 2, 2026" },
 { id: "Xa3Wtb6aezE", title: "EXTRA-TIME MADNESS! | Bayer 04 Leverkusen - RB Leipzig | Highlights DFB-Pokal", channel: "RB Leipzig", date: "Dec 2, 2026" },
 { id: "7g3gpqTYLVg", title: "Early Olise goal and Pavlović hat-trick 💪🏆 FC Bayern vs. Hertha BSC 6-1 | DFB-Pokal Highlights", channel: "FC Bayern München", date: "Dec 1, 2026" },
-{ id: "-PD5geqXFzI", title: "Provedel Hero in Stoppage Time | INTER-GENOA | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27", channel: "Serie A", date: "Dec 1, 2026" },
+{ id: "OFTrDcbCUi0", title: "PROVEDEL EROE AL 94'🧤: L'INTER VOLA AI QUARTI | INTER 1-0 GENOA | EXTENDED HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Dec 1, 2026" },
 { id: "2anjAgq_ajE", title: "Paz and Douvikas Sink Juve | COMO-JUVENTUS | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 29, 2026" },
 { id: "wgh6ax-RrVY", title: "Highlights: Leverkusen, led by 100-goal man Schick, defeat league leaders Dortmund", channel: "Bayer 04 Leverkusen", date: "Nov 29, 2026" },
 { id: "XDmHFmGl5zI", title: "HAVERTZ & TIMBER SCORE IN ENTERTAINING DRAW | HIGHLIGHTS | Arsenal vs Manchester City (2-2) | PL", channel: "Arsenal", date: "Nov 29, 2026" },
