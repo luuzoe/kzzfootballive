@@ -1,0 +1,6 @@
+KZZ highlights run 2026-12-04 09:53 Yangon — NO NEW VIDEOS, no deploy.
+- Newcastle-Man Utd: Man Utd official 1h0SAeSTQoI re-checked — oEmbed still 401 Unauthorized (embedding disabled); already in highlights-do-not-readd.json. Held Sky Sports ByF7wk7r4pc re-verified oEmbed 200, 16:9, author 'Sky Sports Premier League'. No swap.
+- Spurs-Fulham: held Tottenham official OCzxxniQ1Zw re-verified oEmbed 200, 16:9, author 'Tottenham Hotspur' (swapped in by 08:38 run). Correct.
+- Dec 3 big-team matches all covered (PL MD13 x6, Juventus-Sassuolo Coppa, DFB-Pokal x3, Barca-Atletico, Real Sociedad-Real Madrid). No new match Dec 3 night/Dec 4 morning.
+- Dec 4 evening fixtures (Bayern-Paderborn DFB-Pokal, Toulouse-PSG Ligue 1, Bologna-Roma Serie A) not yet played (04:23 CET) — check later runs. Next fixtures Dec 5-6 weekend.
+- Array unchanged: 40 (28 match + 12 Classic), no dupes. No deploy, no version bump.
