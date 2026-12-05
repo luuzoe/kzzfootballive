@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "h3hgH7RGK20", title: "Napoli Stunned At Home! | NAPOLI-LECCE | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 5, 2026" },
 { id: "GaV9B0TDtwc", title: "Another Crazy Inter Comeback! | FROSINONE-INTER | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 5, 2026" },
 { id: "1xmuhIapujI", title: "Man Utd win FIRST PL match since August | Manchester United 3-1 Coventry | Premier League Highlights", channel: "Sky Sports Premier League", date: "Dec 5, 2026" },
 { id: "rWlWhgSneTs", title: "HAT-TRICK Drama By SCHICK! | BAYER LEVERKUSEN - M'GLADBACH | Highlights | MD 12 – Bundesliga", channel: "Bundesliga", date: "Dec 5, 2026" },
@@ -942,7 +943,6 @@ async function renderHighlights() {
 { id: "YMK5co0siMU", title: "Sunderland AFC 0-2 Tottenham Hotspur | Premier League Highlights", channel: "Sunderland AFC", date: "Nov 29, 2026" },
 { id: "kUoMFxW18No", title: "The Neroverdi End Losing Streak | SASSUOLO-NAPOLI | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 29, 2026" },
 { id: "Q8yyEoUu1Dc", title: "Extended Highlights: Everton 1-1 Liverpool | Premier League", channel: "Liverpool FC", date: "Nov 29, 2026" },
-{ id: "VV1keeDWFOc", title: "2 BUTS ET 3 POINTS AU PARC ! 💪", channel: "PSG - Paris Saint-Germain", date: "Nov 28, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
