@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "h2xPe6eewGg", title: "Chelsea vs Liverpool 3-0 HIGHLIGHTS - Estêvão, Caicedo & Emegha Goals! Premier League 2026/27", channel: "Dollar VFX", date: "Dec 5, 2026" },
 { id: "pDDmoVOlZNw", title: "Toulouse - PSG | 0-2 | Highlights | Ligue 1 2026/27", channel: "CHEFON FF", date: "Dec 4, 2026" },
 { id: "rW5-5y7SI6w", title: "Goalie Saves The Day! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 – Bundesliga 2026/27", channel: "Bundesliga", date: "Dec 4, 2026" },
 { id: "JT44ix_uqSI", title: "Eintracht Frankfurt 5-2 Borussia Dortmund | Highlights", channel: "Borussia Dortmund", date: "Dec 2, 2026" },
@@ -942,7 +943,6 @@ async function renderHighlights() {
 { id: "QJ3Cj16Gl_U", title: "HIGHLIGHTS | Real Madrid 1-2 Alavés | LaLiga", channel: "Real Madrid", date: "Nov 28, 2026" },
 { id: "80zNVuPha5o", title: "THURAM'S BRACE AND A NIGHT TO CELEBRATE AT SAN SIRO ⚽ | INTER 4-0 GENOA | EXTENDED HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Nov 28, 2026" },
 { id: "GUdidQCDq1A", title: "Elche 2-3 Atlético de Madrid | ⚽ Grimaldo, Kang In & Julián Alvarez | HIGHLIGHTS, 26/27 LaLiga-MD14", channel: "Atlético de Madrid", date: "Nov 28, 2026" },
-{ id: "q20Sfx_X3dw", title: "Manchester United 0-4 Brentford | History rewritten at Old Trafford 🤩 | Premier League Highlights", channel: "Brentford Football Club", date: "Nov 28, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
