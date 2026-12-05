@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "Cd6YdxAf5jU", title: "Liverpool vs Chelsea 0-3 | Extended Highlights | Premier League 2026/27", channel: "Footballia", date: "Dec 5, 2026" },
+{ id: "0XirKJbd4VQ", title: "Chelsea 3-0 Liverpool | Premier League Highlights 2026/27", channel: "Stadium Astro", date: "Dec 5, 2026" },
 { id: "pDDmoVOlZNw", title: "Toulouse - PSG | 0-2 | Highlights | Ligue 1 2026/27", channel: "CHEFON FF", date: "Dec 4, 2026" },
 { id: "rW5-5y7SI6w", title: "Goalie Saves The Day! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 – Bundesliga 2026/27", channel: "Bundesliga", date: "Dec 4, 2026" },
 { id: "JT44ix_uqSI", title: "Eintracht Frankfurt 5-2 Borussia Dortmund | Highlights", channel: "Borussia Dortmund", date: "Dec 2, 2026" },
