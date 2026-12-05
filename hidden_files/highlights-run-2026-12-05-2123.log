@@ -1,0 +1,8 @@
+KZZ highlights run 2026-12-05 21:23 Yangon — NO NEW VIDEOS, no deploy.
+- Array unchanged: 40 videos (28 match + 12 Classic), at cap. Last deploy 21:08 (commit 308079f) already added today's only finished big-team match: Chelsea 3-0 Liverpool (Dollar VFX fan copy h2xPe6eewGg).
+- Chelsea-Liverpool official check: no Chelsea FC / Liverpool FC official highlights copy surfaced in search; second fan copy lUqCzKAN7eA skipped (1 per match, fan copy already held). beIN SPORTS USA links skipped (banned family).
+- Toulouse-PSG replacement check: beIN SPORTS USA copies 0mipezVkjWY + WvTL2sKo1U4 are BOTH in the do-not-readd list (221 removed entries) — must never be added. Current CHEFON FF copy pDDmoVOlZNw stands. No PSG official YouTube copy surfaced.
+- Today's other fixtures not finished at run time (21:23 Yangon = 14:53 UTC): PL 15:00 UK kickoffs (Man Utd-Coventry etc.) start 21:30 Yangon; Brentford-Man City 20:00 UK. Serie A Frosinone-Inter (23:30 Yangon) and Napoli-Lecce (02:15 Yangon Dec 6) not started; La Liga Barcelona-Celta and Bundesliga Leverkusen-Gladbach not finished. Check later runs.
+- Dec 4 matches fully covered: Bayern-Paderborn (Bundesliga official), Toulouse-PSG (CHEFON FF). Bologna-Roma has no big team.
+- Do-not-readd guard verified present on disk (221 removed entries) before searching. Stray wrong-path guard file absent (~/workspace/your_files/kzz-football-live/hidden_files/highlights-do-not-readd.json does not exist) — no action needed.
+- No array change, no dupes, no deploy, no version bump.
