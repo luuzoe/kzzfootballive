@@ -111,17 +111,17 @@
    },
    {
     "rank": 6,
+    "player": "Roberto Fernández",
+    "team": "အက်စ်ပန်ညောလ်",
+    "goals": 8,
+    "pid": "318773"
+   },
+   {
+    "rank": 7,
     "player": "Fermín López",
     "team": "ဘာစီလိုနာ",
     "goals": 8,
     "pid": "354334"
-   },
-   {
-    "rank": 7,
-    "player": "Roberto Fernández",
-    "team": "အက်စ်ပန်ညောလ်",
-    "goals": 7,
-    "pid": "318773"
    },
    {
     "rank": 8,
@@ -132,17 +132,17 @@
    },
    {
     "rank": 9,
+    "player": "Lucas Boyé",
+    "team": "အလာဗတ်စ်",
+    "goals": 7,
+    "pid": "207236"
+   },
+   {
+    "rank": 10,
     "player": "Adrián Niño",
     "team": "မာလာဂါ",
     "goals": 7,
     "pid": "373542"
-   },
-   {
-    "rank": 10,
-    "player": "Álex Baena",
-    "team": "အက်သလက်တီကိုမက်ဒရစ်",
-    "goals": 6,
-    "pid": "297373"
    }
   ],
   "ita.1": [
@@ -320,17 +320,17 @@
    },
    {
     "rank": 5,
+    "player": "Ferran Torres",
+    "team": "ပီအက်စ်ဂျီ",
+    "goals": 6,
+    "pid": "265869"
+   },
+   {
+    "rank": 6,
     "player": "Louis Mafouta",
     "team": "လမန်း",
     "goals": 6,
     "pid": "268720"
-   },
-   {
-    "rank": 6,
-    "player": "Cameron Archer",
-    "team": "အောက်ဆဲ",
-    "goals": 6,
-    "pid": "293347"
    },
    {
     "rank": 7,
@@ -341,24 +341,24 @@
    },
    {
     "rank": 8,
+    "player": "Cameron Archer",
+    "team": "အောက်ဆဲ",
+    "goals": 6,
+    "pid": "293347"
+   },
+   {
+    "rank": 9,
     "player": "Boulaye Dia",
     "team": "ရန်းစ်",
     "goals": 6,
     "pid": "282381"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Abdallah Sima",
     "team": "လန့်စ်",
     "goals": 6,
     "pid": "308246"
-   },
-   {
-    "rank": 10,
-    "player": "Ludovic Ajorque",
-    "team": "ဘရက်စ်",
-    "goals": 5,
-    "pid": "192015"
    }
   ],
   "ned.1": [
@@ -733,38 +733,38 @@
    },
    {
     "rank": 2,
+    "player": "Javi Hernandez",
+    "team": "အက်စ်ပန်ညောလ်",
+    "assists": 7,
+    "pid": "367946"
+   },
+   {
+    "rank": 3,
     "player": "Arda Güler",
     "team": "ရီးယဲလ်",
     "assists": 6,
     "pid": "310452"
    },
    {
-    "rank": 3,
-    "player": "Javi Hernandez",
-    "team": "အက်စ်ပန်ညောလ်",
-    "assists": 6,
-    "pid": "367946"
+    "rank": 4,
+    "player": "Mariano Díaz",
+    "team": "အလာဗတ်စ်",
+    "assists": 5,
+    "pid": "198832"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player": "Anthony Gordon",
     "team": "ဘာစီလိုနာ",
     "assists": 5,
     "pid": "268782"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player": "Alberto Moleiro",
     "team": "ဗီလာရီးရဲလ်",
     "assists": 5,
     "pid": "307390"
-   },
-   {
-    "rank": 6,
-    "player": "Mariano Díaz",
-    "team": "အလာဗတ်စ်",
-    "assists": 5,
-    "pid": "198832"
    },
    {
     "rank": 7,
@@ -1107,45 +1107,45 @@
    },
    {
     "rank": 4,
-    "player": "Gianluca Prestianni",
-    "team": "ဘန်ဖီကာ",
-    "assists": 4,
-    "pid": "339191"
-   },
-   {
-    "rank": 5,
-    "player": "Vangelis Pavlidis",
-    "team": "ဘန်ဖီကာ",
-    "assists": 4,
-    "pid": "220819"
-   },
-   {
-    "rank": 6,
     "player": "Iván Fresneda",
     "team": "စပေါ်တင်း",
     "assists": 4,
     "pid": "333209"
    },
    {
+    "rank": 5,
+    "player": "Geny Catamo",
+    "team": "စပေါ်တင်း",
+    "assists": 4,
+    "pid": "296969"
+   },
+   {
+    "rank": 6,
+    "player": "Gianluca Prestianni",
+    "team": "ဘန်ဖီကာ",
+    "assists": 4,
+    "pid": "339191"
+   },
+   {
     "rank": 7,
+    "player": "Vangelis Pavlidis",
+    "team": "ဘန်ဖီကာ",
+    "assists": 4,
+    "pid": "220819"
+   },
+   {
+    "rank": 8,
     "player": "Cihan Kahraman",
     "team": "ဗီဆူး",
     "assists": 4,
     "pid": "233987"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Gabri Veiga",
     "team": "ပေါ်တို",
     "assists": 4,
     "pid": "307381"
-   },
-   {
-    "rank": 9,
-    "player": "Geny Catamo",
-    "team": "စပေါ်တင်း",
-    "assists": 4,
-    "pid": "296969"
    },
    {
     "rank": 10,
