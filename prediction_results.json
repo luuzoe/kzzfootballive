@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T08:56:12+06:30",
+ "updated": "2026-12-05T02:59:07+06:30",
  "summary": {
-  "resolved": 298,
-  "correct": 167,
-  "wrong": 131,
-  "accuracy_pct": 56.0,
+  "resolved": 304,
+  "correct": 170,
+  "wrong": 134,
+  "accuracy_pct": 55.9,
   "not_found": 4
  },
  "results": [
@@ -2743,6 +2743,285 @@
    "pick_en": "Espanyol win",
    "score": "0-0",
    "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Bayern Munich",
+   "away": "SC Paderborn 07",
+   "league": "Bundesliga",
+   "pick_en": "Bayern Munich win",
+   "score": "1-0",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Wimborne Town",
+   "away": "Bradford City",
+   "league": "FA Cup",
+   "pick_en": "Bradford City win",
+   "score": "0-2",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Bologna",
+   "away": "AS Roma",
+   "league": "Serie A",
+   "pick_en": "AS Roma win",
+   "score": "1-0",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Toulouse",
+   "away": "Paris Saint-Germain",
+   "league": "Ligue 1",
+   "pick_en": "Paris Saint-Germain win",
+   "score": "0-2",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Wycombe Wanderers",
+   "away": "Milton Keynes Dons",
+   "league": "FA Cup",
+   "pick_en": "Wycombe Wanderers win",
+   "score": "0-2",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Alavés",
+   "away": "Espanyol",
+   "league": "La Liga",
+   "pick_en": "Alavés win",
+   "score": "2-2",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Chelsea",
+   "away": "Liverpool",
+   "league": "Premier League",
+   "pick_en": "Liverpool win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Racing Santander",
+   "away": "Deportivo La Coruña",
+   "league": "La Liga",
+   "pick_en": "Racing Santander win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Monza",
+   "away": "Como",
+   "league": "Serie A",
+   "pick_en": "Como win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Bayer Leverkusen",
+   "away": "Borussia Mönchengladbach",
+   "league": "Bundesliga",
+   "pick_en": "Bayer Leverkusen win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "1. FC Union Berlin",
+   "away": "Hamburg SV",
+   "league": "Bundesliga",
+   "pick_en": "Draw",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "FC Augsburg",
+   "away": "FC Cologne",
+   "league": "Bundesliga",
+   "pick_en": "FC Augsburg win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "RB Leipzig",
+   "away": "Mainz",
+   "league": "Bundesliga",
+   "pick_en": "RB Leipzig win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "SC Freiburg",
+   "away": "TSG Hoffenheim",
+   "league": "Bundesliga",
+   "pick_en": "SC Freiburg win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "league": "Premier League",
+   "pick_en": "Aston Villa win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "AFC Bournemouth",
+   "away": "Hull City",
+   "league": "Premier League",
+   "pick_en": "AFC Bournemouth win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Leeds United",
+   "away": "Ipswich Town",
+   "league": "Premier League",
+   "pick_en": "Leeds United win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Manchester United",
+   "away": "Coventry City",
+   "league": "Premier League",
+   "pick_en": "Manchester United win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Rayo Vallecano",
+   "away": "Levante",
+   "league": "La Liga",
+   "pick_en": "Rayo Vallecano win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Lille",
+   "away": "AJ Auxerre",
+   "league": "Ligue 1",
+   "pick_en": "Lille win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Chesterfield",
+   "away": "Cheltenham Town",
+   "league": "FA Cup",
+   "pick_en": "Chesterfield win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Colchester United",
+   "away": "Mansfield Town",
+   "league": "FA Cup",
+   "pick_en": "Draw",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Exeter City",
+   "away": "Stevenage",
+   "league": "FA Cup",
+   "pick_en": "Draw",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Grimsby Town",
+   "away": "Oldham Athletic",
+   "league": "FA Cup",
+   "pick_en": "Grimsby Town win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Port Vale",
+   "away": "Leyton Orient",
+   "league": "FA Cup",
+   "pick_en": "Leyton Orient win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Reading",
+   "away": "Stockport County",
+   "league": "FA Cup",
+   "pick_en": "Stockport County win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Rochdale",
+   "away": "Newport County",
+   "league": "FA Cup",
+   "pick_en": "Draw",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Rotherham United",
+   "away": "Bristol Rovers",
+   "league": "FA Cup",
+   "pick_en": "Bristol Rovers win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Shrewsbury Town",
+   "away": "Burton Albion",
+   "league": "FA Cup",
+   "pick_en": "Burton Albion win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Wigan Athletic",
+   "away": "Barnsley",
+   "league": "FA Cup",
+   "pick_en": "Barnsley win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-05",
+   "home": "York City",
+   "away": "Carlisle United",
+   "league": "FA Cup",
+   "pick_en": "York City win",
+   "score": null,
+   "outcome": "pending"
   }
  ]
 }
