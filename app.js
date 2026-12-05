@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 123; // bump on every deploy
+const APP_VERSION = 124; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "GaPL68KoVJE", title: "Manchester United vs Coventry 3-1 HIGHLIGHTS • Matheus Cunha Brace! • Premier League 2026", channel: "Dollar VFX", date: "Dec 5, 2026" },
 { id: "rWlWhgSneTs", title: "HAT-TRICK Drama By SCHICK! | BAYER LEVERKUSEN - M'GLADBACH | Highlights | MD 12 – Bundesliga", channel: "Bundesliga", date: "Dec 5, 2026" },
 { id: "0XirKJbd4VQ", title: "Chelsea 3-0 Liverpool | Premier League Highlights 2026/27", channel: "Stadium Astro", date: "Dec 5, 2026" },
 { id: "pDDmoVOlZNw", title: "Toulouse - PSG | 0-2 | Highlights | Ligue 1 2026/27", channel: "CHEFON FF", date: "Dec 4, 2026" },
@@ -942,7 +943,6 @@ async function renderHighlights() {
 { id: "Q8yyEoUu1Dc", title: "Extended Highlights: Everton 1-1 Liverpool | Premier League", channel: "Liverpool FC", date: "Nov 29, 2026" },
 { id: "VV1keeDWFOc", title: "2 BUTS ET 3 POINTS AU PARC ! 💪", channel: "PSG - Paris Saint-Germain", date: "Nov 28, 2026" },
 { id: "QJ3Cj16Gl_U", title: "HIGHLIGHTS | Real Madrid 1-2 Alavés | LaLiga", channel: "Real Madrid", date: "Nov 28, 2026" },
-{ id: "80zNVuPha5o", title: "THURAM'S BRACE AND A NIGHT TO CELEBRATE AT SAN SIRO ⚽ | INTER 4-0 GENOA | EXTENDED HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Nov 28, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
