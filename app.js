@@ -916,7 +916,7 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "z1Uoo9P8qxE", title: "ATLÉTICO DE MADRID 5 - 6 REAL BETIS | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 6, 2026" },
-{ id: "6fWNUp5WiVU", title: "AC Milan vs Parma 1-0 Extended Highlights & All Goals 2026", channel: "QYRVEX - CRAFT", date: "Dec 6, 2026" },
+{ id: "GsGTtHWwaqc", title: "Jashari Wins It For The Rossoneri! | MILAN-PARMA | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 6, 2026" },
 { id: "pWBcuGe6e0E", title: "Woltemade Scores Again In Juve Goal-Fest | JUVENTUS-UDINESE | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 6, 2026" },
 { id: "rqLj1KiuwM8", title: "HIGHLIGHTS | Athletic Club 1-1 Real Madrid | LaLiga", channel: "Real Madrid", date: "Dec 6, 2026" },
 { id: "GS6lpBFoaK0", title: "GABRIEL SCORES EQUALISER IN NORTH LONDON DERBY | HIGHLIGHTS | Tottenham vs Arsenal (1-1) | PL", channel: "Arsenal", date: "Dec 6, 2026" },
