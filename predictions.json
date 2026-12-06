@@ -1,48 +1,6 @@
 {
  "predictions": [
   {
-   "away": "Torino",
-   "confidence": "medium",
-   "date": "2026-12-06T18:00:00+06:30",
-   "en_reason": "Genoa sit on 16 points, two ahead of Torino, with a 3-1-3 home record and a 3-0 win over Torino in their last meeting in February. They will want to bounce back at the Marassi after a 4-0 defeat at Inter last weekend. Torino have just 14 points and are winless in five league games (D2 L3). Home advantage and the recent head-to-head edge point to a Genoa win.",
-   "home": "Genoa",
-   "league": "Serie A",
-   "pick": "ဂျီနိုအာ နိုင်မည်",
-   "pick_en": "Genoa win",
-   "prob_away": 28,
-   "prob_draw": 27,
-   "prob_home": 45,
-   "reason_mm": "ဂျီနိုအာက ၁၆ မှတ် ရထားပြီး တိုရီနိုထက် ၂ မှတ် အသာစီးရနေကာ အိမ်ကွင်းမှာ ၃ နိုင်ဇ၊ ၁ သရေ၊ ၃ ရှုံး ရထားပါတယ်။ နောက်ဆုံးတွေ့ဆုံမှုမှာ တိုရီနိုကို ၃-၀ နဲ့ အနိုင်ယူထားပါတယ်။ အင်တာကို ၄-၀ နဲ့ ရှုံးခဲ့တဲ့ ပွဲအပြီးမှာ အိမ်ကွင်းမှာ ပြန်လာဖို့ ကြိုးစားပါမယ်။ တိုရီနိုက ၁၄ မှတ်သာ ရထားပြီး လိဂ် ၅ ပွဲဆက် နိုင်ပွဲမရှိ (၂ သရေ၊ ၃ ရှုံး) ဖြစ်နေပါတယ်။ အိမ်ကွင်းအားနဲ့ နောက်ဆုံးတွေ့ဆုံမှု စံချိန်ကြောင့် ဂျီနိုအာ အနိုင်ကို ခန့်မှန်းပါတယ်။"
-  },
-  {
-   "away": "Blackpool",
-   "confidence": "medium",
-   "date": "2026-12-06T18:45:00+06:30",
-   "en_reason": "Salisbury are a sixth-tier side on a 19-match unbeaten run in all competitions and are strong at home, but goalkeeper Will Henry is suspended after his red card last weekend. Blackpool play three divisions higher in League One and carry far more cup experience. Salisbury's unbeaten run deserves respect, but the gulf in class should see Blackpool through.",
-   "home": "Salisbury",
-   "league": "FA Cup",
-   "pick": "ဘလက်ပူး နိုင်မည်",
-   "pick_en": "Blackpool win",
-   "prob_away": 55,
-   "prob_draw": 23,
-   "prob_home": 22,
-   "reason_mm": "ဆောလ်ဇ်ဘူရီက ၆ တန်း အသင်းဖြစ်ပေမယ့် ပြိုင်ပွဲစုံ ၁၉ ပွဲဆက် ရှုံးပွဲမရှိကာ အိမ်ကွင်းမှာ အားကောင်းနေပါတယ်။ ဒါပေမဲ့ ဂိုးသမား ဝီလ် ဟင်နရီ ပွဲပယ်ခံရတာက ကြီးမားတဲ့ ထိုးနှက်ချက်ဖြစ်ပါတယ်။ ဘလက်ပူးက လိဂ်ဝမ်း အသင်းဖြစ်ပြီး ဖလားမှာ အတွေ့အကြုံ ပိုများကာ အဆင့် ၃ ဆင့် ကွာခြားမှုက ကြီးမားပါတယ်။ ဆောလ်ဇ်ဘူရီရဲ့ မရှုံးစံချိန်ကို လေးစားရပေမယ့် ဘလက်ပူးရဲ့ အရည်အသွေးက အနိုင်ယူသွားမယ်လို့ ခန့်မှန်းပါတယ်။"
-  },
-  {
-   "away": "Elche",
-   "confidence": "low",
-   "date": "2026-12-06T19:30:00+06:30",
-   "en_reason": "Osasuna are 14th on 16 points, unbeaten in four and have lost only once in seven at El Sadar, with striker Budimir on nine goals this season. Elche are 19th on 11 points in the relegation zone, winless in five and without Lemar and Buonanotte. But Elche are unbeaten in five away and eight of the last 11 meetings between these sides ended level, so this is a hard game to call — the home edge just tips it.",
-   "home": "Osasuna",
-   "league": "La Liga",
-   "pick": "အိုဆာဆူနာ နိုင်မည်",
-   "pick_en": "Osasuna win",
-   "prob_away": 30,
-   "prob_draw": 28,
-   "prob_home": 42,
-   "reason_mm": "အိုဆာဆူနာက အဆင့် ၁၄ (၁၆ မှတ်) မှာ ရှိနေပြီး ၄ ပွဲဆက် ရှုံးပွဲမရှိကာ အိမ်ကွင်း ၇ ပွဲမှာ ၁ ပွဲသာ ရှုံးထားပါတယ်။ တိုက်စစ်မှူး ဘူဒီမီယာက ဒီရာသီ ၉ ဂိုး သွင်းထားပါတယ်။ အယ်လ်ချီက အဆင့် ၁၉ (၁၁ မှတ်) မှာ တန်းဆင်းဇုန်ထဲမှာ ရှိနေပြီး ၅ ပွဲဆက် နိုင်ပွဲမရှိကာ လေမာ၊ ဘူနာနော့တီ တို့ လွဲချော်နေပါတယ်။ ဒါပေမဲ့ အယ်လ်ချီက အဝေးကွင်း ၅ ပွဲဆက် ရှုံးပွဲမရှိကာ အိုဆာဆူနာနဲ့ နောက်ဆုံး ၁၁ ကြိမ် တွေ့ဆုံမှုမှာ ၈ ပွဲ သရေကျထားတာကြောင့် ခန့်မှန်းရခက်တဲ့ ပွဲဖြစ်ပါတယ်။"
-  },
-  {
    "away": "Lyon",
    "confidence": "medium",
    "date": "2026-12-06T20:30:00+06:30",

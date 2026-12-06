@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T08:55:26+06:30",
+ "updated": "2026-12-06T14:55:12+06:30",
  "summary": {
-  "resolved": 342,
-  "correct": 183,
-  "wrong": 159,
-  "accuracy_pct": 53.5,
+  "resolved": 345,
+  "correct": 185,
+  "wrong": 160,
+  "accuracy_pct": 53.6,
   "not_found": 4
  },
  "results": [
@@ -3142,33 +3142,6 @@
   },
   {
    "date": "2026-12-06",
-   "home": "Genoa",
-   "away": "Torino",
-   "league": "Serie A",
-   "pick_en": "Genoa win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
-   "home": "Salisbury",
-   "away": "Blackpool",
-   "league": "FA Cup",
-   "pick_en": "Blackpool win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
-   "home": "Osasuna",
-   "away": "Elche",
-   "league": "La Liga",
-   "pick_en": "Osasuna win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
    "home": "Troyes",
    "away": "Lyon",
    "league": "Ligue 1",
@@ -3263,6 +3236,42 @@
    "away": "Arsenal",
    "league": "Premier League",
    "pick_en": "Arsenal win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Genoa",
+   "away": "Torino",
+   "league": "Serie A",
+   "pick_en": "Genoa win",
+   "score": "2-2",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Salisbury",
+   "away": "Blackpool",
+   "league": "FA Cup",
+   "pick_en": "Blackpool win",
+   "score": "0-3",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Osasuna",
+   "away": "Elche",
+   "league": "La Liga",
+   "pick_en": "Osasuna win",
+   "score": "2-0",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Juventus",
+   "away": "Udinese",
+   "league": "Serie A",
+   "pick_en": "Juventus win",
    "score": null,
    "outcome": "pending"
   }
