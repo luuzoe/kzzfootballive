@@ -157,43 +157,43 @@
     "rank": 2,
     "player": "Gustavo Varela",
     "team": "မွန်ဇာ",
-    "goals": 11,
+    "goals": 12,
     "pid": "384482"
    },
    {
     "rank": 3,
+    "player": "Marcus Thuram",
+    "team": "အင်တာ",
+    "goals": 9,
+    "pid": "217331"
+   },
+   {
+    "rank": 4,
+    "player": "Pio Esposito",
+    "team": "အင်တာ",
+    "goals": 8,
+    "pid": "362674"
+   },
+   {
+    "rank": 5,
     "player": "Nikola Krstovic",
     "team": "အတ္တလန္တာ",
     "goals": 8,
     "pid": "258158"
    },
    {
-    "rank": 4,
-    "player": "Marcus Thuram",
-    "team": "အင်တာ",
-    "goals": 8,
-    "pid": "217331"
-   },
-   {
-    "rank": 5,
+    "rank": 6,
     "player": "Antonio Raimondo",
     "team": "ဖရိုစီနိုနီ",
     "goals": 8,
     "pid": "319265"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Tasos Douvikas",
     "team": "ကိုမို",
     "goals": 7,
     "pid": "262071"
-   },
-   {
-    "rank": 7,
-    "player": "Pio Esposito",
-    "team": "အင်တာ",
-    "goals": 6,
-    "pid": "362674"
    },
    {
     "rank": 8,
@@ -220,38 +220,38 @@
   "ger.1": [
    {
     "rank": 1,
+    "player": "Patrik Schick",
+    "team": "လီဗာကူဆင်",
+    "goals": 13,
+    "pid": "212330"
+   },
+   {
+    "rank": 2,
     "player": "Niclas Füllkrug",
     "team": "ဝါဒါဘရီမင်",
     "goals": 11,
     "pid": "170257"
    },
    {
-    "rank": 2,
-    "player": "Patrik Schick",
-    "team": "လီဗာကူဆင်",
-    "goals": 10,
-    "pid": "212330"
-   },
-   {
     "rank": 3,
-    "player": "Michael Olise",
-    "team": "ဘိုင်ယန်",
-    "goals": 7,
-    "pid": "286831"
-   },
-   {
-    "rank": 4,
     "player": "Phillip Tietz",
     "team": "မိန့်ဇ်",
-    "goals": 7,
+    "goals": 8,
     "pid": "234376"
    },
    {
-    "rank": 5,
+    "rank": 4,
     "player": "Younes Ebnoutalib",
     "team": "ဖရန့်ဖတ်",
     "goals": 7,
     "pid": "359793"
+   },
+   {
+    "rank": 5,
+    "player": "Michael Olise",
+    "team": "ဘိုင်ယန်",
+    "goals": 7,
+    "pid": "286831"
    },
    {
     "rank": 6,
@@ -269,17 +269,17 @@
    },
    {
     "rank": 8,
-    "player": "Felix Nmecha",
-    "team": "ဒေါ့မန်",
-    "goals": 6,
-    "pid": "281122"
-   },
-   {
-    "rank": 9,
     "player": "Igor Matanovic",
     "team": "ဖရိုင်းဘတ်",
     "goals": 6,
     "pid": "310883"
+   },
+   {
+    "rank": 9,
+    "player": "Felix Nmecha",
+    "team": "ဒေါ့မန်",
+    "goals": 6,
+    "pid": "281122"
    },
    {
     "rank": 10,
@@ -292,17 +292,17 @@
   "fra.1": [
    {
     "rank": 1,
-    "player": "Amine Gouiri",
-    "team": "မာဆေး",
-    "goals": 9,
-    "pid": "259743"
-   },
-   {
-    "rank": 2,
     "player": "Lassine Sinayoko",
     "team": "ပဲရစ်အက်ဖ်စီ",
     "goals": 9,
     "pid": "271137"
+   },
+   {
+    "rank": 2,
+    "player": "Amine Gouiri",
+    "team": "မာဆေး",
+    "goals": 9,
+    "pid": "259743"
    },
    {
     "rank": 3,
@@ -320,10 +320,10 @@
    },
    {
     "rank": 5,
-    "player": "Ferran Torres",
-    "team": "ပီအက်စ်ဂျီ",
-    "goals": 6,
-    "pid": "265869"
+    "player": "Cameron Archer",
+    "team": "အောက်ဆဲ",
+    "goals": 7,
+    "pid": "293347"
    },
    {
     "rank": 6,
@@ -334,17 +334,17 @@
    },
    {
     "rank": 7,
+    "player": "Ferran Torres",
+    "team": "ပီအက်စ်ဂျီ",
+    "goals": 6,
+    "pid": "265869"
+   },
+   {
+    "rank": 8,
     "player": "Casper Tengstedt",
     "team": "တူးလူး",
     "goals": 6,
     "pid": "306664"
-   },
-   {
-    "rank": 8,
-    "player": "Cameron Archer",
-    "team": "အောက်ဆဲ",
-    "goals": 6,
-    "pid": "293347"
    },
    {
     "rank": 9,
@@ -378,24 +378,24 @@
    },
    {
     "rank": 3,
+    "player": "Sven Mijnans",
+    "team": "ပီအက်စ်ဗီ",
+    "goals": 10,
+    "pid": "287279"
+   },
+   {
+    "rank": 4,
     "player": "Wout Weghorst",
     "team": "ထွမ်တေး",
     "goals": 9,
     "pid": "177042"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player": "Sören Tengstedt",
     "team": "ဂိုးအဟက်အီးဂဲလ်",
     "goals": 9,
     "pid": "289301"
-   },
-   {
-    "rank": 5,
-    "player": "Sven Mijnans",
-    "team": "ပီအက်စ်ဗီ",
-    "goals": 9,
-    "pid": "287279"
    },
    {
     "rank": 6,
@@ -413,24 +413,24 @@
    },
    {
     "rank": 8,
-    "player": "Rafik El Arguioui",
-    "team": "ကမ်ဘူး",
+    "player": "Mexx Meerdink",
+    "team": "အဲဇက်အယ်လ်ခ်မား",
     "goals": 7,
-    "pid": "337056"
+    "pid": "332465"
    },
    {
     "rank": 9,
-    "player": "Ilyes Hamache",
-    "team": "ကမ်ဘူး",
-    "goals": 7,
-    "pid": "323989"
-   },
-   {
-    "rank": 10,
     "player": "Guus Til",
     "team": "ပီအက်စ်ဗီ",
     "goals": 7,
     "pid": "240965"
+   },
+   {
+    "rank": 10,
+    "player": "Rafik El Arguioui",
+    "team": "ကမ်ဘူး",
+    "goals": 7,
+    "pid": "337056"
    }
   ],
   "por.1": [
@@ -438,7 +438,7 @@
     "rank": 1,
     "player": "Vangelis Pavlidis",
     "team": "ဘန်ဖီကာ",
-    "goals": 13,
+    "goals": 16,
     "pid": "220819"
    },
    {
@@ -452,57 +452,57 @@
     "rank": 3,
     "player": "Gianluca Prestianni",
     "team": "ဘန်ဖီကာ",
-    "goals": 7,
+    "goals": 8,
     "pid": "339191"
    },
    {
     "rank": 4,
     "player": "Gabri Veiga",
     "team": "ပေါ်တို",
-    "goals": 6,
+    "goals": 7,
     "pid": "307381"
    },
    {
     "rank": 5,
     "player": "Borja Sainz",
     "team": "ပေါ်တို",
-    "goals": 6,
+    "goals": 7,
     "pid": "292268"
    },
    {
     "rank": 6,
-    "player": "Leandro Antonetti",
-    "team": "အက်စ်ထရီလာ",
-    "goals": 5,
-    "pid": "332252"
+    "player": "Barbero",
+    "team": "အာရူကာ",
+    "goals": 6,
+    "pid": "5334947"
    },
    {
     "rank": 7,
-    "player": "André Clóvis",
-    "team": "ဗီဆူး",
-    "goals": 5,
-    "pid": "270648"
-   },
-   {
-    "rank": 8,
-    "player": "Georgios Koutsias",
-    "team": "ဖာမလီကောင်",
-    "goals": 5,
-    "pid": "304317"
-   },
-   {
-    "rank": 9,
     "player": "Pau Víctor",
     "team": "ဘရာဂါ",
     "goals": 5,
     "pid": "303808"
    },
    {
-    "rank": 10,
-    "player": "Barbero",
-    "team": "အာရူကာ",
+    "rank": 8,
+    "player": "Leandro Antonetti",
+    "team": "အက်စ်ထရီလာ",
     "goals": 5,
-    "pid": "5334947"
+    "pid": "332252"
+   },
+   {
+    "rank": 9,
+    "player": "André Clóvis",
+    "team": "ဗီဆူး",
+    "goals": 5,
+    "pid": "270648"
+   },
+   {
+    "rank": 10,
+    "player": "Georgios Koutsias",
+    "team": "ဖာမလီကောင်",
+    "goals": 5,
+    "pid": "304317"
    }
   ],
   "uefa.champions": [
@@ -826,17 +826,17 @@
    },
    {
     "rank": 5,
+    "player": "Andy Diouf",
+    "team": "အင်တာ",
+    "assists": 5,
+    "pid": "319167"
+   },
+   {
+    "rank": 6,
     "player": "Juan Miranda",
     "team": "ဘိုလော့နာ",
     "assists": 5,
     "pid": "261616"
-   },
-   {
-    "rank": 6,
-    "player": "Giorgi Kvernadze",
-    "team": "ဖရိုစီနိုနီ",
-    "assists": 4,
-    "pid": "360714"
    },
    {
     "rank": 7,
@@ -854,17 +854,17 @@
    },
    {
     "rank": 9,
+    "player": "Giorgi Kvernadze",
+    "team": "ဖရိုစီနိုနီ",
+    "assists": 4,
+    "pid": "360714"
+   },
+   {
+    "rank": 10,
     "player": "Nico Paz",
     "team": "ကိုမို",
     "assists": 4,
     "pid": "337970"
-   },
-   {
-    "rank": 10,
-    "player": "Tijjani Noslin",
-    "team": "လာဇီယို",
-    "assists": 4,
-    "pid": "323113"
    }
   ],
   "ger.1": [
@@ -898,24 +898,24 @@
    },
    {
     "rank": 5,
+    "player": "Albert Grønbaek",
+    "team": "ဟမ်းဘတ်",
+    "assists": 5,
+    "pid": "297750"
+   },
+   {
+    "rank": 6,
     "player": "Brajan Gruda",
     "team": "လိုက်ပ်ဇစ်",
     "assists": 5,
     "pid": "357683"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Miguel Gutiérrez",
     "team": "လီဗာကူဆင်",
     "assists": 4,
     "pid": "290044"
-   },
-   {
-    "rank": 7,
-    "player": "Derry Scherhant",
-    "team": "ဖရိုင်းဘတ်",
-    "assists": 4,
-    "pid": "346619"
    },
    {
     "rank": 8,
@@ -933,10 +933,10 @@
    },
    {
     "rank": 10,
-    "player": "Albert Grønbaek",
-    "team": "ဟမ်းဘတ်",
+    "player": "Derry Scherhant",
+    "team": "ဖရိုင်းဘတ်",
     "assists": 4,
-    "pid": "297750"
+    "pid": "346619"
    }
   ],
   "fra.1": [
@@ -963,52 +963,52 @@
    },
    {
     "rank": 4,
-    "player": "Amine Gouiri",
-    "team": "မာဆေး",
-    "assists": 4,
-    "pid": "259743"
-   },
-   {
-    "rank": 5,
-    "player": "Jonathan Clauss",
-    "team": "နိစ်",
-    "assists": 4,
-    "pid": "232089"
-   },
-   {
-    "rank": 6,
     "player": "Gessime Yassine",
     "team": "စထရာ့စ်ဘတ်",
     "assists": 4,
     "pid": "379012"
    },
    {
+    "rank": 5,
+    "player": "Amine Gouiri",
+    "team": "မာဆေး",
+    "assists": 4,
+    "pid": "259743"
+   },
+   {
+    "rank": 6,
+    "player": "Jonathan Clauss",
+    "team": "နိစ်",
+    "assists": 4,
+    "pid": "232089"
+   },
+   {
     "rank": 7,
-    "player": "Zachary Athekame",
-    "team": "လိုင်ယွန်",
+    "player": "Branco van den Boomen",
+    "team": "အွန်ဂျေး",
     "assists": 3,
-    "pid": "370758"
+    "pid": "196234"
    },
    {
     "rank": 8,
+    "player": "Vanderson",
+    "team": "မိုနာကို",
+    "assists": 3,
+    "pid": "310640"
+   },
+   {
+    "rank": 9,
     "player": "Pablo Pagis",
     "team": "ပဲရစ်အက်ဖ်စီ",
     "assists": 3,
     "pid": "334359"
    },
    {
-    "rank": 9,
-    "player": "Corentin Tolisso",
+    "rank": 10,
+    "player": "Zachary Athekame",
     "team": "လိုင်ယွန်",
     "assists": 3,
-    "pid": "192060"
-   },
-   {
-    "rank": 10,
-    "player": "Romain Faivre",
-    "team": "အောက်ဆဲ",
-    "assists": 3,
-    "pid": "268591"
+    "pid": "370758"
    }
   ],
   "ned.1": [
@@ -1028,31 +1028,31 @@
    },
    {
     "rank": 3,
-    "player": "Irakli Yegoian",
-    "team": "အက်ဆဲလ်ရှာ",
-    "assists": 5,
-    "pid": "343207"
-   },
-   {
-    "rank": 4,
     "player": "Givairo Read",
     "team": "ဖီယင်နော့",
     "assists": 5,
     "pid": "337084"
    },
    {
-    "rank": 5,
-    "player": "Evan Rottier",
-    "team": "ဒန်ဟက်",
-    "assists": 5,
-    "pid": "304576"
-   },
-   {
-    "rank": 6,
+    "rank": 4,
     "player": "Mateo Chávez",
     "team": "အဲဇက်အယ်လ်ခ်မား",
     "assists": 5,
     "pid": "379193"
+   },
+   {
+    "rank": 5,
+    "player": "Irakli Yegoian",
+    "team": "အက်ဆဲလ်ရှာ",
+    "assists": 5,
+    "pid": "343207"
+   },
+   {
+    "rank": 6,
+    "player": "Evan Rottier",
+    "team": "ဒန်ဟက်",
+    "assists": 5,
+    "pid": "304576"
    },
    {
     "rank": 7,
@@ -1070,89 +1070,89 @@
    },
    {
     "rank": 9,
+    "player": "Dylan Mbayo",
+    "team": "ဇဝူးလီ",
+    "assists": 4,
+    "pid": "286854"
+   },
+   {
+    "rank": 10,
     "player": "Jacob Trenskow",
     "team": "ဟီရန်ဗိန်း",
     "assists": 4,
     "pid": "308051"
-   },
-   {
-    "rank": 10,
-    "player": "Rafik El Arguioui",
-    "team": "ကမ်ဘူး",
-    "assists": 4,
-    "pid": "337056"
    }
   ],
   "por.1": [
    {
     "rank": 1,
-    "player": "Pepê",
-    "team": "ပေါ်တို",
-    "assists": 6,
-    "pid": "256909"
-   },
-   {
-    "rank": 2,
     "player": "Näis Djouahra",
     "team": "အာရူကာ",
     "assists": 6,
     "pid": "281113"
    },
    {
+    "rank": 2,
+    "player": "Pepê",
+    "team": "ပေါ်တို",
+    "assists": 6,
+    "pid": "256909"
+   },
+   {
     "rank": 3,
+    "player": "Andreas Schjelderup",
+    "team": "ဘန်ဖီကာ",
+    "assists": 5,
+    "pid": "313415"
+   },
+   {
+    "rank": 4,
     "player": "Chiquinho",
     "team": "အဲလ်ဗာကာ",
     "assists": 5,
     "pid": "321359"
    },
    {
-    "rank": 4,
-    "player": "Iván Fresneda",
-    "team": "စပေါ်တင်း",
-    "assists": 4,
-    "pid": "333209"
-   },
-   {
     "rank": 5,
-    "player": "Geny Catamo",
-    "team": "စပေါ်တင်း",
-    "assists": 4,
-    "pid": "296969"
-   },
-   {
-    "rank": 6,
     "player": "Gianluca Prestianni",
     "team": "ဘန်ဖီကာ",
     "assists": 4,
     "pid": "339191"
    },
    {
-    "rank": 7,
+    "rank": 6,
     "player": "Vangelis Pavlidis",
     "team": "ဘန်ဖီကာ",
     "assists": 4,
     "pid": "220819"
    },
    {
-    "rank": 8,
-    "player": "Cihan Kahraman",
-    "team": "ဗီဆူး",
+    "rank": 7,
+    "player": "Iván Fresneda",
+    "team": "စပေါ်တင်း",
     "assists": 4,
-    "pid": "233987"
+    "pid": "333209"
    },
    {
-    "rank": 9,
+    "rank": 8,
     "player": "Gabri Veiga",
     "team": "ပေါ်တို",
     "assists": 4,
     "pid": "307381"
    },
    {
-    "rank": 10,
-    "player": "Andreas Schjelderup",
-    "team": "ဘန်ဖီကာ",
+    "rank": 9,
+    "player": "Geny Catamo",
+    "team": "စပေါ်တင်း",
     "assists": 4,
-    "pid": "313415"
+    "pid": "296969"
+   },
+   {
+    "rank": 10,
+    "player": "Cihan Kahraman",
+    "team": "ဗီဆူး",
+    "assists": 4,
+    "pid": "233987"
    }
   ],
   "uefa.champions": [
