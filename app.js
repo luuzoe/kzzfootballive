@@ -916,6 +916,8 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "lLnJ8AgGEUU", title: "Athletic Club vs Real Madrid 1-1 🔥 | HIGHLIGHTS & Goals | LaLiga 2026", channel: "ESPN Media", date: "Dec 6, 2026" },
+{ id: "gXwvmWBo9do", title: "Tottenham vs Arsenal extended highlights 1-1 premier league 2027 Mohammed Kudus Goal", channel: "Footballia", date: "Dec 6, 2026" },
+{ id: "_jrb7N98y_M", title: "Guirassy Decides REVIERDERBY-MADNESS! | SCHALKE 04 - BORUSSIA DORTMUND | Highlights | Bundesliga", channel: "Bundesliga", date: "Dec 6, 2026" },
 { id: "94TqYRh3eEU", title: "HIGHLIGHTS | Brentford 1-1 Man City | City held by a late equaliser at Brentford", channel: "Man City", date: "Dec 5, 2026" },
 { id: "TaBq2OVa9iM", title: "FC BARCELONA 4 vs 1 CELTA DE VIGO | LALIGA 2026/27 MD14 🔵🔴", channel: "FC Barcelona", date: "Dec 5, 2026" },
 { id: "h3hgH7RGK20", title: "Napoli Stunned At Home! | NAPOLI-LECCE | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 5, 2026" },
@@ -941,8 +943,6 @@ async function renderHighlights() {
 { id: "OFTrDcbCUi0", title: "PROVEDEL EROE AL 94'🧤: L'INTER VOLA AI QUARTI | INTER 1-0 GENOA | EXTENDED HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Dec 1, 2026" },
 { id: "2anjAgq_ajE", title: "Paz and Douvikas Sink Juve | COMO-JUVENTUS | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Nov 29, 2026" },
 { id: "wgh6ax-RrVY", title: "Highlights: Leverkusen, led by 100-goal man Schick, defeat league leaders Dortmund", channel: "Bayer 04 Leverkusen", date: "Nov 29, 2026" },
-{ id: "XDmHFmGl5zI", title: "HAVERTZ & TIMBER SCORE IN ENTERTAINING DRAW | HIGHLIGHTS | Arsenal vs Manchester City (2-2) | PL", channel: "Arsenal", date: "Nov 29, 2026" },
-{ id: "Oc5YPaVODYU", title: "DEPORTIVO 1 vs 5 FC BARCELONA | LALIGA 2026/27 MD14 \U0001F535\U0001F534", channel: "FC Barcelona", date: "Nov 29, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
