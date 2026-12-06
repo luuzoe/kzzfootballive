@@ -917,7 +917,7 @@ async function renderHighlights() {
   const videos = [
 { id: "bz7vKxiZAAc", title: "Juventus 4-0 Udinese | Highlights | Serie A 2026/27", channel: "CHEFON FF", date: "Dec 6, 2026" },
 { id: "lLnJ8AgGEUU", title: "Athletic Club vs Real Madrid 1-1 🔥 | HIGHLIGHTS & Goals | LaLiga 2026", channel: "ESPN Media", date: "Dec 6, 2026" },
-{ id: "gXwvmWBo9do", title: "Tottenham vs Arsenal extended highlights 1-1 premier league 2027 Mohammed Kudus Goal", channel: "Footballia", date: "Dec 6, 2026" },
+{ id: "duFn_kbPavM", title: "Gabriel header cancels out Kudus super strike | Spurs 1-1 Arsenal | Premier League Highlights", channel: "Sky Sports Premier League", date: "Dec 6, 2026" },
 { id: "_jrb7N98y_M", title: "Guirassy Decides REVIERDERBY-MADNESS! | SCHALKE 04 - BORUSSIA DORTMUND | Highlights | Bundesliga", channel: "Bundesliga", date: "Dec 6, 2026" },
 { id: "94TqYRh3eEU", title: "HIGHLIGHTS | Brentford 1-1 Man City | City held by a late equaliser at Brentford", channel: "Man City", date: "Dec 5, 2026" },
 { id: "TaBq2OVa9iM", title: "FC BARCELONA 4 vs 1 CELTA DE VIGO | LALIGA 2026/27 MD14 🔵🔴", channel: "FC Barcelona", date: "Dec 5, 2026" },
