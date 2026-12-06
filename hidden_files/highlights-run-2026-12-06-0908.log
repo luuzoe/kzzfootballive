@@ -1,0 +1,9 @@
+KZZ highlights run 2026-12-06 09:08 +0630
+- Array state: 40 videos (28 match + 12 Classic), newest Dec 5, 2026. Verified via read of renderHighlights videos array in app.js.
+- Candidate checks (all Dec 5 matches already in array; looking only for tier upgrades / new matches):
+  * Chelsea 3-0 Liverpool fan copies h2xPe6eewGg and AbIC2DAYvng surfaced in search — both confirmed IN do-not-readd guard (237 removed entries); array holds Chelsea FC official rnMOttMTmdw. No action.
+  * Man Utd official iQ2QuljtRi8 and beIN Toulouse-PSG 0mipezVkjWY also confirmed IN guard; 08:38 run already established iQ2QuljtRi8 oEmbed 401 (embedding disabled) and beIN geo-block risk. Sky copy 1xmuhIapujI and CHEFON FF pDDmoVOlZNw stay.
+  * Dec 5 results cross-checked vs AP/sportradar: Brentford-Man City, Chelsea-Liverpool, Man Utd-Coventry, Barcelona-Celta, Napoli-Lecce, Frosinone-Inter, Leverkusen-Gladbach — all in array. No Dec 5 big-team match missing.
+- Dec 6 big-team fixtures all still scheduled (Spurs-Arsenal 23:00 Yangon, Juventus-Udinese, AC Milan-Parma, Real Madrid at Athletic Bilbao, Atletico-Betis). No new matches finished since the 08:38 run.
+- No duplicates in array (each match 1 copy). Guard checked at the real goal path only; stray wrong-path guard file absent from your_files.
+- Result: NO CHANGE. No deploy, per rule 9. Stayed silent per rule 12.
