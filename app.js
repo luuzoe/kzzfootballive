@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "2ml0hBRtco0", title: "Brentford v Manchester City | Highlights | Premier League 2026/27", channel: "Stan Sport Football", date: "Dec 5, 2026" },
+{ id: "94TqYRh3eEU", title: "HIGHLIGHTS | Brentford 1-1 Man City | City held by a late equaliser at Brentford", channel: "Man City", date: "Dec 5, 2026" },
 { id: "TaBq2OVa9iM", title: "FC BARCELONA 4 vs 1 CELTA DE VIGO | LALIGA 2026/27 MD14 🔵🔴", channel: "FC Barcelona", date: "Dec 5, 2026" },
 { id: "h3hgH7RGK20", title: "Napoli Stunned At Home! | NAPOLI-LECCE | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 5, 2026" },
 { id: "GaV9B0TDtwc", title: "Another Crazy Inter Comeback! | FROSINONE-INTER | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 5, 2026" },
