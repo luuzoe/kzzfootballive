@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T14:55:12+06:30",
+ "updated": "2026-12-07T03:25:19+06:30",
  "summary": {
-  "resolved": 345,
-  "correct": 185,
-  "wrong": 160,
-  "accuracy_pct": 53.6,
+  "resolved": 359,
+  "correct": 190,
+  "wrong": 169,
+  "accuracy_pct": 52.9,
   "not_found": 4
  },
  "results": [
@@ -3142,105 +3142,6 @@
   },
   {
    "date": "2026-12-06",
-   "home": "Troyes",
-   "away": "Lyon",
-   "league": "Ligue 1",
-   "pick_en": "Lyon win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
-   "home": "Everton",
-   "away": "Fulham",
-   "league": "Premier League",
-   "pick_en": "Everton win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
-   "home": "Newcastle United",
-   "away": "Sunderland",
-   "league": "Premier League",
-   "pick_en": "Newcastle United win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
-   "home": "Lazio",
-   "away": "Atalanta",
-   "league": "Serie A",
-   "pick_en": "Lazio win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
-   "home": "FC Schalke 04",
-   "away": "Borussia Dortmund",
-   "league": "Bundesliga",
-   "pick_en": "Borussia Dortmund win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
-   "home": "AFC Fylde",
-   "away": "Luton Town",
-   "league": "FA Cup",
-   "pick_en": "Luton Town win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
-   "home": "Crewe Alexandra",
-   "away": "Plymouth Argyle",
-   "league": "FA Cup",
-   "pick_en": "Plymouth Argyle win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
-   "home": "Athletic Bilbao",
-   "away": "Real Madrid",
-   "league": "La Liga",
-   "pick_en": "Real Madrid win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
-   "home": "Rennes",
-   "away": "Brest",
-   "league": "Ligue 1",
-   "pick_en": "Draw",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
-   "home": "SV Elversberg",
-   "away": "VfB Stuttgart",
-   "league": "Bundesliga",
-   "pick_en": "VfB Stuttgart win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
-   "home": "Tottenham Hotspur",
-   "away": "Arsenal",
-   "league": "Premier League",
-   "pick_en": "Arsenal win",
-   "score": null,
-   "outcome": "pending"
-  },
-  {
-   "date": "2026-12-06",
    "home": "Genoa",
    "away": "Torino",
    "league": "Serie A",
@@ -3268,10 +3169,154 @@
   },
   {
    "date": "2026-12-06",
+   "home": "Troyes",
+   "away": "Lyon",
+   "league": "Ligue 1",
+   "pick_en": "Lyon win",
+   "score": "1-2",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Everton",
+   "away": "Fulham",
+   "league": "Premier League",
+   "pick_en": "Everton win",
+   "score": "2-2",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Newcastle United",
+   "away": "Sunderland",
+   "league": "Premier League",
+   "pick_en": "Newcastle United win",
+   "score": "0-1",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "league": "Serie A",
+   "pick_en": "Lazio win",
+   "score": "2-2",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "FC Schalke 04",
+   "away": "Borussia Dortmund",
+   "league": "Bundesliga",
+   "pick_en": "Borussia Dortmund win",
+   "score": "0-1",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "AFC Fylde",
+   "away": "Luton Town",
+   "league": "FA Cup",
+   "pick_en": "Luton Town win",
+   "score": "2-4",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Crewe Alexandra",
+   "away": "Plymouth Argyle",
+   "league": "FA Cup",
+   "pick_en": "Plymouth Argyle win",
+   "score": "3-2",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Athletic Bilbao",
+   "away": "Real Madrid",
+   "league": "La Liga",
+   "pick_en": "Real Madrid win",
+   "score": "1-1",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Rennes",
+   "away": "Brest",
+   "league": "Ligue 1",
+   "pick_en": "Draw",
+   "score": "4-3",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "SV Elversberg",
+   "away": "VfB Stuttgart",
+   "league": "Bundesliga",
+   "pick_en": "VfB Stuttgart win",
+   "score": "5-2",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Tottenham Hotspur",
+   "away": "Arsenal",
+   "league": "Premier League",
+   "pick_en": "Arsenal win",
+   "score": "1-1",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-06",
    "home": "Juventus",
    "away": "Udinese",
    "league": "Serie A",
    "pick_en": "Juventus win",
+   "score": "4-0",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Getafe",
+   "away": "Valencia",
+   "league": "La Liga",
+   "pick_en": "Draw",
+   "score": "0-3",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Plymouth Parkway",
+   "away": "Barnet",
+   "league": "FA Cup",
+   "pick_en": "Barnet win",
+   "score": "0-1",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-07",
+   "home": "AC Milan",
+   "away": "Parma",
+   "league": "Serie A",
+   "pick_en": "AC Milan win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Marseille",
+   "away": "Nice",
+   "league": "Ligue 1",
+   "pick_en": "Marseille win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Atlético Madrid",
+   "away": "Real Betis",
+   "league": "La Liga",
+   "pick_en": "Atlético Madrid win",
    "score": null,
    "outcome": "pending"
   }
