@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "bz7vKxiZAAc", title: "Juventus 4-0 Udinese | Highlights | Serie A 2026/27", channel: "CHEFON FF", date: "Dec 6, 2026" },
+{ id: "pWBcuGe6e0E", title: "Woltemade Scores Again In Juve Goal-Fest | JUVENTUS-UDINESE | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 6, 2026" },
 { id: "lLnJ8AgGEUU", title: "Athletic Club vs Real Madrid 1-1 🔥 | HIGHLIGHTS & Goals | LaLiga 2026", channel: "ESPN Media", date: "Dec 6, 2026" },
 { id: "duFn_kbPavM", title: "Gabriel header cancels out Kudus super strike | Spurs 1-1 Arsenal | Premier League Highlights", channel: "Sky Sports Premier League", date: "Dec 6, 2026" },
 { id: "_jrb7N98y_M", title: "Guirassy Decides REVIERDERBY-MADNESS! | SCHALKE 04 - BORUSSIA DORTMUND | Highlights | Bundesliga", channel: "Bundesliga", date: "Dec 6, 2026" },
