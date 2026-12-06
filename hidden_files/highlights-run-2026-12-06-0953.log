@@ -1,0 +1,8 @@
+KZZ highlights run 2026-12-06 09:53 +0630
+- Array state: 40 videos (28 match + 12 Classic), newest Dec 5, 2026. Verified via read of renderHighlights videos array in app.js.
+- ESPN scoreboards verified independently (curl, site.api.espn.com):
+  * Dec 5 big-team matches ALL already in array: Chelsea 3-0 Liverpool (rnMOttMTmdw, Chelsea FC official), Man Utd 3-1 Coventry (1xmuhIapujI, Sky), Brentford 1-1 Man City (94TqYRh3eEU, Man City official), Barcelona 4-1 Celta (TaBq2OVa9iM, FC Barcelona official), Frosinone 4-4 Inter (GaV9B0TDtwc, Serie A official), Napoli 0-1 Lecce (h3hgH7RGK20, Serie A official), Leverkusen 3-1 Gladbach (rWlWhgSneTs, Bundesliga official).
+  * Dec 6: ALL fixtures still Scheduled (earliest big-team KO 14:30Z Schalke-Dortmund; Spurs-Arsenal 16:30Z, Athletic-Real Madrid 15:15Z, Juventus-Udinese 17:00Z, AC Milan-Parma 19:45Z, Atletico-Betis 20:00Z). Nothing finished.
+- Tier-upgrade spot check (only known gap): Toulouse 0-2 PSG — no PSG club-official copy surfaced. beIN SPORTS USA copies 0mipezVkjWY / WvTL2sKo1U4 are BANNED (rule 3, in guard). Other surfaced copies are fan tier (Cric7 Cool 0Xd4ZqbA5R4, xt2rUpajIZ8 unknown fan) — no upgrade over CHEFON FF fan copy pDDmoVOlZNw already held. "TOULOUSE -- PSG 0-2 Paris Innarétable" (LA4yMMOFT3o) looks like a fan montage, not full highlights.
+- Guard checked at the real goal path only; stray wrong-path guard file absent.
+- Result: NO CHANGE. No deploy, per rule 9. Stayed silent per rule 12.
