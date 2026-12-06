@@ -6,71 +6,71 @@
     "rank": 1,
     "player": "Erling Haaland",
     "team": "မန်စီးတီး",
-    "goals": 11,
+    "goals": 12,
     "pid": "253989"
    },
    {
     "rank": 2,
+    "player": "Dominic Calvert-Lewin",
+    "team": "လိဒ်စ်ယူနိုက်တက်",
+    "goals": 7,
+    "pid": "197717"
+   },
+   {
+    "rank": 3,
     "player": "Alexander Isak",
     "team": "လီဗာပူး",
     "goals": 7,
     "pid": "235662"
    },
    {
-    "rank": 3,
-    "player": "Harvey Barnes",
-    "team": "နယူးကာဆယ်",
-    "goals": 6,
-    "pid": "243386"
-   },
-   {
     "rank": 4,
-    "player": "Oliver McBurnie",
-    "team": "ဟားလ်စီးတီး",
-    "goals": 6,
-    "pid": "193010"
-   },
-   {
-    "rank": 5,
     "player": "Evanilson",
     "team": "ဘုန်းမောက်",
     "goals": 6,
     "pid": "102368"
    },
    {
-    "rank": 6,
-    "player": "Thierno Barry",
-    "team": "အဲဗာတန်",
-    "goals": 6,
-    "pid": "301166"
-   },
-   {
-    "rank": 7,
+    "rank": 5,
     "player": "Marcus Tavernier",
     "team": "ဘုန်းမောက်",
     "goals": 6,
     "pid": "243364"
    },
    {
+    "rank": 6,
+    "player": "Harvey Barnes",
+    "team": "နယူးကာဆယ်",
+    "goals": 6,
+    "pid": "243386"
+   },
+   {
+    "rank": 7,
+    "player": "Oliver McBurnie",
+    "team": "ဟားလ်စီးတီး",
+    "goals": 6,
+    "pid": "193010"
+   },
+   {
     "rank": 8,
+    "player": "Thierno Barry",
+    "team": "အဲဗာတန်",
+    "goals": 6,
+    "pid": "301166"
+   },
+   {
+    "rank": 9,
     "player": "Nicolas Jackson",
     "team": "အက်စတွန်ဗီလာ",
     "goals": 6,
     "pid": "308524"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Morgan Rogers",
     "team": "အက်စတွန်ဗီလာ",
     "goals": 5,
     "pid": "265653"
-   },
-   {
-    "rank": 10,
-    "player": "Dominic Calvert-Lewin",
-    "team": "လိဒ်စ်ယူနိုက်တက်",
-    "goals": 5,
-    "pid": "197717"
    }
   ],
   "esp.1": [
@@ -78,7 +78,7 @@
     "rank": 1,
     "player": "Raphinha",
     "team": "ဘာစီလိုနာ",
-    "goals": 19,
+    "goals": 21,
     "pid": "231050"
    },
    {
@@ -139,10 +139,10 @@
    },
    {
     "rank": 10,
-    "player": "Adrián Niño",
-    "team": "မာလာဂါ",
+    "player": "Pierre-Emerick Aubameyang",
+    "team": "ဒီပို့တီဗို",
     "goals": 7,
-    "pid": "373542"
+    "pid": "122260"
    }
   ],
   "ita.1": [
@@ -703,24 +703,24 @@
    },
    {
     "rank": 8,
+    "player": "Bruno Fernandes",
+    "team": "မန်ယူ",
+    "assists": 4,
+    "pid": "124091"
+   },
+   {
+    "rank": 9,
     "player": "Jaidon Anthony",
     "team": "ဘရန့်ဖို့ဒ်",
     "assists": 4,
     "pid": "307657"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Bradley Barcola",
     "team": "လီဗာပူး",
     "assists": 4,
     "pid": "328238"
-   },
-   {
-    "rank": 10,
-    "player": "Johan Manzambi",
-    "team": "အက်စတွန်ဗီလာ",
-    "assists": 4,
-    "pid": "386992"
    }
   ],
   "esp.1": [
@@ -747,52 +747,52 @@
    },
    {
     "rank": 4,
-    "player": "Mariano Díaz",
-    "team": "အလာဗတ်စ်",
-    "assists": 5,
-    "pid": "198832"
+    "player": "Alberto Moleiro",
+    "team": "ဗီလာရီးရဲလ်",
+    "assists": 6,
+    "pid": "307390"
    },
    {
     "rank": 5,
+    "player": "Fermín López",
+    "team": "ဘာစီလိုနာ",
+    "assists": 6,
+    "pid": "354334"
+   },
+   {
+    "rank": 6,
+    "player": "Mikel Oyarzabal",
+    "team": "ရီးရဲလ်ဆိုစီဒက်",
+    "assists": 5,
+    "pid": "229018"
+   },
+   {
+    "rank": 7,
     "player": "Anthony Gordon",
     "team": "ဘာစီလိုနာ",
     "assists": 5,
     "pid": "268782"
    },
    {
-    "rank": 6,
-    "player": "Alberto Moleiro",
-    "team": "ဗီလာရီးရဲလ်",
-    "assists": 5,
-    "pid": "307390"
-   },
-   {
-    "rank": 7,
-    "player": "Fermín López",
-    "team": "ဘာစီလိုနာ",
-    "assists": 5,
-    "pid": "354334"
-   },
-   {
     "rank": 8,
+    "player": "Mariano Díaz",
+    "team": "အလာဗတ်စ်",
+    "assists": 5,
+    "pid": "198832"
+   },
+   {
+    "rank": 9,
     "player": "Julián Álvarez",
     "team": "အက်သလက်တီကိုမက်ဒရစ်",
     "assists": 5,
     "pid": "277206"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Pedri",
     "team": "ဘာစီလိုနာ",
     "assists": 4,
     "pid": "250465"
-   },
-   {
-    "rank": 10,
-    "player": "Álex Baena",
-    "team": "အက်သလက်တီကိုမက်ဒရစ်",
-    "assists": 4,
-    "pid": "297373"
    }
   ],
   "ita.1": [
