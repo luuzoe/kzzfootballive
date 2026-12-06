@@ -921,7 +921,7 @@ async function renderHighlights() {
 { id: "GaV9B0TDtwc", title: "Another Crazy Inter Comeback! | FROSINONE-INTER | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 5, 2026" },
 { id: "1xmuhIapujI", title: "Man Utd win FIRST PL match since August | Manchester United 3-1 Coventry | Premier League Highlights", channel: "Sky Sports Premier League", date: "Dec 5, 2026" },
 { id: "rWlWhgSneTs", title: "HAT-TRICK Drama By SCHICK! | BAYER LEVERKUSEN - M'GLADBACH | Highlights | MD 12 – Bundesliga", channel: "Bundesliga", date: "Dec 5, 2026" },
-{ id: "0XirKJbd4VQ", title: "Chelsea 3-0 Liverpool | Premier League Highlights 2026/27", channel: "Stadium Astro", date: "Dec 5, 2026" },
+{ id: "rnMOttMTmdw", title: "Chelsea 3-0 Liverpool | HIGHLIGHTS | Premier League 2026/27", channel: "Chelsea Football Club", date: "Dec 5, 2026" },
 { id: "pDDmoVOlZNw", title: "Toulouse - PSG | 0-2 | Highlights | Ligue 1 2026/27", channel: "CHEFON FF", date: "Dec 4, 2026" },
 { id: "rW5-5y7SI6w", title: "Goalie Saves The Day! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 – Bundesliga 2026/27", channel: "Bundesliga", date: "Dec 4, 2026" },
 { id: "JT44ix_uqSI", title: "Eintracht Frankfurt 5-2 Borussia Dortmund | Highlights", channel: "Borussia Dortmund", date: "Dec 2, 2026" },
