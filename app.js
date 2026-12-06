@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "z1Uoo9P8qxE", title: "ATLÉTICO DE MADRID 5 - 6 REAL BETIS | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 6, 2026" },
 { id: "6fWNUp5WiVU", title: "AC Milan vs Parma 1-0 Extended Highlights & All Goals 2026", channel: "QYRVEX - CRAFT", date: "Dec 6, 2026" },
 { id: "pWBcuGe6e0E", title: "Woltemade Scores Again In Juve Goal-Fest | JUVENTUS-UDINESE | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 6, 2026" },
 { id: "lLnJ8AgGEUU", title: "Athletic Club vs Real Madrid 1-1 🔥 | HIGHLIGHTS & Goals | LaLiga 2026", channel: "ESPN Media", date: "Dec 6, 2026" },
@@ -942,7 +943,6 @@ async function renderHighlights() {
 { id: "qqE2spMQXY8", title: "HIGHLIGHTS | Real Sociedad 0-4 Real Madrid | LaLiga", channel: "Real Madrid", date: "Dec 2, 2026" },
 { id: "Xa3Wtb6aezE", title: "EXTRA-TIME MADNESS! | Bayer 04 Leverkusen - RB Leipzig | Highlights DFB-Pokal", channel: "RB Leipzig", date: "Dec 2, 2026" },
 { id: "7g3gpqTYLVg", title: "Early Olise goal and Pavlović hat-trick 💪🏆 FC Bayern vs. Hertha BSC 6-1 | DFB-Pokal Highlights", channel: "FC Bayern München", date: "Dec 1, 2026" },
-{ id: "OFTrDcbCUi0", title: "PROVEDEL EROE AL 94'🧤: L'INTER VOLA AI QUARTI | INTER 1-0 GENOA | EXTENDED HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Dec 1, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
