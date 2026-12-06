@@ -1,0 +1,11 @@
+KZZ highlights run 2026-12-06 09:38 +0630
+- Array state: 40 videos (28 match + 12 Classic), newest Dec 5, 2026. Verified via read of renderHighlights videos array in app.js.
+- Candidate checks (all Dec 5 matches already in array; looking only for tier upgrades / new matches):
+  * Frosinone 4-4 Inter: search confirms Serie A official GaV9B0TDtwc (already in array) is the official video; DAZN copy siiKzbyoDQk is broadcaster tier 3, below league tier 2 — no upgrade. Other surfaced videos are fan reaction/talk (reject per 5b).
+  * Napoli 0-1 Lecce: search confirms Serie A official h3hgH7RGK20 (already in array); CBS Sports Golazo copy is BANNED channel (rule 3) — skip. Fan reaction videos rejected per 5b.
+  * Toulouse 0-2 PSG: no PSG club-official copy surfaced; beIN SPORTS USA 0mipezVkjWY confirmed IN guard (237 removed entries), geo-block risk — CHEFON FF fan copy pDDmoVOlZNw stays.
+  * Leverkusen 3-1 Gladbach: Bundesliga official rWlWhgSneTs already in array (league tier 2); no Bayer 04 club-official copy surfaced. Fan copies / 90-sec short cut — no upgrade.
+  * Chelsea-Liverpool fan copies h2xPe6eewGg / AbIC2DAYvng and Man Utd official iQ2QuljtRi8 all confirmed IN guard; array holds Chelsea FC official rnMOttMTmdw and Sky copy 1xmuhIapujI. No action.
+- Dec 6 big-team fixtures all still pre-match (Spurs-Arsenal 23:00 Yangon, Juventus-Udinese, AC Milan-Parma, Real Madrid at Athletic Bilbao, Atletico-Betis). No new matches finished since the 09:08 run.
+- No duplicates in array (each match 1 copy). Guard checked at the real goal path only (237 removed entries); stray wrong-path guard file absent from your_files.
+- Result: NO CHANGE. No deploy, per rule 9. Stayed silent per rule 12.
