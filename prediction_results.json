@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T03:25:19+06:30",
+ "updated": "2026-12-07T09:23:08+06:30",
  "summary": {
-  "resolved": 359,
-  "correct": 190,
-  "wrong": 169,
-  "accuracy_pct": 52.9,
+  "resolved": 362,
+  "correct": 192,
+  "wrong": 170,
+  "accuracy_pct": 53.0,
   "not_found": 4
  },
  "results": [
@@ -3294,31 +3294,31 @@
    "outcome": "correct"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-06",
    "home": "AC Milan",
    "away": "Parma",
    "league": "Serie A",
    "pick_en": "AC Milan win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-0",
+   "outcome": "correct"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-06",
    "home": "Marseille",
    "away": "Nice",
    "league": "Ligue 1",
    "pick_en": "Marseille win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-0",
+   "outcome": "correct"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-06",
    "home": "Atlético Madrid",
    "away": "Real Betis",
    "league": "La Liga",
    "pick_en": "Atlético Madrid win",
-   "score": null,
-   "outcome": "pending"
+   "score": "5-6",
+   "outcome": "wrong"
   }
  ]
 }
