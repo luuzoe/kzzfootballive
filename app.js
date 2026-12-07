@@ -941,7 +941,7 @@ async function renderHighlights() {
 { id: "ByF7wk7r4pc", title: "Barnes brace condemns Man Utd to another defeat | Newcastle 2-1 Man Utd | Premier League Highlights", channel: "Sky Sports Premier League", date: "Dec 2, 2026" },
 { id: "lajmOdxotDQ", title: "FC BARCELONA 2 vs 1 ATLETICO MADRID | LALIGA 2026/27 MD23 🔵🔴", channel: "FC Barcelona", date: "Dec 2, 2026" },
 { id: "qqE2spMQXY8", title: "HIGHLIGHTS | Real Sociedad 0-4 Real Madrid | LaLiga", channel: "Real Madrid", date: "Dec 2, 2026" },
-{ id: "Xa3Wtb6aezE", title: "EXTRA-TIME MADNESS! | Bayer 04 Leverkusen - RB Leipzig | Highlights DFB-Pokal", channel: "RB Leipzig", date: "Dec 2, 2026" },
+{ id: "j933oRwhOjw", title: "Bayer 04 loss after extra time against Leipzig | DFB-Pokal, Round of 16, Highlights", channel: "Bayer 04 Leverkusen", date: "Dec 2, 2026" },
 { id: "7g3gpqTYLVg", title: "Early Olise goal and Pavlović hat-trick 💪🏆 FC Bayern vs. Hertha BSC 6-1 | DFB-Pokal Highlights", channel: "FC Bayern München", date: "Dec 1, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
