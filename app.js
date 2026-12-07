@@ -928,7 +928,7 @@ async function renderHighlights() {
 { id: "1xmuhIapujI", title: "Man Utd win FIRST PL match since August | Manchester United 3-1 Coventry | Premier League Highlights", channel: "Sky Sports Premier League", date: "Dec 5, 2026" },
 { id: "rWlWhgSneTs", title: "HAT-TRICK Drama By SCHICK! | BAYER LEVERKUSEN - M'GLADBACH | Highlights | MD 12 – Bundesliga", channel: "Bundesliga", date: "Dec 5, 2026" },
 { id: "rnMOttMTmdw", title: "Chelsea 3-0 Liverpool | HIGHLIGHTS | Premier League 2026/27", channel: "Chelsea Football Club", date: "Dec 5, 2026" },
-{ id: "boyrY1akiAY", title: "Toulouse vs PSG | Ligue 1 2026-27 | Match Highlights | #Ligue1onJioStar", channel: "Star Sports", date: "Dec 4, 2026" },
+{ id: "kor045HuWf0", title: "ET DE 10 ! LE RÉSUMÉ DE TOULOUSE - PSG", channel: "Paris Saint-Germain", date: "Dec 4, 2026" },
 { id: "8KUPY8QbsLI", title: "MAGICAL Ulreich secures the win! | FC Bayern München – SC Paderborn 07 | Highlights Bundesliga", channel: "FC Bayern München", date: "Dec 4, 2026" },
 { id: "JT44ix_uqSI", title: "Eintracht Frankfurt 5-2 Borussia Dortmund | Highlights", channel: "Borussia Dortmund", date: "Dec 2, 2026" },
 { id: "3lTe6CwIn4o", title: "Highlights Coppa Italia | Juventus 2-1 Sassuolo | DOUGLAS LUIZ & KOLO MUANI'S GOALS", channel: "Juventus", date: "Dec 3, 2026" },
