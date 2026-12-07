@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T15:24:40+06:30",
+ "updated": "2026-12-08T03:23:43+06:30",
  "summary": {
-  "resolved": 362,
-  "correct": 192,
+  "resolved": 363,
+  "correct": 193,
   "wrong": 170,
-  "accuracy_pct": 53.0,
+  "accuracy_pct": 53.2,
   "not_found": 4
  },
  "results": [
@@ -3319,6 +3319,42 @@
    "pick_en": "Atlético Madrid win",
    "score": "5-6",
    "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Venezia",
+   "away": "Sassuolo",
+   "league": "Serie A",
+   "pick_en": "Venezia win",
+   "score": "2-1",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Guiseley",
+   "away": "Notts County",
+   "league": "FA Cup",
+   "pick_en": "Notts County win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "league": "Serie A",
+   "pick_en": "Fiorentina win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Sevilla",
+   "away": "Málaga",
+   "league": "La Liga",
+   "pick_en": "Sevilla win",
+   "score": null,
+   "outcome": "pending"
   }
  ]
 }
