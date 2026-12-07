@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "z1Uoo9P8qxE", title: "ATLÉTICO DE MADRID 5 - 6 REAL BETIS | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 6, 2026" },
+{ id: "ytgVIVLoN9c", title: "Atlético de Madrid 5-6 Betis | ⚽ Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS", channel: "Atlético de Madrid", date: "Dec 6, 2026" },
 { id: "GsGTtHWwaqc", title: "Jashari Wins It For The Rossoneri! | MILAN-PARMA | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 6, 2026" },
 { id: "pWBcuGe6e0E", title: "Woltemade Scores Again In Juve Goal-Fest | JUVENTUS-UDINESE | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 6, 2026" },
 { id: "rqLj1KiuwM8", title: "HIGHLIGHTS | Athletic Club 1-1 Real Madrid | LaLiga", channel: "Real Madrid", date: "Dec 6, 2026" },
