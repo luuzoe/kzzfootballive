@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T03:23:43+06:30",
+ "updated": "2026-12-08T09:22:28+06:30",
  "summary": {
-  "resolved": 363,
-  "correct": 193,
+  "resolved": 366,
+  "correct": 196,
   "wrong": 170,
-  "accuracy_pct": 53.2,
+  "accuracy_pct": 53.6,
   "not_found": 4
  },
  "results": [
@@ -3330,31 +3330,31 @@
    "outcome": "correct"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-07",
    "home": "Guiseley",
    "away": "Notts County",
    "league": "FA Cup",
    "pick_en": "Notts County win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-4",
+   "outcome": "correct"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-07",
    "home": "Fiorentina",
    "away": "Cagliari",
    "league": "Serie A",
    "pick_en": "Fiorentina win",
-   "score": null,
-   "outcome": "pending"
+   "score": "3-1",
+   "outcome": "correct"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-07",
    "home": "Sevilla",
    "away": "Málaga",
    "league": "La Liga",
    "pick_en": "Sevilla win",
-   "score": null,
-   "outcome": "pending"
+   "score": "6-1",
+   "outcome": "correct"
   }
  ]
 }
