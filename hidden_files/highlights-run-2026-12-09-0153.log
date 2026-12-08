@@ -1,0 +1,9 @@
+KZZ highlights run 2026-12-09 01:53 +0630
+- Array state: 40 videos (28 match + 12 Classic), newest match Dec 6, 2026. Verified via read of renderHighlights videos array in app.js.
+- ESPN scoreboards verified independently (curl, site.api.espn.com, uefa.champions slug not needed — no UCL played yet):
+  * Dec 5-6 big-team matches ALL already in array: Chelsea 3-0 Liverpool, Man Utd 3-1 Coventry, Brentford 1-1 Man City, Tottenham 1-1 Arsenal, Barcelona 4-1 Celta, Athletic 1-1 Real Madrid, Atletico 5-6 Betis, Juventus 4-0 Udinese, Milan 1-0 Parma, Frosinone 4-4 Inter, Napoli 0-1 Lecce, Leverkusen 3-1 Gladbach, Schalke 0-1 Dortmund, Bayern 1-0 Paderborn, Toulouse 0-2 PSG.
+  * Dec 7 (eng/esp/ita/ger/fra): only Sevilla 6-1 Malaga, Venezia 2-1 Sassuolo, Fiorentina 3-1 Cagliari — NO big team involved. Skip per rule 1.
+  * Dec 8: no domestic fixtures in any of the 5 leagues. UCL MD6 kicks off 21:00 CET = 02:30 Yangon Dec 9 (Barcelona-Man City, Aston Villa-PSG, Bayern-Slavia, Man Utd-Leipzig, Napoli-Club Brugge) — NOT yet played at 01:53. Early ties Viking-Feyenoord / Villarreal-Sabah involve no big team.
+- All 28 match entries are club/league official or broadcaster tier — no fan-copy upgrade pending.
+- Guard checked at the real goal path only; stray wrong-path guard file absent.
+- Result: NO CHANGE. No deploy, per rule 9. Stayed silent per rule 12.
