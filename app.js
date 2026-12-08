@@ -915,6 +915,11 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "7GvEZ4DpEW4", title: "Barcelona vs Manchester City 2-1 Extended Highlights & All Goals | Champions League 2026", channel: "لقـطة Tv", date: "Dec 8, 2026" },
+{ id: "RD9p1AVSmiE", title: "Bayern Munich 3-5 Slavia Prague | All 8 Goals & Extended Highlights | UEFA Champions League 2026/27", channel: "تِــلَاوَة", date: "Dec 8, 2026" },
+{ id: "046fej1ONwo", title: "Aston Villa vs PSG 1-1 Highlights | Champions League 2026/27", channel: "UPires Futebol", date: "Dec 8, 2026" },
+{ id: "7oLjvjLYuKU", title: "Manchester United vs RB Leipzig 1-1 Highlights | Champions League 2026/27", channel: "UPires Futebol", date: "Dec 8, 2026" },
+{ id: "NEPK4dhvgKA", title: "Napoli - Club Brugge | 2-1 | Gli Highlights | Champions League 2026-27 | napoli brugge", channel: "Sponitor", date: "Dec 8, 2026" },
 { id: "ytgVIVLoN9c", title: "Atlético de Madrid 5-6 Betis | ⚽ Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS", channel: "Atlético de Madrid", date: "Dec 6, 2026" },
 { id: "QAxwXBku7Xg", title: "Jashari IN ROVESCIATA per la vittoria! | Milan 1-0 Parma | Highlights Serie A", channel: "AC Milan", date: "Dec 6, 2026" },
 { id: "WZVTk7Jj3jU", title: "WOLTEMADE, ALAJBEGOVIC & BOGA ON FIRE! 🔥 | Juventus 4-0 Udinese | Highlights Serie A", channel: "Juventus", date: "Dec 6, 2026" },
@@ -938,11 +943,6 @@ async function renderHighlights() {
 { id: "JlrQXI2ra9k", title: "Manchester City 2-0 Leeds United | Premier League highlights", channel: "Leeds United Official", date: "Dec 2, 2026" },
 { id: "e0OCuntUIPo", title: "Extended Highlights: Liverpool 2-1 Sunderland | Wirtz & Barcola deliver Anfield win!", channel: "Liverpool FC", date: "Dec 2, 2026" },
 { id: "4n0TIK2XJ3Q", title: "Chelsea 2-1 Crystal Palace | HIGHLIGHTS | Premier League 2026/27", channel: "Chelsea Football Club", date: "Dec 2, 2026" },
-{ id: "ByF7wk7r4pc", title: "Barnes brace condemns Man Utd to another defeat | Newcastle 2-1 Man Utd | Premier League Highlights", channel: "Sky Sports Premier League", date: "Dec 2, 2026" },
-{ id: "lajmOdxotDQ", title: "FC BARCELONA 2 vs 1 ATLETICO MADRID | LALIGA 2026/27 MD23 🔵🔴", channel: "FC Barcelona", date: "Dec 2, 2026" },
-{ id: "qqE2spMQXY8", title: "HIGHLIGHTS | Real Sociedad 0-4 Real Madrid | LaLiga", channel: "Real Madrid", date: "Dec 2, 2026" },
-{ id: "j933oRwhOjw", title: "Bayer 04 loss after extra time against Leipzig | DFB-Pokal, Round of 16, Highlights", channel: "Bayer 04 Leverkusen", date: "Dec 2, 2026" },
-{ id: "7g3gpqTYLVg", title: "Early Olise goal and Pavlović hat-trick 💪🏆 FC Bayern vs. Hertha BSC 6-1 | DFB-Pokal Highlights", channel: "FC Bayern München", date: "Dec 1, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
