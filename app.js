@@ -920,7 +920,7 @@ async function renderHighlights() {
 { id: "WZVTk7Jj3jU", title: "WOLTEMADE, ALAJBEGOVIC & BOGA ON FIRE! 🔥 | Juventus 4-0 Udinese | Highlights Serie A", channel: "Juventus", date: "Dec 6, 2026" },
 { id: "rqLj1KiuwM8", title: "HIGHLIGHTS | Athletic Club 1-1 Real Madrid | LaLiga", channel: "Real Madrid", date: "Dec 6, 2026" },
 { id: "GS6lpBFoaK0", title: "GABRIEL SCORES EQUALISER IN NORTH LONDON DERBY | HIGHLIGHTS | Tottenham vs Arsenal (1-1) | PL", channel: "Arsenal", date: "Dec 6, 2026" },
-{ id: "_jrb7N98y_M", title: "Guirassy Decides REVIERDERBY-MADNESS! | SCHALKE 04 - BORUSSIA DORTMUND | Highlights | Bundesliga", channel: "Bundesliga", date: "Dec 6, 2026" },
+{ id: "GWcJLlpBHO0", title: "HIGHLIGHTS OF THE DERBY VICTORY! | Schalke 04 0-1 BVB", channel: "Borussia Dortmund", date: "Dec 6, 2026" },
 { id: "94TqYRh3eEU", title: "HIGHLIGHTS | Brentford 1-1 Man City | City held by a late equaliser at Brentford", channel: "Man City", date: "Dec 5, 2026" },
 { id: "TaBq2OVa9iM", title: "FC BARCELONA 4 vs 1 CELTA DE VIGO | LALIGA 2026/27 MD14 🔵🔴", channel: "FC Barcelona", date: "Dec 5, 2026" },
 { id: "h3hgH7RGK20", title: "Napoli Stunned At Home! | NAPOLI-LECCE | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 5, 2026" },
