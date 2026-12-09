@@ -9,3 +9,4 @@ KZZ highlights run 2026-12-09 11:08 +0630
 - Versions bumped: index.html app.js?v=684->685, styles.css?v=661->662; sw.js CACHE kzz-v687->kzz-v688, STATICS synced to v685/v662.
 - Array after: still 40 (28 match + 12 Classics), 1 per match preserved, Classics untouched.
 - Deploy: gh-pages-deploy.py --repo kzzfootballive "Update highlights to latest videos" (see deploy log below).
+- Verification: remote HEAD ad740cb (main branch — this repo publishes from main, NOT gh-pages; raw gh-pages URL 404s, do not use it for verification). Commit contains exactly app.js/index.html/sw.js modified + run log added. raw.githubusercontent main/app.js contains 8ZFMm2a5BSU (1x), TzJqdPD2GSw gone; live site https://luuzoe.github.io/kzzfootballive/ serves app.js?v=685 with 8ZFMm2a5BSU present (confirmed after ~20s Pages CDN lag). DONE.
