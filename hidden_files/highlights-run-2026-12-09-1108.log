@@ -1,0 +1,11 @@
+KZZ highlights run 2026-12-09 11:08 +0630
+- Array state before: 40 videos (28 match + 12 Classic), newest match Dec 8, 2026 (UCL MD6).
+- Change: REPLACED Barcelona 2-1 Man City fan copy TzJqdPD2GSw (Footballia) with DAZN Football broadcaster copy 8ZFMm2a5BSU per rule 8 (broadcaster > fan).
+  Verification of 8ZFMm2a5BSU: oEmbed 200 valid JSON, author_name "DAZN Football" (not banned), 200x113 16:9, title "FC Barcelona vs Manchester City | UEFA Champions League Highlights | Matchday 6 | 2026-2027", watch-page uploadDate 2026-12-08T17:12:25-08:00 = 01:12 UTC Dec 9 (after FT ~21:52 UTC), length 719s — full highlights, not a partial clip. Not in do-not-readd guard (checked, 288 entries before this run).
+  Guard updated: TzJqdPD2GSw added to removed (289 entries), run_log appended (45 entries).
+- Re-checked, all BANNED per rule 3 (already guarded, not added): Barca-City beIN Asia nJcX00xgUiY, beIN Indonesia wxvu_odwTKA, TNT kByPhIpJ7jA, CBS twWZ1ed44TM; Villa-PSG TNT PEQM5FtBy1s, beIN kIzGKS-oeJI; Napoli-Brugge CBS 7l6g9Vg9NIE. Villa-PSG keeps UPires fan copy 046fej1ONwo; Napoli-Brugge keeps Sponitor fan copy NEPK4dhvgKA (no official copy surfaced).
+- Year-trap check: Dec 8, 2026 UCL MD6, 2026/27 season — correct (goals Fermin 34', Haaland 73', Raphinha 78' match live reports).
+- Dec 9 evening UCL (Arsenal-Real Madrid, Atletico-PSV, Liverpool-Porto, Inter-Dortmund) not yet played (kickoff ~01:30 Yangon Dec 10).
+- Versions bumped: index.html app.js?v=684->685, styles.css?v=661->662; sw.js CACHE kzz-v687->kzz-v688, STATICS synced to v685/v662.
+- Array after: still 40 (28 match + 12 Classics), 1 per match preserved, Classics untouched.
+- Deploy: gh-pages-deploy.py --repo kzzfootballive "Update highlights to latest videos" (see deploy log below).
