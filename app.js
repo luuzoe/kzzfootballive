@@ -915,8 +915,9 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "IG3c887u-xg", title: "Liverpool vs FC Porto 1-2 HIGHLIGHTS - Wirtz, Pepe & Borja Sainz Goals! UEFA Champions League 2026", channel: "Dollar VFX", date: "Dec 9, 2026" },
 { id: "LEMmu4gjo4w", title: "Arsenal vs Real Madrid 2-4 | Extended Highlights and All Goals Champions League", channel: "SantrionalismE Corner", date: "Dec 9, 2026" },
-{ id: "8ZFMm2a5BSU", title: "FC Barcelona vs Manchester City | UEFA Champions League Highlights | Matchday 6 | 2026-2027", channel: "DAZN Football", date: "Dec 8, 2026" },
+{ id: "Azj5LIjcLic", title: "HIGHLIGHTS | FC BARCELONA 2 vs 1 MAN CITY | UEFA CHAMPIONS LEAGUE", channel: "FC Barcelona", date: "Dec 8, 2026" },
 { id: "KVFKkuiFewQ", title: "Defeat at the Allianz Arena | FC Bayern vs. Slavia Praha 3-5 | Champions League Match Recap", channel: "FC Bayern München", date: "Dec 8, 2026" },
 { id: "_wAXAz-s1c0", title: "Paris et Aston Villa se quittent dos à dos. Le résumé du match 📺", channel: "Paris Saint-Germain", date: "Dec 8, 2026" },
 { id: "rv4N2To-nnA", title: "Nail-biter at Old Trafford! | Manchester United - RB Leipzig | Highlights | UEFA Champions League", channel: "RB Leipzig", date: "Dec 8, 2026" },
