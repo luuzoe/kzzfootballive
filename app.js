@@ -916,7 +916,6 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "LEMmu4gjo4w", title: "Arsenal vs Real Madrid 2-4 | Extended Highlights and All Goals Champions League", channel: "SantrionalismE Corner", date: "Dec 9, 2026" },
-{ id: "Z6WEust-o-0", title: "Liverpool vs FC Porto | 1-2 Extended Highlights All Goals UCL 2026, Florian Wirtz", channel: "Daily Fishing Village", date: "Dec 9, 2026" },
 { id: "8ZFMm2a5BSU", title: "FC Barcelona vs Manchester City | UEFA Champions League Highlights | Matchday 6 | 2026-2027", channel: "DAZN Football", date: "Dec 8, 2026" },
 { id: "KVFKkuiFewQ", title: "Defeat at the Allianz Arena | FC Bayern vs. Slavia Praha 3-5 | Champions League Match Recap", channel: "FC Bayern München", date: "Dec 8, 2026" },
 { id: "_wAXAz-s1c0", title: "Paris et Aston Villa se quittent dos à dos. Le résumé du match 📺", channel: "Paris Saint-Germain", date: "Dec 8, 2026" },
