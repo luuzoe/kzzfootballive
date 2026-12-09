@@ -1,0 +1,12 @@
+KZZ highlights run 2026-12-09 13:23 +0630
+- Array state before: 40 videos (28 match + 12 Classic), newest match Dec 8, 2026 (UCL MD6).
+- Change: NONE. No new videos, no upgrades, no deploy (rule 9 — stay silent).
+- Checked Dec 8 UCL MD6 big-team matches, all already covered (1 per match):
+  * Barcelona 2-1 Man City — DAZN Football 8ZFMm2a5BSU held. No FC Barcelona / Man City official copy surfaced; candidates re-checked and rejected: TzJqdPD2GSw (old fan copy, guarded), DgH8_tzUxJo / D1ZqSbzKTWU (fan, lower tier than DAZN), twWZ1ed44TM (CBS, banned/guarded), kByPhIpJ7jA (TNT, banned/guarded), ao4JVkkTRXY (Short), TQ5uTOggN9w (analysis/masterclass, not highlights).
+  * Aston Villa 1-1 PSG — UPires Futebol fan copy 046fej1ONwo held. No PSG / Aston Villa official copy surfaced; re-checked and rejected: PEQM5FtBy1s (TNT, banned/guarded), kIzGKS-oeJI (beIN, banned/guarded), uPISKJjTGzw (UPires partial clip — Live Score 73%, guarded).
+  * Napoli 2-1 Club Brugge — Sponitor fan copy NEPK4dhvgKA held. No SSC Napoli official copy surfaced; CBS copy 7l6g9Vg9NIE banned/guarded.
+  * Bayern 3-5 Slavia — FC Bayern official KVFKkuiFewQ held (club official, top tier).
+  * Man Utd 1-1 RB Leipzig — RB Leipzig official rv4N2To-nnA held (club official, top tier).
+- Dec 9 evening UCL (Arsenal-Real Madrid, Atletico-PSV, Liverpool-Porto, Inter-Dortmund) not yet played (kickoff ~01:30 Yangon Dec 10) — next runs should pick these up.
+- Year-trap check: Dec 8, 2026 UCL MD6, 2026/27 season — correct (scores/goals match live reports: Fermin 34', Haaland 73', Raphinha 78'; Goretzka 35', Pacho 88'; Hojlund 10', Tresoldi 36', De Bruyne pen 81').
+- Array after: unchanged, still 40 (28 match + 12 Classics), 1 per match preserved, Classics untouched. No deploy, no version bumps.
