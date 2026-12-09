@@ -915,6 +915,8 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "LEMmu4gjo4w", title: "Arsenal vs Real Madrid 2-4 | Extended Highlights and All Goals Champions League", channel: "SantrionalismE Corner", date: "Dec 9, 2026" },
+{ id: "Z6WEust-o-0", title: "Liverpool vs FC Porto | 1-2 Extended Highlights All Goals UCL 2026, Florian Wirtz", channel: "Daily Fishing Village", date: "Dec 9, 2026" },
 { id: "8ZFMm2a5BSU", title: "FC Barcelona vs Manchester City | UEFA Champions League Highlights | Matchday 6 | 2026-2027", channel: "DAZN Football", date: "Dec 8, 2026" },
 { id: "KVFKkuiFewQ", title: "Defeat at the Allianz Arena | FC Bayern vs. Slavia Praha 3-5 | Champions League Match Recap", channel: "FC Bayern München", date: "Dec 8, 2026" },
 { id: "_wAXAz-s1c0", title: "Paris et Aston Villa se quittent dos à dos. Le résumé du match 📺", channel: "Paris Saint-Germain", date: "Dec 8, 2026" },
@@ -941,8 +943,6 @@ async function renderHighlights() {
 { id: "mi8WX97CH0Q", title: "Extended Highlights 2026/27 | Cagliari-Milan 0-1 | DECIDE RABIOT", channel: "AC Milan", date: "Nov 30, 2026" },
 { id: "tWxsBjjSBqg", title: "LATE DRAMA AT THE GTECH! 🐝 Brentford 1-1 Arsenal | Dango Ouattara's HUGE Equaliser! | Highlights", channel: "Brentford Football Club", date: "Dec 2, 2026" },
 { id: "JlrQXI2ra9k", title: "Manchester City 2-0 Leeds United | Premier League highlights", channel: "Leeds United Official", date: "Dec 2, 2026" },
-{ id: "e0OCuntUIPo", title: "Extended Highlights: Liverpool 2-1 Sunderland | Wirtz & Barcola deliver Anfield win!", channel: "Liverpool FC", date: "Dec 2, 2026" },
-{ id: "4n0TIK2XJ3Q", title: "Chelsea 2-1 Crystal Palace | HIGHLIGHTS | Premier League 2026/27", channel: "Chelsea Football Club", date: "Dec 2, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
