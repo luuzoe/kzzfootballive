@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T15:27:49+06:30",
+ "updated": "2026-12-10T03:23:53+06:30",
  "summary": {
-  "resolved": 375,
-  "correct": 200,
-  "wrong": 175,
-  "accuracy_pct": 53.3,
+  "resolved": 378,
+  "correct": 201,
+  "wrong": 177,
+  "accuracy_pct": 53.2,
   "not_found": 4
  },
  "results": [
@@ -3436,6 +3436,96 @@
    "pick_en": "Napoli win",
    "score": "2-1",
    "outcome": "correct"
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Real Betis",
+   "away": "Como",
+   "league": "Champions League",
+   "pick_en": "Real Betis win",
+   "score": "0-0",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Slovan Bratislava",
+   "away": "Shakhtar Donetsk",
+   "league": "Champions League",
+   "pick_en": "Shakhtar Donetsk win",
+   "score": "0-3",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Rayo Vallecano",
+   "away": "Athletic Club",
+   "league": "La Liga",
+   "pick_en": "Draw",
+   "score": "0-5",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-10",
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "league": "Champions League",
+   "pick_en": "Arsenal win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-10",
+   "home": "Borussia Dortmund",
+   "away": "Internazionale",
+   "league": "Champions League",
+   "pick_en": "Borussia Dortmund win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-10",
+   "home": "LASK Linz",
+   "away": "Fenerbahce",
+   "league": "Champions League",
+   "pick_en": "Fenerbahce win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-10",
+   "home": "Lens",
+   "away": "Bodo/Glimt",
+   "league": "Champions League",
+   "pick_en": "Bodo/Glimt win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-10",
+   "home": "Liverpool",
+   "away": "FC Porto",
+   "league": "Champions League",
+   "pick_en": "Liverpool win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-10",
+   "home": "PSV Eindhoven",
+   "away": "Atlético Madrid",
+   "league": "Champions League",
+   "pick_en": "Atlético Madrid win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-10",
+   "home": "VfB Stuttgart",
+   "away": "Lille",
+   "league": "Champions League",
+   "pick_en": "VfB Stuttgart win",
+   "score": null,
+   "outcome": "pending"
   }
  ]
 }
