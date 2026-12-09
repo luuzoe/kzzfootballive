@@ -508,10 +508,10 @@
   "uefa.champions": [
    {
     "rank": 1,
-    "player": "Kylian Mbappé",
-    "team": "ရီးယဲလ်",
+    "player": "Nicolo Tresoldi",
+    "team": "ကလပ်ဘရုဂေး",
     "goals": 6,
-    "pid": "231388"
+    "pid": "335201"
    },
    {
     "rank": 2,
@@ -522,38 +522,38 @@
    },
    {
     "rank": 3,
+    "player": "Erling Haaland",
+    "team": "မန်စီးတီး",
+    "goals": 6,
+    "pid": "253989"
+   },
+   {
+    "rank": 4,
+    "player": "Kylian Mbappé",
+    "team": "ရီးယဲလ်",
+    "goals": 6,
+    "pid": "231388"
+   },
+   {
+    "rank": 5,
     "player": "Tasos Douvikas",
     "team": "ကိုမို",
     "goals": 6,
     "pid": "262071"
    },
    {
-    "rank": 4,
-    "player": "Nicolo Tresoldi",
-    "team": "ကလပ်ဘရုဂေး",
-    "goals": 5,
-    "pid": "335201"
-   },
-   {
-    "rank": 5,
+    "rank": 6,
     "player": "Donyell Malen",
     "team": "ရိုးမား",
     "goals": 5,
     "pid": "259481"
    },
    {
-    "rank": 6,
-    "player": "Erling Haaland",
-    "team": "မန်စီးတီး",
-    "goals": 5,
-    "pid": "253989"
-   },
-   {
     "rank": 7,
-    "player": "Fabián Ruiz",
-    "team": "ပီအက်စ်ဂျီ",
-    "goals": 4,
-    "pid": "214596"
+    "player": "Raphinha",
+    "team": "ဘာစီလိုနာ",
+    "goals": 5,
+    "pid": "231050"
    },
    {
     "rank": 8,
@@ -571,10 +571,10 @@
    },
    {
     "rank": 10,
-    "player": "Serhou Guirassy",
-    "team": "ဒေါ့မန်",
+    "player": "Fabián Ruiz",
+    "team": "ပီအက်စ်ဂျီ",
     "goals": 4,
-    "pid": "186381"
+    "pid": "214596"
    }
   ],
   "uefa.europa": [
@@ -1165,52 +1165,52 @@
    },
    {
     "rank": 2,
+    "player": "Zlatko Tripic",
+    "team": "ဗိုက်ကင်းအက်ဖ်ကေ",
+    "assists": 4,
+    "pid": "164279"
+   },
+   {
+    "rank": 3,
     "player": "Lamine Yamal",
     "team": "ဘာစီလိုနာ",
     "assists": 4,
     "pid": "362150"
    },
    {
-    "rank": 3,
+    "rank": 4,
     "player": "Brahim Díaz",
     "team": "ရီးယဲလ်",
     "assists": 4,
     "pid": "246532"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player": "Arda Güler",
     "team": "ရီးယဲလ်",
     "assists": 4,
     "pid": "310452"
    },
    {
-    "rank": 5,
-    "player": "Zlatko Tripic",
-    "team": "ဗိုက်ကင်းအက်ဖ်ကေ",
+    "rank": 6,
+    "player": "Carlos Forbs",
+    "team": "ကလပ်ဘရုဂေး",
     "assists": 3,
-    "pid": "164279"
+    "pid": "78836"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Matìas Soulè",
     "team": "ရိုးမား",
     "assists": 3,
     "pid": "323974"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Maghnes Akliouche",
     "team": "ပီအက်စ်ဂျီ",
     "assists": 3,
     "pid": "329690"
-   },
-   {
-    "rank": 8,
-    "player": "Rio Ngumoha",
-    "team": "လီဗာပူး",
-    "assists": 3,
-    "pid": "379588"
    },
    {
     "rank": 9,
@@ -1221,10 +1221,10 @@
    },
    {
     "rank": 10,
-    "player": "Yvan Dibango",
-    "team": "လင့်ဇ်",
+    "player": "Rio Ngumoha",
+    "team": "လီဗာပူး",
     "assists": 3,
-    "pid": "365165"
+    "pid": "379588"
    }
   ],
   "uefa.europa": [
