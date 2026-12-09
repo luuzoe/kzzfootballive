@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T03:23:08+06:30",
+ "updated": "2026-12-09T09:22:33+06:30",
  "summary": {
-  "resolved": 368,
-  "correct": 198,
-  "wrong": 170,
-  "accuracy_pct": 53.8,
+  "resolved": 375,
+  "correct": 200,
+  "wrong": 175,
+  "accuracy_pct": 53.3,
   "not_found": 4
  },
  "results": [
@@ -3375,67 +3375,67 @@
    "outcome": "correct"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-08",
    "home": "AEK Athens",
    "away": "Galatasaray",
    "league": "Champions League",
    "pick_en": "AEK Athens win",
-   "score": null,
-   "outcome": "pending"
+   "score": "3-3",
+   "outcome": "wrong"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-08",
    "home": "AS Roma",
    "away": "Sporting CP",
    "league": "Champions League",
    "pick_en": "AS Roma win",
-   "score": null,
-   "outcome": "pending"
+   "score": "0-0",
+   "outcome": "wrong"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-08",
    "home": "Aston Villa",
    "away": "Paris Saint-Germain",
    "league": "Champions League",
    "pick_en": "Paris Saint-Germain win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-1",
+   "outcome": "wrong"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-08",
    "home": "Barcelona",
    "away": "Manchester City",
    "league": "Champions League",
    "pick_en": "Barcelona win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-1",
+   "outcome": "correct"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-08",
    "home": "Bayern Munich",
    "away": "Slavia Prague",
    "league": "Champions League",
    "pick_en": "Bayern Munich win",
-   "score": null,
-   "outcome": "pending"
+   "score": "3-5",
+   "outcome": "wrong"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-08",
    "home": "Manchester United",
    "away": "RB Leipzig",
    "league": "Champions League",
    "pick_en": "Manchester United win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-1",
+   "outcome": "wrong"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-08",
    "home": "Napoli",
    "away": "Club Brugge",
    "league": "Champions League",
    "pick_en": "Napoli win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-1",
+   "outcome": "correct"
   }
  ]
 }
