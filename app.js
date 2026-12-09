@@ -916,7 +916,7 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "TzJqdPD2GSw", title: "Barcelona 2-1 Manchester City | Highlights | UEFA Champions League 2026/27", channel: "Footballia", date: "Dec 8, 2026" },
-{ id: "RD9p1AVSmiE", title: "Bayern Munich 3-5 Slavia Prague | All 8 Goals & Extended Highlights | UEFA Champions League 2026/27", channel: "تِــلَاوَة", date: "Dec 8, 2026" },
+{ id: "KVFKkuiFewQ", title: "Defeat at the Allianz Arena | FC Bayern vs. Slavia Praha 3-5 | Champions League Match Recap", channel: "FC Bayern München", date: "Dec 8, 2026" },
 { id: "046fej1ONwo", title: "Aston Villa vs PSG 1-1 Highlights | Champions League 2026/27", channel: "UPires Futebol", date: "Dec 8, 2026" },
 { id: "7oLjvjLYuKU", title: "Manchester United vs RB Leipzig 1-1 Highlights | Champions League 2026/27", channel: "UPires Futebol", date: "Dec 8, 2026" },
 { id: "NEPK4dhvgKA", title: "Napoli - Club Brugge | 2-1 | Gli Highlights | Champions League 2026-27 | napoli brugge", channel: "Sponitor", date: "Dec 8, 2026" },
