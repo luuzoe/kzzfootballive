@@ -918,7 +918,7 @@ async function renderHighlights() {
 { id: "TzJqdPD2GSw", title: "Barcelona 2-1 Manchester City | Highlights | UEFA Champions League 2026/27", channel: "Footballia", date: "Dec 8, 2026" },
 { id: "KVFKkuiFewQ", title: "Defeat at the Allianz Arena | FC Bayern vs. Slavia Praha 3-5 | Champions League Match Recap", channel: "FC Bayern München", date: "Dec 8, 2026" },
 { id: "046fej1ONwo", title: "Aston Villa vs PSG 1-1 Highlights | Champions League 2026/27", channel: "UPires Futebol", date: "Dec 8, 2026" },
-{ id: "7oLjvjLYuKU", title: "Manchester United vs RB Leipzig 1-1 Highlights | Champions League 2026/27", channel: "UPires Futebol", date: "Dec 8, 2026" },
+{ id: "rv4N2To-nnA", title: "Nail-biter at Old Trafford! | Manchester United - RB Leipzig | Highlights | UEFA Champions League", channel: "RB Leipzig", date: "Dec 8, 2026" },
 { id: "NEPK4dhvgKA", title: "Napoli - Club Brugge | 2-1 | Gli Highlights | Champions League 2026-27 | napoli brugge", channel: "Sponitor", date: "Dec 8, 2026" },
 { id: "ytgVIVLoN9c", title: "Atlético de Madrid 5-6 Betis | ⚽ Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS", channel: "Atlético de Madrid", date: "Dec 6, 2026" },
 { id: "QAxwXBku7Xg", title: "Jashari IN ROVESCIATA per la vittoria! | Milan 1-0 Parma | Highlights Serie A", channel: "AC Milan", date: "Dec 6, 2026" },
