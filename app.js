@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "60D5NXaCjIM", title: "Hapoel Be'er Sheva vs Juventus 1-5 HIGHLIGHTS - Ekhator Brace! - UEFA Europa League 2026/27", channel: "Dollar VFX", date: "Dec 10, 2026" },
 { id: "oxHyCMLn8cQ", title: "PSV Eindhoven vs Atlético de Madrid | UEFA Champions League Highlights | Matchday 6 | 2026-2027", channel: "DAZN Football", date: "Dec 9, 2026" },
 { id: "3K7QQMw6nRQ", title: "Borussia Dortmund vs Inter Milan 2-1 HIGHLIGHTS - Maximilian Beier 90+5 GOAL - Champions League 2026", channel: "Dollar VFX", date: "Dec 9, 2026" },
 { id: "Q25-4tCd10I", title: "HIGHLIGHTS: Liverpool 1-2 Porto | UEFA Champions League", channel: "BBC Football", date: "Dec 9, 2026" },
@@ -942,7 +943,6 @@ async function renderHighlights() {
 { id: "JT44ix_uqSI", title: "Eintracht Frankfurt 5-2 Borussia Dortmund | Highlights", channel: "Borussia Dortmund", date: "Dec 2, 2026" },
 { id: "3lTe6CwIn4o", title: "Highlights Coppa Italia | Juventus 2-1 Sassuolo | DOUGLAS LUIZ & KOLO MUANI'S GOALS", channel: "Juventus", date: "Dec 3, 2026" },
 { id: "OCzxxniQ1Zw", title: "Tottenham 1-1 Fulham | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 3, 2026" },
-{ id: "mi8WX97CH0Q", title: "Extended Highlights 2026/27 | Cagliari-Milan 0-1 | DECIDE RABIOT", channel: "AC Milan", date: "Nov 30, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
