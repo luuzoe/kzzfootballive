@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "APJ8N4deJ9o", title: "PSV Eindhoven vs Atlético Madrid 1-1 HIGHLIGHTS - UEFA Champions League 2026/27", channel: "Dollar VFX", date: "Dec 9, 2026" },
+{ id: "oxHyCMLn8cQ", title: "PSV Eindhoven vs Atlético de Madrid | UEFA Champions League Highlights | Matchday 6 | 2026-2027", channel: "DAZN Football", date: "Dec 9, 2026" },
 { id: "3K7QQMw6nRQ", title: "Borussia Dortmund vs Inter Milan 2-1 HIGHLIGHTS - Maximilian Beier 90+5 GOAL - Champions League 2026", channel: "Dollar VFX", date: "Dec 9, 2026" },
 { id: "IG3c887u-xg", title: "Liverpool vs FC Porto 1-2 HIGHLIGHTS - Wirtz, Pepe & Borja Sainz Goals! UEFA Champions League 2026", channel: "Dollar VFX", date: "Dec 9, 2026" },
 { id: "ijx6_HKCjB4", title: "HIGHLIGHTS | Arsenal 2-4 Real Madrid | Champions League", channel: "Real Madrid", date: "Dec 9, 2026" },
