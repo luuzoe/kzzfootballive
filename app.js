@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "UOXDxhzlxDc", title: "AC Milan vs Sunderland 3-0 HIGHLIGHTS - Ramos, Jashari & Camarda Goals! UEFA Europa League 2026/27", channel: "Dollar VFX", date: "Dec 10, 2026" },
 { id: "60D5NXaCjIM", title: "Hapoel Be'er Sheva vs Juventus 1-5 HIGHLIGHTS - Ekhator Brace! - UEFA Europa League 2026/27", channel: "Dollar VFX", date: "Dec 10, 2026" },
 { id: "oxHyCMLn8cQ", title: "PSV Eindhoven vs Atlético de Madrid | UEFA Champions League Highlights | Matchday 6 | 2026-2027", channel: "DAZN Football", date: "Dec 9, 2026" },
 { id: "KOY_RYyadUA", title: "INTER SUFFER A 95TH-MINUTE DEFEAT IN DORTMUND | BORUSSIA DORTMUND 2-1 INTER | UEFA CHAMPIONS LEAGUE", channel: "Inter", date: "Dec 9, 2026" },
@@ -940,7 +941,6 @@ async function renderHighlights() {
 { id: "rnMOttMTmdw", title: "Chelsea 3-0 Liverpool | HIGHLIGHTS | Premier League 2026/27", channel: "Chelsea Football Club", date: "Dec 5, 2026" },
 { id: "kor045HuWf0", title: "ET DE 10 ! LE RÉSUMÉ DE TOULOUSE - PSG", channel: "Paris Saint-Germain", date: "Dec 4, 2026" },
 { id: "8KUPY8QbsLI", title: "MAGICAL Ulreich secures the win! | FC Bayern München – SC Paderborn 07 | Highlights Bundesliga", channel: "FC Bayern München", date: "Dec 4, 2026" },
-{ id: "JT44ix_uqSI", title: "Eintracht Frankfurt 5-2 Borussia Dortmund | Highlights", channel: "Borussia Dortmund", date: "Dec 2, 2026" },
 { id: "3lTe6CwIn4o", title: "Highlights Coppa Italia | Juventus 2-1 Sassuolo | DOUGLAS LUIZ & KOLO MUANI'S GOALS", channel: "Juventus", date: "Dec 3, 2026" },
 { id: "OCzxxniQ1Zw", title: "Tottenham 1-1 Fulham | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 3, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
