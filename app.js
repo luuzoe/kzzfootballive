@@ -917,7 +917,7 @@ async function renderHighlights() {
   const videos = [
 { id: "oxHyCMLn8cQ", title: "PSV Eindhoven vs Atlético de Madrid | UEFA Champions League Highlights | Matchday 6 | 2026-2027", channel: "DAZN Football", date: "Dec 9, 2026" },
 { id: "3K7QQMw6nRQ", title: "Borussia Dortmund vs Inter Milan 2-1 HIGHLIGHTS - Maximilian Beier 90+5 GOAL - Champions League 2026", channel: "Dollar VFX", date: "Dec 9, 2026" },
-{ id: "IG3c887u-xg", title: "Liverpool vs FC Porto 1-2 HIGHLIGHTS - Wirtz, Pepe & Borja Sainz Goals! UEFA Champions League 2026", channel: "Dollar VFX", date: "Dec 9, 2026" },
+{ id: "Q25-4tCd10I", title: "HIGHLIGHTS: Liverpool 1-2 Porto | UEFA Champions League", channel: "BBC Football", date: "Dec 9, 2026" },
 { id: "ijx6_HKCjB4", title: "HIGHLIGHTS | Arsenal 2-4 Real Madrid | Champions League", channel: "Real Madrid", date: "Dec 9, 2026" },
 { id: "Azj5LIjcLic", title: "HIGHLIGHTS | FC BARCELONA 2 vs 1 MAN CITY | UEFA CHAMPIONS LEAGUE", channel: "FC Barcelona", date: "Dec 8, 2026" },
 { id: "KVFKkuiFewQ", title: "Defeat at the Allianz Arena | FC Bayern vs. Slavia Praha 3-5 | Champions League Match Recap", channel: "FC Bayern München", date: "Dec 8, 2026" },
