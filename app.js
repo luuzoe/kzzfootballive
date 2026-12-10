@@ -916,7 +916,7 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "UOXDxhzlxDc", title: "AC Milan vs Sunderland 3-0 HIGHLIGHTS - Ramos, Jashari & Camarda Goals! UEFA Europa League 2026/27", channel: "Dollar VFX", date: "Dec 10, 2026" },
-{ id: "60D5NXaCjIM", title: "Hapoel Be'er Sheva vs Juventus 1-5 HIGHLIGHTS - Ekhator Brace! - UEFA Europa League 2026/27", channel: "Dollar VFX", date: "Dec 10, 2026" },
+{ id: "ashcaRt_SQg", title: "KOLO MUANI & EKHATOR ON FIRE IN 5-1 WIN! 🔥 | HAPOEL BEER-SHEVA - JUVENTUS | HIGHLIGHTS EUROPA LEAGUE", channel: "Juventus", date: "Dec 10, 2026" },
 { id: "oxHyCMLn8cQ", title: "PSV Eindhoven vs Atlético de Madrid | UEFA Champions League Highlights | Matchday 6 | 2026-2027", channel: "DAZN Football", date: "Dec 9, 2026" },
 { id: "KOY_RYyadUA", title: "INTER SUFFER A 95TH-MINUTE DEFEAT IN DORTMUND | BORUSSIA DORTMUND 2-1 INTER | UEFA CHAMPIONS LEAGUE", channel: "Inter", date: "Dec 9, 2026" },
 { id: "UuhKu0ikRoE", title: "Highlights: Liverpool 1-2 FC Porto | Wirtz opener, but late heartbreak", channel: "Liverpool FC", date: "Dec 9, 2026" },
