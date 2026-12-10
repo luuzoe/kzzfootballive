@@ -508,38 +508,38 @@
   "uefa.champions": [
    {
     "rank": 1,
+    "player": "Kylian Mbappé",
+    "team": "ရီးယဲလ်",
+    "goals": 8,
+    "pid": "231388"
+   },
+   {
+    "rank": 2,
     "player": "Nicolo Tresoldi",
     "team": "ကလပ်ဘရုဂေး",
     "goals": 6,
     "pid": "335201"
    },
    {
-    "rank": 2,
+    "rank": 3,
     "player": "Luis Suárez",
     "team": "စပေါ်တင်း",
     "goals": 6,
     "pid": "272722"
    },
    {
-    "rank": 3,
-    "player": "Erling Haaland",
-    "team": "မန်စီးတီး",
-    "goals": 6,
-    "pid": "253989"
-   },
-   {
     "rank": 4,
-    "player": "Kylian Mbappé",
-    "team": "ရီးယဲလ်",
-    "goals": 6,
-    "pid": "231388"
-   },
-   {
-    "rank": 5,
     "player": "Tasos Douvikas",
     "team": "ကိုမို",
     "goals": 6,
     "pid": "262071"
+   },
+   {
+    "rank": 5,
+    "player": "Erling Haaland",
+    "team": "မန်စီးတီး",
+    "goals": 6,
+    "pid": "253989"
    },
    {
     "rank": 6,
@@ -550,31 +550,31 @@
    },
    {
     "rank": 7,
+    "player": "Serhou Guirassy",
+    "team": "ဒေါ့မန်",
+    "goals": 5,
+    "pid": "186381"
+   },
+   {
+    "rank": 8,
     "player": "Raphinha",
     "team": "ဘာစီလိုနာ",
     "goals": 5,
     "pid": "231050"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Bruno Fernandes",
     "team": "မန်ယူ",
     "goals": 4,
     "pid": "124091"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Alexey Batrakov",
     "team": "ဂါလာတာဆာရေး",
     "goals": 4,
     "pid": "355113"
-   },
-   {
-    "rank": 10,
-    "player": "Fabián Ruiz",
-    "team": "ပီအက်စ်ဂျီ",
-    "goals": 4,
-    "pid": "214596"
    }
   ],
   "uefa.europa": [
@@ -747,45 +747,45 @@
    },
    {
     "rank": 4,
+    "player": "Álex Berenguer",
+    "team": "အက်သလတစ်ဘီလ်ဘာအို",
+    "assists": 6,
+    "pid": "209579"
+   },
+   {
+    "rank": 5,
     "player": "Alberto Moleiro",
     "team": "ဗီလာရီးရဲလ်",
     "assists": 6,
     "pid": "307390"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player": "Fermín López",
     "team": "ဘာစီလိုနာ",
     "assists": 6,
     "pid": "354334"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Julián Álvarez",
     "team": "အက်သလက်တီကိုမက်ဒရစ်",
     "assists": 6,
     "pid": "277206"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Javier Guerra",
     "team": "ဗလန်စီယာ",
     "assists": 5,
     "pid": "16340"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Mikel Oyarzabal",
     "team": "ရီးရဲလ်ဆိုစီဒက်",
     "assists": 5,
     "pid": "229018"
-   },
-   {
-    "rank": 9,
-    "player": "Álex Berenguer",
-    "team": "အက်သလတစ်ဘီလ်ဘာအို",
-    "assists": 5,
-    "pid": "209579"
    },
    {
     "rank": 10,
@@ -1179,17 +1179,17 @@
    },
    {
     "rank": 4,
-    "player": "Brahim Díaz",
-    "team": "ရီးယဲလ်",
-    "assists": 4,
-    "pid": "246532"
-   },
-   {
-    "rank": 5,
     "player": "Arda Güler",
     "team": "ရီးယဲလ်",
     "assists": 4,
     "pid": "310452"
+   },
+   {
+    "rank": 5,
+    "player": "Brahim Díaz",
+    "team": "ရီးယဲလ်",
+    "assists": 4,
+    "pid": "246532"
    },
    {
     "rank": 6,
@@ -1200,31 +1200,31 @@
    },
    {
     "rank": 7,
+    "player": "Florian Thauvin",
+    "team": "လန့်စ်",
+    "assists": 3,
+    "pid": "156898"
+   },
+   {
+    "rank": 8,
     "player": "Matìas Soulè",
     "team": "ရိုးမား",
     "assists": 3,
     "pid": "323974"
    },
    {
-    "rank": 8,
-    "player": "Maghnes Akliouche",
-    "team": "ပီအက်စ်ဂျီ",
-    "assists": 3,
-    "pid": "329690"
-   },
-   {
     "rank": 9,
-    "player": "Christopher Nkunku",
-    "team": "လိုက်ပ်ဇစ်",
-    "assists": 3,
-    "pid": "222176"
-   },
-   {
-    "rank": 10,
     "player": "Rio Ngumoha",
     "team": "လီဗာပူး",
     "assists": 3,
     "pid": "379588"
+   },
+   {
+    "rank": 10,
+    "player": "Maghnes Akliouche",
+    "team": "ပီအက်စ်ဂျီ",
+    "assists": 3,
+    "pid": "329690"
    }
   ],
   "uefa.europa": [
