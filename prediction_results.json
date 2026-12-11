@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T03:22:39+06:30",
+ "updated": "2026-12-11T09:22:42+06:30",
  "summary": {
-  "resolved": 394,
-  "correct": 206,
-  "wrong": 188,
-  "accuracy_pct": 52.3,
+  "resolved": 403,
+  "correct": 211,
+  "wrong": 192,
+  "accuracy_pct": 52.4,
   "not_found": 4
  },
  "results": [
@@ -3609,85 +3609,85 @@
    "outcome": "wrong"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "home": "AC Milan",
    "away": "Sunderland",
    "league": "Europa League",
    "pick_en": "AC Milan win",
-   "score": null,
-   "outcome": "pending"
+   "score": "3-0",
+   "outcome": "correct"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "home": "AFC Bournemouth",
    "away": "Viktoria Plzen",
    "league": "Europa League",
    "pick_en": "AFC Bournemouth win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-3",
+   "outcome": "wrong"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "home": "Bayer Leverkusen",
    "away": "Besiktas",
    "league": "Europa League",
    "pick_en": "Bayer Leverkusen win",
-   "score": null,
-   "outcome": "pending"
+   "score": "4-0",
+   "outcome": "correct"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "home": "Benfica",
    "away": "OFI Crete",
    "league": "Europa League",
    "pick_en": "Benfica win",
-   "score": null,
-   "outcome": "pending"
+   "score": "6-1",
+   "outcome": "correct"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "home": "Lech Poznan",
    "away": "Ferencvaros",
    "league": "Europa League",
    "pick_en": "Ferencvaros win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-1",
+   "outcome": "wrong"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "home": "Levski Sofia",
    "away": "Lillestrom",
    "league": "Europa League",
    "pick_en": "Levski Sofia win",
-   "score": null,
-   "outcome": "pending"
+   "score": "3-3",
+   "outcome": "wrong"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "home": "Lyon",
    "away": "Union St.-Gilloise",
    "league": "Europa League",
    "pick_en": "Union St.-Gilloise win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-2",
+   "outcome": "wrong"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "home": "RB Salzburg",
    "away": "Sparta Prague",
    "league": "Europa League",
    "pick_en": "RB Salzburg win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-0",
+   "outcome": "correct"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "home": "Real Sociedad",
    "away": "Torreense",
    "league": "Europa League",
    "pick_en": "Real Sociedad win",
-   "score": null,
-   "outcome": "pending"
+   "score": "3-2",
+   "outcome": "correct"
   }
  ]
 }
