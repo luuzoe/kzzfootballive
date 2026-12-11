@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "KmKk4eH_uBs", title: "SUPER EXTENDED HIGHLIGHTS - Milan vs Sunderland | UEFA Europa League - J-6 Fase de Liga 2026 | TUDN", channel: "TUDN USA", date: "Dec 10, 2026" },
+{ id: "UOXDxhzlxDc", title: "AC Milan vs Sunderland 3-0 HIGHLIGHTS - Ramos, Jashari & Camarda Goals! UEFA Europa League 2026/27", channel: "Dollar VFX", date: "Dec 10, 2026" },
 { id: "2NzexAbEOgU", title: "Highlights: Dominant Werkself beat Beşiktaş 4-0 | Goals: Moreira, Kofane, Quansah", channel: "Bayer 04 Leverkusen", date: "Dec 10, 2026" },
 { id: "ashcaRt_SQg", title: "KOLO MUANI & EKHATOR ON FIRE IN 5-1 WIN! 🔥 | HAPOEL BEER-SHEVA - JUVENTUS | HIGHLIGHTS EUROPA LEAGUE", channel: "Juventus", date: "Dec 10, 2026" },
 { id: "oxHyCMLn8cQ", title: "PSV Eindhoven vs Atlético de Madrid | UEFA Champions League Highlights | Matchday 6 | 2026-2027", channel: "DAZN Football", date: "Dec 9, 2026" },
