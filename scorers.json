@@ -582,71 +582,71 @@
     "rank": 1,
     "player": "Bryan Linssen",
     "team": "နိုင်မီဂန်",
-    "goals": 5,
+    "goals": 6,
     "pid": "122954"
    },
    {
     "rank": 2,
+    "player": "Camilo Durán",
+    "team": "ဆဲလ်တစ်",
+    "goals": 5,
+    "pid": "367591"
+   },
+   {
+    "rank": 3,
+    "player": "Randal Kolo Muani",
+    "team": "ဂျူဗင်တပ်စ်",
+    "goals": 5,
+    "pid": "252971"
+   },
+   {
+    "rank": 4,
     "player": "Alphadjo Cissè",
     "team": "အေစီမီလန်",
     "goals": 4,
     "pid": "359754"
    },
    {
-    "rank": 3,
-    "player": "Camilo Durán",
-    "team": "ဆဲလ်တစ်",
+    "rank": 5,
+    "player": "Taxiarchis Fountas",
+    "team": "အိုအက်ဖ်အိုင်ခရီးတ်",
     "goals": 4,
-    "pid": "367591"
+    "pid": "183154"
    },
    {
-    "rank": 4,
+    "rank": 6,
     "player": "Oumar Diakité",
     "team": "စတုန်းဂရက်ဇ်",
     "goals": 4,
     "pid": "329483"
    },
    {
-    "rank": 5,
-    "player": "Rayan",
-    "team": "ဘုန်းမောက်",
+    "rank": 7,
+    "player": "Fisnik Asllani",
+    "team": "ဟော့ဖန်ဟိမ်း",
     "goals": 4,
-    "pid": "357719"
+    "pid": "331057"
    },
    {
-    "rank": 6,
+    "rank": 8,
     "player": "Dion Drena Beljo",
     "team": "ဒီနာမိုဇာဂရက်",
     "goals": 4,
     "pid": "306647"
    },
    {
-    "rank": 7,
-    "player": "Kristoffer Zachariassen",
-    "team": "ဖီရန်စဗာရို့စ်",
-    "goals": 3,
-    "pid": "253991"
-   },
-   {
-    "rank": 8,
-    "player": "Tjaronn Chery",
-    "team": "နိုင်မီဂန်",
-    "goals": 3,
-    "pid": "116893"
-   },
-   {
     "rank": 9,
-    "player": "Yéremy Pino",
-    "team": "ခရစ္စတယ်ပဲလေ့စ်",
-    "goals": 3,
-    "pid": "297370"
+    "player": "Christophe Kabongo",
+    "team": "ပယ်လ်ဇင်",
+    "goals": 4,
+    "pid": "370742"
    },
    {
     "rank": 10,
-    "player": "Clement Bischoff",
-    "team": "နိုင်မီဂန်",
-    "goals": 3,
-    "pid": "372851"
+    "player": "Rayan",
+    "team": "ဘုန်းမောက်",
+    "goals": 4,
+    "pid": "357719"
    }
   ]
  },
@@ -1230,52 +1230,52 @@
   "uefa.europa": [
    {
     "rank": 1,
+    "player": "Mikel Oyarzabal",
+    "team": "ရီးရဲလ်ဆိုစီဒက်",
+    "assists": 4,
+    "pid": "229018"
+   },
+   {
+    "rank": 2,
+    "player": "Omari Hutchinson",
+    "team": "အေစီမီလန်",
+    "assists": 4,
+    "pid": "322771"
+   },
+   {
+    "rank": 3,
+    "player": "Nicolaos Athanasiou",
+    "team": "အိုအက်ဖ်အိုင်ခရီးတ်",
+    "assists": 3,
+    "pid": "312967"
+   },
+   {
+    "rank": 4,
     "player": "Louis Patris",
     "team": "ယူနီယံစိန့်ဂီလွိုင်",
     "assists": 3,
     "pid": "306031"
    },
    {
-    "rank": 2,
+    "rank": 5,
     "player": "Javier Vazquez",
     "team": "တိုရေးရင်ဆီ",
     "assists": 3,
     "pid": "266780"
    },
    {
-    "rank": 3,
+    "rank": 6,
     "player": "Kristoffer Zachariassen",
     "team": "ဖီရန်စဗာရို့စ်",
     "assists": 3,
     "pid": "253991"
    },
    {
-    "rank": 4,
-    "player": "Mikel Oyarzabal",
-    "team": "ရီးရဲလ်ဆိုစီဒက်",
-    "assists": 3,
-    "pid": "229018"
-   },
-   {
-    "rank": 5,
-    "player": "Omari Hutchinson",
-    "team": "အေစီမီလန်",
-    "assists": 3,
-    "pid": "322771"
-   },
-   {
-    "rank": 6,
+    "rank": 7,
     "player": "Tim Lemperle",
     "team": "ဟော့ဖန်ဟိမ်း",
     "assists": 3,
     "pid": "303792"
-   },
-   {
-    "rank": 7,
-    "player": "Andrej Kramaric",
-    "team": "ဟော့ဖန်ဟိမ်း",
-    "assists": 3,
-    "pid": "139520"
    },
    {
     "rank": 8,
@@ -1286,17 +1286,17 @@
    },
    {
     "rank": 9,
-    "player": "Nicolaos Athanasiou",
-    "team": "အိုအက်ဖ်အိုင်ခရီးတ်",
-    "assists": 2,
-    "pid": "312967"
+    "player": "Randal Kolo Muani",
+    "team": "ဂျူဗင်တပ်စ်",
+    "assists": 3,
+    "pid": "252971"
    },
    {
     "rank": 10,
-    "player": "Keito Nakamura",
-    "team": "လိုင်ယွန်",
-    "assists": 2,
-    "pid": "265953"
+    "player": "Andrej Kramaric",
+    "team": "ဟော့ဖန်ဟိမ်း",
+    "assists": 3,
+    "pid": "139520"
    }
   ]
  }
