@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "2NzexAbEOgU", title: "Highlights: Dominant Werkself beat Beşiktaş 4-0 | Goals: Moreira, Kofane, Quansah", channel: "Bayer 04 Leverkusen", date: "Dec 10, 2026" },
 { id: "UOXDxhzlxDc", title: "AC Milan vs Sunderland 3-0 HIGHLIGHTS - Ramos, Jashari & Camarda Goals! UEFA Europa League 2026/27", channel: "Dollar VFX", date: "Dec 10, 2026" },
 { id: "ashcaRt_SQg", title: "KOLO MUANI & EKHATOR ON FIRE IN 5-1 WIN! 🔥 | HAPOEL BEER-SHEVA - JUVENTUS | HIGHLIGHTS EUROPA LEAGUE", channel: "Juventus", date: "Dec 10, 2026" },
 { id: "oxHyCMLn8cQ", title: "PSV Eindhoven vs Atlético de Madrid | UEFA Champions League Highlights | Matchday 6 | 2026-2027", channel: "DAZN Football", date: "Dec 9, 2026" },
@@ -942,7 +943,6 @@ async function renderHighlights() {
 { id: "kor045HuWf0", title: "ET DE 10 ! LE RÉSUMÉ DE TOULOUSE - PSG", channel: "Paris Saint-Germain", date: "Dec 4, 2026" },
 { id: "8KUPY8QbsLI", title: "MAGICAL Ulreich secures the win! | FC Bayern München – SC Paderborn 07 | Highlights Bundesliga", channel: "FC Bayern München", date: "Dec 4, 2026" },
 { id: "3lTe6CwIn4o", title: "Highlights Coppa Italia | Juventus 2-1 Sassuolo | DOUGLAS LUIZ & KOLO MUANI'S GOALS", channel: "Juventus", date: "Dec 3, 2026" },
-{ id: "OCzxxniQ1Zw", title: "Tottenham 1-1 Fulham | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 3, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
