@@ -1,5 +1,62 @@
 {
- "predictions": [],
+ "updated": "2026-12-11",
  "source": "KZZ Football Analysis",
- "updated": "2026-12-11"
+ "predictions": [
+  {
+   "league": "Bundesliga",
+   "home": "Hamburger SV",
+   "away": "Schalke 04",
+   "date": "2026-12-12T02:00:00+06:30",
+   "pick": "ဟမ်းဘတ် အနိုင်ရမည်",
+   "pick_en": "Hamburger SV win",
+   "confidence": "medium",
+   "prob_home": 48,
+   "prob_draw": 27,
+   "prob_away": 25,
+   "reason_mm": "ဟမ်းဘတ်က အဆင့် ၁၁ (၁၆ မှတ်) မှာ ရှိနေပြီး နောက်ဆုံး ၅ ပွဲမှာ ၂ ပွဲနိုင် ၂ ပွဲသရေ ၁ ပွဲရှုံးနဲ့ Union Berlin ကို အဝေးကွင်းမှာ ၂-၁ နိုင်ထားသလို Bayern နဲ့လည်း ၀-၀ သရေကျထားပါတယ်။ Schalke ကတော့ အဆင့် ၁၆ (၇ မှတ်) မှာ ရှိနေပြီး ပြိုင်ပွဲစုံ ၁၀ ပွဲဆက် အနိုင်မရသေးဘဲ ၁၂ ပွဲမှာ ၆ ဂိုးတည်းသာ သွင်းထားပါတယ်။ ဟမ်းဘတ်ဘက်မှာ Omari နဲ့ Muheim အပါအဝင် ဒဏ်ရာရသူ ၅ ဦးရှိပေမယ့် Schalke ဘက်မှာလည်း Dina Ebimbe နဲ့ Wöber အပါအဝင် ၆ ဦး လွဲချော်နေပါတယ်။ အိမ်ကွင်းအားသာချက်နဲ့ ပိုကောင်းတဲ့ လက်ရှိပုံစံကြောင့် ဟမ်းဘတ်ဘက်ကို ယိမ်းပါတယ်၊ ဒါပေမယ့် ဂိုးသွင်းနည်းတဲ့ အသင်းနှစ်သင်းဖြစ်လို့ ကပ်ပြီး နိုင်ဖို့များပါတယ်။",
+   "en_reason": "Hamburg sit 11th on 16 points and are unbeaten in four of their last five (W2 D2 L1), including a 2-1 win at Union Berlin and a 0-0 draw with Bayern Munich. Schalke are 16th on 7 points, winless in ten competitive matches and have scored only 6 goals in 12 league games. Both sides carry long injury lists — Omari and Muheim headline Hamburg's five absentees, while Schalke miss six including Dina Ebimbe and Wober. Home advantage and clearly better form tilt this towards Hamburg, though two low-scoring attacks suggest a narrow margin."
+  },
+  {
+   "league": "Serie A",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "date": "2026-12-12T02:15:00+06:30",
+   "pick": "Frosinone အနိုင်ရမည်",
+   "pick_en": "Frosinone win",
+   "confidence": "medium",
+   "prob_home": 28,
+   "prob_draw": 28,
+   "prob_away": 44,
+   "reason_mm": "Udinese က အဆင့် ၁၉ (၉ မှတ်) မှာ တန်းဆင်းဇုန်ထဲ ရောက်နေပြီး နောက်ဆုံးပွဲမှာ Juventus ကို ၀-၄ ရှုံးထားကာ အိမ်ကွင်း ၇ ပွဲမှာ ၅ ဂိုးတည်းသာ သွင်းပြီး ၁၄ ဂိုး ပေးထားရပါတယ်။ အဓိက တိုက်စစ်မှူးနှစ်ဦးဖြစ်တဲ့ Keinan Davis နဲ့ Idrissa Gueye အပါအဝင် ကစားသမား ၅ ဦး ဒဏ်ရာကြောင့် လွဲချော်နေပါတယ်။ တန်းတက် Frosinone ကတော့ အဆင့် ၆ (၂၄ မှတ်) မှာ ရှိနေပြီး ၁၄ ပွဲမှာ ၃၂ ဂိုး သွင်းထားကာ နောက်ဆုံးပွဲမှာ Inter နဲ့ ၄-၄ သရေကျထားပြီး တိုက်စစ်မှူး Bobcek က ပွဲထွက် ၂ ပွဲမှာ ၄ ဂိုး သွင်းထားပါတယ်။ Frosinone ရဲ့ အဝေးကွင်းမှတ်တမ်းက အားနည်းချက် (၆ ပွဲမှာ ၁ ပွဲနိုင်) ဖြစ်ပေမယ့် တိုက်စစ်အင်အားနဲ့ Udinese ရဲ့ ဒဏ်ရာပြဿနာတွေကြောင့် ဧည့်သည်အသင်းဘက်ကို ယိမ်းပါတယ်။",
+   "en_reason": "Udinese are 19th on 9 points in the relegation zone, lost 4-0 at Juventus last time out, and have scored only 5 goals in 7 home games while conceding 14. They are missing five players including both senior strikers, Keinan Davis and Idrissa Gueye. Promoted Frosinone sit 6th on 24 points with 32 goals in 14 games, drew 4-4 with Inter last weekend, and striker Tomas Bobcek has 4 goals in his first two league starts. Frosinone's away record (one win in six) is the caveat, but their firepower against a depleted Udinese attack makes the visitors the lean."
+  },
+  {
+   "league": "Ligue 1",
+   "home": "AJ Auxerre",
+   "away": "Toulouse",
+   "date": "2026-12-12T02:15:00+06:30",
+   "pick": "Toulouse အနိုင်ရမည်",
+   "pick_en": "Toulouse win",
+   "confidence": "medium",
+   "prob_home": 26,
+   "prob_draw": 28,
+   "prob_away": 46,
+   "reason_mm": "Auxerre က အဆင့် ၁၅ (၁၂ မှတ်) မှာ ရှိနေပြီး လိဂ် ၆ ပွဲဆက် အနိုင်မရသေးဘဲ (၃ ပွဲသရေ ၃ ပွဲရှုံး) နောက်ဆုံး ၅ ပွဲမှာ ၃ ဂိုးတည်းသာ သွင်းပြီး ၁၀ ဂိုး ပေးထားရပါတယ်။ အဓိက နောက်ခံလူ Tuanzebe ပွဲပယ်ခံထားရပြီး Faivre နဲ့ Danois အပါအဝင် ကစားသမား ၈ ဦးအထိ လွဲချော်နေတာက ကြီးမားတဲ့ ထိုးနှက်ချက်ပါ။ Toulouse က အဆင့် ၁၂ (၁၇ မှတ်) မှာ ရှိနေပြီး နောက်ဆုံး ၅ ပွဲမှာ ၂ ပွဲနိုင် ၁ ပွဲသရေ ၂ ပွဲရှုံးနဲ့ ပိုတည်ငြိမ်ကာ အသင်းခေါင်းဆောင် Nicolaisen တစ်ဦးတည်းသာ အဓိက လွဲချော်နေပါတယ်။ Auxerre ရဲ့ ဒဏ်ရာစာရင်းရှည်နဲ့ ဂိုးသွင်းအားနည်းမှုကြောင့် Toulouse ဘက်ကို ယိမ်းပါတယ်၊ ဒါပေမယ့် ဂိုးနည်းတဲ့ ပွဲဖြစ်ဖို့ များပါတယ်။",
+   "en_reason": "Auxerre are 15th on 12 points, winless in six league games (D3 L3), and have scored only 3 goals in their last five while conceding 10. They are missing eight players, including suspended centre-back Axel Tuanzebe and creative pair Romain Faivre and Kevin Danois. Toulouse sit 12th on 17 points with a steadier recent run (W2 D1 L2 in five) and have only captain Rasmus Nicolaisen as a major absentee. Auxerre's long absentee list and blunt attack tilt this towards Toulouse, though a low-scoring game looks likely."
+  },
+  {
+   "league": "La Liga",
+   "home": "Elche",
+   "away": "Sevilla",
+   "date": "2026-12-12T02:30:00+06:30",
+   "pick": "Sevilla အနိုင်ရမည်",
+   "pick_en": "Sevilla win",
+   "confidence": "medium",
+   "prob_home": 24,
+   "prob_draw": 27,
+   "prob_away": 49,
+   "reason_mm": "Elche က အဆင့် ၁၉ (၁၁ မှတ်) မှာ တန်းဆင်းဇုန်ထဲ ရောက်နေပြီး အိမ်ကွင်းမှာ ဒီရာသီ တစ်ပွဲမှ မနိုင်သေးဘဲ (၀ နိုင် ၁ သရေ ၆ ရှုံး) နောက်ဆုံး ၅ ပွဲမှာ ၁ ပွဲသရေ ၄ ပွဲရှုံး ဖြစ်ထားပါတယ်။ နည်းပြ Anselmi ကို ထုတ်ပယ်ထားပြီး ယာယီနည်းပြ Contreras က ပထမဆုံးပွဲ ကိုင်တွယ်မှာဖြစ်သလို Buonanotte ကလည်း ပွဲပယ်ခံထားရပါတယ်။ Sevilla ကတော့ အဆင့် ၅ (၂၅ မှတ်) မှာ ရှိနေပြီး နောက်ဆုံး ၅ ပွဲမှာ ၃ ပွဲနိုင် ၂ ပွဲသရေနဲ့ ၁၉ ဂိုး သွင်းထားကာ တနင်္လာနေ့က Málaga ကို ၆-၁ နိုင်ထားပါတယ်။ Sevilla ဘက်မှာ ဒဏ်ရာရသူ ၄ ဦးရှိပေမယ့် တိုက်စစ်ပုံစံကောင်းနေတာကြောင့် ဧည့်သည်အသင်းဘက်ကို ယိမ်းပါတယ်၊ နည်းပြသစ် အားတက်မှုက Elche အတွက် တစ်ခုတည်းသော အန္တရာယ်ပါ။",
+   "en_reason": "Elche are 19th on 11 points in the relegation zone, still winless at home this season (W0 D1 L6), and have taken one point from their last five. Coach Martin Anselmi was sacked after the 2-0 loss at Osasuna, caretaker Pepe Contreras takes his first match, and Facundo Buonanotte is suspended. Sevilla sit 5th on 25 points, unbeaten in five (W3 D2) with 19 goals in that run, including a 6-1 win over Malaga on Monday. Sevilla have four injury absentees, but their attacking form makes them the lean; a new-manager bounce is Elche's main hope."
+  }
+ ]
 }
