@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:27:04+06:30",
+ "updated": "2026-12-12T15:22:48+06:30",
  "summary": {
   "resolved": 406,
   "correct": 212,
@@ -3724,6 +3724,105 @@
    "pick_en": "Hamburger SV win",
    "score": null,
    "outcome": "not_found"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Levante",
+   "away": "Alavés",
+   "league": "La Liga",
+   "pick_en": "Alavés win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Cagliari",
+   "away": "Venezia",
+   "league": "Serie A",
+   "pick_en": "Cagliari win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Borussia Dortmund",
+   "away": "FC Augsburg",
+   "league": "Bundesliga",
+   "pick_en": "Borussia Dortmund win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "FC Cologne",
+   "away": "RB Leipzig",
+   "league": "Bundesliga",
+   "pick_en": "RB Leipzig win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "SC Paderborn 07",
+   "away": "SV Elversberg",
+   "league": "Bundesliga",
+   "pick_en": "SC Paderborn 07 win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "VfB Stuttgart",
+   "away": "1. FC Union Berlin",
+   "league": "Bundesliga",
+   "pick_en": "VfB Stuttgart win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Fulham",
+   "away": "Brentford",
+   "league": "Premier League",
+   "pick_en": "Brentford win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Ipswich Town",
+   "away": "Newcastle United",
+   "league": "Premier League",
+   "pick_en": "Newcastle United win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Liverpool",
+   "away": "Leeds United",
+   "league": "Premier League",
+   "pick_en": "Liverpool win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Villarreal",
+   "away": "Rayo Vallecano",
+   "league": "La Liga",
+   "pick_en": "Villarreal win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Paris Saint-Germain",
+   "away": "Paris FC",
+   "league": "Ligue 1",
+   "pick_en": "Paris Saint-Germain win",
+   "score": null,
+   "outcome": "pending"
   }
  ]
 }
