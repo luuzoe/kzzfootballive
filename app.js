@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "CcwM-n3qY5c", title: "Borussia Dortmund vs FC Augsburg 4-2 HIGHLIGHTS - Silva, Nmecha & Guirassy Goals! Bundesliga 2026/27", channel: "Dollar VFX", date: "Dec 12, 2026" },
+{ id: "IO8AQt8GMF0", title: "INSANE First Halftime! | BORUSSIA DORTMUND - FC AUGSBURG | Highlights | Matchday 13 – Bundesliga", channel: "Bundesliga", date: "Dec 12, 2026" },
 { id: "FUvQ2xdwasw", title: "CAMARDA SEGNA IL PRIMO GOL IN ROSSONERO! | Milan-Sunderland 3-0 | Highlights Europa League", channel: "AC Milan", date: "Dec 10, 2026" },
 { id: "eh75u1GqL4E", title: "Beşiktaş vs Bayer Leverkusen 0-4 Maç Özeti - UEFA Avrupa Ligi 2026/27", channel: "Dollar VFX", date: "Dec 10, 2026" },
 { id: "60D5NXaCjIM", title: "Hapoel Be'er Sheva vs Juventus 1-5 HIGHLIGHTS - Ekhator Brace! - UEFA Europa League 2026/27", channel: "Dollar VFX", date: "Dec 10, 2026" },
