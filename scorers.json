@@ -457,45 +457,45 @@
    },
    {
     "rank": 4,
+    "player": "Barbero",
+    "team": "အာရူကာ",
+    "goals": 7,
+    "pid": "5334947"
+   },
+   {
+    "rank": 5,
     "player": "Georgios Koutsias",
     "team": "ဖာမလီကောင်",
     "goals": 7,
     "pid": "304317"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player": "Gabri Veiga",
     "team": "ပေါ်တို",
     "goals": 7,
     "pid": "307381"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Borja Sainz",
     "team": "ပေါ်တို",
     "goals": 7,
     "pid": "292268"
    },
    {
-    "rank": 7,
-    "player": "Barbero",
-    "team": "အာရူကာ",
-    "goals": 6,
-    "pid": "5334947"
-   },
-   {
     "rank": 8,
-    "player": "Leandro Antonetti",
-    "team": "အက်စ်ထရီလာ",
-    "goals": 5,
-    "pid": "332252"
-   },
-   {
-    "rank": 9,
     "player": "André Clóvis",
     "team": "ဗီဆူး",
     "goals": 5,
     "pid": "270648"
+   },
+   {
+    "rank": 9,
+    "player": "Leandro Antonetti",
+    "team": "အက်စ်ထရီလာ",
+    "goals": 5,
+    "pid": "332252"
    },
    {
     "rank": 10,
@@ -819,52 +819,52 @@
    },
    {
     "rank": 4,
+    "player": "Farès Ghedjemis",
+    "team": "ဖရိုစီနိုနီ",
+    "assists": 5,
+    "pid": "356536"
+   },
+   {
+    "rank": 5,
     "player": "Tijjani Noslin",
     "team": "လာဇီယို",
     "assists": 5,
     "pid": "323113"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player": "Wesley",
     "team": "ရိုးမား",
     "assists": 5,
     "pid": "332354"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Andy Diouf",
     "team": "အင်တာ",
     "assists": 5,
     "pid": "319167"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Juan Miranda",
     "team": "ဘိုလော့နာ",
     "assists": 5,
     "pid": "261616"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Romano Schmid",
     "team": "ဖရိုစီနိုနီ",
     "assists": 4,
     "pid": "238296"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Yan Couto",
     "team": "ကိုမို",
     "assists": 4,
     "pid": "297084"
-   },
-   {
-    "rank": 10,
-    "player": "Giorgi Kvernadze",
-    "team": "ဖရိုစီနိုနီ",
-    "assists": 4,
-    "pid": "360714"
    }
   ],
   "ger.1": [
@@ -1114,31 +1114,31 @@
    },
    {
     "rank": 5,
+    "player": "Cihan Kahraman",
+    "team": "ဗီဆူး",
+    "assists": 4,
+    "pid": "233987"
+   },
+   {
+    "rank": 6,
     "player": "Gianluca Prestianni",
     "team": "ဘန်ဖီကာ",
     "assists": 4,
     "pid": "339191"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Vangelis Pavlidis",
     "team": "ဘန်ဖီကာ",
     "assists": 4,
     "pid": "220819"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Iván Fresneda",
     "team": "စပေါ်တင်း",
     "assists": 4,
     "pid": "333209"
-   },
-   {
-    "rank": 8,
-    "player": "Cihan Kahraman",
-    "team": "ဗီဆူး",
-    "assists": 4,
-    "pid": "233987"
    },
    {
     "rank": 9,
