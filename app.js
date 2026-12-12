@@ -921,7 +921,7 @@ async function renderHighlights() {
 { id: "APJ8N4deJ9o", title: "PSV Eindhoven vs Atlético Madrid 1-1 HIGHLIGHTS - UEFA Champions League 2026/27", channel: "Dollar VFX", date: "Dec 9, 2026" },
 { id: "KOY_RYyadUA", title: "INTER SUFFER A 95TH-MINUTE DEFEAT IN DORTMUND | BORUSSIA DORTMUND 2-1 INTER | UEFA CHAMPIONS LEAGUE", channel: "Inter", date: "Dec 9, 2026" },
 { id: "UuhKu0ikRoE", title: "Highlights: Liverpool 1-2 FC Porto | Wirtz opener, but late heartbreak", channel: "Liverpool FC", date: "Dec 9, 2026" },
-{ id: "kKhTJuucPsU", title: "Arsenal vs Real Madrid 2-4 HIGHLIGHTS & All Goals - Mbappe Brace! Champions League 2026/27", channel: "Dollar VFX", date: "Dec 9, 2026" },
+{ id: "ijx6_HKCjB4", title: "HIGHLIGHTS | Arsenal 2-4 Real Madrid | Champions League", channel: "Real Madrid", date: "Dec 9, 2026" },
 { id: "Azj5LIjcLic", title: "HIGHLIGHTS | FC BARCELONA 2 vs 1 MAN CITY | UEFA CHAMPIONS LEAGUE", channel: "FC Barcelona", date: "Dec 8, 2026" },
 { id: "gwulXBQM0UA", title: "Bayern Munich vs Slavia Prague 3-5 HIGHLIGHTS - UEFA Champions League 2026/27", channel: "Dollar VFX", date: "Dec 8, 2026" },
 { id: "_wAXAz-s1c0", title: "Paris et Aston Villa se quittent dos à dos. Le résumé du match 📺", channel: "Paris Saint-Germain", date: "Dec 8, 2026" },
