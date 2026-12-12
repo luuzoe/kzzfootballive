@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T15:23:03+06:30",
+ "updated": "2026-12-12T09:27:04+06:30",
  "summary": {
-  "resolved": 403,
-  "correct": 211,
-  "wrong": 192,
-  "accuracy_pct": 52.4,
-  "not_found": 4
+  "resolved": 406,
+  "correct": 212,
+  "wrong": 194,
+  "accuracy_pct": 52.2,
+  "not_found": 5
  },
  "results": [
   {
@@ -3688,6 +3688,42 @@
    "pick_en": "Real Sociedad win",
    "score": "3-2",
    "outcome": "correct"
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "league": "Serie A",
+   "pick_en": "Frosinone win",
+   "score": "2-3",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-11",
+   "home": "AJ Auxerre",
+   "away": "Toulouse",
+   "league": "Ligue 1",
+   "pick_en": "Toulouse win",
+   "score": "1-1",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Elche",
+   "away": "Sevilla",
+   "league": "La Liga",
+   "pick_en": "Sevilla win",
+   "score": "0-0",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Hamburger SV",
+   "away": "Schalke 04",
+   "league": "Bundesliga",
+   "pick_en": "Hamburger SV win",
+   "score": null,
+   "outcome": "not_found"
   }
  ]
 }
