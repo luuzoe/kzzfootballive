@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "4sHDfmHKpvM", title: "Napoli vs AC Milan 1-1 HIGHLIGHTS - Pulisic & McTominay Goals! Serie A 2026/27", channel: "Dollar VFX", date: "Dec 13, 2026" },
 { id: "webov6pP3Gk", title: "Crystal Palace vs Manchester United 2-1 HIGHLIGHTS - Premier League 2026/27", channel: "Dollar VFX", date: "Dec 13, 2026" },
 { id: "Aw18JRIHk30", title: "Kofane & Moreira send Bayer second! | WERDER BREMEN - BAYER LEVERKUSEN | HL | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
 { id: "LoYdn68O2Vc", title: "HLOZEK Strikes Twice To Stun Bayern! | HOFFENHEIM - FC BAYERN | Highlights | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
@@ -944,7 +945,6 @@ async function renderHighlights() {
 { id: "rqLj1KiuwM8", title: "HIGHLIGHTS | Athletic Club 1-1 Real Madrid | LaLiga", channel: "Real Madrid", date: "Dec 6, 2026" },
 { id: "GS6lpBFoaK0", title: "GABRIEL SCORES EQUALISER IN NORTH LONDON DERBY | HIGHLIGHTS | Tottenham vs Arsenal (1-1) | PL", channel: "Arsenal", date: "Dec 6, 2026" },
 { id: "GWcJLlpBHO0", title: "HIGHLIGHTS OF THE DERBY VICTORY! | Schalke 04 0-1 BVB", channel: "Borussia Dortmund", date: "Dec 6, 2026" },
-{ id: "94TqYRh3eEU", title: "HIGHLIGHTS | Brentford 1-1 Man City | City held by a late equaliser at Brentford", channel: "Man City", date: "Dec 5, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
