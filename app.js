@@ -915,7 +915,6 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "gqjpcxjfny0", title: "Atletico Madrid vs Valencia 2-2 Highlights & All Goals | Alejandro Grimaldo Goal | Atletico Madrid", channel: "Derby Football", date: "Dec 13, 2026" },
 { id: "VWg4BDO53Ss", title: "RESUMEN J16 | Málaga CF 0-6 FC Barcelona | Highlights LaLiga EA Sports", channel: "Málaga CF", date: "Dec 12, 2026" },
 { id: "vzFtX1wyCSA", title: "HIGHLIGHTS | Man City 3-3 Chelsea | City fight back twice in six-goal thriller", channel: "Man City", date: "Dec 12, 2026" },
 { id: "7Uo2kS2nPCc", title: "PSG vs Paris FC 2-0 Résumé • Buts de Vitinha et Quentin Ndjantou • Ligue 1 2026/27", channel: "Dollar VFX", date: "Dec 12, 2026" },
@@ -943,6 +942,7 @@ async function renderHighlights() {
 { id: "TaBq2OVa9iM", title: "FC BARCELONA 4 vs 1 CELTA DE VIGO | LALIGA 2026/27 MD14 🔵🔴", channel: "FC Barcelona", date: "Dec 5, 2026" },
 { id: "h3hgH7RGK20", title: "Napoli Stunned At Home! | NAPOLI-LECCE | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 5, 2026" },
 { id: "Hrl57TA1yh0", title: "RIMONTA FIRMATA ESPOSITO, LUIS HENRIQUE E THURAM | FROSINONE 4-4 INTER | EXTENDED HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Dec 5, 2026" },
+{ id: "gTPZ3tWYwCo", title: "Manchester United vs Coventry 3-1 HIGHLIGHTS - Cunha & Bruno Fernandes Goals! Premier League 2026", channel: "Dollar VFX", date: "Dec 5, 2026" },
     { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
