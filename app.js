@@ -917,7 +917,7 @@ async function renderHighlights() {
   const videos = [
 { id: "TmGONcyqqrc", title: "REAL MADRID 5 - 0 CA OSASUNA | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 13, 2026" },
 { id: "mXslB7tABoE", title: "Pulisic and McTominay Share the Glory | NAPOLI-MILAN | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 13, 2026" },
-{ id: "webov6pP3Gk", title: "Crystal Palace vs Manchester United 2-1 HIGHLIGHTS - Premier League 2026/27", channel: "Dollar VFX", date: "Dec 13, 2026" },
+{ id: "tGEOYB4YY2s", title: "PALACE DEFEAT UNITED 🦅 | Crystal Palace 2-1 Manchester United | Premier League Highlights", channel: "Crystal Palace FC", date: "Dec 13, 2026" },
 { id: "Aw18JRIHk30", title: "Kofane & Moreira send Bayer second! | WERDER BREMEN - BAYER LEVERKUSEN | HL | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
 { id: "LoYdn68O2Vc", title: "HLOZEK Strikes Twice To Stun Bayern! | HOFFENHEIM - FC BAYERN | Highlights | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
 { id: "uwP_SngAgT4", title: "ODEGAARD, HAVERTZ & BRUNO SEND US SIX POINTS CLEAR | HIGHLIGHTS | Arsenal vs Bournemouth (4-1) | PL", channel: "Arsenal", date: "Dec 13, 2026" },
