@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "LoYdn68O2Vc", title: "HLOZEK Strikes Twice To Stun Bayern! | HOFFENHEIM - FC BAYERN | Highlights | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
 { id: "JGstxTahIMA", title: "Arsenal vs Bournemouth 4-1 HIGHLIGHTS • Martin Ødegaard Brace! • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 13, 2026" },
 { id: "JkIGomObti0", title: "Lautaro to the Rescue Again! | INTER-TORINO | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 13, 2026" },
     { id: "_M0kCeGlO1w", title: "ATLÉTICO DE MADRID 2 - 2 VALENCIA CF | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 13, 2026" },
@@ -942,7 +943,6 @@ async function renderHighlights() {
 { id: "GS6lpBFoaK0", title: "GABRIEL SCORES EQUALISER IN NORTH LONDON DERBY | HIGHLIGHTS | Tottenham vs Arsenal (1-1) | PL", channel: "Arsenal", date: "Dec 6, 2026" },
 { id: "GWcJLlpBHO0", title: "HIGHLIGHTS OF THE DERBY VICTORY! | Schalke 04 0-1 BVB", channel: "Borussia Dortmund", date: "Dec 6, 2026" },
 { id: "94TqYRh3eEU", title: "HIGHLIGHTS | Brentford 1-1 Man City | City held by a late equaliser at Brentford", channel: "Man City", date: "Dec 5, 2026" },
-{ id: "TaBq2OVa9iM", title: "FC BARCELONA 4 vs 1 CELTA DE VIGO | LALIGA 2026/27 MD14 🔵🔴", channel: "FC Barcelona", date: "Dec 5, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
