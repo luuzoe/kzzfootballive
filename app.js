@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 125; // bump on every deploy
+const APP_VERSION = 126; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -969,6 +969,7 @@ async function renderHighlights() {
   `).join('');
   html += `</div>`;
   window.openHighlight = function(id, title) {
+    pushOverlayHistory();
     let modal = document.getElementById('highlight-modal');
     if (!modal) {
       modal = document.createElement('div');
@@ -985,11 +986,7 @@ async function renderHighlights() {
     modal.style.display = 'flex';
     document.body.style.overflow = 'hidden';
   };
-  window.closeHighlight = function() {
-    const m = document.getElementById('highlight-modal');
-    if (m) { m.style.display = 'none'; m.innerHTML = ''; }
-    document.body.style.overflow = '';
-  };
+  window.closeHighlight = function() { closeOverlay(); };
   html += `</div>`;
   html += `<p style="color:#888;font-size:12px;margin-top:15px;">⚠️ ဗီဒီယိုများသည် တရားဝင် YouTube ချန်နယ်များမှ ဖြစ်ပါသည်။</p>`;
   content.innerHTML = html;
@@ -1082,6 +1079,7 @@ function mmEvent(k) {
 }
 
 async function openMatchDetail(eventId) {
+  pushOverlayHistory();
   const bd = $('#modalBackdrop'), box = $('#modalBox');
   box.innerHTML = `<div class="loading">အသေးစိတ်ဆွဲနေသည်…</div>`;
   bd.style.display = 'flex';
@@ -1107,10 +1105,7 @@ async function openMatchDetail(eventId) {
     box.innerHTML = `<div class="error">အသေးစိတ် ဆွဲမရသေးပါ။<br><button onclick="closeModal()">ပိတ်မယ်</button></div>`;
   }
 }
-function closeModal() {
-  $('#modalBackdrop').style.display = 'none';
-  document.body.style.overflow = '';
-}
+function closeModal() { closeOverlay(); }
 
 /* ---------- team detail modal ---------- */
 const POS_MM = { GK: 'ဂိုးသမား', DF: 'နောက်တန်း', MF: 'ကွင်းလယ်', FW: 'တိုက်စစ်' };
@@ -1128,6 +1123,7 @@ async function ensureSquads() {
   try { const s = await getJSON('squads.json'); if (s) SQUADS = s; } catch (e) {}
 }
 function openTeamDetail(tid) {
+  pushOverlayHistory();
   const box = $('#modalBox');
   box.innerHTML = '<div class="loading">အသင်းအချက်အလက် ဆွဲနေသည်…</div>';
   $('#modalBackdrop').style.display = 'flex';
@@ -1399,6 +1395,7 @@ const POS_MM_FULL = {
   'Second Striker': 'တိုက်စစ်မှူး',
 };
 async function openPlayerDetail(pid) {
+  pushOverlayHistory();
   const bd = $('#modalBackdrop'), box = $('#modalBox');
   box.innerHTML = `<div class="loading">ကစားသမားအချက်အလက် ဆွဲနေသည်…</div>`;
   bd.style.display = 'flex';
@@ -1548,10 +1545,70 @@ function buildLeagues() {
   }));
 }
 
+/* ---------- back-button handling ----------
+   Phone Back must step back inside the site (close modal/search, previous
+   tab, home tab) instead of throwing the user straight out. A guard entry
+   sits under the home tab: first Back there shows a toast, second Back
+   within 2.5s exits. */
+const VALID_TABS = ['live','today','fixtures','results','standings','predictions','news','transfers','analyses','highlights'];
+let overlayDepth = 0;
+let searchActive = false;
+let suppressPop = false;
+let lastGuardBackAt = 0;
+function overlayIsOpen() {
+  const bd = $('#modalBackdrop');
+  const hm = document.getElementById('highlight-modal');
+  return !!((bd && bd.style.display === 'flex') || (hm && hm.style.display === 'flex'));
+}
+function hideOverlays() {
+  const bd = $('#modalBackdrop');
+  if (bd) bd.style.display = 'none';
+  const hm = document.getElementById('highlight-modal');
+  if (hm) { hm.style.display = 'none'; hm.innerHTML = ''; }
+  document.body.style.overflow = '';
+}
+function pushOverlayHistory() {
+  if (overlayIsOpen()) return;
+  try { history.pushState({ kzzOverlay: 1 }, '', location.href); overlayDepth++; } catch (e) {}
+}
+function closeOverlay() {
+  hideOverlays();
+  if (overlayDepth > 0) {
+    overlayDepth--;
+    suppressPop = true;
+    try { history.back(); } catch (e) { suppressPop = false; }
+  }
+}
+function showBackToast() {
+  let t = document.getElementById('kzzBackToast');
+  if (!t) {
+    t = document.createElement('div');
+    t.id = 'kzzBackToast';
+    t.style.cssText = 'position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:rgba(20,20,20,0.92);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;z-index:10000;pointer-events:none;white-space:nowrap;';
+    document.body.appendChild(t);
+  }
+  t.textContent = 'ထွက်ဖို့ Back ကို ထပ်နှိပ်ပါ';
+  t.style.display = 'block';
+  clearTimeout(t._hideTimer);
+  t._hideTimer = setTimeout(() => { t.style.display = 'none'; }, 2200);
+}
+window.addEventListener('popstate', (e) => {
+  if (suppressPop) { suppressPop = false; return; }
+  if (overlayIsOpen()) { overlayDepth = Math.max(0, overlayDepth - 1); hideOverlays(); return; }
+  if (searchActive) { searchActive = false; loadTab(); return; }
+  if (e.state && e.state.kzzGuard) {
+    const now = Date.now();
+    if (now - lastGuardBackAt < 2500) { try { history.back(); } catch (err) {} return; }
+    lastGuardBackAt = now;
+    showBackToast();
+    try { history.pushState({ kzzRoot: 1 }, '', '#live'); } catch (err) {}
+  }
+});
+
 function buildTabs() {
   document.querySelectorAll('.tab').forEach((b) => {
     b.classList.toggle('active', b.dataset.tab === state.tab);
-    b.onclick = () => { state.tab = b.dataset.tab; try { location.hash = state.tab; } catch (e) {} buildTabs(); loadTab(); };
+    b.onclick = () => { state.tab = b.dataset.tab; searchActive = false; try { location.hash = state.tab; } catch (e) {} buildTabs(); loadTab(); };
   });
 }
 
@@ -1868,6 +1925,7 @@ async function doSearch(q) {
     content.innerHTML = `<h2 class="section-title">🔍 ရှာဖွေမှု</h2><div class="empty">အသင်းအမည် အနည်းဆုံး ၂ လုံး ရိုက်ပါ။</div>`;
     return;
   }
+  if (!searchActive) { try { history.pushState({ kzzSearch: 1 }, '', location.href); } catch (e) {} searchActive = true; }
   showLoading('ရှာနေသည်…');
   const ql = q.toLowerCase();
   const days = [];
@@ -1890,13 +1948,18 @@ async function doSearch(q) {
 }
 window.doSearch = doSearch;
 
-try { const h = (location.hash || '').replace('#', ''); if (['live','today','fixtures','results','standings','predictions','news','transfers','analyses','highlights'].includes(h)) state.tab = h; } catch (e) {}
+try {
+  const h = (location.hash || '').replace('#', '');
+  if (VALID_TABS.includes(h)) state.tab = h;
+  history.replaceState({ kzzGuard: 1 }, '', '#live');
+  history.pushState({ kzzRoot: 1 }, '', '#live');
+  if (state.tab !== 'live') history.pushState(null, '', '#' + state.tab);
+} catch (e) {}
 window.addEventListener('hashchange', () => {
   try {
-    const h = (location.hash || '').replace('#', '');
-    if (['live','today','fixtures','results','standings','predictions','news','transfers','analyses','highlights'].includes(h) && h !== state.tab) {
-      state.tab = h; buildTabs(); loadTab();
-    }
+    let h = (location.hash || '').replace('#', '');
+    if (!VALID_TABS.includes(h)) h = 'live';
+    if (h !== state.tab) { state.tab = h; searchActive = false; buildTabs(); loadTab(); }
   } catch (e) {}
 });
 buildLeagues();
