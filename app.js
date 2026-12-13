@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "webov6pP3Gk", title: "Crystal Palace vs Manchester United 2-1 HIGHLIGHTS - Premier League 2026/27", channel: "Dollar VFX", date: "Dec 13, 2026" },
 { id: "Aw18JRIHk30", title: "Kofane & Moreira send Bayer second! | WERDER BREMEN - BAYER LEVERKUSEN | HL | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
 { id: "LoYdn68O2Vc", title: "HLOZEK Strikes Twice To Stun Bayern! | HOFFENHEIM - FC BAYERN | Highlights | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
 { id: "JGstxTahIMA", title: "Arsenal vs Bournemouth 4-1 HIGHLIGHTS • Martin Ødegaard Brace! • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 13, 2026" },
