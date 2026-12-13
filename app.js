@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-    { id: "FgyFybO6AxA", title: "Atletico Madrid vs Valencia 2-2 Resumen | Gol de Alejandro Grimaldo | Todos los Goles de Hoy", channel: "Derby Football", date: "Dec 13, 2026" },
+    { id: "_M0kCeGlO1w", title: "ATLÉTICO DE MADRID 2 - 2 VALENCIA CF | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 13, 2026" },
 { id: "VWg4BDO53Ss", title: "RESUMEN J16 | Málaga CF 0-6 FC Barcelona | Highlights LaLiga EA Sports", channel: "Málaga CF", date: "Dec 12, 2026" },
 { id: "vzFtX1wyCSA", title: "HIGHLIGHTS | Man City 3-3 Chelsea | City fight back twice in six-goal thriller", channel: "Man City", date: "Dec 12, 2026" },
 { id: "7Uo2kS2nPCc", title: "PSG vs Paris FC 2-0 Résumé • Buts de Vitinha et Quentin Ndjantou • Ligue 1 2026/27", channel: "Dollar VFX", date: "Dec 12, 2026" },
