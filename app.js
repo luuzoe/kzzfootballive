@@ -916,11 +916,11 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "TmGONcyqqrc", title: "REAL MADRID 5 - 0 CA OSASUNA | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 13, 2026" },
-{ id: "4sHDfmHKpvM", title: "Napoli vs AC Milan 1-1 HIGHLIGHTS - Pulisic & McTominay Goals! Serie A 2026/27", channel: "Dollar VFX", date: "Dec 13, 2026" },
+{ id: "mXslB7tABoE", title: "Pulisic and McTominay Share the Glory | NAPOLI-MILAN | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 13, 2026" },
 { id: "webov6pP3Gk", title: "Crystal Palace vs Manchester United 2-1 HIGHLIGHTS - Premier League 2026/27", channel: "Dollar VFX", date: "Dec 13, 2026" },
 { id: "Aw18JRIHk30", title: "Kofane & Moreira send Bayer second! | WERDER BREMEN - BAYER LEVERKUSEN | HL | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
 { id: "LoYdn68O2Vc", title: "HLOZEK Strikes Twice To Stun Bayern! | HOFFENHEIM - FC BAYERN | Highlights | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
-{ id: "JGstxTahIMA", title: "Arsenal vs Bournemouth 4-1 HIGHLIGHTS • Martin Ødegaard Brace! • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 13, 2026" },
+{ id: "uwP_SngAgT4", title: "ODEGAARD, HAVERTZ & BRUNO SEND US SIX POINTS CLEAR | HIGHLIGHTS | Arsenal vs Bournemouth (4-1) | PL", channel: "Arsenal", date: "Dec 13, 2026" },
 { id: "JkIGomObti0", title: "Lautaro to the Rescue Again! | INTER-TORINO | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 13, 2026" },
     { id: "_M0kCeGlO1w", title: "ATLÉTICO DE MADRID 2 - 2 VALENCIA CF | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 13, 2026" },
 { id: "VWg4BDO53Ss", title: "RESUMEN J16 | Málaga CF 0-6 FC Barcelona | Highlights LaLiga EA Sports", channel: "Málaga CF", date: "Dec 12, 2026" },
