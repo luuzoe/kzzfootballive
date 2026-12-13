@@ -916,7 +916,7 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "JGstxTahIMA", title: "Arsenal vs Bournemouth 4-1 HIGHLIGHTS • Martin Ødegaard Brace! • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 13, 2026" },
-{ id: "zDoJBLa_fJg", title: "Inter Milan - Torino | 3-3 | Highlights | Serie A 2026-27 | inter torino", channel: "Sponitor", date: "Dec 13, 2026" },
+{ id: "JkIGomObti0", title: "Lautaro to the Rescue Again! | INTER-TORINO | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 13, 2026" },
     { id: "_M0kCeGlO1w", title: "ATLÉTICO DE MADRID 2 - 2 VALENCIA CF | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 13, 2026" },
 { id: "VWg4BDO53Ss", title: "RESUMEN J16 | Málaga CF 0-6 FC Barcelona | Highlights LaLiga EA Sports", channel: "Málaga CF", date: "Dec 12, 2026" },
 { id: "vzFtX1wyCSA", title: "HIGHLIGHTS | Man City 3-3 Chelsea | City fight back twice in six-goal thriller", channel: "Man City", date: "Dec 12, 2026" },
