@@ -915,7 +915,6 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-    { id: "Bh_aZrs-fSY", title: "Arsenal vs Bournemouth 4-1 HIGHLIGHTS • Ødegaard, Guimarães & Havertz Goals! • Premier League 2026", channel: "Dollar VFX", date: "Dec 13, 2026" },
 { id: "zDoJBLa_fJg", title: "Inter Milan - Torino | 3-3 | Highlights | Serie A 2026-27 | inter torino", channel: "Sponitor", date: "Dec 13, 2026" },
     { id: "_M0kCeGlO1w", title: "ATLÉTICO DE MADRID 2 - 2 VALENCIA CF | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 13, 2026" },
 { id: "VWg4BDO53Ss", title: "RESUMEN J16 | Málaga CF 0-6 FC Barcelona | Highlights LaLiga EA Sports", channel: "Málaga CF", date: "Dec 12, 2026" },
@@ -943,7 +942,8 @@ async function renderHighlights() {
 { id: "GWcJLlpBHO0", title: "HIGHLIGHTS OF THE DERBY VICTORY! | Schalke 04 0-1 BVB", channel: "Borussia Dortmund", date: "Dec 6, 2026" },
 { id: "94TqYRh3eEU", title: "HIGHLIGHTS | Brentford 1-1 Man City | City held by a late equaliser at Brentford", channel: "Man City", date: "Dec 5, 2026" },
 { id: "TaBq2OVa9iM", title: "FC BARCELONA 4 vs 1 CELTA DE VIGO | LALIGA 2026/27 MD14 🔵🔴", channel: "FC Barcelona", date: "Dec 5, 2026" },
-    { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
+    { id: "Hrl57TA1yh0", title: "RIMONTA FIRMATA ESPOSITO, LUIS HENRIQUE E THURAM | FROSINONE 4-4 INTER | EXTENDED HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Dec 5, 2026" },
+{ id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
 { id: "o3L8DGeNqHg", title: "Thierry Henry: Top Premier League goals", channel: "Arsenal", date: "Classic" },
