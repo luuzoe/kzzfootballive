@@ -929,7 +929,7 @@ async function renderHighlights() {
 { id: "z3wZz6T5z3A", title: "Highlights: Liverpool 0-0 Leeds United | Premier League Draw at Anfield", channel: "Liverpool FC", date: "Dec 12, 2026" },
 { id: "IO8AQt8GMF0", title: "INSANE First Halftime! | BORUSSIA DORTMUND - FC AUGSBURG | Highlights | Matchday 13 – Bundesliga", channel: "Bundesliga", date: "Dec 12, 2026" },
 { id: "FUvQ2xdwasw", title: "CAMARDA SEGNA IL PRIMO GOL IN ROSSONERO! | Milan-Sunderland 3-0 | Highlights Europa League", channel: "AC Milan", date: "Dec 10, 2026" },
-{ id: "eh75u1GqL4E", title: "Beşiktaş vs Bayer Leverkusen 0-4 Maç Özeti - UEFA Avrupa Ligi 2026/27", channel: "Dollar VFX", date: "Dec 10, 2026" },
+{ id: "2NzexAbEOgU", title: "Highlights: Dominant Werkself beat Beşiktaş 4-0 | Goals: Moreira, Kofane, Quansah", channel: "Bayer 04 Leverkusen", date: "Dec 10, 2026" },
 { id: "ashcaRt_SQg", title: "EUROPA LEAGUE MANITA 🖐️ | HAPOEL BEER-SHEVA 1-5 JUVENTUS | HIGHLIGHTS | EKHATOR, KOLO & NICO SHINE ✨", channel: "Juventus", date: "Dec 10, 2026" },
 { id: "APJ8N4deJ9o", title: "PSV Eindhoven vs Atlético Madrid 1-1 HIGHLIGHTS - UEFA Champions League 2026/27", channel: "Dollar VFX", date: "Dec 9, 2026" },
 { id: "KOY_RYyadUA", title: "INTER SUFFER A 95TH-MINUTE DEFEAT IN DORTMUND | BORUSSIA DORTMUND 2-1 INTER | UEFA CHAMPIONS LEAGUE", channel: "Inter", date: "Dec 9, 2026" },
