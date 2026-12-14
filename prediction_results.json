@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T15:24:42+06:30",
+ "updated": "2026-12-14T15:22:51+06:30",
  "summary": {
-  "resolved": 427,
-  "correct": 220,
-  "wrong": 207,
-  "accuracy_pct": 51.5,
+  "resolved": 446,
+  "correct": 228,
+  "wrong": 218,
+  "accuracy_pct": 51.1,
   "not_found": 5
  },
  "results": [
@@ -3920,8 +3920,8 @@
    "away": "AS Roma",
    "league": "Serie A",
    "pick_en": "AS Roma win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-1",
+   "outcome": "wrong"
   },
   {
    "date": "2026-12-13",
@@ -3929,8 +3929,8 @@
    "away": "Valencia",
    "league": "La Liga",
    "pick_en": "Atlético Madrid win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-2",
+   "outcome": "wrong"
   },
   {
    "date": "2026-12-13",
@@ -3938,8 +3938,8 @@
    "away": "AFC Bournemouth",
    "league": "Premier League",
    "pick_en": "Arsenal win",
-   "score": null,
-   "outcome": "pending"
+   "score": "4-1",
+   "outcome": "correct"
   },
   {
    "date": "2026-12-13",
@@ -3947,8 +3947,8 @@
    "away": "Everton",
    "league": "Premier League",
    "pick_en": "Brighton & Hove Albion win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-1",
+   "outcome": "correct"
   },
   {
    "date": "2026-12-13",
@@ -3956,8 +3956,8 @@
    "away": "Nottingham Forest",
    "league": "Premier League",
    "pick_en": "Nottingham Forest win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-2",
+   "outcome": "wrong"
   },
   {
    "date": "2026-12-13",
@@ -3965,8 +3965,8 @@
    "away": "Torino",
    "league": "Serie A",
    "pick_en": "Internazionale win",
-   "score": null,
-   "outcome": "pending"
+   "score": "3-3",
+   "outcome": "wrong"
   },
   {
    "date": "2026-12-13",
@@ -3974,8 +3974,8 @@
    "away": "Lille",
    "league": "Ligue 1",
    "pick_en": "Lille win",
-   "score": null,
-   "outcome": "pending"
+   "score": "2-0",
+   "outcome": "wrong"
   },
   {
    "date": "2026-12-13",
@@ -3983,8 +3983,8 @@
    "away": "SC Freiburg",
    "league": "Bundesliga",
    "pick_en": "SC Freiburg win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-4",
+   "outcome": "correct"
   },
   {
    "date": "2026-12-13",
@@ -3992,8 +3992,8 @@
    "away": "Athletic Club",
    "league": "La Liga",
    "pick_en": "Athletic Club win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-1",
+   "outcome": "wrong"
   },
   {
    "date": "2026-12-13",
@@ -4001,8 +4001,8 @@
    "away": "AS Monaco",
    "league": "Ligue 1",
    "pick_en": "Stade Rennais win",
-   "score": null,
-   "outcome": "pending"
+   "score": "4-2",
+   "outcome": "correct"
   },
   {
    "date": "2026-12-13",
@@ -4010,8 +4010,8 @@
    "away": "Aston Villa",
    "league": "Premier League",
    "pick_en": "Aston Villa win",
-   "score": null,
-   "outcome": "pending"
+   "score": "0-6",
+   "outcome": "correct"
   },
   {
    "date": "2026-12-13",
@@ -4019,8 +4019,8 @@
    "away": "Bayern Munich",
    "league": "Bundesliga",
    "pick_en": "Bayern Munich win",
-   "score": null,
-   "outcome": "pending"
+   "score": "3-1",
+   "outcome": "wrong"
   },
   {
    "date": "2026-12-13",
@@ -4028,8 +4028,62 @@
    "away": "Fiorentina",
    "league": "Serie A",
    "pick_en": "Fiorentina win",
-   "score": null,
-   "outcome": "pending"
+   "score": "1-0",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Real Sociedad",
+   "away": "Getafe",
+   "league": "La Liga",
+   "pick_en": "Real Sociedad win",
+   "score": "2-0",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Werder Bremen",
+   "away": "Bayer Leverkusen",
+   "league": "Bundesliga",
+   "pick_en": "Bayer Leverkusen win",
+   "score": "0-3",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Crystal Palace",
+   "away": "Manchester United",
+   "league": "Premier League",
+   "pick_en": "Manchester United win",
+   "score": "2-1",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Lyon",
+   "away": "Marseille",
+   "league": "Ligue 1",
+   "pick_en": "Draw",
+   "score": "1-2",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Napoli",
+   "away": "AC Milan",
+   "league": "Serie A",
+   "pick_en": "AC Milan win",
+   "score": "1-1",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "league": "La Liga",
+   "pick_en": "Real Madrid win",
+   "score": "5-0",
+   "outcome": "correct"
   }
  ]
 }
