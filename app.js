@@ -925,7 +925,7 @@ async function renderHighlights() {
     { id: "5RGA1BpHG5E", title: "ATLÉTICO DE MADRID 2 - 2 VALENCIA CF | RESUMEN DEL PARTIDO - JORNADA 16 DE LALIGA EA SPORTS 2026-27", channel: "Valencia CF", date: "Dec 13, 2026" },
 { id: "VWg4BDO53Ss", title: "RESUMEN J16 | Málaga CF 0-6 FC Barcelona | Highlights LaLiga EA Sports", channel: "Málaga CF", date: "Dec 12, 2026" },
 { id: "vzFtX1wyCSA", title: "HIGHLIGHTS | Man City 3-3 Chelsea | City fight back twice in six-goal thriller", channel: "Man City", date: "Dec 12, 2026" },
-{ id: "7Uo2kS2nPCc", title: "PSG vs Paris FC 2-0 Résumé • Buts de Vitinha et Quentin Ndjantou • Ligue 1 2026/27", channel: "Dollar VFX", date: "Dec 12, 2026" },
+{ id: "UQ7WczVqbkg", title: "VICTOIRE DANS LE DERBY ! LE RÉSUMÉ DE PSG - PFC", channel: "PSG - Paris Saint-Germain", date: "Dec 12, 2026" },
 { id: "z3wZz6T5z3A", title: "Highlights: Liverpool 0-0 Leeds United | Premier League Draw at Anfield", channel: "Liverpool FC", date: "Dec 12, 2026" },
 { id: "IO8AQt8GMF0", title: "INSANE First Halftime! | BORUSSIA DORTMUND - FC AUGSBURG | Highlights | Matchday 13 – Bundesliga", channel: "Bundesliga", date: "Dec 12, 2026" },
 { id: "FUvQ2xdwasw", title: "CAMARDA SEGNA IL PRIMO GOL IN ROSSONERO! | Milan-Sunderland 3-0 | Highlights Europa League", channel: "AC Milan", date: "Dec 10, 2026" },
