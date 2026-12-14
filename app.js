@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "fkRN4cm3SEg", title: "Juventus vs Monza 1-2 Dramatic Highlights & All Goals 2026", channel: "fekerytber", date: "Dec 14, 2026" },
 { id: "an9PI50Rtns", title: "HIGHLIGHTS | Real Madrid 5-0 Osasuna | LaLiga", channel: "Real Madrid", date: "Dec 13, 2026" },
 { id: "wGjhl6Cn0Zo", title: "Pareggio al Maradona, a segno PULISIC | Napoli-Milan 1-1 | Highlights Serie A", channel: "AC Milan", date: "Dec 13, 2026" },
 { id: "tGEOYB4YY2s", title: "PALACE DEFEAT UNITED 🦅 | Crystal Palace 2-1 Manchester United | Premier League Highlights", channel: "Crystal Palace FC", date: "Dec 13, 2026" },
@@ -944,7 +945,6 @@ async function renderHighlights() {
 { id: "QAxwXBku7Xg", title: "Jashari IN ROVESCIATA per la vittoria! | Milan 1-0 Parma | Highlights Serie A", channel: "AC Milan", date: "Dec 6, 2026" },
 { id: "WZVTk7Jj3jU", title: "WOLTEMADE, ALAJBEGOVIC & BOGA ON FIRE! 🔥 | Juventus 4-0 Udinese | Highlights Serie A", channel: "Juventus", date: "Dec 6, 2026" },
 { id: "rqLj1KiuwM8", title: "HIGHLIGHTS | Athletic Club 1-1 Real Madrid | LaLiga", channel: "Real Madrid", date: "Dec 6, 2026" },
-{ id: "GS6lpBFoaK0", title: "GABRIEL SCORES EQUALISER IN NORTH LONDON DERBY | HIGHLIGHTS | Tottenham vs Arsenal (1-1) | PL", channel: "Arsenal", date: "Dec 6, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
