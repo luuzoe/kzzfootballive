@@ -150,7 +150,7 @@
     "rank": 1,
     "player": "Donyell Malen",
     "team": "ရိုးမား",
-    "goals": 13,
+    "goals": 14,
     "pid": "259481"
    },
    {
@@ -197,24 +197,24 @@
    },
    {
     "rank": 8,
+    "player": "Tijjani Noslin",
+    "team": "လာဇီယို",
+    "goals": 7,
+    "pid": "323113"
+   },
+   {
+    "rank": 9,
+    "player": "Lautaro Martínez",
+    "team": "အင်တာ",
+    "goals": 7,
+    "pid": "219713"
+   },
+   {
+    "rank": 10,
     "player": "Mateo Pellegrino",
     "team": "ဖီအိုရင်တီးနား",
     "goals": 6,
     "pid": "312757"
-   },
-   {
-    "rank": 9,
-    "player": "Milutin Osmajic",
-    "team": "ဂျီနိုအာ",
-    "goals": 6,
-    "pid": "275444"
-   },
-   {
-    "rank": 10,
-    "player": "Tijjani Noslin",
-    "team": "လာဇီယို",
-    "goals": 6,
-    "pid": "323113"
    }
   ],
   "ger.1": [
@@ -366,14 +366,14 @@
     "rank": 1,
     "player": "Thom Van Bergen",
     "team": "ဂရိုနင်ဂန်",
-    "goals": 10,
+    "goals": 12,
     "pid": "351290"
    },
    {
     "rank": 2,
     "player": "Brynjólfur Willumsson",
     "team": "ဂရိုနင်ဂန်",
-    "goals": 10,
+    "goals": 12,
     "pid": "289883"
    },
    {
@@ -399,38 +399,38 @@
    },
    {
     "rank": 6,
+    "player": "Julian Brandt",
+    "team": "အေဂျက်စ်",
+    "goals": 9,
+    "pid": "197628"
+   },
+   {
+    "rank": 7,
     "player": "Tolu Arokodare",
     "team": "အေဂျက်စ်",
     "goals": 9,
     "pid": "305372"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Rafik El Arguioui",
     "team": "ကမ်ဘူး",
     "goals": 8,
     "pid": "337056"
    },
    {
-    "rank": 8,
+    "rank": 9,
+    "player": "Guus Til",
+    "team": "ပီအက်စ်ဗီ",
+    "goals": 8,
+    "pid": "240965"
+   },
+   {
+    "rank": 10,
     "player": "Milan Zonneveld",
     "team": "စပါတာရော့တာဒမ်",
     "goals": 8,
     "pid": "324585"
-   },
-   {
-    "rank": 9,
-    "player": "Julian Brandt",
-    "team": "အေဂျက်စ်",
-    "goals": 8,
-    "pid": "197628"
-   },
-   {
-    "rank": 10,
-    "player": "Artem Stepanov",
-    "team": "ယူထရက်ချ်",
-    "goals": 8,
-    "pid": "390471"
    }
   ],
   "por.1": [
@@ -833,38 +833,38 @@
    },
    {
     "rank": 6,
-    "player": "Farès Ghedjemis",
-    "team": "ဖရိုစီနိုနီ",
-    "assists": 5,
-    "pid": "356536"
-   },
-   {
-    "rank": 7,
     "player": "Tijjani Noslin",
     "team": "လာဇီယို",
     "assists": 5,
     "pid": "323113"
    },
    {
+    "rank": 7,
+    "player": "Gvidas Gineitis",
+    "team": "တိုရီနို",
+    "assists": 5,
+    "pid": "338266"
+   },
+   {
     "rank": 8,
+    "player": "Farès Ghedjemis",
+    "team": "ဖရိုစီနိုနီ",
+    "assists": 5,
+    "pid": "356536"
+   },
+   {
+    "rank": 9,
     "player": "Wesley",
     "team": "ရိုးမား",
     "assists": 5,
     "pid": "332354"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Andy Diouf",
     "team": "အင်တာ",
     "assists": 5,
     "pid": "319167"
-   },
-   {
-    "rank": 10,
-    "player": "Romano Schmid",
-    "team": "ဖရိုစီနိုနီ",
-    "assists": 4,
-    "pid": "238296"
    }
   ],
   "ger.1": [
@@ -1016,7 +1016,7 @@
     "rank": 1,
     "player": "Oscar Gloukh",
     "team": "အေဂျက်စ်",
-    "assists": 8,
+    "assists": 9,
     "pid": "325609"
    },
    {
@@ -1035,31 +1035,31 @@
    },
    {
     "rank": 4,
+    "player": "Givairo Read",
+    "team": "ဖီယင်နော့",
+    "assists": 6,
+    "pid": "337084"
+   },
+   {
+    "rank": 5,
     "player": "Levi Smans",
     "team": "ဟီရန်ဗိန်း",
     "assists": 6,
     "pid": "324739"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player": "Jacob Trenskow",
     "team": "ဟီရန်ဗိန်း",
     "assists": 5,
     "pid": "308051"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Mathis Suray",
     "team": "ဂိုးအဟက်အီးဂဲလ်",
     "assists": 5,
     "pid": "308091"
-   },
-   {
-    "rank": 7,
-    "player": "Givairo Read",
-    "team": "ဖီယင်နော့",
-    "assists": 5,
-    "pid": "337084"
    },
    {
     "rank": 8,
@@ -1077,10 +1077,10 @@
    },
    {
     "rank": 10,
-    "player": "Esmir Bajraktarevic",
-    "team": "ပီအက်စ်ဗီ",
+    "player": "Gjivai Zechiël",
+    "team": "ဖီယင်နော့",
     "assists": 5,
-    "pid": "325410"
+    "pid": "365021"
    }
   ],
   "por.1": [
