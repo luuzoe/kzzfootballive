@@ -915,14 +915,14 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "TmGONcyqqrc", title: "REAL MADRID 5 - 0 CA OSASUNA | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 13, 2026" },
-{ id: "mXslB7tABoE", title: "Pulisic and McTominay Share the Glory | NAPOLI-MILAN | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 13, 2026" },
+{ id: "an9PI50Rtns", title: "HIGHLIGHTS | Real Madrid 5-0 Osasuna | LaLiga", channel: "Real Madrid", date: "Dec 13, 2026" },
+{ id: "wGjhl6Cn0Zo", title: "Pareggio al Maradona, a segno PULISIC | Napoli-Milan 1-1 | Highlights Serie A", channel: "AC Milan", date: "Dec 13, 2026" },
 { id: "tGEOYB4YY2s", title: "PALACE DEFEAT UNITED 🦅 | Crystal Palace 2-1 Manchester United | Premier League Highlights", channel: "Crystal Palace FC", date: "Dec 13, 2026" },
 { id: "Aw18JRIHk30", title: "Kofane & Moreira send Bayer second! | WERDER BREMEN - BAYER LEVERKUSEN | HL | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
 { id: "LoYdn68O2Vc", title: "HLOZEK Strikes Twice To Stun Bayern! | HOFFENHEIM - FC BAYERN | Highlights | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
 { id: "uwP_SngAgT4", title: "ODEGAARD, HAVERTZ & BRUNO SEND US SIX POINTS CLEAR | HIGHLIGHTS | Arsenal vs Bournemouth (4-1) | PL", channel: "Arsenal", date: "Dec 13, 2026" },
 { id: "JkIGomObti0", title: "Lautaro to the Rescue Again! | INTER-TORINO | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 13, 2026" },
-    { id: "_M0kCeGlO1w", title: "ATLÉTICO DE MADRID 2 - 2 VALENCIA CF | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 13, 2026" },
+    { id: "5RGA1BpHG5E", title: "ATLÉTICO DE MADRID 2 - 2 VALENCIA CF | RESUMEN DEL PARTIDO - JORNADA 16 DE LALIGA EA SPORTS 2026-27", channel: "Valencia CF", date: "Dec 13, 2026" },
 { id: "VWg4BDO53Ss", title: "RESUMEN J16 | Málaga CF 0-6 FC Barcelona | Highlights LaLiga EA Sports", channel: "Málaga CF", date: "Dec 12, 2026" },
 { id: "vzFtX1wyCSA", title: "HIGHLIGHTS | Man City 3-3 Chelsea | City fight back twice in six-goal thriller", channel: "Man City", date: "Dec 12, 2026" },
 { id: "7Uo2kS2nPCc", title: "PSG vs Paris FC 2-0 Résumé • Buts de Vitinha et Quentin Ndjantou • Ligue 1 2026/27", channel: "Dollar VFX", date: "Dec 12, 2026" },
