@@ -915,6 +915,8 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "m8ZEQxjaVg0", title: "Manchester City vs Bradford City 5-0 Highlights | All Goals & Extended Highlights | Carabao Cup 2026", channel: "Media Plus – ميديا بلس", date: "Dec 15, 2026" },
+{ id: "Ul-recvstFo", title: "Real Zaragoza vs Barcelona (0-3) HIGHLIGHTS | Copa Del Rey 2026/27 | Jesus Brace & Adeyemi Goal", channel: "Halotub", date: "Dec 15, 2026" },
 { id: "-H0R6mmfA80", title: "Hull City 2-0 Tottenham | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 14, 2026" },
 { id: "sY1g9Q2PDw4", title: "HIGHLIGHTS Juventus-Monza 1-2 | Serie A", channel: "Juventus", date: "Dec 14, 2026" },
 { id: "an9PI50Rtns", title: "HIGHLIGHTS | Real Madrid 5-0 Osasuna | LaLiga", channel: "Real Madrid", date: "Dec 13, 2026" },
@@ -942,8 +944,6 @@ async function renderHighlights() {
 { id: "_wAXAz-s1c0", title: "Paris et Aston Villa se quittent dos à dos. Le résumé du match 📺", channel: "Paris Saint-Germain", date: "Dec 8, 2026" },
 { id: "rv4N2To-nnA", title: "Nail-biter at Old Trafford! | Manchester United - RB Leipzig | Highlights | UEFA Champions League", channel: "RB Leipzig", date: "Dec 8, 2026" },
 { id: "WxGSqadW32o", title: "SSC NAPOLI - CLUB BRUGGE | HIGHLIGHTS | CHAMPIONS LEAGUE 2026-2027", channel: "Club Brugge", date: "Dec 8, 2026" },
-{ id: "ytgVIVLoN9c", title: "Atlético de Madrid 5-6 Betis | ⚽ Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS", channel: "Atlético de Madrid", date: "Dec 6, 2026" },
-{ id: "QAxwXBku7Xg", title: "Jashari IN ROVESCIATA per la vittoria! | Milan 1-0 Parma | Highlights Serie A", channel: "AC Milan", date: "Dec 6, 2026" },
 { id: "WZVTk7Jj3jU", title: "WOLTEMADE, ALAJBEGOVIC & BOGA ON FIRE! 🔥 | Juventus 4-0 Udinese | Highlights Serie A", channel: "Juventus", date: "Dec 6, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
