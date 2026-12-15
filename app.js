@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "MRHYzv-9lt0", title: "Hull City vs Tottenham 2-0 All Goals & Extended Highlights | Premier League 2026/27", channel: "Derby Football", date: "Dec 14, 2026" },
+{ id: "-H0R6mmfA80", title: "Hull City 2-0 Tottenham | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 14, 2026" },
 { id: "irTuvFKMtnk", title: "Absolute Scenes in Turin | JUVENTUS-MONZA | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 14, 2026" },
 { id: "an9PI50Rtns", title: "HIGHLIGHTS | Real Madrid 5-0 Osasuna | LaLiga", channel: "Real Madrid", date: "Dec 13, 2026" },
 { id: "wGjhl6Cn0Zo", title: "Pareggio al Maradona, a segno PULISIC | Napoli-Milan 1-1 | Highlights Serie A", channel: "AC Milan", date: "Dec 13, 2026" },
