@@ -916,7 +916,7 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "-H0R6mmfA80", title: "Hull City 2-0 Tottenham | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 14, 2026" },
-{ id: "irTuvFKMtnk", title: "Absolute Scenes in Turin | JUVENTUS-MONZA | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 14, 2026" },
+{ id: "sY1g9Q2PDw4", title: "HIGHLIGHTS Juventus-Monza 1-2 | Serie A", channel: "Juventus", date: "Dec 14, 2026" },
 { id: "an9PI50Rtns", title: "HIGHLIGHTS | Real Madrid 5-0 Osasuna | LaLiga", channel: "Real Madrid", date: "Dec 13, 2026" },
 { id: "wGjhl6Cn0Zo", title: "Pareggio al Maradona, a segno PULISIC | Napoli-Milan 1-1 | Highlights Serie A", channel: "AC Milan", date: "Dec 13, 2026" },
 { id: "tGEOYB4YY2s", title: "PALACE DEFEAT UNITED 🦅 | Crystal Palace 2-1 Manchester United | Premier League Highlights", channel: "Crystal Palace FC", date: "Dec 13, 2026" },
