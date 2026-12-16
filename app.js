@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "pXGYhOdeaJU", title: "Napoli vs Fiorentina 1-1 HIGHLIGHTS & Penalties (PEN4-5) • McTominay Red Card • Coppa Italia 2026/27", channel: "Dollar VFX", date: "Dec 16, 2026" },
 { id: "jDEkszgynK4", title: "¡Fue la GRAN NOCHE COPERA de Arnau Ortiz! - Resumen de goles del Arosa SC 0-5 Atlético de Madrid", channel: "Carrusel Deportivo", date: "Dec 16, 2026" },
 { id: "C3cN9YyP2UQ", title: "Liverpool vs Bournemouth 4-2 Highlights | All Goals & Extended Highlights | Carabao Cup 2026", channel: "Media Plus – ميديا بلس", date: "Dec 16, 2026" },
 { id: "2g9GH-SUJ4A", title: "PSG vs Mamelodi Sundowns FC 2-0 Highlights | FIFA Intercontinental Cup Final 2026", channel: "Cric7 Cool", date: "Dec 16, 2026" },
@@ -944,7 +945,6 @@ async function renderHighlights() {
 { id: "ijx6_HKCjB4", title: "HIGHLIGHTS | Arsenal 2-4 Real Madrid | Champions League", channel: "Real Madrid", date: "Dec 9, 2026" },
 { id: "Azj5LIjcLic", title: "HIGHLIGHTS | FC BARCELONA 2 vs 1 MAN CITY | UEFA CHAMPIONS LEAGUE", channel: "FC Barcelona", date: "Dec 8, 2026" },
 { id: "KVFKkuiFewQ", title: "Defeat at the Allianz Arena | FC Bayern vs. Slavia Praha 3-5 | Champions League Match Recap", channel: "FC Bayern München", date: "Dec 8, 2026" },
-{ id: "_wAXAz-s1c0", title: "Paris et Aston Villa se quittent dos à dos. Le résumé du match 📺", channel: "Paris Saint-Germain", date: "Dec 8, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
