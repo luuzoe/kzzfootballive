@@ -917,8 +917,8 @@ async function renderHighlights() {
   const videos = [
 { id: "sVlNAUUq-2I", title: "Highlights Coppa Italia: Napoli - Fiorentina 1 - 1 (5 - 6 d.c.r.)", channel: "ACF Fiorentina", date: "Dec 16, 2026" },
 { id: "jDEkszgynK4", title: "¡Fue la GRAN NOCHE COPERA de Arnau Ortiz! - Resumen de goles del Arosa SC 0-5 Atlético de Madrid", channel: "Carrusel Deportivo", date: "Dec 16, 2026" },
-{ id: "C3cN9YyP2UQ", title: "Liverpool vs Bournemouth 4-2 Highlights | All Goals & Extended Highlights | Carabao Cup 2026", channel: "Media Plus – ميديا بلس", date: "Dec 16, 2026" },
-{ id: "2g9GH-SUJ4A", title: "PSG vs Mamelodi Sundowns FC 2-0 Highlights | FIFA Intercontinental Cup Final 2026", channel: "Cric7 Cool", date: "Dec 16, 2026" },
+{ id: "SfWftUSoXCc", title: "Highlights: Liverpool 4-2 Bournemouth | Munoz double, McConnell & Nyoni send Reds into semi-final", channel: "Liverpool FC", date: "Dec 16, 2026" },
+{ id: "nk832jDMHfI", title: "Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026", channel: "FIFA", date: "Dec 16, 2026" },
 { id: "81mM0qnHxno", title: "MATCH HIGHLIGHTS: Manchester City v Bradford City", channel: "Bradford City AFC", date: "Dec 15, 2026" },
 { id: "-XmpvJdJ5uU", title: "HIGHLIGHTS | ZARAGOZA 0 vs 3 FC BARCELONA | COPA DEL REY 🔵🔴", channel: "FC Barcelona", date: "Dec 15, 2026" },
 { id: "-H0R6mmfA80", title: "Hull City 2-0 Tottenham | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 14, 2026" },
