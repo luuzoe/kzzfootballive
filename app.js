@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "pXGYhOdeaJU", title: "Napoli vs Fiorentina 1-1 HIGHLIGHTS & Penalties (PEN4-5) • McTominay Red Card • Coppa Italia 2026/27", channel: "Dollar VFX", date: "Dec 16, 2026" },
+{ id: "sVlNAUUq-2I", title: "Highlights Coppa Italia: Napoli - Fiorentina 1 - 1 (5 - 6 d.c.r.)", channel: "ACF Fiorentina", date: "Dec 16, 2026" },
 { id: "jDEkszgynK4", title: "¡Fue la GRAN NOCHE COPERA de Arnau Ortiz! - Resumen de goles del Arosa SC 0-5 Atlético de Madrid", channel: "Carrusel Deportivo", date: "Dec 16, 2026" },
 { id: "C3cN9YyP2UQ", title: "Liverpool vs Bournemouth 4-2 Highlights | All Goals & Extended Highlights | Carabao Cup 2026", channel: "Media Plus – ميديا بلس", date: "Dec 16, 2026" },
 { id: "2g9GH-SUJ4A", title: "PSG vs Mamelodi Sundowns FC 2-0 Highlights | FIFA Intercontinental Cup Final 2026", channel: "Cric7 Cool", date: "Dec 16, 2026" },
