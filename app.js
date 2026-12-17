@@ -916,7 +916,7 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "sVlNAUUq-2I", title: "Highlights Coppa Italia: Napoli - Fiorentina 1 - 1 (5 - 6 d.c.r.)", channel: "ACF Fiorentina", date: "Dec 16, 2026" },
-{ id: "YKaURkl-q4w", title: "Resumen #CopaDelReyMapfre | Arosa SC 0-5 Atlético de Madrid | Dieciseisavos de final | Temp. 2026/27", channel: "Real Federación Española Fútbol", date: "Dec 16, 2026" },
+{ id: "_dJPjHHiXKo", title: "Arosa 0-5 Atlético de Madrid | ⚽ ARNAU ORTIZ'S POKER & Romero | HIGHLIGHTS, 2026/27 King's Cup", channel: "Atlético de Madrid", date: "Dec 16, 2026" },
 { id: "SfWftUSoXCc", title: "Highlights: Liverpool 4-2 Bournemouth | Munoz double, McConnell & Nyoni send Reds into semi-final", channel: "Liverpool FC", date: "Dec 16, 2026" },
 { id: "nk832jDMHfI", title: "Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026", channel: "FIFA", date: "Dec 16, 2026" },
 { id: "81mM0qnHxno", title: "MATCH HIGHLIGHTS: Manchester City v Bradford City", channel: "Bradford City AFC", date: "Dec 15, 2026" },
