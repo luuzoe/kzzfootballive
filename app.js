@@ -915,6 +915,8 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "xZ3dwAAG6b0", title: "Lecce - Inter Milan | 1-5 | Highlights | Serie A 2026-27 | lecce inter", channel: "Sponitor", date: "Dec 18, 2026" },
+{ id: "l3DmnFcrIKw", title: "Bayern München - Werder Bremen | 2-0 | Highlights | Bundesliga 2026-27 | bayern bremen", channel: "Sponitor", date: "Dec 18, 2026" },
 { id: "Ctf6TQh-rXI", title: "HIGHLIGHTS | Real Ávila 1-3 Real Madrid | Copa del Rey", channel: "Real Madrid", date: "Dec 17, 2026" },
 { id: "sVlNAUUq-2I", title: "Highlights Coppa Italia: Napoli - Fiorentina 1 - 1 (5 - 6 d.c.r.)", channel: "ACF Fiorentina", date: "Dec 16, 2026" },
 { id: "_dJPjHHiXKo", title: "Arosa 0-5 Atlético de Madrid | ⚽ ARNAU ORTIZ'S POKER & Romero | HIGHLIGHTS, 2026/27 King's Cup", channel: "Atlético de Madrid", date: "Dec 16, 2026" },
@@ -943,8 +945,6 @@ async function renderHighlights() {
 { id: "APJ8N4deJ9o", title: "PSV Eindhoven vs Atlético Madrid 1-1 HIGHLIGHTS - UEFA Champions League 2026/27", channel: "Dollar VFX", date: "Dec 9, 2026" },
 { id: "KOY_RYyadUA", title: "INTER SUFFER A 95TH-MINUTE DEFEAT IN DORTMUND | BORUSSIA DORTMUND 2-1 INTER | UEFA CHAMPIONS LEAGUE", channel: "Inter", date: "Dec 9, 2026" },
 { id: "UuhKu0ikRoE", title: "Highlights: Liverpool 1-2 FC Porto | Wirtz opener, but late heartbreak", channel: "Liverpool FC", date: "Dec 9, 2026" },
-{ id: "ijx6_HKCjB4", title: "HIGHLIGHTS | Arsenal 2-4 Real Madrid | Champions League", channel: "Real Madrid", date: "Dec 9, 2026" },
-{ id: "Azj5LIjcLic", title: "HIGHLIGHTS | FC BARCELONA 2 vs 1 MAN CITY | UEFA CHAMPIONS LEAGUE", channel: "FC Barcelona", date: "Dec 8, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
