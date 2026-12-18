@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T15:22:51+06:30",
+ "updated": "2026-12-18T13:17:52+06:30",
  "summary": {
-  "resolved": 446,
-  "correct": 228,
-  "wrong": 218,
-  "accuracy_pct": 51.1,
+  "resolved": 450,
+  "correct": 229,
+  "wrong": 221,
+  "accuracy_pct": 50.9,
   "not_found": 5
  },
  "results": [
@@ -4084,6 +4084,42 @@
    "pick_en": "Real Madrid win",
    "score": "5-0",
    "outcome": "correct"
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "league": "Serie A",
+   "pick_en": "Atalanta win",
+   "score": "3-0",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Juventus",
+   "away": "Monza",
+   "league": "Serie A",
+   "pick_en": "Juventus win",
+   "score": "1-2",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Hull City",
+   "away": "Tottenham Hotspur",
+   "league": "Premier League",
+   "pick_en": "Tottenham Hotspur win",
+   "score": "2-0",
+   "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Espanyol",
+   "away": "Celta Vigo",
+   "league": "La Liga",
+   "pick_en": "Espanyol win",
+   "score": "1-1",
+   "outcome": "wrong"
   }
  ]
 }
