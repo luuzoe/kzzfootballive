@@ -915,7 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "xZ3dwAAG6b0", title: "Lecce - Inter Milan | 1-5 | Highlights | Serie A 2026-27 | lecce inter", channel: "Sponitor", date: "Dec 18, 2026" },
+{ id: "E3Wwx_HwXUk", title: "The Nerazzurri Strike Five in Lecce | LECCE-INTER | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 18, 2026" },
 { id: "l3DmnFcrIKw", title: "Bayern München - Werder Bremen | 2-0 | Highlights | Bundesliga 2026-27 | bayern bremen", channel: "Sponitor", date: "Dec 18, 2026" },
 { id: "Ctf6TQh-rXI", title: "HIGHLIGHTS | Real Ávila 1-3 Real Madrid | Copa del Rey", channel: "Real Madrid", date: "Dec 17, 2026" },
 { id: "sVlNAUUq-2I", title: "Highlights Coppa Italia: Napoli - Fiorentina 1 - 1 (5 - 6 d.c.r.)", channel: "ACF Fiorentina", date: "Dec 16, 2026" },
