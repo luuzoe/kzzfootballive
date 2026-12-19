@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "3Py2ak4g278", title: "AS Roma vs Juventus 0-3 HIGHLIGHTS - Kolo Muani, Woltemade & Conceição Goals! - Serie A 2026/27", channel: "Dollar VFX", date: "Dec 19, 2026" },
 { id: "x-60PtVXA_U", title: "Nkunku stars as Leipzig knock Dortmund off top spot! | RB LEIPZIG - BORUSSIA DORTMUND | Highlights", channel: "Bundesliga", date: "Dec 19, 2026" },
 { id: "y-dZGCKO8OA", title: "Liverpool vs Tottenham 2-1 HIGHLIGHTS • Cody Gakpo Brace! • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 19, 2026" },
 { id: "4Q19WexL1jM", title: "Pulisic And Paz On Target At San Siro | MILAN-COMO | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 19, 2026" },
@@ -944,7 +945,6 @@ async function renderHighlights() {
 { id: "UQ7WczVqbkg", title: "VICTOIRE DANS LE DERBY ! LE RÉSUMÉ DE PSG - PFC", channel: "PSG - Paris Saint-Germain", date: "Dec 12, 2026" },
 { id: "z3wZz6T5z3A", title: "Highlights: Liverpool 0-0 Leeds United | Premier League Draw at Anfield", channel: "Liverpool FC", date: "Dec 12, 2026" },
 { id: "IO8AQt8GMF0", title: "INSANE First Halftime! | BORUSSIA DORTMUND - FC AUGSBURG | Highlights | Matchday 13 – Bundesliga", channel: "Bundesliga", date: "Dec 12, 2026" },
-{ id: "FUvQ2xdwasw", title: "CAMARDA SEGNA IL PRIMO GOL IN ROSSONERO! | Milan-Sunderland 3-0 | Highlights Europa League", channel: "AC Milan", date: "Dec 10, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
