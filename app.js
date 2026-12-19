@@ -915,11 +915,11 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "JqyG_wk5STo", title: "Barcelona vs Real Sociedad 3-0 Highlights | Raphinha Brace & Cancelo Goal | La Liga", channel: "Goal Storm Goals", date: "Dec 19, 2026" },
+{ id: "dnrP90hkw84", title: "FC BARCELONA 3 vs 0 REAL SOCIEDAD | LALIGA 2026/27 MD17", channel: "FC Barcelona", date: "Dec 19, 2026" },
 { id: "DRkPbLWzwuU", title: "Saint Pierre Milizac vs PSG 0-6 Highlights | Coupe de France 2026/27", channel: "Cric7 Cool", date: "Dec 19, 2026" },
-{ id: "3Py2ak4g278", title: "AS Roma vs Juventus 0-3 HIGHLIGHTS - Kolo Muani, Woltemade & Conceição Goals! - Serie A 2026/27", channel: "Dollar VFX", date: "Dec 19, 2026" },
+{ id: "Ra8aiwdMw6A", title: "Juve Strikers Sink Roma | ROMA-JUVENTUS | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 19, 2026" },
 { id: "x-60PtVXA_U", title: "Nkunku stars as Leipzig knock Dortmund off top spot! | RB LEIPZIG - BORUSSIA DORTMUND | Highlights", channel: "Bundesliga", date: "Dec 19, 2026" },
-{ id: "y-dZGCKO8OA", title: "Liverpool vs Tottenham 2-1 HIGHLIGHTS • Cody Gakpo Brace! • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 19, 2026" },
+{ id: "4k06BmzjORg", title: "Liverpool 2-1 Tottenham | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 19, 2026" },
 { id: "4Q19WexL1jM", title: "Pulisic And Paz On Target At San Siro | MILAN-COMO | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 19, 2026" },
 { id: "WveXeHh7-ao", title: "Haaland Double! Man City 2-1 Hull City | Premier League Highlights", channel: "MaxMc", date: "Dec 19, 2026" },
 { id: "qqgTYCGf1Hk", title: "Leverkusen Run Riot! | BAYER 04 LEVERKUSEN - EINTRACHT FRANKFURT | Highlights | MD 14 – Bundesliga", channel: "Bundesliga", date: "Dec 19, 2026" },
