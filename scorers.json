@@ -171,21 +171,21 @@
     "rank": 4,
     "player": "Marcus Thuram",
     "team": "အင်တာ",
-    "goals": 9,
+    "goals": 10,
     "pid": "217331"
    },
    {
     "rank": 5,
     "player": "Pio Esposito",
     "team": "အင်တာ",
-    "goals": 8,
+    "goals": 9,
     "pid": "362674"
    },
    {
     "rank": 6,
     "player": "Antonio Raimondo",
     "team": "ဖရိုစီနိုနီ",
-    "goals": 8,
+    "goals": 9,
     "pid": "319265"
    },
    {
@@ -211,10 +211,10 @@
    },
    {
     "rank": 10,
-    "player": "Mateo Pellegrino",
-    "team": "ဖီအိုရင်တီးနား",
+    "player": "Davide Frattesi",
+    "team": "လာဇီယို",
     "goals": 6,
-    "pid": "312757"
+    "pid": "250850"
    }
   ],
   "ger.1": [
@@ -826,10 +826,10 @@
    },
    {
     "rank": 5,
-    "player": "Nico Paz",
-    "team": "ကိုမို",
+    "player": "Federico Dimarco",
+    "team": "အင်တာ",
     "assists": 5,
-    "pid": "337970"
+    "pid": "194748"
    },
    {
     "rank": 6,
@@ -840,10 +840,10 @@
    },
    {
     "rank": 7,
-    "player": "Gvidas Gineitis",
-    "team": "တိုရီနို",
+    "player": "Nico Paz",
+    "team": "ကိုမို",
     "assists": 5,
-    "pid": "338266"
+    "pid": "337970"
    },
    {
     "rank": 8,
@@ -854,17 +854,17 @@
    },
    {
     "rank": 9,
-    "player": "Wesley",
-    "team": "ရိုးမား",
+    "player": "Gvidas Gineitis",
+    "team": "တိုရီနို",
     "assists": 5,
-    "pid": "332354"
+    "pid": "338266"
    },
    {
     "rank": 10,
-    "player": "Andy Diouf",
-    "team": "အင်တာ",
+    "player": "Alessio Zerbin",
+    "team": "ဖရိုစီနိုနီ",
     "assists": 5,
-    "pid": "319167"
+    "pid": "252447"
    }
   ],
   "ger.1": [
@@ -1056,31 +1056,31 @@
    },
    {
     "rank": 7,
+    "player": "Patrick Brouwer",
+    "team": "တဲလ်စတာ",
+    "assists": 5,
+    "pid": "306445"
+   },
+   {
+    "rank": 8,
     "player": "Mathis Suray",
     "team": "ဂိုးအဟက်အီးဂဲလ်",
     "assists": 5,
     "pid": "308091"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Mateo Chávez",
     "team": "အဲဇက်အယ်လ်ခ်မား",
     "assists": 5,
     "pid": "379193"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Evan Rottier",
     "team": "ဒန်ဟက်",
     "assists": 5,
     "pid": "304576"
-   },
-   {
-    "rank": 10,
-    "player": "Gjivai Zechiël",
-    "team": "ဖီယင်နော့",
-    "assists": 5,
-    "pid": "365021"
    }
   ],
   "por.1": [
