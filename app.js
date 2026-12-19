@@ -915,8 +915,10 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "x-60PtVXA_U", title: "Nkunku stars as Leipzig knock Dortmund off top spot! | RB LEIPZIG - BORUSSIA DORTMUND | Highlights", channel: "Bundesliga", date: "Dec 19, 2026" },
 { id: "y-dZGCKO8OA", title: "Liverpool vs Tottenham 2-1 HIGHLIGHTS • Cody Gakpo Brace! • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 19, 2026" },
-{ id: "4YSWdr5sWZM", title: "AC Milan vs Como 1-1 HIGHLIGHTS • Pulisic & Nico Paz Goals! • Serie A 2026/27", channel: "Dollar VFX", date: "Dec 19, 2026" },
+{ id: "4Q19WexL1jM", title: "Pulisic And Paz On Target At San Siro | MILAN-COMO | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 19, 2026" },
+{ id: "WveXeHh7-ao", title: "Haaland Double! Man City 2-1 Hull City | Premier League Highlights", channel: "MaxMc", date: "Dec 19, 2026" },
 { id: "qqgTYCGf1Hk", title: "Leverkusen Run Riot! | BAYER 04 LEVERKUSEN - EINTRACHT FRANKFURT | Highlights | MD 14 – Bundesliga", channel: "Bundesliga", date: "Dec 19, 2026" },
 { id: "Te7ACU8AeI8", title: "INTER DOMINATE LECCE WITH A 1-5 WIN 💫 | LECCE 1-5 INTER | HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Dec 18, 2026" },
 { id: "AQIZOXaqyMU", title: "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga", channel: "Bundesliga", date: "Dec 18, 2026" },
@@ -943,8 +945,6 @@ async function renderHighlights() {
 { id: "z3wZz6T5z3A", title: "Highlights: Liverpool 0-0 Leeds United | Premier League Draw at Anfield", channel: "Liverpool FC", date: "Dec 12, 2026" },
 { id: "IO8AQt8GMF0", title: "INSANE First Halftime! | BORUSSIA DORTMUND - FC AUGSBURG | Highlights | Matchday 13 – Bundesliga", channel: "Bundesliga", date: "Dec 12, 2026" },
 { id: "FUvQ2xdwasw", title: "CAMARDA SEGNA IL PRIMO GOL IN ROSSONERO! | Milan-Sunderland 3-0 | Highlights Europa League", channel: "AC Milan", date: "Dec 10, 2026" },
-{ id: "2NzexAbEOgU", title: "Highlights: Dominant Werkself beat Beşiktaş 4-0 | Goals: Moreira, Kofane, Quansah", channel: "Bayer 04 Leverkusen", date: "Dec 10, 2026" },
-{ id: "ashcaRt_SQg", title: "EUROPA LEAGUE MANITA 🖐️ | HAPOEL BEER-SHEVA 1-5 JUVENTUS | HIGHLIGHTS | EKHATOR, KOLO & NICO SHINE ✨", channel: "Juventus", date: "Dec 10, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
