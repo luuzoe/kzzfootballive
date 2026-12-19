@@ -915,6 +915,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ဟိုက်လိုက် ဗီဒီယိုများ</h2><p class="hl-note">ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "4YSWdr5sWZM", title: "AC Milan vs Como 1-1 HIGHLIGHTS • Pulisic & Nico Paz Goals! • Serie A 2026/27", channel: "Dollar VFX", date: "Dec 19, 2026" },
 { id: "qqgTYCGf1Hk", title: "Leverkusen Run Riot! | BAYER 04 LEVERKUSEN - EINTRACHT FRANKFURT | Highlights | MD 14 – Bundesliga", channel: "Bundesliga", date: "Dec 19, 2026" },
 { id: "Te7ACU8AeI8", title: "INTER DOMINATE LECCE WITH A 1-5 WIN 💫 | LECCE 1-5 INTER | HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Dec 18, 2026" },
 { id: "AQIZOXaqyMU", title: "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga", channel: "Bundesliga", date: "Dec 18, 2026" },
@@ -944,7 +945,6 @@ async function renderHighlights() {
 { id: "2NzexAbEOgU", title: "Highlights: Dominant Werkself beat Beşiktaş 4-0 | Goals: Moreira, Kofane, Quansah", channel: "Bayer 04 Leverkusen", date: "Dec 10, 2026" },
 { id: "ashcaRt_SQg", title: "EUROPA LEAGUE MANITA 🖐️ | HAPOEL BEER-SHEVA 1-5 JUVENTUS | HIGHLIGHTS | EKHATOR, KOLO & NICO SHINE ✨", channel: "Juventus", date: "Dec 10, 2026" },
 { id: "APJ8N4deJ9o", title: "PSV Eindhoven vs Atlético Madrid 1-1 HIGHLIGHTS - UEFA Champions League 2026/27", channel: "Dollar VFX", date: "Dec 9, 2026" },
-{ id: "KOY_RYyadUA", title: "INTER SUFFER A 95TH-MINUTE DEFEAT IN DORTMUND | BORUSSIA DORTMUND 2-1 INTER | UEFA CHAMPIONS LEAGUE", channel: "Inter", date: "Dec 9, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
