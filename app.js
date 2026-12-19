@@ -916,7 +916,7 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "E3Wwx_HwXUk", title: "The Nerazzurri Strike Five in Lecce | LECCE-INTER | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 18, 2026" },
-{ id: "l3DmnFcrIKw", title: "Bayern München - Werder Bremen | 2-0 | Highlights | Bundesliga 2026-27 | bayern bremen", channel: "Sponitor", date: "Dec 18, 2026" },
+{ id: "AQIZOXaqyMU", title: "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga", channel: "Bundesliga", date: "Dec 18, 2026" },
 { id: "Ctf6TQh-rXI", title: "HIGHLIGHTS | Real Ávila 1-3 Real Madrid | Copa del Rey", channel: "Real Madrid", date: "Dec 17, 2026" },
 { id: "sVlNAUUq-2I", title: "Highlights Coppa Italia: Napoli - Fiorentina 1 - 1 (5 - 6 d.c.r.)", channel: "ACF Fiorentina", date: "Dec 16, 2026" },
 { id: "_dJPjHHiXKo", title: "Arosa 0-5 Atlético de Madrid | ⚽ ARNAU ORTIZ'S POKER & Romero | HIGHLIGHTS, 2026/27 King's Cup", channel: "Atlético de Madrid", date: "Dec 16, 2026" },
