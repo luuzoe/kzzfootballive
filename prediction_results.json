@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T13:17:52+06:30",
+ "updated": "2026-12-19T15:23:05+06:30",
  "summary": {
-  "resolved": 450,
-  "correct": 229,
+  "resolved": 453,
+  "correct": 232,
   "wrong": 221,
-  "accuracy_pct": 50.9,
+  "accuracy_pct": 51.2,
   "not_found": 5
  },
  "results": [
@@ -4120,6 +4120,141 @@
    "pick_en": "Espanyol win",
    "score": "1-1",
    "outcome": "wrong"
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "league": "Serie A",
+   "pick_en": "Lazio win",
+   "score": "2-6",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Bayern Munich",
+   "away": "Werder Bremen",
+   "league": "Bundesliga",
+   "pick_en": "Bayern Munich win",
+   "score": "2-0",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Lecce",
+   "away": "Internazionale",
+   "league": "Serie A",
+   "pick_en": "Internazionale win",
+   "score": "1-5",
+   "outcome": "correct"
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Brentford",
+   "away": "Newcastle United",
+   "league": "Premier League",
+   "pick_en": "Brentford win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Sevilla",
+   "away": "Racing Santander",
+   "league": "La Liga",
+   "pick_en": "Sevilla win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "league": "Serie A",
+   "pick_en": "Sassuolo win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Bayer Leverkusen",
+   "away": "Eintracht Frankfurt",
+   "league": "Bundesliga",
+   "pick_en": "Bayer Leverkusen win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "home": "FC Augsburg",
+   "away": "SC Paderborn 07",
+   "league": "Bundesliga",
+   "pick_en": "FC Augsburg win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Mainz",
+   "away": "FC Cologne",
+   "league": "Bundesliga",
+   "pick_en": "Mainz win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "home": "SV Elversberg",
+   "away": "Hamburg SV",
+   "league": "Bundesliga",
+   "pick_en": "SV Elversberg win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "home": "AFC Bournemouth",
+   "away": "Coventry City",
+   "league": "Premier League",
+   "pick_en": "AFC Bournemouth win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Leeds United",
+   "away": "Fulham",
+   "league": "Premier League",
+   "pick_en": "Leeds United win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Manchester City",
+   "away": "Hull City",
+   "league": "Premier League",
+   "pick_en": "Manchester City win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "league": "La Liga",
+   "pick_en": "Draw",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-19",
+   "home": "AC Milan",
+   "away": "Como",
+   "league": "Serie A",
+   "pick_en": "AC Milan win",
+   "score": null,
+   "outcome": "pending"
   }
  ]
 }
