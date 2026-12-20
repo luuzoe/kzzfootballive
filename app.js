@@ -952,7 +952,7 @@ async function renderHighlights() {
 { id: "x-60PtVXA_U", title: "Nkunku stars as Leipzig knock Dortmund off top spot! | RB LEIPZIG - BORUSSIA DORTMUND | Highlights", channel: "Bundesliga", date: "Dec 19, 2026" },
 { id: "4k06BmzjORg", title: "Liverpool 2-1 Tottenham | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 19, 2026" },
 { id: "4Q19WexL1jM", title: "Pulisic And Paz On Target At San Siro | MILAN-COMO | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 19, 2026" },
-{ id: "WveXeHh7-ao", title: "Haaland Double! Man City 2-1 Hull City | Premier League Highlights", channel: "MaxMc", date: "Dec 19, 2026" },
+{ id: "woaWgq1axhE", title: "Battling Display At The Etihad | Manchester City 2-1 Hull City | Premier League Highlights", channel: "Hull City", date: "Dec 19, 2026" },
 { id: "qqgTYCGf1Hk", title: "Leverkusen Run Riot! | BAYER 04 LEVERKUSEN - EINTRACHT FRANKFURT | Highlights | MD 14 – Bundesliga", channel: "Bundesliga", date: "Dec 19, 2026" },
 { id: "Te7ACU8AeI8", title: "INTER DOMINATE LECCE WITH A 1-5 WIN 💫 | LECCE 1-5 INTER | HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Dec 18, 2026" },
 { id: "AQIZOXaqyMU", title: "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga", channel: "Bundesliga", date: "Dec 18, 2026" },
