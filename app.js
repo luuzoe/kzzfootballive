@@ -541,8 +541,9 @@ async function renderStandings() {
       const stat = (en, n) => { const s = (en.stats || []).find(x => x.name === n); return s ? s.displayValue : '–'; };
       entries.slice(0, 5).forEach(en => {
         const tm = en.team || {};
-        const mm = tm.id && TEAMS_MM[tm.id] && TEAMS_MM[tm.id].en ? esc(TEAMS_MM[tm.id].en) : esc(tm.shortDisplayName || tm.displayName || '');
-        html += `<tr style="border-bottom:1px solid var(--line);"><td style="padding:6px;">${esc(stat(en,'rank'))}</td><td style="padding:6px;">${mm}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'gamesPlayed'))}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'wins'))}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'ties'))}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'losses'))}</td><td style="padding:6px;text-align:center;font-weight:bold;">${esc(stat(en,'points'))}</td></tr>`;
+        const mm = tm.id && TEAMS_MM[tm.id] && TEAMS_MM[tm.id].mm ? esc(TEAMS_MM[tm.id].mm) : esc(tm.shortDisplayName || tm.displayName || '');
+        const logo = tm.logos && tm.logos[0] ? `<img src="${esc(tm.logos[0].href)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">` : '';
+        html += `<tr style="border-bottom:1px solid var(--line);"><td style="padding:6px;">${esc(stat(en,'rank'))}</td><td class="team-cell">${logo}<span>${mm}</span></td><td style="padding:6px;text-align:center;">${esc(stat(en,'gamesPlayed'))}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'wins'))}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'ties'))}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'losses'))}</td><td style="padding:6px;text-align:center;font-weight:bold;">${esc(stat(en,'points'))}</td></tr>`;
       });
       html += `</table>`;
     });
@@ -584,6 +585,24 @@ async function renderStandings() {
 }
 function setStandView(v) { state.standView = v; loadTab(); }
 
+
+let TEAM_BY_MM = null;
+function scorerTeamCell(team) {
+  if (!TEAM_BY_MM || !Object.keys(TEAM_BY_MM).length) {
+    TEAM_BY_MM = {};
+    Object.entries(TEAMS_MM || {}).forEach(([id, r]) => { if (r && r.mm) TEAM_BY_MM[r.mm] = { id, abbr: r.abbr || '' }; });
+  }
+  const rec = TEAM_BY_MM[team];
+  if (rec) return `<span class="sc-team" title="${esc(team)}"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(rec.id)}.png" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>${esc(rec.abbr || team)}</span></span>`;
+  return `<span class="sc-team"><span>${esc(team || '–')}</span></span>`;
+}
+function scorerTable(lastLabel, rowsHtml) {
+  return `<div class="table-wrap"><table class="scorer-table">
+    <colgroup><col class="sc-c-rank"><col><col class="sc-c-team"><col class="sc-c-val"></colgroup>
+    <thead><tr><th>#</th><th>ကစားသမား</th><th>အသင်း</th><th class="sc-val-h">${lastLabel}</th></tr></thead>
+    <tbody>${rowsHtml}</tbody></table></div>`;
+}
+
 async function renderAssists(sub) {
   showLoading('Assist စာရင်း ဆွဲနေသည်…');
   try {
@@ -594,13 +613,11 @@ async function renderAssists(sub) {
     const rows = leaders.slice(0, 10).map((l, i) => {
       const a = (l.assists != null && l.assists !== '–') ? l.assists : '–';
       const nm = l.pid ? `<button class="player-link" onclick="openPlayerDetail('${esc(l.pid)}')">${esc(l.player || '–')}</button>` : esc(l.player || '–');
-      return `<tr><td>${i + 1}</td><td style="text-align:left">${nm}</td><td style="text-align:left">${esc(l.team || '–')}</td><td class="pts">🅰️ ${esc(a)}</td></tr>`;
+      return `<tr><td class="sc-rank">${i + 1}</td><td class="sc-player">${nm}</td><td>${scorerTeamCell(l.team)}</td><td class="sc-val">🅰️ ${esc(a)}</td></tr>`;
     });
     content.innerHTML = `
       <h2 class="section-title">${leagueName()} — Assist အများဆုံး</h2>${sub}
-      ${rows.length ? `<div class="table-wrap"><table class="standings">
-        <thead><tr><th>#</th><th style="text-align:left">ကစားသမား</th><th style="text-align:left">အသင်း</th><th>Assist</th></tr></thead>
-        <tbody>${rows.join('')}</tbody></table></div>`
+      ${rows.length ? scorerTable('Assist', rows.join(''))
         : `<div class="empty">Assist စာရင်း မရသေးပါ။</div>`}`;
   } catch (e) {
     content.innerHTML = `<h2 class="section-title">${leagueName()}</h2>${sub}<div class="empty">Assist စာရင်း ဆွဲမရသေးပါ။</div>`;
@@ -618,13 +635,11 @@ async function renderScorers(sub) {
     const rows = leaders.slice(0, 10).map((l, i) => {
       const goals = (l.goals != null && l.goals !== '–') ? l.goals : '–';
       const nm = l.pid ? `<button class="player-link" onclick="openPlayerDetail('${esc(l.pid)}')">${esc(l.player || '–')}</button>` : esc(l.player || '–');
-      return `<tr><td>${i + 1}</td><td style="text-align:left">${nm}</td><td style="text-align:left">${esc(l.team || '–')}</td><td class="pts">⚽ ${esc(goals)}</td></tr>`;
+      return `<tr><td class="sc-rank">${i + 1}</td><td class="sc-player">${nm}</td><td>${scorerTeamCell(l.team)}</td><td class="sc-val">⚽ ${esc(goals)}</td></tr>`;
     });
     content.innerHTML = `
       <h2 class="section-title">${leagueName()} — ဂိုးသွင်းအများဆုံး</h2>${sub}
-      ${rows.length ? `<div class="table-wrap"><table class="standings">
-        <thead><tr><th>#</th><th style="text-align:left">ကစားသမား</th><th style="text-align:left">အသင်း</th><th>ဂိုး</th></tr></thead>
-        <tbody>${rows.join('')}</tbody></table></div>`
+      ${rows.length ? scorerTable('ဂိုး', rows.join(''))
         : `<div class="empty">ဂိုးသွင်းစာရင်း မရသေးပါ။</div>`}`;
   } catch (e) {
     content.innerHTML = `<h2 class="section-title">${leagueName()}</h2>${sub}<div class="empty">ဂိုးသွင်းစာရင်း ဆွဲမရသေးပါ။</div>`;
@@ -957,12 +972,12 @@ async function renderScorersTab() {
   for (const [key, name] of Object.entries(names)) {
     const players = leagues[key] || [];
     if (!players.length) continue;
-    html += `<h3 style="margin:14px 0 6px;">${name}</h3><table class="standings" style="width:100%;border-collapse:collapse;">`;
-    html += `<tr style="background:var(--card2);"><th style="padding:8px;text-align:left;">#</th><th style="padding:8px;text-align:left;">ကစားသမား</th><th style="padding:8px;text-align:left;">အသင်း</th><th style="padding:8px;text-align:right;">ဂိုး</th></tr>`;
-    players.slice(0, 10).forEach(p => {
-      html += `<tr style="border-bottom:1px solid var(--line);"><td style="padding:8px;">${p.rank}</td><td style="padding:8px;">${esc(p.player)}</td><td style="padding:8px;">${esc(p.team)}</td><td style="padding:8px;text-align:right;font-weight:bold;">${p.goals}</td></tr>`;
-    });
-    html += `</table>`;
+    html += `<h3 style="margin:14px 0 6px;">${name}</h3>`;
+    const srows = players.slice(0, 10).map(p => {
+      const nm = p.pid ? `<button class="player-link" onclick="openPlayerDetail('${esc(p.pid)}')">${esc(p.player)}</button>` : esc(p.player);
+      return `<tr><td class="sc-rank">${esc(p.rank)}</td><td class="sc-player">${nm}</td><td>${scorerTeamCell(p.team)}</td><td class="sc-val">⚽ ${esc(p.goals)}</td></tr>`;
+    }).join('');
+    html += scorerTable('ဂိုး', srows);
   }
   content.innerHTML = html;
   stamp();
