@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 134; // bump on every deploy
+const APP_VERSION = 135; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -250,7 +250,7 @@ function anchorClock(m) {
     a.t0 = now;
     a.lastEspn = espn;
     saveAnchors();
-  } else if (shown - espn > 180) {
+  } else if (espn > 0 && Math.abs(shown - espn) > 180) {
     a.base = espn; a.t0 = now; a.lastEspn = espn;
     saveAnchors();
   }
@@ -1111,7 +1111,7 @@ async function openMatchDetail(eventId) {
       }
     }
     if (!d) throw new Error('not found');
-    box.innerHTML = detailHtml(d);
+    box.innerHTML = detailHtml(d); armClockTicker(true); tickClocks();
   } catch (e) {
     box.innerHTML = `<div class="error">အသေးစိတ် ဆွဲမရသေးပါ။<br><button onclick="closeModal()">ပိတ်မယ်</button></div>`;
   }
