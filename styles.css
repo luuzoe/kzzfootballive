@@ -1011,3 +1011,10 @@ body { background: var(--fm-bg); color: var(--fm-text); }
 }
 .modal-backdrop { padding: 0; }
 .modal { margin: 0; border: none; }
+/* clean: no footer/tagline/filler (Zaw 2026-12-21) */
+.site-footer { display: none; }
+.tagline { display: none; }
+.refresh-line { display: none; }
+.section-title { font-size: 15px; font-weight: 800; margin: 2px 2px 8px; }
+.hl-note { display: none; }
+.pred-disclaimer { color: var(--fm-muted); font-size: 11px; text-align: center; margin: 10px 4px; }

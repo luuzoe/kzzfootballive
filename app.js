@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 130; // bump on every deploy
+const APP_VERSION = 131; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -374,7 +374,6 @@ async function renderMatches() {
   } else {
     html += fmLeagueCards(matches);
   }
-  html += `<div class="refresh-line fm-refresh">စက္ကန့် ၆၀ တိုင်း အလိုအလျောက် ပြန်ဆွဲမယ်<button onclick="loadTab()">🔄 ယခုပြန်ဆွဲမယ်</button></div>`;
   content.innerHTML = html;
   stamp();
 }
@@ -694,7 +693,7 @@ async function renderPredictions() {
       </div>`;
     }).join('');
   }
-  html += `<div class="refresh-line">⚠️ ခန့်မှန်းချက်များသည် အကြံပြုချက်သာဖြစ်ပြီး အာမခံချက် မဟုတ်ပါ။</div>`;
+  html += `<div class="pred-disclaimer">⚠️ ခန့်မှန်းချက်များသည် အကြံပြုချက်သာဖြစ်ပြီး အာမခံချက် မဟုတ်ပါ။</div>`;
   content.innerHTML = html;
   stamp();
   parseFB();
@@ -834,7 +833,6 @@ async function renderNews() {
   let html = `<h2 class="section-title">📰 ဘောလုံးသတင်းများ (${leagueName()})</h2>`;  if (data && data.updated) {
     let upd = data.updated;
     try { upd = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(data.updated)); } catch (e) {}
-    html += `<div class="refresh-line">နောက်ဆုံးအပ်ဒိတ်: ${esc(upd)}</div>`;
   }
   if (!shown.length) {
     html += `<div class="empty">${items.length ? 'ရွေးထားတဲ့ လိဂ်အတွက် သတင်း မရှိသေးပါ။' : 'သတင်းတွေ မကြာမီ လာမယ်။'}</div>`;
@@ -903,7 +901,6 @@ async function renderScorersTab() {
   const leagues = (data && data.leagues) || {};
   const names = { 'eng.1': '🇬🇧 ပရီးမီးယားလိဂ်', 'esp.1': '🇪🇸 လာလီဂါ', 'ita.1': '🇮🇹 စီးရီးအေ', 'ger.1': '🇩🇪 ဘွန်ဒက်စ်လီဂါ', 'fra.1': '🇫🇷 လီဂူး ၁' };
   let html = `<h2 class="section-title">🥇 ဂိုးသွင်းအများဆုံး</h2>`;
-  if (data && data.updated) html += `<div class="refresh-line">နောက်ဆုံးအပ်ဒိတ်: ${esc(data.updated)}</div>`;
   for (const [key, name] of Object.entries(names)) {
     const players = leagues[key] || [];
     if (!players.length) continue;
@@ -1010,7 +1007,6 @@ async function renderAnalyses() {
   if (data && data.updated) {
     let upd = data.updated;
     try { upd = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(data.updated)); } catch (e) {}
-    html += `<div class="refresh-line">နောက်ဆုံးအပ်ဒိတ်: ${esc(upd)}</div>`;
   }
   if (!shown.length) {
     html += `<div class="empty">${items.length ? 'ရွေးထားတဲ့ လိဂ်အတွက် သုံးသပ်ချက် မရှိသေးပါ။' : 'သုံးသပ်ချက်တွေ မကြာမီ လာမယ်။'}</div>`;
