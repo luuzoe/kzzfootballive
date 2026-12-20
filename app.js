@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 139; // bump on every deploy
+const APP_VERSION = 140; // bump on every deploy
 
 /* ---------- language: Burmese (default) / English UI chrome ---------- */
 let LANG = 'my';
@@ -526,6 +526,62 @@ async function renderLineups() {
   }));
 }
 
+
+/* ---------- standings zones (ESPN note data, verified 2026-12-21) ---------- */
+const ZONE_DEFS = {
+  'Champions League': ['#22c55e', 'ချန်ပီယံလိဂ်', 'Champions League'],
+  'Champions League qualifying': ['#4ade80', 'ချန်ပီယံလိဂ် ခြေစစ်ပွဲ', 'Champions League qualifying'],
+  'Europa League': ['#2563eb', 'ယူရိုပါလိဂ်', 'Europa League'],
+  'Europa League qualifying': ['#60a5fa', 'ယူရိုပါလိဂ် ခြေစစ်ပွဲ', 'Europa League qualifying'],
+  'Conference League qualifying': ['#14b8a6', 'ကွန်ဖရင့်လိဂ် ခြေစစ်ပွဲ', 'Conference League qualifying'],
+  'Relegation': ['#ef4444', 'တန်းဆင်း', 'Relegation'],
+  'Relegated': ['#ef4444', 'တန်းဆင်း', 'Relegation'],
+  'Relegation playoff': ['#f87171', 'တန်းဆင်း playoff', 'Relegation playoff'],
+  'Relegation playoffs': ['#f87171', 'တန်းဆင်း playoff', 'Relegation playoff'],
+  'Qualifies for round of 16': ['#22c55e', '၁၆ သင်းအဆင့် တိုက်ရိုက်', 'Round of 16'],
+  'Knockout phase playoffs - seeded': ['#2563eb', 'Knockout playoff (seeded)', 'Knockout playoffs (seeded)'],
+  'Knockout phase playoffs - unseeded': ['#60a5fa', 'Knockout playoff (unseeded)', 'Knockout playoffs (unseeded)'],
+  'Eliminated': ['#ef4444', 'ထွက်ရ', 'Eliminated'],
+};
+function zoneFromDesc(desc) {
+  const d = ZONE_DEFS[desc];
+  if (!d) return null;
+  return { key: desc, color: d[0], label: tr(d[1], d[2]) };
+}
+function zoneOfEntry(en) {
+  const desc = en && en.note && en.note.description;
+  return desc ? zoneFromDesc(desc) : null;
+}
+/* Rank fallback for match-detail tables (summary API carries no note).
+   Ranges mirror ESPN standings notes checked 2026-12-21. */
+const ZONE_RANGES = {
+  'eng.1': [[1,4,'Champions League'],[5,5,'Europa League'],[18,20,'Relegation']],
+  'esp.1': [[1,5,'Champions League'],[6,6,'Europa League'],[7,7,'Conference League qualifying'],[18,20,'Relegation']],
+  'ita.1': [[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League qualifying'],[18,20,'Relegation']],
+  'ger.1': [[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League qualifying'],[16,16,'Relegation playoff'],[17,18,'Relegation']],
+  'fra.1': [[1,3,'Champions League'],[4,4,'Champions League qualifying'],[5,6,'Europa League'],[7,7,'Conference League qualifying'],[16,16,'Relegation playoff'],[17,18,'Relegation']],
+  'ned.1': [[1,2,'Champions League'],[3,3,'Champions League qualifying'],[4,4,'Europa League qualifying'],[5,5,'Conference League qualifying'],[16,16,'Relegation playoff'],[17,18,'Relegation']],
+  'por.1': [[1,1,'Champions League'],[2,2,'Champions League qualifying'],[3,3,'Europa League qualifying'],[4,4,'Conference League qualifying'],[16,16,'Relegation playoff'],[17,18,'Relegation']],
+  'uefa.champions': [[1,8,'Qualifies for round of 16'],[9,16,'Knockout phase playoffs - seeded'],[17,24,'Knockout phase playoffs - unseeded'],[25,36,'Eliminated']],
+  'uefa.europa': [[1,8,'Qualifies for round of 16'],[9,16,'Knockout phase playoffs - seeded'],[17,24,'Knockout phase playoffs - unseeded'],[25,36,'Eliminated']],
+};
+function zoneOfRank(leagueId, rank) {
+  const ranges = ZONE_RANGES[leagueId] || [];
+  const hit = ranges.find((r) => rank >= r[0] && rank <= r[1]);
+  return hit ? zoneFromDesc(hit[2]) : null;
+}
+function zoneLegendHtml(zones) {
+  const seen = [];
+  zones.forEach((z) => { if (z && !seen.some((x) => x.key === z.key)) seen.push(z); });
+  if (!seen.length) return '';
+  return `<div class="zone-legend">${seen.map((z) =>
+    `<div class="zone-legend-row"><span class="zone-dot" style="background:${z.color}"></span>${esc(z.label)}</div>`).join('')}</div>`;
+}
+function zoneRowAttrs(zone, extraClass) {
+  const cls = [extraClass || '', zone ? 'zone-row' : ''].filter(Boolean).join(' ');
+  return `${cls ? ` class="${cls}"` : ''}${zone ? ` style="--zone:${zone.color}"` : ''}`;
+}
+
 async function renderStandings() {
   const sub = `
     <div class="sub-tabs">
@@ -550,13 +606,15 @@ async function renderStandings() {
       html += `<h3 style="margin:14px 0 6px;">${league.icon} ${esc(league.name)}</h3><table class="standings" style="width:100%;border-collapse:collapse;">`;
       html += `<tr style="background:var(--card2);"><th style="padding:6px;text-align:left;">#</th><th style="padding:6px;text-align:left;">${tr('အသင်း', 'Team')}</th><th style="padding:6px;">${tr('ပွဲ', 'P')}</th><th style="padding:6px;">${tr('နိုင်', 'W')}</th><th style="padding:6px;">${tr('သရေ', 'D')}</th><th style="padding:6px;">${tr('ရှုံး', 'L')}</th><th style="padding:6px;">${tr('မှတ်', 'Pts')}</th></tr>`;
       const stat = (en, n) => { const s = (en.stats || []).find(x => x.name === n); return s ? s.displayValue : '–'; };
-      entries.slice(0, 5).forEach(en => {
+      const top5 = entries.slice(0, 5);
+      top5.forEach(en => {
         const tm = en.team || {};
         const mm = esc(teamLabel(tm.id && TEAMS_MM[tm.id], tm.shortDisplayName || tm.displayName || ''));
         const logo = tm.logos && tm.logos[0] ? `<img src="${esc(tm.logos[0].href)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">` : '';
-        html += `<tr style="border-bottom:1px solid var(--line);"><td style="padding:6px;">${esc(stat(en,'rank'))}</td><td class="team-cell">${logo}<span>${mm}</span></td><td style="padding:6px;text-align:center;">${esc(stat(en,'gamesPlayed'))}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'wins'))}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'ties'))}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'losses'))}</td><td style="padding:6px;text-align:center;font-weight:bold;">${esc(stat(en,'points'))}</td></tr>`;
+        const zn = zoneOfEntry(en);
+        html += `<tr${zn ? ` class="zone-row" style="--zone:${zn.color};border-bottom:1px solid var(--line);"` : ' style="border-bottom:1px solid var(--line);"'}><td style="padding:6px;">${esc(stat(en,'rank'))}</td><td class="team-cell">${logo}<span>${mm}</span></td><td style="padding:6px;text-align:center;">${esc(stat(en,'gamesPlayed'))}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'wins'))}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'ties'))}</td><td style="padding:6px;text-align:center;">${esc(stat(en,'losses'))}</td><td style="padding:6px;text-align:center;font-weight:bold;">${esc(stat(en,'points'))}</td></tr>`;
       });
-      html += `</table>`;
+      html += `</table>` + zoneLegendHtml(top5.map(zoneOfEntry));
     });
     content.innerHTML = html;
     stamp();
@@ -578,7 +636,8 @@ async function renderStandings() {
     const logo = tm.logos && tm.logos[0] ? `<img src="${esc(tm.logos[0].href)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">` : '';
     const tid = tm.id || '';
     const mm = esc(teamLabel(tid && TEAMS_MM[tid], tm.shortDisplayName || tm.displayName || ''));
-    return `<tr class="${Number(stat(en, 'rank')) <= 4 ? 'top4' : ''}${tid ? ' clickable-row' : ''}"${tid ? ` onclick="openTeamDetail('${esc(tid)}')"` : ''}>
+    const zn = zoneOfEntry(en) || zoneOfRank(state.league, Number(stat(en, 'rank')));
+    return `<tr${zoneRowAttrs(zn, tid ? 'clickable-row' : '')}${tid ? ` onclick="openTeamDetail('${esc(tid)}')"` : ''}>
       <td>${esc(stat(en, 'rank'))}</td>
       <td class="team-cell">${logo}<span>${mm}</span></td>
       <td>${esc(stat(en, 'gamesPlayed'))}</td><td>${esc(stat(en, 'wins'))}</td>
@@ -591,7 +650,7 @@ async function renderStandings() {
     <div class="table-wrap"><table class="standings">
       <thead><tr><th>#</th><th style="text-align:left">${tr('အသင်း', 'Team')}</th><th>${tr('ပွဲ', 'P')}</th><th>${tr('နိုင်', 'W')}</th><th>${tr('သရေ', 'D')}</th><th>${tr('ရှုံး', 'L')}</th><th>${tr('ဂိုးကွာ', 'GD')}</th><th>${tr('မှတ်', 'Pts')}</th></tr></thead>
       <tbody>${rows}</tbody>
-    </table></div>`;
+    </table></div>${zoneLegendHtml(entries.map((en) => zoneOfEntry(en) || zoneOfRank(state.league, Number(stat(en, 'rank')))))}`;
   stamp();
 }
 function setStandView(v) { state.standView = v; loadTab(); }
@@ -1500,9 +1559,10 @@ function detailHtml(d) {
         const hl = String(e.id) === homeId || String(e.id) === awayId;
         const rec = e.id && TEAMS_MM[e.id];
         const tn = teamLabel(rec, e.team);
-        return `<tr class="${hl ? 'fm-table-hl' : ''}"><td>${esc(stat(e, 'rank'))}</td><td class="fm-tl">${esc(tn)}</td><td>${esc(stat(e, 'gamesPlayed'))}</td><td>${esc(stat(e, 'pointDifferential'))}</td><td><b>${esc(stat(e, 'points'))}</b></td></tr>`;
+        const zn = zoneOfEntry(e) || zoneOfRank(EVENT_LEAGUE[h.id] || EVENT_LEAGUE[comp.id] || state.league, Number(stat(e, 'rank')));
+        return `<tr${zoneRowAttrs(zn, hl ? 'fm-table-hl' : '')}><td>${esc(stat(e, 'rank'))}</td><td class="fm-tl">${esc(tn)}</td><td>${esc(stat(e, 'gamesPlayed'))}</td><td>${esc(stat(e, 'pointDifferential'))}</td><td><b>${esc(stat(e, 'points'))}</b></td></tr>`;
       }).join('')
-    }</tbody></table>`;
+    }</tbody></table>${zoneLegendHtml(entries.map((e) => zoneOfEntry(e) || zoneOfRank(EVENT_LEAGUE[h.id] || EVENT_LEAGUE[comp.id] || state.league, Number(stat(e, 'rank')))))}`;
   }
 
   const xgSlot = (stateName !== 'pre')
@@ -1576,7 +1636,7 @@ function detailHtml(d) {
     ['stats', tr('စာရင်း', 'Stats'), statsHtml],
     ['h2h', 'H2H', h2hHtml],
   ];
-  const leagueMeta = LEAGUES.find((l) => l.id === (EVENT_LEAGUE[comp.id] || state.league));
+  const leagueMeta = LEAGUES.find((l) => l.id === (EVENT_LEAGUE[h.id] || EVENT_LEAGUE[comp.id] || state.league));
   return `<div class="fm-detail">
     <div class="fm-detail-top">
       <button class="fm-back" onclick="closeModal()" aria-label="${tr('နောက်သို့', 'Back')}">←</button>
