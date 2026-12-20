@@ -486,13 +486,13 @@ async function renderLineups() {
   }));
   matches.sort((a, b) => new Date(a.date) - new Date(b.date));
   if (!matches.length) {
-    content.innerHTML = `<h2 class="section-title">${leagueName()} — 👥 ${tr('လူစာရင်း', 'Lineups')}</h2>
+    content.innerHTML = `<h2 class="section-title">${leagueName()} — ${tr('လူစာရင်း', 'Lineups')}</h2>
   <div class="empty">${tr('နောက် ၆ နာရီအတွင်း ပွဲမရှိပါ။<br>လူစာရင်းများကို ပွဲမစမီ ၁ နာရီအလိုတွင် ထုတ်ပြန်ပါသည်။', 'No matches in the next 6 hours.<br>Lineups are announced about 1 hour before kickoff.')}</div>`;
     stamp();
     return;
   }
   const limited = matches.slice(0, 12);
-  content.innerHTML = `<h2 class="section-title">${leagueName()} — 👥 ${tr('ပွဲထွက်လူစာရင်း', 'Starting lineups')}</h2>
+  content.innerHTML = `<h2 class="section-title">${leagueName()} — ${tr('ပွဲထွက်လူစာရင်း', 'Starting lineups')}</h2>
   <div class="empty">${tr('လူစာရင်းများကို ပွဲမစမီ ၁ နာရီအလိုတွင် ထုတ်ပြန်ပါသည်။', 'Lineups are announced about 1 hour before kickoff.')}</div>
     ${limited.map((m) => `<div class="lineup-match" id="lu-${esc(m.id)}">
       <div class="lineup-match-head"><b>${teamMm(m.home)} vs ${teamMm(m.away)}</b><span>${esc(fmtDateTime(m.date))}</span></div>
@@ -676,7 +676,7 @@ async function renderStandings() {
         return { league: l, entries: (ch && ch.standings && ch.standings.entries) || [] };
       } catch (e) { return { league: l, entries: [] }; }
     }));
-    let html = `<h2 class="section-title">${tr('🌍 အားလုံး — အဆင့်ဇယား (ထိပ်ဆုံး ၅ သင်း)', '🌍 All — Standings (Top 5)')}</h2>${sub}`;
+    let html = `<h2 class="section-title">${tr('အားလုံး — အဆင့်ဇယား (ထိပ်ဆုံး ၅ သင်း)', 'All — Standings (Top 5)')}</h2>${sub}`;
     allData.forEach(({ league, entries }) => {
       if (!entries.length) return;
       html += `<h3 style="margin:14px 0 6px;">${league.icon} ${esc(league.name)}</h3><table class="standings" style="width:100%;border-collapse:collapse;">`;
@@ -1121,7 +1121,7 @@ function toggleTheme() {
   document.documentElement.setAttribute('data-theme', next);
   localStorage.setItem('kzz-theme', next);
   const btn = document.getElementById('themeBtn');
-  if (btn) btn.textContent = next === 'light' ? '🌙' : '☀️';
+  if (btn) btn.innerHTML = next === 'light' ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>' : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5 5l1.8 1.8M17.2 17.2L19 19M19 5l-1.8 1.8M6.8 17.2L5 19"/></svg>';
 }
 (function initTheme() {
   const saved = localStorage.getItem('kzz-theme');
@@ -1129,7 +1129,7 @@ function toggleTheme() {
   document.documentElement.setAttribute('data-theme', theme);
   document.addEventListener('DOMContentLoaded', () => {
     const btn = document.getElementById('themeBtn');
-    if (btn) btn.textContent = theme === 'light' ? '🌙' : '☀️';
+    if (btn) btn.innerHTML = theme === 'light' ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>' : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5 5l1.8 1.8M17.2 17.2L19 19M19 5l-1.8 1.8M6.8 17.2L5 19"/></svg>';
   });
 })();
 
@@ -1137,18 +1137,18 @@ function toggleTheme() {
 function applyStaticLang() {
   document.documentElement.lang = LANG === 'en' ? 'en' : 'my';
   const lb = document.getElementById('langBtn');
-  if (lb) { lb.textContent = LANG === 'en' ? '🌐 မြန်မာ' : '🌐 EN'; lb.title = tr('ဘာသာစကား', 'Language'); }
+  if (lb) { lb.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg><span>' + (LANG === 'en' ? 'မြန်မာ' : 'EN') + '</span>'; lb.title = tr('ဘာသာစကား', 'Language'); }
   const tb = document.getElementById('themeBtn');
   if (tb) tb.title = tr('အလင်း/အမှောင်', 'Light / Dark');
   const tag = document.querySelector('.tagline');
   if (tag) tag.textContent = tr('ဘောလုံးတိုက်ရိုက် — Live Scores • Fixtures • Standings • Predictions', 'Live Scores • Fixtures • Standings • Predictions');
   const gs = document.getElementById('globalSearch');
-  if (gs) gs.placeholder = tr('🔍 အသင်း ရှာမယ်... (ဥပမာ: Arsenal, ရီးရဲလ်)', '🔍 Search team... (e.g. Arsenal, Real Madrid)');
+  if (gs) gs.placeholder = tr('အသင်း ရှာမယ်... (ဥပမာ: Arsenal, ရီးရဲလ်)', 'Search team... (e.g. Arsenal, Real Madrid)');
   const fl = document.getElementById('favLabel');
-  if (fl) fl.textContent = tr('⭐ အကြိုက်ဆုံး:', '⭐ Following:');
+  if (fl) fl.innerHTML = '<span class="fav-star-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span>' + tr('အကြိုက်ဆုံး', 'Following');
   const fc = document.getElementById('favClear');
   if (fc) fc.title = tr('အကုန်ဖျက်မယ်', 'Clear all');
-  const foot = { 'contact.html': ['📩 ဆက်သွယ်ရန်', '📩 Contact'], 'terms.html': ['📜 စည်းကမ်းချက်များ', '📜 Terms'], 'privacy.html': ['🔒 ကိုယ်ရေးကိုယ်တာ', '🔒 Privacy'], 'about.html': ['ℹ️ အကြောင်း', 'ℹ️ About'] };
+  const foot = { 'contact.html': ['ဆက်သွယ်ရန်', 'Contact'], 'terms.html': ['စည်းကမ်းချက်များ', 'Terms'], 'privacy.html': ['ကိုယ်ရေးကိုယ်တာ', 'Privacy'], 'about.html': ['အကြောင်း', 'About'] };
   document.querySelectorAll('.site-footer a').forEach((a) => {
     const v = foot[a.getAttribute('href')];
     if (v) a.textContent = tr(v[0], v[1]);
@@ -2032,7 +2032,7 @@ function updateBellBtn() {
   let on = false, denied = false;
   try { on = localStorage.getItem('kzz_goal_notify') === '1'; } catch (e) {}
   if ('Notification' in window && Notification.permission === 'denied') denied = true;
-  b.textContent = denied ? '🔕' : (on ? '🔔' : '🔕');
+  b.innerHTML = (on && !denied) ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 3h-15z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg>' : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 9.5-4.4M18 11v5l1.5 3h-15l1.5-3"/><path d="M10 21a2.2 2.2 0 0 0 4 0M4 4l16 16"/></svg>';
   b.title = denied ? tr('Notification ပိတ်ထားတယ် — browser setting မှာ ဖွင့်ပါ', 'Notifications blocked — enable in browser settings') : (on ? tr('ဂိုး notification ဖွင့်ထားပြီ (site ဖွင့်ထားချိန်ပဲ)', 'Goal notifications on (while site is open)') : tr('ဂိုး notification ဖွင့်မယ် (site ဖွင့်ထားချိန်ပဲ ရမယ်)', 'Turn on goal notifications (while site is open)'));
   b.classList.toggle('bell-on', on && !denied);
 }
@@ -2762,9 +2762,9 @@ async function doSearch(q) {
       `<button class="search-player" onclick="openLeagueTable('${l.id}')"><span>${l.icon} ${esc(leagueLabel(l))}</span><small>${tr('အဆင့်ဇယား', 'Table')}</small></button>`).join('')
     : '';
   if (!matches.length && !playersHtml && !leaguesHtml) {
-    content.innerHTML = `<h2 class="section-title">🔍 "${esc(q)}"</h2><div class="empty">${tr('မတွေ့ပါ။<br>အင်္ဂလိပ်အမည် (ဥပမာ Arsenal) နဲ့ ထပ်စမ်းကြည့်ပါ။', 'Nothing found.<br>Try the English name (e.g. Arsenal).')}</div>`;
+    content.innerHTML = `<h2 class="section-title">"${esc(q)}"</h2><div class="empty">${tr('မတွေ့ပါ။<br>အင်္ဂလိပ်အမည် (ဥပမာ Arsenal) နဲ့ ထပ်စမ်းကြည့်ပါ။', 'Nothing found.<br>Try the English name (e.g. Arsenal).')}</div>`;
   } else {
-    content.innerHTML = `<h2 class="section-title">🔍 "${esc(q)}"</h2>${leaguesHtml}${playersHtml}` +
+    content.innerHTML = `<h2 class="section-title">"${esc(q)}"</h2>${leaguesHtml}${playersHtml}` +
       (matches.length ? `<h3 class="search-sec">⚽ ${tr('ပွဲများ', 'Matches')} (${matches.length})</h3>` + matches.map(matchCard).join('') : '');
   }
   stamp();
