@@ -25,8 +25,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<script>try{if(localStorage.getItem("kzz-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
-<link rel="stylesheet" href="styles.css?v=747">
+<script>try{if(localStorage.getItem("kzz-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");if(localStorage.getItem("kzz-lang")==="en")document.documentElement.lang="en"}catch(e){}</script>
+<link rel="stylesheet" href="styles.css?v=748">
 <!-- Google tag (gtag.js) -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-JP9TEN30QK';document.head.appendChild(s);},1500);});</script>
 <script>
@@ -42,7 +42,7 @@
     <div class="brand">
       <img class="brand-ball" src="icon-192.png" alt="KZZ">
       <div>
-        <h1>KZZ Football Live <button class="theme-btn" id="themeBtn" onclick="toggleTheme()" title="အလင်း/အမှောင်">🌙</button></h1>
+        <h1>KZZ Football Live <button class="lang-btn" id="langBtn" onclick="toggleLang()" title="ဘာသာစကား">🌐 EN</button><button class="theme-btn" id="themeBtn" onclick="toggleTheme()" title="အလင်း/အမှောင်">🌙</button></h1>
         <p class="tagline">ဘောလုံးတိုက်ရိုက် — Live Scores • Fixtures • Standings • Predictions</p>
       </div>
     </div>
@@ -60,7 +60,7 @@
 </div>
 
 <div class="fav-bar" id="favBar">
-  <span>⭐ အကြိုက်ဆုံး:</span>
+  <span id="favLabel">⭐ အကြိုက်ဆုံး:</span>
   <select id="favSelect"><option value="">— အသင်း ထပ်ထည့်မယ် —</option></select>
   <button id="bellBtn" onclick="toggleGoalNotify()" title="ဂိုး notification">🔕</button>
   <button id="favClear" title="အကုန်ဖျက်မယ်" style="display:none">✕</button>
@@ -88,6 +88,6 @@
   <button class="bnav-item" data-group="predictions"><span class="bnav-icon">🎯</span><span class="bnav-label">ခန့်မှန်း</span></button>
 </nav>
 
-<script defer src="app.js?v=775"></script>
+<script defer src="app.js?v=776"></script>
 </body>
 </html>
