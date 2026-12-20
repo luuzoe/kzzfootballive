@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 135; // bump on every deploy
+const APP_VERSION = 136; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -1223,7 +1223,7 @@ function detailHtml(d) {
   const statusTxt = stateName === 'in' ? (st.displayClock || 'LIVE') : stateName === 'post' ? 'FT' : fmtDateTime(comp.date);
   let statusHtml = esc(statusTxt);
   if (stateName === 'in' && !/HALFTIME/i.test((st.type && st.type.name) || '') && (st.displayClock || '').toUpperCase() !== 'HT') {
-    const a = anchorClock({ id: h.id || comp.id || '', state: 'in', clockSec: (typeof st.clock === 'number' && st.clock > 0 ? st.clock : (() => { const mm = String(st.displayClock || '').match(/(\d+)(?:\+(\d+))?/); return mm ? (parseInt(mm[1], 10) + parseInt(mm[2] || '0', 10)) * 60 : 0; })()), period: st.period || 0, date: comp.date, clock: st.displayClock || '', statusName: (st.type && st.type.name) || '' });
+    const a = anchorClock({ id: h.id || comp.id || '', state: 'in', clockSec: (typeof st.clock === 'number' && st.clock > 0 ? st.clock : (() => { const mm = String(st.displayClock || '').match(/(\d+)(?:\+(\d+))?/); return mm ? Math.max(0, parseInt(mm[1], 10) + parseInt(mm[2] || '0', 10) - 1) * 60 : 0; })()), period: st.period || 0, date: comp.date, clock: st.displayClock || '', statusName: (st.type && st.type.name) || '' });
     statusHtml = `<span class="match-clock" data-sec="${a.base}" data-period="${st.period || 0}" data-t0="${a.t0}">⏱ ${fmtClock(a.base + (Date.now() - a.t0) / 1000, st.period || 0)}</span>`;
   }
   const gi = d.gameInfo || {};
@@ -1797,7 +1797,7 @@ function armAutoRefresh() {
   if (['live', 'today', 'fixtures', 'results'].includes(state.tab)) {
     armClockTicker(true);
     const t = state.tab;
-    state.timer = setInterval(() => { if (state.tab === t) loadTab(true); }, 60000);
+    state.timer = setInterval(() => { if (state.tab === t && !document.hidden) loadTab(true); }, t === 'live' ? 15000 : 60000);
   }
 }
 
