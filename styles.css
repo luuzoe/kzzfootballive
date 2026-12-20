@@ -704,3 +704,55 @@ body { padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
 [data-theme="light"] .bottom-nav { background: rgba(255, 255, 255, 0.9); }
 [data-theme="light"] .subtab-bar { background: rgba(255, 255, 255, 0.72); }
 [data-theme="light"] .match-score .winner { color: #15803d; }
+
+/* ---------- Phase 1 fix: compact FotMob sizing (2026-12-21, appended last) ---------- */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { font-size: 14px; line-height: 1.45; padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
+button, input, select { font-family: inherit; }
+.site-header { padding: 8px 12px; }
+.brand { gap: 8px; min-width: 0; }
+.brand-ball { width: 30px; height: 30px; border-radius: 8px; flex: 0 0 auto; }
+.brand h1 { font-size: 18px; line-height: 1.25; white-space: nowrap; }
+.tagline { font-size: 11px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 76vw; }
+.theme-btn { font-size: 13px; padding: 2px 6px; }
+.league-bar { padding: 8px 12px 0; gap: 6px; }
+.league-chip { height: 32px; padding: 0 12px; font-size: 13px; line-height: 1.25; display: inline-flex; align-items: center; }
+.subtab-bar { padding: 8px 12px 2px; gap: 6px; }
+.subtab-chip { height: 32px; padding: 0 12px; font-size: 13px; line-height: 1.25; display: inline-flex; align-items: center; justify-content: center; }
+.search-row { margin: 8px auto 0 !important; }
+.search-row input { height: 38px; padding: 0 14px; font-size: 13px; line-height: 1.3; }
+.fav-bar { height: 38px; margin-top: 8px; padding: 0 6px 0 12px; font-size: 13px; line-height: 1.3; }
+.fav-bar > span { font-size: 13px; }
+.fav-bar select { height: 30px; padding: 0 8px; font-size: 13px; line-height: 1.3; }
+.content { padding: 10px 12px 20px; font-size: 14px; }
+.section-title { font-size: 16px; line-height: 1.35; margin: 2px 2px 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.content h3 { font-size: 15px; line-height: 1.35; }
+.date-group { font-size: 13px; margin: 14px 2px 6px; }
+.sub-tabs { gap: 6px; margin: 8px 0; }
+.sub-tab { flex: 1 1 0; min-width: 0; height: 36px; padding: 0 4px; font-size: 13px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; border-radius: 9px; }
+table.standings { font-size: 13px; table-layout: fixed; width: 100%; }
+table.standings th, table.standings td { padding: 7px 2px !important; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+table.standings th { font-size: 11px; }
+table.standings th:nth-child(1), table.standings td:nth-child(1) { width: 26px; }
+table.standings th:nth-child(2), table.standings td:nth-child(2) { text-align: left !important; }
+table.standings td.team-cell { display: flex; align-items: center; gap: 6px; text-align: left; }
+table.standings td.team-cell img { width: 20px; height: 20px; flex: 0 0 auto; }
+table.standings td.team-cell span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.match-card { padding: 10px 12px; margin-bottom: 7px; border-radius: 12px; }
+.team { font-size: 14px; }
+.team img { width: 24px; height: 24px; }
+.match-score { font-size: 17px; padding: 3px 10px; }
+.bottom-nav { height: calc(56px + env(safe-area-inset-bottom, 0px)); padding: 4px 4px calc(4px + env(safe-area-inset-bottom, 0px)); align-items: stretch; }
+.bnav-item { gap: 2px; padding: 2px; justify-content: center; overflow: visible; }
+.bnav-icon { font-size: 19px; line-height: 1; }
+.bnav-label { font-size: 11px; line-height: 1.35; padding-bottom: 1px; }
+@media (max-width: 560px) {
+  .brand h1 { font-size: 17px; }
+  .subtab-chip { font-size: 13px; padding: 0 12px; }
+  .bnav-label { font-size: 11px; }
+  .team { font-size: 14px; }
+}
+.site-footer { font-size: 12px; line-height: 1.7; text-align: center; padding: 16px 12px; }
+.empty, .loading, .error { font-size: 14px; line-height: 1.6; }
+.refresh-line { font-size: 12px; }
+table.standings th:nth-child(n+3), table.standings td:nth-child(n+3) { width: 36px; }

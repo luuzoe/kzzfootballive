@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 128; // bump on every deploy
+const APP_VERSION = 129; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -474,9 +474,9 @@ async function renderLineups() {
 async function renderStandings() {
   const sub = `
     <div class="sub-tabs">
-      <button class="sub-tab${state.standView === 'table' ? ' active' : ''}" onclick="setStandView('table')">📊 အဆင့်ဇယား</button>
-      <button class="sub-tab${state.standView === 'scorers' ? ' active' : ''}" onclick="setStandView('scorers')">🎯 ဂိုးသွင်းအများဆုံး</button>
-      <button class="sub-tab${state.standView === 'assists' ? ' active' : ''}" onclick="setStandView('assists')">🅰️ Assist အများဆုံး</button>
+      <button class="sub-tab${state.standView === 'table' ? ' active' : ''}" onclick="setStandView('table')">📊 အဆင့်</button>
+      <button class="sub-tab${state.standView === 'scorers' ? ' active' : ''}" onclick="setStandView('scorers')">🎯 ဂိုးသွင်း</button>
+      <button class="sub-tab${state.standView === 'assists' ? ' active' : ''}" onclick="setStandView('assists')">🅰️ Assist</button>
     </div>`;
   if (state.standView === 'scorers') { await renderScorers(sub); return; }
   if (state.standView === 'assists') { await renderAssists(sub); return; }
@@ -492,8 +492,8 @@ async function renderStandings() {
     let html = `<h2 class="section-title">🌍 အားလုံး — အဆင့်ဇယား (ထိပ်ဆုံး ၅ သင်း)</h2>${sub}`;
     allData.forEach(({ league, entries }) => {
       if (!entries.length) return;
-      html += `<h3 style="margin:20px 0 8px;">${league.icon} ${esc(league.name)}</h3><table class="standings" style="width:100%;border-collapse:collapse;">`;
-      html += `<tr style="background:var(--card2);"><th style="padding:6px;text-align:left;">#</th><th style="padding:6px;text-align:left;">အသင်း</th><th style="padding:6px;">ပွဲ</th><th style="padding:6px;">နိုင်</th><th style="padding:6px;">သရေ</th><th style="padding:6px;">ရှုံး</th><th style="padding:6px;">ရမှတ်</th></tr>`;
+      html += `<h3 style="margin:14px 0 6px;">${league.icon} ${esc(league.name)}</h3><table class="standings" style="width:100%;border-collapse:collapse;">`;
+      html += `<tr style="background:var(--card2);"><th style="padding:6px;text-align:left;">#</th><th style="padding:6px;text-align:left;">အသင်း</th><th style="padding:6px;">ပွဲ</th><th style="padding:6px;">နိုင်</th><th style="padding:6px;">သရေ</th><th style="padding:6px;">ရှုံး</th><th style="padding:6px;">မှတ်</th></tr>`;
       const stat = (en, n) => { const s = (en.stats || []).find(x => x.name === n); return s ? s.displayValue : '–'; };
       entries.slice(0, 5).forEach(en => {
         const tm = en.team || {};
@@ -533,7 +533,7 @@ async function renderStandings() {
   content.innerHTML = `
     <h2 class="section-title">${leagueName()} — အဆင့်</h2>${sub}
     <div class="table-wrap"><table class="standings">
-      <thead><tr><th>#</th><th style="text-align:left">အသင်း</th><th>ပွဲ</th><th>နိုင်</th><th>သရေ</th><th>ရှုံး</th><th>ဂိုးကွာ</th><th>ရမှတ်</th></tr></thead>
+      <thead><tr><th>#</th><th style="text-align:left">အသင်း</th><th>ပွဲ</th><th>နိုင်</th><th>သရေ</th><th>ရှုံး</th><th>ဂိုးကွာ</th><th>မှတ်</th></tr></thead>
       <tbody>${rows}</tbody>
     </table></div>`;
   stamp();
@@ -904,7 +904,7 @@ async function renderScorersTab() {
   for (const [key, name] of Object.entries(names)) {
     const players = leagues[key] || [];
     if (!players.length) continue;
-    html += `<h3 style="margin:20px 0 10px;">${name}</h3><table class="standings" style="width:100%;border-collapse:collapse;">`;
+    html += `<h3 style="margin:14px 0 6px;">${name}</h3><table class="standings" style="width:100%;border-collapse:collapse;">`;
     html += `<tr style="background:var(--card2);"><th style="padding:8px;text-align:left;">#</th><th style="padding:8px;text-align:left;">ကစားသမား</th><th style="padding:8px;text-align:left;">အသင်း</th><th style="padding:8px;text-align:right;">ဂိုး</th></tr>`;
     players.slice(0, 10).forEach(p => {
       html += `<tr style="border-bottom:1px solid var(--line);"><td style="padding:8px;">${p.rank}</td><td style="padding:8px;">${esc(p.player)}</td><td style="padding:8px;">${esc(p.team)}</td><td style="padding:8px;text-align:right;font-weight:bold;">${p.goals}</td></tr>`;
@@ -1876,6 +1876,7 @@ async function sendChat() {
 window.sendChat = sendChat;
 
 async function loadTab(quiet) {
+  buildTabs();
   if (!quiet) showLoading();
   const keepY = quiet ? window.scrollY : 0;
   armAutoRefresh();
