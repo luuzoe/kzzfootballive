@@ -19,6 +19,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://luuzoe.github.io/kzzfootballive/news/2026-12-20-real-madrid-europe-laliga-split.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luuzoe.github.io/kzzfootballive/news/2026-12-20-manutd-clean-sheet-record.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://luuzoe.github.io/kzzfootballive/news/2026-12-20-pulis-manutd-relegation-mentality.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
@@ -127,18 +139,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://luuzoe.github.io/kzzfootballive/news/2026-12-20-pulisic-milan-50th-goal.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://luuzoe.github.io/kzzfootballive/news/2026-12-20-leeds-fulham-3-0.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://luuzoe.github.io/kzzfootballive/predictions/2026-12-20-bundesliga.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
@@ -158,6 +158,24 @@
   </url>
   <url>
     <loc>https://luuzoe.github.io/kzzfootballive/predictions/2026-12-20-serie-a.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luuzoe.github.io/kzzfootballive/predictions/2026-12-21-bundesliga.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luuzoe.github.io/kzzfootballive/predictions/2026-12-21-la-liga.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luuzoe.github.io/kzzfootballive/predictions/2026-12-21-serie-a.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>

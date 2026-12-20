@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:22:56+06:30",
+ "updated": "2026-12-20T15:23:20+06:30",
  "summary": {
   "resolved": 470,
   "correct": 241,
@@ -4300,6 +4300,105 @@
    "pick_en": "Barcelona win",
    "score": "3-0",
    "outcome": "correct"
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "league": "Serie A",
+   "pick_en": "Bologna win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Rayo Vallecano",
+   "away": "Málaga",
+   "league": "La Liga",
+   "pick_en": "Rayo Vallecano win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Brighton & Hove Albion",
+   "away": "Ipswich Town",
+   "league": "Premier League",
+   "pick_en": "Brighton & Hove Albion win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Nottingham Forest",
+   "away": "Everton",
+   "league": "Premier League",
+   "pick_en": "Nottingham Forest win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Sunderland",
+   "away": "Crystal Palace",
+   "league": "Premier League",
+   "pick_en": "Sunderland win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Torino",
+   "away": "Cagliari",
+   "league": "Serie A",
+   "pick_en": "Torino win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Venezia",
+   "away": "Monza",
+   "league": "Serie A",
+   "pick_en": "Monza win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "home": "SC Freiburg",
+   "away": "VfB Stuttgart",
+   "league": "Bundesliga",
+   "pick_en": "SC Freiburg win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Celta Vigo",
+   "away": "Atlético Madrid",
+   "league": "La Liga",
+   "pick_en": "Atlético Madrid win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Arsenal",
+   "away": "Manchester United",
+   "league": "Premier League",
+   "pick_en": "Arsenal win",
+   "score": null,
+   "outcome": "pending"
+  },
+  {
+   "date": "2026-12-20",
+   "home": "1. FC Union Berlin",
+   "away": "TSG Hoffenheim",
+   "league": "Bundesliga",
+   "pick_en": "TSG Hoffenheim win",
+   "score": null,
+   "outcome": "pending"
   }
  ]
 }
