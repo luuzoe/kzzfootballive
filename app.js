@@ -62,7 +62,7 @@ function tabLabel(t) {
   const v = L[t]; return v ? tr(v[0], v[1]) : t;
 }
 
-let state = { league: 'all', tab: 'live', timer: null, standView: 'table', tableMode: 'short', matchDay: 0, liveOnly: true };
+let state = { league: 'all', tab: 'today', timer: null, standView: 'table', tableMode: 'short', matchDay: 0, liveOnly: false };
 const EVENT_LEAGUE = {};  // event id -> ESPN league slug (match detail works in 'all' mode)
 let TEAMS_MM = {};                       // ESPN team id -> {en, abbr, mm}
 let SQUADS = {};                           // ESPN team id -> {updated, team, players:[{n,pos,name,nat}]}
