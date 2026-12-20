@@ -1221,6 +1221,11 @@ function detailHtml(d) {
   const st = comp.status || {};
   const stateName = (st.type && st.type.state) || 'pre';
   const statusTxt = stateName === 'in' ? (st.displayClock || 'LIVE') : stateName === 'post' ? 'FT' : fmtDateTime(comp.date);
+  let statusHtml = esc(statusTxt);
+  if (stateName === 'in' && !/HALFTIME/i.test((st.type && st.type.name) || '') && (st.displayClock || '').toUpperCase() !== 'HT') {
+    const a = anchorClock({ id: h.id || comp.id || '', state: 'in', clockSec: (typeof st.clock === 'number' ? st.clock : 0), period: st.period || 0, date: comp.date, clock: st.displayClock || '', statusName: (st.type && st.type.name) || '' });
+    statusHtml = `<span class="match-clock" data-sec="${a.base}" data-period="${st.period || 0}" data-t0="${a.t0}">⏱ ${fmtClock(a.base + (Date.now() - a.t0) / 1000, st.period || 0)}</span>`;
+  }
   const gi = d.gameInfo || {};
   const venue = gi.venue ? `${gi.venue.fullName || ''}${gi.venue.address && gi.venue.address.city ? ' • ' + gi.venue.address.city : ''}` : '';
   const homeId = String(tOf(hm).id || ''), awayId = String(tOf(aw).id || '');
@@ -1445,7 +1450,7 @@ function detailHtml(d) {
       </div>
       <div class="fm-detail-mid">
         <div class="fm-detail-score">${esc(hm.score != null ? hm.score : '–')} - ${esc(aw.score != null ? aw.score : '–')}</div>
-        <div class="fm-detail-status${stateName === 'in' ? ' fm-live-txt' : ''}">${esc(statusTxt)}</div>
+        <div class="fm-detail-status${stateName === 'in' ? ' fm-live-txt' : ''}">${statusHtml}</div>
       </div>
       <div class="fm-detail-side">
         ${logoOf(aw) ? `<img class="fm-detail-crest" src="${esc(logoOf(aw))}" alt="">` : ''}
