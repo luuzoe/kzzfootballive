@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 136; // bump on every deploy
+const APP_VERSION = 137; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -292,7 +292,7 @@ function fmRow(m) {
   const logo = (tm) => tm.logo ? `<img class="fm-crest" src="${esc(tm.logo)}" alt="" loading="lazy" decoding="async" onerror="this.style.visibility='hidden'">` : '<span class="fm-crest"></span>';
   const star = (tm) => (favTeamId && String(tm.id) === String(favTeamId)) ? '<span class="fav-star">⭐</span>' : '';
   const bell = m.state === 'pre' ? `<button class="fm-bell" onclick="event.stopPropagation();toggleReminder('${esc(m.id)}','${esc(m.home.full)} vs ${esc(m.away.full)}','${esc(m.date)}')" title="သတိပေးချက်">🔔</button>` : '';
-  return `<div class="fm-row${isLive ? ' fm-row-live' : ''}${isFavMatch(m) ? ' fm-row-fav' : ''}" onclick="openMatchDetail('${esc(m.id)}')">
+  return `<div class="fm-row${goalFlash ? ' fm-goal-flash' : ''}${isLive ? ' fm-row-live' : ''}${isFavMatch(m) ? ' fm-row-fav' : ''}" onclick="openMatchDetail('${esc(m.id)}')">
     ${fmPill(m)}
     <span class="fm-team fm-home${homeCls}">${star(m.home)}${teamMm(m.home)}</span>
     ${logo(m.home)}
@@ -363,7 +363,9 @@ async function renderMatches() {
   const target = new Date(Date.now() + off * 86400000);
   const dayKey = yyyymmdd(target);
   const prevKey = yyyymmdd(new Date(target.getTime() - 86400000));
-  const boards = await Promise.all([dayKey, prevKey].map((ds) => fetchMerged(ds).catch(() => [])));
+  const yangonHour = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', hour: '2-digit', hour12: false }).format(new Date()));
+  const dayList = (off > 0 || (state.liveOnly && yangonHour >= 6)) ? [dayKey] : [dayKey, prevKey];
+  const boards = await Promise.all(dayList.map((ds) => fetchMerged(ds).catch(() => [])));
   const seen = new Set(); const all = [];
   boards.forEach((evts) => evts.forEach((e) => {
     const m = parseMatch(e);
@@ -558,7 +560,9 @@ async function renderAssists(sub) {
   showLoading('Assist စာရင်း ဆွဲနေသည်…');
   try {
     const data = await getJSON('scorers.json');
-    const leaders = ((data.assists || {})[state.league]) || [];
+    const leaders = state.league === 'all'
+      ? Object.entries(data.assists || {}).flatMap(([lg, arr]) => (arr || []).slice(0, 3).map((x) => ({ ...x, team: (x.team || '') }))).sort((a, b) => (b.assists || 0) - (a.assists || 0)).slice(0, 10)
+      : ((data.assists || {})[state.league]) || [];
     const rows = leaders.slice(0, 10).map((l, i) => {
       const a = (l.assists != null && l.assists !== '–') ? l.assists : '–';
       const nm = l.pid ? `<button class="player-link" onclick="openPlayerDetail('${esc(l.pid)}')">${esc(l.player || '–')}</button>` : esc(l.player || '–');
@@ -580,7 +584,9 @@ async function renderScorers(sub) {
   showLoading('ဂိုးသွင်းစာရင်း ဆွဲနေသည်…');
   try {
     const data = await getJSON('scorers.json'); // pre-built VM-side daily (no browser API issues)
-    const leaders = ((data.leagues || {})[state.league]) || [];
+    const leaders = state.league === 'all'
+      ? Object.entries(data.leagues || {}).flatMap(([lg, arr]) => (arr || []).slice(0, 3)).sort((a, b) => (b.goals || 0) - (a.goals || 0)).slice(0, 10)
+      : ((data.leagues || {})[state.league]) || [];
     const rows = leaders.slice(0, 10).map((l, i) => {
       const goals = (l.goals != null && l.goals !== '–') ? l.goals : '–';
       const nm = l.pid ? `<button class="player-link" onclick="openPlayerDetail('${esc(l.pid)}')">${esc(l.player || '–')}</button>` : esc(l.player || '–');
@@ -754,10 +760,22 @@ async function loadSocial(safeId) {
     if (countEl) countEl.textContent = comments.length;
   }
 }
-function loadAllSocial() {
-  document.querySelectorAll('[id^="like-"]').forEach(el => {
-    const safeId = el.id.replace('like-', '');
-    loadSocial(safeId);
+async function loadAllSocial() {
+  const ids = [...document.querySelectorAll('[id^="like-"]')].map((el) => el.id.replace('like-', ''));
+  if (!ids.length) return;
+  const inList = 'in.(' + ids.map((i) => '"' + i.replace(/"/g, '') + '"').join(',') + ')';
+  const [likes, shares, comments] = await Promise.all([
+    sbGet('likes?select=id,count&id=' + inList),
+    sbGet('shares?select=id,count&id=' + inList),
+    sbGet('comments?select=post_id&post_id=' + inList),
+  ]);
+  const lm = {}; (likes || []).forEach((r) => { lm[r.id] = r.count; });
+  const sm = {}; (shares || []).forEach((r) => { sm[r.id] = r.count; });
+  const cm = {}; (comments || []).forEach((r) => { cm[r.post_id] = (cm[r.post_id] || 0) + 1; });
+  ids.forEach((id) => {
+    const le = document.getElementById('like-' + id); if (le) le.textContent = lm[id] || 0;
+    const se = document.getElementById('share-' + id); if (se) se.textContent = sm[id] || 0;
+    const ce = document.getElementById('ccount-' + id); if (ce) ce.textContent = cm[id] || 0;
   });
 }
 function toggleLike(btn, safeId) {
@@ -783,7 +801,7 @@ function toggleLike(btn, safeId) {
 }
 function toggleCommentBox(safeId) {
   const box = document.getElementById('cbox-' + safeId);
-  if (box) box.style.display = box.style.display === 'none' ? 'block' : 'none';
+  if (box) { const open = box.style.display === 'none'; box.style.display = open ? 'block' : 'none'; if (open) loadSocial(safeId); }
 }
 function postComment(safeId) {
   const textEl = document.getElementById('ctext-' + safeId);
@@ -1112,11 +1130,32 @@ async function openMatchDetail(eventId) {
     }
     if (!d) throw new Error('not found');
     box.innerHTML = detailHtml(d); armClockTicker(true); tickClocks();
+    clearInterval(window._fmDetailTimer);
+    const comp0 = d.header && d.header.competitions && d.header.competitions[0];
+    if (comp0 && comp0.status && comp0.status.type && comp0.status.type.state === 'in') {
+      window._fmDetailTimer = setInterval(async () => {
+        if (!overlayIsOpen() || document.hidden) return;
+        try {
+          const lg2 = EVENT_LEAGUE[eventId] || known;
+          if (!lg2) return;
+          JSON_CACHE.delete(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg2}/summary?event=${encodeURIComponent(eventId)}`);
+          const d2 = await tryLeague(lg2);
+          const active = box.querySelector('.fm-dtab.active');
+          const activeLabel = active ? active.textContent : '';
+          const y = box.scrollTop;
+          box.innerHTML = detailHtml(d2); tickClocks();
+          box.querySelectorAll('.fm-dtab').forEach((b) => { if (b.textContent === activeLabel) fmDetailTab(b.getAttribute('onclick').match(/'([^']+)'/)[1], b); });
+          box.scrollTop = y;
+          const c2 = d2.header.competitions[0];
+          if (!c2.status || !c2.status.type || c2.status.type.state !== 'in') clearInterval(window._fmDetailTimer);
+        } catch (e) {}
+      }, 30000);
+    }
   } catch (e) {
     box.innerHTML = `<div class="error">အသေးစိတ် ဆွဲမရသေးပါ။<br><button onclick="closeModal()">ပိတ်မယ်</button></div>`;
   }
 }
-function closeModal() { closeOverlay(); }
+function closeModal() { clearInterval(window._fmDetailTimer); closeOverlay(); }
 
 /* ---------- team detail modal ---------- */
 const POS_MM = { GK: 'ဂိုးသမား', DF: 'နောက်တန်း', MF: 'ကွင်းလယ်', FW: 'တိုက်စစ်' };
@@ -1142,7 +1181,7 @@ function openTeamDetail(tid) {
   const mm = (TEAMS_MM[tid] && TEAMS_MM[tid].mm) || '';
   const en = (TEAMS_MM[tid] && TEAMS_MM[tid].en) || '';
   // team news (ESPN) — best effort
-  getJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${state.league}/news?team=${encodeURIComponent(tid)}&limit=5`)
+  getJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${state.league !== 'all' ? state.league : (TEAM_LEAGUE[(en || '').toLowerCase()] || 'eng.1')}/news?team=${encodeURIComponent(tid)}&limit=5`)
     .catch(() => null)
     .then(async (news) => {
       await ensureSquads();
@@ -2067,11 +2106,12 @@ async function renderTransfers() {
 
 /* ---------- global team search ---------- */
 async function fetchMerged(ds) {
-  const results = await Promise.all(LEAGUES.map(l =>
+  const leagues = state.league === 'all' ? LEAGUES : LEAGUES.filter((l) => l.id === state.league);
+  const results = await Promise.all(leagues.map(l =>
     getJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${l.id}/scoreboard?dates=${ds}`).catch(() => null)
   ));
   const events = [];
-  results.forEach((r, i) => { if (r && r.events) r.events.forEach(e => { EVENT_LEAGUE[e.id] = LEAGUES[i].id; events.push(e); }); });
+  results.forEach((r, i) => { if (r && r.events) r.events.forEach(e => { EVENT_LEAGUE[e.id] = leagues[i].id; events.push(e); }); });
   return events;
 }
 async function doSearch(q) {
