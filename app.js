@@ -41,6 +41,12 @@ const APP_VERSION = 140; // bump on every deploy
 let LANG = 'my';
 try { LANG = localStorage.getItem('kzz-lang') === 'en' ? 'en' : 'my'; } catch (e) {}
 function tr(mm, en) { return LANG === 'en' ? en : mm; }
+function contentField(item, mmKey, enKeys) {
+  if (LANG === 'en') {
+    for (const k of enKeys) { if (item && item[k]) return item[k]; }
+  }
+  return (item && item[mmKey]) || '';
+}
 function leagueLabel(l) { return LANG === 'en' ? l.name : l.mm; }
 function teamLabel(rec, fallback) {
   if (LANG === 'en') return (rec && rec.en) || fallback || '';
@@ -811,10 +817,10 @@ async function renderPredictions() {
       <div class="pred-card" data-search="${esc(searchText)}">
         <div class="pred-match">${esc(p.home)} vs ${esc(p.away)}</div>
         <div class="pred-meta">${esc(p.league || '')} ${p.date ? '• ' + esc(fmtDateTime(p.date)) : ''}</div>
-        <div class="pred-pick">👉 ${esc(p.pick || '')} <span class="${confClass[p.confidence] || ''}">(${esc(confLabel[p.confidence] || '')})</span></div>
+        <div class="pred-pick">👉 ${esc(contentField(p, 'pick', ['pick_en']))} <span class="${confClass[p.confidence] || ''}">(${esc(confLabel[p.confidence] || '')})</span></div>
         ${recBadge}
         ${probHtml}
-        ${p.reason_mm ? `<div class="pred-reason">${esc(p.reason_mm)}</div>` : ''}
+        ${contentField(p, 'reason_mm', ['en_reason', 'reason_en']) ? `<div class="pred-reason">${esc(contentField(p, 'reason_mm', ['en_reason', 'reason_en']))}</div>` : ''}
         ${socialButtons(p.home + '-' + p.away + '-' + (p.date || ''), p.home + ' vs ' + p.away)}
       </div>`;
     }).join('');
@@ -976,16 +982,17 @@ async function renderNews() {
     html += `<div class="empty">${items.length ? tr('ရွေးထားတဲ့ လိဂ်အတွက် သတင်း မရှိသေးပါ။', 'No news for this league yet.') : tr('သတင်းတွေ မကြာမီ လာမယ်။', 'News coming soon.')}</div>`;
   } else {
     html += shown.map((n) => {
-      const body = esc(n.body_mm || '').replace(/\n/g, '<br>');
+      const nTitle = contentField(n, 'title_mm', ['title_en', 'title']);
+      const body = esc(contentField(n, 'body_mm', ['body_en', 'body'])).replace(/\n/g, '<br>');
       const when = n.published ? esc(new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(n.published))) : '';
       return `
-      <article class="news-card" data-search="${esc((n.title_mm || '') + ' ' + (n.body_mm || '')).toLowerCase()}">
+      <article class="news-card" data-search="${esc(((n.title_mm || '') + ' ' + (n.body_mm || '') + ' ' + (n.title || '') + ' ' + (n.body || '')).toLowerCase())}">
         ${n.image ? `<img class="news-img" src="${esc(n.image)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">` : ''}
         <div class="news-body">
-          <h3 class="news-title">${esc(n.title_mm || '')}</h3>
+          <h3 class="news-title">${esc(nTitle)}</h3>
           <div class="news-text">${body}</div>
           <div class="news-meta">📰 ${esc(n.source || '')}${when ? ' • ' + when : ''}${n.fb_url ? ` • <a href="${esc(n.fb_url)}" target="_blank" rel="noopener">${tr('Facebook မှာ ကြည့်ရန်', 'View on Facebook')}</a>` : ''}</div>
-          ${socialButtons(n.id || '', n.title_mm || '')}
+          ${socialButtons(n.id || '', nTitle)}
         </div>
       </article>`;
     }).join('');
@@ -1193,16 +1200,17 @@ async function renderAnalyses() {
     html += `<div class="empty">${items.length ? tr('ရွေးထားတဲ့ လိဂ်အတွက် သုံးသပ်ချက် မရှိသေးပါ။', 'No analysis for this league yet.') : tr('သုံးသပ်ချက်တွေ မကြာမီ လာမယ်။', 'Analysis coming soon.')}</div>`;
   } else {
     html += shown.map((a) => {
-      const body = esc(a.body_mm || '').replace(/\n\n/g, '</p><p>').replace(/\n/g, '<br>');
+      const aTitle = contentField(a, 'title_mm', ['title_en', 'en_title']);
+      const body = esc(contentField(a, 'body_mm', ['body_en', 'en_body'])).replace(/\n\n/g, '</p><p>').replace(/\n/g, '<br>');
       const score = (a.home_score != null && a.away_score != null) ? `${a.home_score} - ${a.away_score}` : '';
       const searchText = ((a.title_mm || "") + " " + (a.home_mm || a.home || "") + " " + (a.away_mm || a.away || "") + " " + (a.league_mm || a.league || "") + " " + (a.body_mm || "")).toLowerCase();
       return `
       <article class="analysis-card" data-search="${esc(searchText)}">
-        <h3 class="analysis-title">${esc(a.title_mm || '')}</h3>
-        <div class="analysis-score">${esc(a.home_mm || a.home || '')} <b>${esc(score)}</b> ${esc(a.away_mm || a.away || '')}</div>
-        <div class="analysis-meta">🏆 ${esc(a.league_mm || a.league || '')}${a.date ? ' • ' + esc(a.date) : ''}</div>
+        <h3 class="analysis-title">${esc(aTitle)}</h3>
+        <div class="analysis-score">${esc(LANG === 'en' ? (a.home || a.home_mm || '') : (a.home_mm || a.home || ''))} <b>${esc(score)}</b> ${esc(LANG === 'en' ? (a.away || a.away_mm || '') : (a.away_mm || a.away || ''))}</div>
+        <div class="analysis-meta">🏆 ${esc(LANG === 'en' ? (a.league || a.league_mm || '') : (a.league_mm || a.league || ''))}${a.date ? ' • ' + esc(a.date) : ''}</div>
         <div class="analysis-text"><p>${body}</p></div>
-        ${socialButtons(a.id || '', a.title_mm || '')}
+        ${socialButtons(a.id || '', aTitle)}
       </article>`;
     }).join('');
   }
@@ -2415,13 +2423,14 @@ async function renderTransfers() {
     html += `<div class="empty">${items.length ? tr('ရွေးထားတဲ့ လိဂ်အတွက် အပြောင်းအရွှေ့ သတင်း မရှိသေးပါ။', 'No transfer news for this league yet.') : tr('အပြောင်းအရွှေ့ သတင်း မရှိသေးပါ။', 'No transfer news yet.')}</div>`;
   } else {
     html += shown.map((n) => {
-      const body = esc(n.body_mm || '').replace(/\n/g, '<br>');
+      const nTitle = contentField(n, 'title_mm', ['title_en', 'title']);
+      const body = esc(contentField(n, 'body_mm', ['body_en', 'body'])).replace(/\n/g, '<br>');
       const when = n.published ? esc(new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(n.published))) : '';
       return `
       <article class="news-card">
         ${n.image ? `<img class="news-img" src="${esc(n.image)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">` : ''}
         <div class="news-body">
-          <h3 class="news-title">${esc(n.title_mm || '')}</h3>
+          <h3 class="news-title">${esc(nTitle)}</h3>
           <div class="news-text">${body}</div>
           <div class="news-meta">🔄 ${esc(n.source || '')}${when ? ' • ' + when : ''}${n.fb_url ? ` • <a href="${esc(n.fb_url)}" target="_blank" rel="noopener">${tr('Facebook မှာ ကြည့်ရန်', 'View on Facebook')}</a>` : ''}</div>
         </div>
