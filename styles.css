@@ -1021,3 +1021,28 @@ body { background: var(--fm-bg); color: var(--fm-text); }
 .site-footer { display: block; font-size: 12px; text-align: center; padding: 14px 12px 18px; color: var(--fm-muted); }
 .site-footer p { margin: 0; }
 .site-footer a { color: var(--fm-muted); text-decoration: none; }
+
+/* polish pack 2026-12-21 */
+.fm-card { box-shadow: 0 1px 3px rgba(16,24,40,.06), 0 4px 14px rgba(16,24,40,.05); }
+.fm-card-head { position: sticky; top: 0; z-index: 2; background: inherit; border-radius: 14px 14px 0 0; }
+.fm-livedot { animation: fm-pulse 1.6s ease-in-out infinite; }
+@keyframes fm-pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(220,38,38,.45);} 50% { box-shadow: 0 0 0 5px rgba(220,38,38,0);} }
+.fm-pill-live { animation: fm-pulse 2s ease-in-out infinite; }
+.fm-goal-flash { animation: fm-goal 2.4s ease; }
+.fm-goal-flash .fm-score { animation: fm-goal-score 2.4s ease; }
+@keyframes fm-goal { 0% { background: rgba(22,163,74,.28);} 100% { background: transparent;} }
+@keyframes fm-goal-score { 0% { transform: scale(1.35); color: #16a34a;} 100% { transform: scale(1);} }
+.fm-crest, .fm-detail-crest { animation: fm-pop .35s ease both; }
+@keyframes fm-pop { from { transform: scale(.7); opacity: 0;} to { transform: scale(1); opacity: 1;} }
+.fm-row { transition: background .15s ease; }
+.fm-row:active { background: rgba(22,163,74,.08); }
+.fm-skel-card { background: var(--fm-card,#fff); border: 1px solid var(--fm-line,#e5e7eb); border-radius: 14px; padding: 14px; margin: 10px; }
+.fm-skel-line { height: 16px; border-radius: 8px; margin: 10px 0; background: linear-gradient(90deg,#e5e7eb 25%,#f3f4f6 50%,#e5e7eb 75%); background-size: 200% 100%; animation: fm-shimmer 1.2s infinite; }
+.fm-skel-line.w40 { width: 40%; }
+@keyframes fm-shimmer { from { background-position: 200% 0;} to { background-position: -200% 0;} }
+[data-theme="dark"] .fm-skel-line { background: linear-gradient(90deg,#1f2937 25%,#374151 50%,#1f2937 75%); background-size: 200% 100%; }
+.bottom-nav button, .fm-date, .fm-livepill { transition: color .15s ease, background .15s ease, transform .1s ease; }
+.bottom-nav button:active { transform: scale(.94); }
+@media (prefers-reduced-motion: reduce) {
+  .fm-livedot,.fm-pill-live,.fm-goal-flash,.fm-goal-flash .fm-score,.fm-crest,.fm-detail-crest,.fm-skel-line { animation: none !important; }
+}

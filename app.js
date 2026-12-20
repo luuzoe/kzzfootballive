@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 132; // bump on every deploy
+const APP_VERSION = 133; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -108,10 +108,16 @@ function esc(s) {
   return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
+const JSON_CACHE = new Map();
 async function getJSON(url) {
+  const ttl = url.includes('scoreboard') ? 15000 : url.includes('summary') ? 30000 : url.includes('standings') ? 120000 : 60000;
+  const hit = JSON_CACHE.get(url);
+  if (hit && Date.now() - hit.t < ttl) return hit.d;
   const r = await fetch(url);
   if (!r.ok) throw new Error('HTTP ' + r.status);
-  return r.json();
+  const d = await r.json();
+  JSON_CACHE.set(url, { t: Date.now(), d });
+  return d;
 }
 
 function parseMatch(e) {
@@ -270,7 +276,11 @@ function fmPill(m) {
   if (m.state === 'post') return `<span class="fm-pill fm-pill-ft">${esc((m.detail || 'FT').replace(/[^A-Za-z ]/g, '').trim() || 'FT')}</span>`;
   return '<span class="fm-pill fm-pill-none"></span>';
 }
+const PREV_SCORES = {};
 function fmRow(m) {
+  const scoreKey = m.homeScore + '-' + m.awayScore;
+  const goalFlash = m.state === 'in' && PREV_SCORES[m.id] && PREV_SCORES[m.id] !== scoreKey;
+  if (m.state === 'in' || m.state === 'post') PREV_SCORES[m.id] = scoreKey;
   const isLive = m.state === 'in';
   const hs = Number(m.homeScore); const as = Number(m.awayScore);
   const hasScore = m.homeScore != null && m.awayScore != null && !Number.isNaN(hs) && !Number.isNaN(as) && m.state !== 'pre';
@@ -279,7 +289,7 @@ function fmRow(m) {
   const center = hasScore
     ? `<span class="fm-score${isLive ? ' fm-score-live' : ''}">${esc(m.homeScore)} - ${esc(m.awayScore)}</span>`
     : `<span class="fm-ko">${esc(fmKickTime(m.date))}</span>`;
-  const logo = (tm) => tm.logo ? `<img class="fm-crest" src="${esc(tm.logo)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : '<span class="fm-crest"></span>';
+  const logo = (tm) => tm.logo ? `<img class="fm-crest" src="${esc(tm.logo)}" alt="" loading="lazy" decoding="async" onerror="this.style.visibility='hidden'">` : '<span class="fm-crest"></span>';
   const star = (tm) => (favTeamId && String(tm.id) === String(favTeamId)) ? '<span class="fav-star">⭐</span>' : '';
   const bell = m.state === 'pre' ? `<button class="fm-bell" onclick="event.stopPropagation();toggleReminder('${esc(m.id)}','${esc(m.home.full)} vs ${esc(m.away.full)}','${esc(m.date)}')" title="သတိပေးချက်">🔔</button>` : '';
   return `<div class="fm-row${isLive ? ' fm-row-live' : ''}${isFavMatch(m) ? ' fm-row-fav' : ''}" onclick="openMatchDetail('${esc(m.id)}')">
@@ -380,7 +390,7 @@ async function renderMatches() {
 function matchCard(m) { return fmRow(m); }
 
 function showLoading(msg) {
-  content.innerHTML = `<div class="loading">${esc(msg || 'ဒေတာဆွဲနေသည်…')}</div>`;
+  content.innerHTML = '<div class="fm-skel" aria-label="loading">' + '<div class="fm-skel-card"><div class="fm-skel-line w40"></div><div class="fm-skel-line"></div><div class="fm-skel-line"></div><div class="fm-skel-line"></div></div>'.repeat(2) + '</div>';
 }
 function showError(msg) {
   content.innerHTML = `<div class="error">${esc(msg || 'ဒေတာဆွဲမရသေးပါ။')}<br><button onclick="loadTab()">🔄 ပြန်ကြိုးစားမယ်</button></div>`;
@@ -523,7 +533,7 @@ async function renderStandings() {
   };
   const rows = entries.map((en) => {
     const tm = en.team || {};
-    const logo = tm.logos && tm.logos[0] ? `<img src="${esc(tm.logos[0].href)}" alt="" loading="lazy" onerror="this.style.display='none'">` : '';
+    const logo = tm.logos && tm.logos[0] ? `<img src="${esc(tm.logos[0].href)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">` : '';
     const tid = tm.id || '';
     const mm = tid && TEAMS_MM[tid] && TEAMS_MM[tid].mm ? esc(TEAMS_MM[tid].mm) : esc(tm.shortDisplayName || tm.displayName || '');
     return `<tr class="${Number(stat(en, 'rank')) <= 4 ? 'top4' : ''}${tid ? ' clickable-row' : ''}"${tid ? ` onclick="openTeamDetail('${esc(tid)}')"` : ''}>
@@ -614,10 +624,7 @@ async function sbPatch(path, data) {
   } catch(e) {}
 }
 
-function parseFB() {
-  if (window.FB) { try { FB.XFBML.parse(); } catch(e){} }
-  else { setTimeout(parseFB, 1000); }
-}
+function parseFB() {}
 
 function filterPreds() {
   const q = (document.getElementById('pred-search').value || '').toLowerCase().trim();
@@ -842,7 +849,7 @@ async function renderNews() {
       const when = n.published ? esc(new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(n.published))) : '';
       return `
       <article class="news-card" data-search="${esc((n.title_mm || '') + ' ' + (n.body_mm || '')).toLowerCase()}">
-        ${n.image ? `<img class="news-img" src="${esc(n.image)}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}
+        ${n.image ? `<img class="news-img" src="${esc(n.image)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">` : ''}
         <div class="news-body">
           <h3 class="news-title">${esc(n.title_mm || '')}</h3>
           <div class="news-text">${body}</div>
@@ -965,7 +972,7 @@ async function renderHighlights() {
   html += videos.map(v => `
     <div class="highlight-card" onclick="openHighlight('${v.id}', '${esc(v.title).replace(/'/g, "&#39;")}')">
       <div class="hl-thumb">
-        <img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" loading="lazy" alt="${esc(v.title)}">
+        <img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" loading="lazy" decoding="async" alt="${esc(v.title)}">
         <div class="hl-play">▶</div>
       </div>
       <h3 class="hl-title">${esc(v.title)}</h3>
@@ -1181,7 +1188,7 @@ function teamDetailHtml(tid, mm, en, articles) {
       const u = (a.links && a.links.web && a.links.web.href) || '#';
       const img = (a.images && a.images[0] && a.images[0].url) || '';
       return `<a class="team-news" href="${esc(u)}" target="_blank" rel="noopener">
-        ${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ''}
+        ${img ? `<img src="${esc(img)}" alt="" loading="lazy" decoding="async">` : ''}
         <div><b>${esc(a.headline || '')}</b><span>${esc(a.description || '').slice(0, 120)}</span></div>
       </a>`;
     }).join('');
@@ -2040,7 +2047,7 @@ async function renderTransfers() {
       const when = n.published ? esc(new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(n.published))) : '';
       return `
       <article class="news-card">
-        ${n.image ? `<img class="news-img" src="${esc(n.image)}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}
+        ${n.image ? `<img class="news-img" src="${esc(n.image)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">` : ''}
         <div class="news-body">
           <h3 class="news-title">${esc(n.title_mm || '')}</h3>
           <div class="news-text">${body}</div>
