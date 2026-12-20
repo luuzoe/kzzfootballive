@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 129; // bump on every deploy
+const APP_VERSION = 130; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -46,7 +46,7 @@ const TABS = {
   news:        '📰 သတင်း',
 };
 
-let state = { league: 'all', tab: 'live', timer: null, standView: 'table' };
+let state = { league: 'all', tab: 'today', timer: null, standView: 'table', matchDay: 0, liveOnly: false };
 const EVENT_LEAGUE = {};  // event id -> ESPN league slug (match detail works in 'all' mode)
 let TEAMS_MM = {};                       // ESPN team id -> {en, abbr, mm}
 let SQUADS = {};                           // ESPN team id -> {updated, team, players:[{n,pos,name,nat}]}
@@ -197,7 +197,7 @@ function tickClocks() {
   document.querySelectorAll('.match-clock[data-sec]').forEach((el) => {
     const base = parseFloat(el.dataset.sec) || 0;
     const t0 = parseFloat(el.dataset.t0) || Date.now();
-    el.textContent = '⏱ ' + fmtClock(base + (Date.now() - t0) / 1000, parseInt(el.dataset.period || '0', 10) || 0);
+    const secs = base + (Date.now() - t0) / 1000; el.textContent = el.classList.contains('fm-pill') ? Math.max(1, Math.floor(secs / 60)) + "'" : '⏱ ' + fmtClock(secs, parseInt(el.dataset.period || '0', 10) || 0);
   });
 }
 // Persistent per-match clock anchors: ESPN's clock is minute-precision, so
@@ -256,43 +256,129 @@ function armClockTicker(on) {
   if (on) { tickClocks(); clockTimer = setInterval(tickClocks, 1000); }
 }
 
-function matchCard(m) {
-  const isLive = m.state === 'in';
-  const isPost = m.state === 'post';
-  const badge = isLive
-    ? `<span class="badge-live">🔴 တိုက်ရိုက်</span>`
-    : isPost
-      ? `<span class="badge-ft">${esc(m.detail || 'FT')}</span>`
-      : `<span class="badge-pre">${esc(fmtDateTime(m.date))}</span>`;
-  const hs = Number(m.homeScore); const as = Number(m.awayScore);
-  const hasScore = m.homeScore != null && m.awayScore != null && !Number.isNaN(hs) && !Number.isNaN(as);
-  const homeCls = hasScore && hs > as ? ' winner' : hasScore && hs < as ? ' loser' : '';
-  const awayCls = hasScore && as > hs ? ' winner' : hasScore && as < hs ? ' loser' : '';
-  const score = (m.homeScore != null && m.awayScore != null)
-    ? `<div class="match-score"><span class="${homeCls.trim()}">${esc(m.homeScore)}</span> <span class="vs">-</span> <span class="${awayCls.trim()}">${esc(m.awayScore)}</span></div>`
-    : `<div class="match-score"><span class="vs">VS</span></div>`;
-  const logo = (tm) => tm.logo ? `<img src="${esc(tm.logo)}" alt="" loading="lazy" onerror="this.style.display='none'">` : '';
-  const favBadge = (tm) => (favTeamId && String(tm.id) === String(favTeamId)) ? ' <span class="fav-star">⭐</span>' : '';
-  let liveClock = '';
-  if (isLive) {
-    const mode = clockMode(m);
-    if (mode === 'static') liveClock = `<div class="match-clock">⏸ ပထမပိုင်း နားချိန် (HT${m.clock ? ' ' + esc(m.clock) : ''})</div>`;
-    else if (mode === 'tick') { const a = anchorClock(m); liveClock = `<div class="match-clock" data-sec="${a.base}" data-period="${m.period || 0}" data-t0="${a.t0}">⏱ ${fmtClock(a.base + (Date.now() - a.t0) / 1000, m.period)}</div>`; }
+/* ---------- FotMob-style matches (2026-12-21) ---------- */
+function fmKickTime(iso) {
+  return new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(iso));
+}
+function fmPill(m) {
+  if (m.state === 'in') {
+    if (clockMode(m) === 'static') return '<span class="fm-pill fm-pill-ht">HT</span>';
+    const a = anchorClock(m);
+    const mins = Math.max(1, Math.floor((a.base + (Date.now() - a.t0) / 1000) / 60));
+    return `<span class="fm-pill fm-pill-live match-clock" data-sec="${a.base}" data-period="${m.period || 0}" data-t0="${a.t0}">${mins}'</span>`;
   }
-  return `
-  <div class="match-card${isLive ? ' live-now' : ''}${isFavMatch(m) ? ' fav-match' : ''}" onclick="openMatchDetail('${esc(m.id)}')" style="cursor:pointer" title="အသေးစိတ်ကြည့်ရန် နှိပ်ပါ">
-    <div class="match-top">${badge}<span>${esc(fmtDate(m.date))}</span>${!isLive && !isPost ? `<button class="remind-btn" onclick="event.stopPropagation();toggleReminder('${esc(m.id)}','${esc(teamMm(m.home))} vs ${esc(teamMm(m.away))}','${esc(m.date)}')" title="သတိပေးချက်">🔔</button>` : ''}</div>
-    <div class="match-teams">
-      <div class="team home${homeCls}">${logo(m.home)}<span>${teamMm(m.home)}${favBadge(m.home)}</span></div>
-      ${score}
-      <div class="team away${awayCls}"><span>${teamMm(m.away)}${favBadge(m.away)}</span>${logo(m.away)}</div>
-    </div>
-    ${liveClock}
-    ${m.venue ? `<div class="match-venue">🏟 ${esc(m.venue)}</div>` : ''}
-    ${goalsHtml(m)}
-    <div class="tap-hint">👆 နှိပ်၍ အသေးစိတ် (lineup • stats) ကြည့်ရန်</div>
+  if (m.state === 'post') return `<span class="fm-pill fm-pill-ft">${esc((m.detail || 'FT').replace(/[^A-Za-z ]/g, '').trim() || 'FT')}</span>`;
+  return '<span class="fm-pill fm-pill-none"></span>';
+}
+function fmRow(m) {
+  const isLive = m.state === 'in';
+  const hs = Number(m.homeScore); const as = Number(m.awayScore);
+  const hasScore = m.homeScore != null && m.awayScore != null && !Number.isNaN(hs) && !Number.isNaN(as) && m.state !== 'pre';
+  const homeCls = hasScore && hs > as ? ' fm-win' : hasScore && hs < as ? ' fm-lose' : '';
+  const awayCls = hasScore && as > hs ? ' fm-win' : hasScore && as < hs ? ' fm-lose' : '';
+  const center = hasScore
+    ? `<span class="fm-score${isLive ? ' fm-score-live' : ''}">${esc(m.homeScore)} - ${esc(m.awayScore)}</span>`
+    : `<span class="fm-ko">${esc(fmKickTime(m.date))}</span>`;
+  const logo = (tm) => tm.logo ? `<img class="fm-crest" src="${esc(tm.logo)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : '<span class="fm-crest"></span>';
+  const star = (tm) => (favTeamId && String(tm.id) === String(favTeamId)) ? '<span class="fav-star">⭐</span>' : '';
+  const bell = m.state === 'pre' ? `<button class="fm-bell" onclick="event.stopPropagation();toggleReminder('${esc(m.id)}','${esc(m.home.full)} vs ${esc(m.away.full)}','${esc(m.date)}')" title="သတိပေးချက်">🔔</button>` : '';
+  return `<div class="fm-row${isLive ? ' fm-row-live' : ''}${isFavMatch(m) ? ' fm-row-fav' : ''}" onclick="openMatchDetail('${esc(m.id)}')">
+    ${fmPill(m)}
+    <span class="fm-team fm-home${homeCls}">${star(m.home)}${teamMm(m.home)}</span>
+    ${logo(m.home)}
+    ${center}
+    ${logo(m.away)}
+    <span class="fm-team fm-away${awayCls}">${teamMm(m.away)}${star(m.away)}</span>
+    ${bell}
   </div>`;
 }
+function fmLeagueCards(matches) {
+  const groups = new Map();
+  matches.forEach((m) => {
+    const lg = EVENT_LEAGUE[m.id] || (state.league !== 'all' ? state.league : 'other');
+    if (!groups.has(lg)) groups.set(lg, []);
+    groups.get(lg).push(m);
+  });
+  const order = LEAGUES.map((l) => l.id).concat(['other']);
+  let html = '';
+  order.forEach((lg) => {
+    const ms = groups.get(lg);
+    if (!ms || !ms.length) return;
+    const meta = LEAGUES.find((l) => l.id === lg);
+    const title = meta ? `${meta.icon} ${esc(meta.mm)}` : '⚽ ပွဲများ';
+    const sub = meta ? esc(meta.name) : '';
+    ms.sort((a, b) => (a.state === 'in' ? 0 : a.state === 'pre' ? 1 : 2) - (b.state === 'in' ? 0 : b.state === 'pre' ? 1 : 2) || new Date(a.date) - new Date(b.date));
+    html += `<section class="fm-card">
+      <button class="fm-card-head" onclick="this.parentElement.classList.toggle('fm-collapsed')">
+        <span class="fm-card-title">${title}</span><span class="fm-card-sub">${sub}</span>
+        <span class="fm-chev">▾</span>
+      </button>
+      <div class="fm-rows">${ms.map(fmRow).join('')}</div>
+    </section>`;
+  });
+  return html;
+}
+function fmDateStripHtml() {
+  const labels = { '-2': null, '-1': 'မနေ့', '0': 'ဒီနေ့', '1': 'မနက်ဖြန်', '2': null, '3': null };
+  let items = '';
+  for (let off = -2; off <= 3; off++) {
+    const d = new Date(Date.now() + off * 86400000);
+    const p = yangonParts(d);
+    const wd = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', weekday: 'short' }).format(d);
+    const mon = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', month: 'short' }).format(d);
+    const label = labels[String(off)] || `${wd} ${Number(p.day)}`;
+    const sub = labels[String(off)] ? `${mon} ${Number(p.day)}` : mon;
+    items += `<button class="fm-date${state.matchDay === off && !state.liveOnly ? ' active' : ''}" onclick="fmPickDay(${off})"><span class="fm-date-label">${esc(label)}</span><span class="fm-date-sub">${esc(sub)}</span></button>`;
+  }
+  return `<div class="fm-datestrip">${items}</div>`;
+}
+function fmPickDay(off) {
+  state.matchDay = off; state.liveOnly = false; state.tab = 'today';
+  try { location.hash = 'today'; } catch (e) {}
+  buildTabs();
+  requestAnimationFrame(() => loadTab());
+}
+window.fmPickDay = fmPickDay;
+function fmToggleLive() {
+  state.liveOnly = !state.liveOnly;
+  if (state.liveOnly) { state.matchDay = 0; state.tab = 'live'; }
+  else state.tab = 'today';
+  try { location.hash = state.tab; } catch (e) {}
+  buildTabs();
+  requestAnimationFrame(() => loadTab());
+}
+window.fmToggleLive = fmToggleLive;
+async function renderMatches() {
+  const off = state.matchDay || 0;
+  const target = new Date(Date.now() + off * 86400000);
+  const dayKey = yyyymmdd(target);
+  const prevKey = yyyymmdd(new Date(target.getTime() - 86400000));
+  const boards = await Promise.all([dayKey, prevKey].map((ds) => fetchMerged(ds).catch(() => [])));
+  const seen = new Set(); const all = [];
+  boards.forEach((evts) => evts.forEach((e) => {
+    const m = parseMatch(e);
+    if (!seen.has(m.id)) { seen.add(m.id); all.push(m); }
+  }));
+  const ymdKey = (iso) => { const p = yangonParts(new Date(iso)); return `${p.year}${p.month}${p.day}`; };
+  let matches = all.filter((m) => ymdKey(m.date) === dayKey);
+  if (state.liveOnly) matches = all.filter((m) => m.state === 'in');
+  if (state.league !== 'all') matches = matches.filter((m) => EVENT_LEAGUE[m.id] === state.league);
+  checkFavGoals(matches.filter((m) => m.state === 'in'));
+  const favMs = matches.filter(isFavMatch);
+  let html = '';
+  if (favMs.length) {
+    html += `<section class="fm-card fm-card-fav"><div class="fm-card-head fm-head-static"><span class="fm-card-title">⭐ ${esc(favDisplayName() || 'အကြိုက်ဆုံး')}</span></div><div class="fm-rows">${favMs.map(fmRow).join('')}</div></section>`;
+  }
+  if (!matches.length) {
+    html += `<div class="fm-empty">${state.liveOnly ? 'ယခု တိုက်ရိုက်ကစားနေတဲ့ပွဲ မရှိသေးပါ။' : 'ဒီနေ့အတွက် ပွဲစဉ် မတွေ့ပါ။'}<br><span>ရက်စွဲ ပြောင်းပြီး ကြည့်နိုင်ပါတယ်။</span></div>`;
+  } else {
+    html += fmLeagueCards(matches);
+  }
+  html += `<div class="refresh-line fm-refresh">စက္ကန့် ၆၀ တိုင်း အလိုအလျောက် ပြန်ဆွဲမယ်<button onclick="loadTab()">🔄 ယခုပြန်ဆွဲမယ်</button></div>`;
+  content.innerHTML = html;
+  stamp();
+}
+function matchCard(m) { return fmRow(m); }
 
 function showLoading(msg) {
   content.innerHTML = `<div class="loading">${esc(msg || 'ဒေတာဆွဲနေသည်…')}</div>`;
@@ -325,90 +411,9 @@ function stamp() {
 
 /* ---------- tabs ---------- */
 
-async function renderLive() {
-  const data = await fetchScoreboard();
-  const matches = sortFavFirst((data.events || []).map(parseMatch).filter((m) => m.state === 'in'));
-  checkFavGoals(matches);
-  if (!matches.length) {
-    content.innerHTML = `
-      <h2 class="section-title">${leagueName()}</h2>
-      <div class="empty">ယခု တိုက်ရိုက်ကစားနေတဲ့ပွဲ မရှိသေးပါ။<br>ပွဲစဉ် tab မှာ လာမယ့်ပွဲတွေ ကြည့်နိုင်ပါတယ်။</div>
-      <div class="refresh-line">စက္ကန့် ၆၀ တိုင်း အလိုအလျောက် ပြန်ဆွဲမယ်<button onclick="loadTab()">🔄 ယခုပြန်ဆွဲမယ်</button></div>`;
-  } else {
-    content.innerHTML = `
-      <h2 class="section-title">${leagueName()} — တိုက်ရိုက် (${matches.length} ပွဲ)</h2>
-      <div class="refresh-line">စက္ကန့် ၆၀ တိုင်း အလိုအလျောက် ပြန်ဆွဲမယ်<button onclick="loadTab()">🔄 ယခုပြန်ဆွဲမယ်</button></div>
-      ${matches.map(matchCard).join('')}`;
-  }
-  stamp();
-}
-
-async function renderFixtures() {
-  const days = [];
-  for (let i = 0; i < 7; i++) {
-    const d = new Date(Date.now() + i * 86400000);
-    days.push(yyyymmdd(d));
-  }
-  const boards = await Promise.all(days.map((ds) =>
-    fetchScoreboard(ds).catch(() => null)
-  ));
-  const seen = new Set();
-  const matches = [];
-  boards.forEach((b) => (b && b.events || []).forEach((e) => {
-    const m = parseMatch(e);
-    if (m.state === 'pre' && !seen.has(m.id)) { seen.add(m.id); matches.push(m); }
-  }));
-  matches.sort((a, b) => new Date(a.date) - new Date(b.date));
-  const favMs = matches.filter(isFavMatch);
-  if (!matches.length) {
-    content.innerHTML = `<h2 class="section-title">${leagueName()}</h2><div class="empty">နောက် ၇ ရက်အတွင်း ပွဲစဉ် မရှိပါ။</div>`;
-  } else {
-    let html = `<h2 class="section-title">${leagueName()} — လာမယ့်ပွဲစဉ်များ</h2>`;
-    html += favSectionHtml(favMs, favMs.map(matchCard).join(''), 'နောက် ၇ ရက်အတွင်း ပွဲစဉ် မရှိပါ');
-    let lastDay = '';
-    matches.forEach((m) => {
-      const day = fmtDate(m.date);
-      if (day !== lastDay) { html += `<div class="date-group">📅 ${esc(day)}</div>`; lastDay = day; }
-      html += matchCard(m);
-    });
-    content.innerHTML = html;
-  }
-  stamp();
-}
-
-async function renderResults() {
-  const days = [];
-  for (let i = 0; i < 4; i++) {
-    const d = new Date(Date.now() - i * 86400000);
-    days.push(yyyymmdd(d));
-  }
-  const boards = await Promise.all(days.map((ds) =>
-    fetchScoreboard(ds).catch(() => null)
-  ));
-  const seen = new Set();
-  const matches = [];
-  boards.forEach((b) => (b && b.events || []).forEach((e) => {
-    const m = parseMatch(e);
-    if (m.state === 'post' && !seen.has(m.id)) { seen.add(m.id); matches.push(m); }
-  }));
-  matches.sort((a, b) => new Date(b.date) - new Date(a.date));
-  const favMs = matches.filter(isFavMatch);
-  if (!matches.length) {
-    content.innerHTML = `<h2 class="section-title">${leagueName()}</h2><div class="empty">ပြီးခဲ့တဲ့ရလဒ် မရှိပါ။</div>`;
-  } else {
-    let html = `<h2 class="section-title">${leagueName()} — ပြီးခဲ့တဲ့ရလဒ်များ</h2>`;
-    html += favSectionHtml(favMs, favMs.map(matchCard).join(''), 'ပြီးခဲ့တဲ့ရက်ပိုင်းမှာ ပွဲမရှိပါ');
-    let lastDay = '';
-    matches.slice(0, 30).forEach((m) => {
-      const day = fmtDate(m.date);
-      if (day !== lastDay) { html += `<div class="date-group">📅 ${esc(day)}</div>`; lastDay = day; }
-      html += matchCard(m);
-    });
-    content.innerHTML = html;
-  }
-  stamp();
-}
-
+async function renderLive() { return renderMatches(); }
+async function renderFixtures() { return renderMatches(); }
+async function renderResults() { return renderMatches(); }
 async function renderLineups() {
   const now = Date.now();
   const days = [yyyymmdd(new Date(now)), yyyymmdd(new Date(now + 86400000))];
@@ -858,22 +863,20 @@ async function renderNews() {
 /* ---------- theme ---------- */
 function toggleTheme() {
   const cur = document.documentElement.getAttribute('data-theme');
-  const next = cur === 'light' ? '' : 'light';
-  if (next) document.documentElement.setAttribute('data-theme', next);
-  else document.documentElement.removeAttribute('data-theme');
-  localStorage.setItem('kzz-theme', next || 'dark');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  localStorage.setItem('kzz-theme', next);
   const btn = document.getElementById('themeBtn');
-  if (btn) btn.textContent = next === 'light' ? '☀️' : '🌙';
+  if (btn) btn.textContent = next === 'light' ? '🌙' : '☀️';
 }
 (function initTheme() {
   const saved = localStorage.getItem('kzz-theme');
-  if (saved === 'light') {
-    document.documentElement.setAttribute('data-theme', 'light');
-    document.addEventListener('DOMContentLoaded', () => {
-      const btn = document.getElementById('themeBtn');
-      if (btn) btn.textContent = '☀️';
-    });
-  }
+  const theme = saved === 'dark' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', theme);
+  document.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeBtn');
+    if (btn) btn.textContent = theme === 'light' ? '🌙' : '☀️';
+  });
 })();
 
 /* ---------- news search ---------- */
@@ -1195,155 +1198,264 @@ function teamDetailHtml(tid, mm, en, articles) {
     <button class="modal-close" onclick="closeModal()">✕ ပိတ်မယ်</button>`;
 }
 window.openTeamDetail = openTeamDetail;
+/* ---------- FotMob-style match detail (2026-12-21) ---------- */
+function fmDetailTab(name, btn) {
+  document.querySelectorAll('.fm-dtab').forEach((b) => b.classList.toggle('active', b === btn));
+  document.querySelectorAll('.fm-dpanel').forEach((p) => { p.style.display = p.dataset.panel === name ? '' : 'none'; });
+  const box = $('#modalBox');
+  if (box) box.scrollTop = 0;
+}
+window.fmDetailTab = fmDetailTab;
 function detailHtml(d) {
   const h = d.header || {};
-  const comps = (h.competitions && h.competitions[0] && h.competitions[0].competitors) || [];
+  const comp = (h.competitions && h.competitions[0]) || {};
+  const comps = comp.competitors || [];
   const side = (ha) => comps.find((x) => x.homeAway === ha) || {};
-  const nm = (x) => { const t = x.team || {}; const rec = t.id && TEAMS_MM[t.id]; return rec && rec.mm ? rec.mm : (t.shortDisplayName || t.displayName || ''); };
-  const sc = (x) => (x.score != null ? x.score : '–');
   const hm = side('home'), aw = side('away');
-  const st = (h.competitions && h.competitions[0] && h.competitions[0].status) || {};
-  const when = h.competitions && h.competitions[0] ? fmtDateTime(h.competitions[0].date) : '';
+  const tOf = (x) => x.team || {};
+  const nm = (x) => { const t = tOf(x); const rec = t.id && TEAMS_MM[t.id]; return rec && rec.mm ? rec.mm : (t.shortDisplayName || t.displayName || ''); };
+  const logoOf = (x) => { const t = tOf(x); return t.logo || (t.logos && t.logos[0] && t.logos[0].href) || ''; };
+  const st = comp.status || {};
+  const stateName = (st.type && st.type.state) || 'pre';
+  const statusTxt = stateName === 'in' ? (st.displayClock || 'LIVE') : stateName === 'post' ? 'FT' : fmtDateTime(comp.date);
   const gi = d.gameInfo || {};
   const venue = gi.venue ? `${gi.venue.fullName || ''}${gi.venue.address && gi.venue.address.city ? ' • ' + gi.venue.address.city : ''}` : '';
+  const homeId = String(tOf(hm).id || ''), awayId = String(tOf(aw).id || '');
 
-  // key events
+  const kevAll = (d.keyEvents || []).slice();
   const seenEv = new Set();
-  const kev = (d.keyEvents || []).filter((k) => {
-    const txt = (k.text || '').trim();
+  const kev = kevAll.filter((k) => {
     const ty = (k.type && k.type.type) || '';
-    if (!txt && ty !== 'halftime') return false;
-    const key = ((k.clock && k.clock.displayValue) || '') + '|' + ty + '|' + txt;
+    const key = ((k.clock && k.clock.displayValue) || '') + '|' + ty + '|' + (k.text || '');
     if (seenEv.has(key)) return false;
     seenEv.add(key);
     return true;
-  }).slice().reverse();
-  const evHtml = kev.length ? kev.map((k) => {
-    const clk = (k.clock && k.clock.displayValue) || '';
-    const ty = (k.type && k.type.type) || '';
-    if (ty === 'halftime' && !(k.text || '').trim()) return `<div class="ev-row"><span class="ev-min">${esc(clk)}</span><span class="ev-ic">⏸</span><span class="ev-txt">ပထမပိုင်း နားချိန် (HT)</span></div>`;
-    return `<div class="ev-row"><span class="ev-min">${esc(clk)}</span>${mmEvent(k)}</div>`;
-  }).join('') : '<div class="empty">အဖြစ်အပျက်မှတ်တမ်း မရှိသေးပါ။</div>';
+  });
+  const isGoal = (k) => /goal|penalty---scored/.test((k.type && k.type.type) || '') && k.scoringPlay !== false;
+  const goalsOf = (tid) => kev.filter((k) => isGoal(k) && String((k.team || {}).id || '') === tid);
+  const scorerLines = (tid) => goalsOf(tid).map((k) => {
+    const p = (k.participants && k.participants[0] && k.participants[0].athlete) || {};
+    const pen = /penalty/.test((k.type && k.type.type) || '') ? ' (P)' : '';
+    return `<div class="fm-scorer">⚽ ${esc(p.displayName || '')} ${esc((k.clock && k.clock.displayValue) || '')}${pen}</div>`;
+  }).join('');
 
-  // stats comparison
-  const bt = d.boxscore && d.boxscore.teams ? d.boxscore.teams : [];
-  const bh = bt.find((x) => x.homeAway === 'home') || {};
-  const ba = bt.find((x) => x.homeAway === 'away') || {};
+  let factsHtml = '';
+  let runH = 0, runA = 0;
+  const factRows = [];
+  kev.forEach((k) => {
+    const ty = (k.type && k.type.type) || '';
+    const clk = (k.clock && k.clock.displayValue) || '';
+    const tid = String((k.team || {}).id || '');
+    const parts = k.participants || [];
+    const p0 = (parts[0] && parts[0].athlete && parts[0].athlete.displayName) || '';
+    const p1 = (parts[1] && parts[1].athlete && parts[1].athlete.displayName) || '';
+    if (ty === 'halftime') {
+      factRows.push(`<div class="fm-fact-divider"><span>HT</span><b>${runH} - ${runA}</b></div>`);
+      return;
+    }
+    if (isGoal(k)) {
+      if (tid === homeId) runH++; else if (tid === awayId) runA++;
+      const pen = /penalty/.test(ty) ? ' (ပင်နယ်တီ)' : /own/.test(ty) ? ' (OG)' : '';
+      factRows.push(`<div class="fm-fact"><span class="fm-fact-min">${esc(clk)}</span><span class="fm-fact-ic">⚽</span><span class="fm-fact-txt"><b>${esc(p0)}</b>${pen}${p1 ? `<small>Assist: ${esc(p1)}</small>` : ''}</span><span class="fm-fact-score">(${runH} - ${runA})</span></div>`);
+      return;
+    }
+    if (ty === 'yellow-card' || ty === 'red-card') {
+      factRows.push(`<div class="fm-fact"><span class="fm-fact-min">${esc(clk)}</span><span class="fm-fact-ic"><span class="fm-cardicon ${ty === 'red-card' ? 'fm-red' : 'fm-yellow'}"></span></span><span class="fm-fact-txt"><b>${esc(p0)}</b><small>${ty === 'red-card' ? 'အနီကတ်' : 'အဝါကတ်'}</small></span></div>`);
+      return;
+    }
+    if (ty === 'substitution') {
+      factRows.push(`<div class="fm-fact"><span class="fm-fact-min">${esc(clk)}</span><span class="fm-fact-ic">🔁</span><span class="fm-fact-txt"><span class="fm-sub-in">▲ ${esc(p0)}</span><small class="fm-sub-out">▼ ${esc(p1)}</small></span></div>`);
+      return;
+    }
+    if (/penalty---(missed|saved)/.test(ty)) {
+      factRows.push(`<div class="fm-fact"><span class="fm-fact-min">${esc(clk)}</span><span class="fm-fact-ic">❌</span><span class="fm-fact-txt"><b>${esc(p0)}</b><small>ပင်နယ်တီ လွဲချော်</small></span></div>`);
+    }
+  });
+  if (stateName === 'post') factRows.push(`<div class="fm-fact-divider"><span>FT</span><b>${esc(hm.score != null ? hm.score : runH)} - ${esc(aw.score != null ? aw.score : runA)}</b></div>`);
+  factsHtml = factRows.length ? factRows.join('') : '<div class="fm-empty">အဖြစ်အပျက်မှတ်တမ်း မရှိသေးပါ။</div>';
+  if (venue) factsHtml += `<div class="fm-venue">🏟 ${esc(venue)}${gi.attendance ? ' • 👥 ' + Number(gi.attendance).toLocaleString() : ''}</div>`;
+
+  const commentary = (d.commentary || []).filter((c) => (c.text || '').trim());
+  let commHtml = '';
+  if (commentary.length) {
+    commHtml = commentary.slice().reverse().map((c) => {
+      const t = (c.time && c.time.displayValue) || '';
+      return `<div class="fm-comm"><span class="fm-fact-min">${esc(t)}</span><span class="fm-comm-txt">${esc(c.text)}</span></div>`;
+    }).join('');
+  }
+
+  const rosters = d.rosters || [];
+  const rosterOf = (tid) => rosters.find((r) => String((r.team || {}).id) === tid);
+  const posRank = (abbr) => {
+    const a = (abbr || '').toUpperCase();
+    if (a === 'G' || a === 'GK') return 0;
+    if (/^(LB|RB|CD|CB|WB|DF)/.test(a)) return 1;
+    if (/^DM/.test(a)) return 2;
+    if (/^(LM|RM|CM|MF|M$)/.test(a)) return 3;
+    if (/^AM/.test(a)) return 4;
+    return 5;
+  };
+  const posSide = (abbr) => {
+    const a = (abbr || '').toUpperCase();
+    if (/^L|-L$/.test(a)) return 0;
+    if (/^R|-R$/.test(a)) return 2;
+    return 1;
+  };
+  const pitchHtml = (r, fallback) => {
+    if (!r || !(r.roster || []).length) return `<div class="fm-lineup-team"><div class="fm-lineup-title">${esc(fallback)}</div><div class="fm-empty">လူစာရင်း မထွက်သေးပါ။</div></div>`;
+    const t = r.team || {};
+    const rec = t.id && TEAMS_MM[t.id];
+    const tnm = rec && rec.mm ? rec.mm : (t.shortDisplayName || t.displayName || fallback);
+    const starters = (r.roster || []).filter((p) => p.starter).slice()
+      .sort((a, b) => posRank(a.position && a.position.abbreviation) - posRank(b.position && b.position.abbreviation)
+        || posSide(a.position && a.position.abbreviation) - posSide(b.position && b.position.abbreviation));
+    const bench = (r.roster || []).filter((p) => !p.starter);
+    const form = (r.formation || '').split('-').map((n) => parseInt(n, 10)).filter((n) => n > 0);
+    const rowsCount = form.length && form.reduce((a, b) => a + b, 0) === starters.length - 1 ? [1].concat(form) : null;
+    let pitch = '';
+    if (rowsCount && starters.length >= 11) {
+      const chunks = [];
+      let pos = 0;
+      rowsCount.forEach((count) => { chunks.push(starters.slice(pos, pos + count)); pos += count; });
+      pitch = `<div class="fm-pitch">${chunks.slice().reverse().map((row) =>
+        `<div class="fm-pitch-row">${row.map((p) => {
+          const a = p.athlete || {};
+          const last = (a.displayName || '').split(' ').slice(-1)[0] || a.displayName || '';
+          return `<div class="fm-player"><span class="fm-player-dot">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-player-name">${esc(last)}</span></div>`;
+        }).join('')}</div>`).join('')}</div>`;
+    }
+    const listRows = starters.map((p) => {
+      const a = p.athlete || {};
+      const pid = a.id || '';
+      const nameHtml = pid ? `<button class="player-link" onclick="event.stopPropagation();openPlayerDetail('${esc(pid)}')">${esc(a.displayName || '')}</button>` : esc(a.displayName || '');
+      return `<div class="fm-lu-row"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-n">${nameHtml}</span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
+    }).join('');
+    const benchRows = bench.map((p) => {
+      const a = p.athlete || {};
+      return `<div class="fm-lu-row fm-bench"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-n">${esc(a.displayName || '')}</span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
+    }).join('');
+    return `<div class="fm-lineup-team">
+      <div class="fm-lineup-title">${esc(tnm)}${r.formation ? ` <span class="fm-form">${esc(r.formation)}</span>` : ''}</div>
+      ${pitch}
+      <div class="fm-lu-list">${listRows}</div>
+      ${benchRows ? `<div class="fm-lu-sec">အရံခုံ</div><div class="fm-lu-list">${benchRows}</div>` : ''}
+    </div>`;
+  };
+  const lineupHtml = pitchHtml(rosterOf(homeId), nm(hm)) + pitchHtml(rosterOf(awayId), nm(aw));
+
+  let tableHtml = '';
+  const groups = (d.standings && d.standings.groups) || [];
+  const entries = (groups[0] && groups[0].standings && groups[0].standings.entries) || [];
+  if (entries.length) {
+    const stat = (e, n) => { const s = (e.stats || []).find((x) => x.name === n); return s ? s.displayValue : '–'; };
+    tableHtml = `<div class="fm-table-title">${esc((d.standings && d.standings.header) || 'အဆင့်ဇယား')}</div>
+    <table class="fm-table"><thead><tr><th>#</th><th class="fm-tl">အသင်း</th><th>ပွဲ</th><th>GD</th><th>မှတ်</th></tr></thead><tbody>${
+      entries.map((e) => {
+        const hl = String(e.id) === homeId || String(e.id) === awayId;
+        const rec = e.id && TEAMS_MM[e.id];
+        const tn = rec && rec.mm ? rec.mm : e.team;
+        return `<tr class="${hl ? 'fm-table-hl' : ''}"><td>${esc(stat(e, 'rank'))}</td><td class="fm-tl">${esc(tn)}</td><td>${esc(stat(e, 'gamesPlayed'))}</td><td>${esc(stat(e, 'pointDifferential'))}</td><td><b>${esc(stat(e, 'points'))}</b></td></tr>`;
+      }).join('')
+    }</tbody></table>`;
+  }
+
+  const bt = (d.boxscore && d.boxscore.teams) || [];
+  const bh = bt.find((x) => String((x.team || {}).id) === homeId) || bt[0] || {};
+  const ba = bt.find((x) => String((x.team || {}).id) === awayId) || bt[1] || {};
   const statVal = (t, n) => { const s = (t.statistics || []).find((x) => x.name === n); return s ? s.displayValue : null; };
   const STAT_DEFS = [
     ['possessionPct', 'ဘောလုံးပိုင်ဆိုင်မှု %'], ['totalShots', 'စုစုပေါင်းကန်ချက်'],
-    ['shotsOnTarget', 'ဂိုးပေါက်တည့်ကန်ချက်'], ['wonCorners', 'ကော်နာ'],
-    ['foulsCommitted', 'ပြစ်ဒဏ်'], ['offsides', 'အော့ဖ်ဆိုဒ်'],
-    ['saves', 'ဂိုးသမားကာကွယ်မှု'], ['yellowCards', 'အဝါကတ်'],
+    ['shotsOnTarget', 'ဂိုးပေါက်တည့်'], ['blockedShots', 'ပိတ်ဆို့ခံရ'],
+    ['wonCorners', 'ကော်နာ'], ['foulsCommitted', 'ပြစ်ဒဏ်'],
+    ['offsides', 'အော့ဖ်ဆိုဒ်'], ['saves', 'ဂိုးသမားကာကွယ်'],
+    ['accuratePasses', 'တိကျသော ပေးပို့မှု'], ['totalPasses', 'ပေးပို့မှု စုစုပေါင်း'],
+    ['yellowCards', 'အဝါကတ်'], ['redCards', 'အနီကတ်'],
   ];
   let statsHtml = '';
   STAT_DEFS.forEach(([key, label]) => {
     const hv = statVal(bh, key), av = statVal(ba, key);
     if (hv == null && av == null) return;
-    statsHtml += `<div class="stat-row"><span class="stat-v">${esc(hv == null ? '–' : hv)}</span><span class="stat-l">${esc(label)}</span><span class="stat-v">${esc(av == null ? '–' : av)}</span></div>`;
+    const hn = parseFloat(hv) || 0, an = parseFloat(av) || 0;
+    const tot = hn + an;
+    const hp = tot > 0 ? Math.round((hn / tot) * 100) : 50;
+    statsHtml += `<div class="fm-stat">
+      <div class="fm-stat-top"><b>${esc(hv == null ? '–' : hv)}</b><span>${esc(label)}</span><b>${esc(av == null ? '–' : av)}</b></div>
+      <div class="fm-stat-bar"><span class="fm-stat-home" style="width:${hp}%"></span><span class="fm-stat-away" style="width:${100 - hp}%"></span></div>
+    </div>`;
   });
-  if (!statsHtml) statsHtml = '<div class="empty">စာရင်းအင်း မရှိသေးပါ။</div>';
+  if (!statsHtml) statsHtml = '<div class="fm-empty">စာရင်းအင်း မရှိသေးပါ။</div>';
 
-  // lineups — always home side first, away side second (never one side only)
-  const rosters = d.rosters || [];
-  const homeId = hm && hm.team ? String(hm.team.id) : '';
-  const awayId = aw && aw.team ? String(aw.team.id) : '';
-  const homeR = rosters.find((r) => String((r.team || {}).id) === homeId);
-  const awayR = rosters.find((r) => String((r.team || {}).id) === awayId);
-  const otherR = rosters.filter((r) => r !== homeR && r !== awayR);
-  const ordered = [homeR, awayR].concat(otherR);
-  const pRow = (p) => {
-    const a = p.athlete || {};
-    const pos = p.position ? ` <span class="pos">${esc(p.position.abbreviation || '')}</span>` : '';
-    const pid = a.id || '';
-    const nm = esc(a.displayName || a.shortName || '');
-    const nmHtml = pid ? `<button class="player-link" onclick="event.stopPropagation();openPlayerDetail('${esc(pid)}')">${nm}</button>` : `<span>${nm}</span>`;
-    return `<div class="lu-row"><span class="lu-j">${esc(p.jersey != null ? p.jersey : '')}</span>${nmHtml}${pos}</div>`;
-  };
-  const teamBlock = (r, sideLabel, fallbackName) => {
-    if (!r) return `<div class="lu-team"><div class="lu-title">${sideLabel} ${esc(fallbackName)}</div><div class="empty">လူစာရင်း မထွက်သေးပါ။</div></div>`;
-    const t = r.team || {};
-    const rec = t.id && TEAMS_MM[t.id];
-    const tnm = rec && rec.mm ? rec.mm : (t.shortDisplayName || t.displayName || '');
-    const starters = (r.roster || []).filter((p) => p.starter);
-    const subs = (r.roster || []).filter((p) => !p.starter);
-    return `<div class="lu-team"><div class="lu-title">${sideLabel} ${esc(tnm)}${r.formation ? ` <span class="form">(${esc(r.formation)})</span>` : ''}</div>
-      <div class="lu-sec">ပွဲထွက်လူစာရင်း</div>${starters.map(pRow).join('') || '<div class="empty">—</div>'}
-      ${subs.length ? `<div class="lu-sec">အရံခုံ</div>${subs.map(pRow).join('')}` : ''}</div>`;
-  };
-  const lineupHtml = ordered.map((r, i) => teamBlock(r, i === 0 ? '🏠' : (i === 1 ? '✈️' : ''), i === 0 ? nm(hm) : (i === 1 ? nm(aw) : ''))).join('');
-  const lineups = lineupHtml ? `<div class="lu-cols">${lineupHtml}</div>` : '<div class="empty">လူစာရင်း မရှိသေးပါ။</div>';
-
-  // head-to-head from lastFiveGames
   let h2hHtml = '';
-  const lfg = d.lastFiveGames || [];
-  if (lfg.length >= 2) {
-    const tA = lfg[0].team || {}, tB = lfg[1].team || {};
-    const idA = tA.id, idB = tB.id;
-    const h2hGames = [];
-    for (const tg of lfg) {
-      for (const ev of (tg.events || [])) {
-        const opp = ev.opponent || {};
-        const myId = tg.team && tg.team.id;
-        const oppId = opp.id;
-        if ((myId === idA && oppId === idB) || (myId === idB && oppId === idA)) {
-          if (!h2hGames.find((g) => g.id === ev.id)) {
-            h2hGames.push({
-              id: ev.id,
-              date: (ev.gameDate || '').slice(0, 10),
-              score: ev.score || '',
-              comp: ev.competitionName || '',
-              homeId: ev.homeTeamId, awayId: ev.awayTeamId,
-              homeScore: ev.homeTeamScore, awayScore: ev.awayTeamScore,
-            });
-          }
+  const series = (d.seasonseries || []).find((s) => s.type === 'head-to-head') || (d.seasonseries || [])[0];
+  const h2hEvents = (series && series.events) || [];
+  if (h2hEvents.length) {
+    let wH = 0, wA = 0, dr = 0;
+    const rows = h2hEvents.map((ev) => {
+      const cs = ev.competitors || [];
+      const hc = cs.find((c) => c.homeAway === 'home') || cs[0] || {};
+      const ac = cs.find((c) => c.homeAway === 'away') || cs[1] || {};
+      const hs = parseInt(hc.score, 10), as2 = parseInt(ac.score, 10);
+      if (!Number.isNaN(hs) && !Number.isNaN(as2)) {
+        if (hs === as2) dr++;
+        else {
+          const winnerId = hs > as2 ? String((hc.team || {}).id) : String((ac.team || {}).id);
+          if (winnerId === homeId) wH++; else if (winnerId === awayId) wA++;
         }
       }
-    }
-    h2hGames.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
-    const recent = h2hGames.slice(0, 5);
-    if (recent.length) {
-      let wA = 0, wB = 0, dr = 0;
-      const rows = recent.map((g) => {
-        const hs = parseInt(g.homeScore, 10), as = parseInt(g.awayScore, 10);
-        let res = '';
-        if (!isNaN(hs) && !isNaN(as)) {
-          if (hs === as) { dr++; res = '🤝'; }
-          else if ((g.homeId === idA && hs > as) || (g.awayId === idA && as > hs)) { wA++; res = '✅'; }
-          else { wB++; res = '❌'; }
-        }
-        const hn = g.homeId === idA ? nm(hm) : (g.homeId === idB ? nm(aw) : '');
-        const an = g.awayId === idA ? nm(hm) : (g.awayId === idB ? nm(aw) : '');
-        return `<div class="h2h-row"><span class="h2h-date">${esc(g.date)}</span><span class="h2h-match">${esc(hn)} ${esc(g.homeScore || '?')} - ${esc(g.awayScore || '?')} ${esc(an)}</span><span>${res}</span></div>`;
-      }).join('');
-      const nmA = nm(hm), nmB = nm(aw);
-      h2hHtml = `<div class="modal-sec-title">🆚 ထိပ်တိုက်တွေ့ဆုံမှု (နောက်ဆုံး ${recent.length} ပွဲ)</div>
-      <div class="h2h-summary">${esc(nmA)} ${wA} နိုင်ပွဲ • သရေ ${dr} • ${esc(nmB)} ${wB} နိုင်ပွဲ</div>
-      <div class="h2h-list">${rows}</div>`;
-    } else {
-      h2hHtml = `<div class="modal-sec-title">🆚 ထိပ်တိုက်တွေ့ဆုံမှု</div><div class="empty">နောက်ဆုံး ၅ ပွဲမှာ ထိပ်တိုက်မတွေ့ခဲ့ပါ။</div>`;
-    }
+      const date = (ev.date || '').slice(0, 10);
+      const hn = (hc.team || {}).displayName || '';
+      const an = (ac.team || {}).displayName || '';
+      return `<div class="fm-h2h-row"><span class="fm-h2h-date">${esc(date)}</span><span class="fm-h2h-match">${esc(hn)} <b>${esc(hc.score != null ? hc.score : '?')} - ${esc(ac.score != null ? ac.score : '?')}</b> ${esc(an)}</span></div>`;
+    }).join('');
+    const tot = wH + dr + wA || 1;
+    h2hHtml = `<div class="fm-h2h-sum">
+      <div><b>${wH}</b><span>${esc(nm(hm))} နိုင်</span></div>
+      <div><b>${dr}</b><span>သရေ</span></div>
+      <div><b>${wA}</b><span>${esc(nm(aw))} နိုင်</span></div>
+    </div>
+    <div class="fm-stat-bar fm-h2h-bar"><span class="fm-stat-home" style="width:${Math.round((wH / tot) * 100)}%"></span><span class="fm-h2h-draw" style="width:${Math.round((dr / tot) * 100)}%"></span><span class="fm-stat-away" style="width:${Math.round((wA / tot) * 100)}%"></span></div>
+    ${rows}`;
+  } else {
+    h2hHtml = '<div class="fm-empty">ထိပ်တိုက်တွေ့ဆုံမှု မှတ်တမ်း မရှိပါ။</div>';
   }
 
-  const matchDate = h.competitions && h.competitions[0] && h.competitions[0].date;
-  const modalWhen = matchDate ? fmtDateTime(matchDate) : ((st.type && st.type.shortDetail) || when || 'VS');
-  return `
-    <div class="modal-head">
-      <div class="modal-teams">
-        <div class="modal-team"><span>${esc(nm(hm))}</span><b>${esc(sc(hm))}</b></div>
-        <div class="modal-vs">${esc(modalWhen)}</div>
-        <div class="modal-team"><b>${esc(sc(aw))}</b><span>${esc(nm(aw))}</span></div>
-      </div>
-      ${venue ? `<div class="modal-venue">🏟 ${esc(venue)}${gi.attendance ? ' • 👥 ' + Number(gi.attendance).toLocaleString() : ''}</div>` : ''}
-      <button class="modal-close" onclick="closeModal()">✕ ပိတ်မယ်</button>
+  const tabs = [
+    ['facts', 'အဖြစ်အပျက်', factsHtml],
+    ...(commHtml ? [['commentary', 'Commentary', commHtml]] : []),
+    ['lineup', 'လူစာရင်း', lineupHtml],
+    ...(tableHtml ? [['table', 'အဆင့်', tableHtml]] : []),
+    ['stats', 'စာရင်း', statsHtml],
+    ['h2h', 'H2H', h2hHtml],
+  ];
+  const leagueMeta = LEAGUES.find((l) => l.id === (EVENT_LEAGUE[comp.id] || state.league));
+  return `<div class="fm-detail">
+    <div class="fm-detail-top">
+      <button class="fm-back" onclick="closeModal()" aria-label="နောက်သို့">←</button>
+      <span class="fm-detail-league">${leagueMeta ? esc(leagueMeta.icon + ' ' + leagueMeta.mm) : '⚽ ပွဲအသေးစိတ်'}</span>
+      <span class="fm-detail-spacer"></span>
     </div>
-    <div class="modal-sec-title">📝 အဖြစ်အပျက်များ</div>
-    <div class="ev-list">${evHtml}</div>
-    <div class="modal-sec-title">📊 စာရင်းအနှိုင်း</div>
-    <div class="stat-list">${statsHtml}</div>
-    <div class="modal-sec-title">👥 လူစာရင်း</div>
-    ${lineups}
-    ${h2hHtml}`;
+    <div class="fm-detail-head">
+      <div class="fm-detail-side">
+        ${logoOf(hm) ? `<img class="fm-detail-crest" src="${esc(logoOf(hm))}" alt="">` : ''}
+        <div class="fm-detail-name">${esc(nm(hm))}</div>
+        ${scorerLines(homeId)}
+      </div>
+      <div class="fm-detail-mid">
+        <div class="fm-detail-score">${esc(hm.score != null ? hm.score : '–')} - ${esc(aw.score != null ? aw.score : '–')}</div>
+        <div class="fm-detail-status${stateName === 'in' ? ' fm-live-txt' : ''}">${esc(statusTxt)}</div>
+      </div>
+      <div class="fm-detail-side">
+        ${logoOf(aw) ? `<img class="fm-detail-crest" src="${esc(logoOf(aw))}" alt="">` : ''}
+        <div class="fm-detail-name">${esc(nm(aw))}</div>
+        ${scorerLines(awayId)}
+      </div>
+    </div>
+    <nav class="fm-dtabs">${tabs.map(([id, label], i) =>
+      `<button class="fm-dtab${i === 0 ? ' active' : ''}" onclick="fmDetailTab('${id}', this)">${esc(label)}</button>`).join('')}
+    </nav>
+    ${tabs.map(([id, label, html], i) =>
+      `<div class="fm-dpanel" data-panel="${id}"${i === 0 ? '' : ' style="display:none"'}>${html}</div>`).join('')}
+  </div>`;
 }
 
 /* ---------- goal alerts for favorite team ---------- */
@@ -1606,7 +1718,7 @@ window.addEventListener('popstate', (e) => {
     if (now - lastGuardBackAt < 2500) { try { history.back(); } catch (err) {} return; }
     lastGuardBackAt = now;
     showBackToast();
-    try { history.pushState({ kzzRoot: 1 }, '', '#live'); } catch (err) {}
+    try { history.pushState({ kzzRoot: 1 }, '', '#today'); } catch (err) {}
   }
 });
 
@@ -1623,15 +1735,22 @@ const SUBTAB_LABELS = {
   live: '🔴 Live', today: '📅 ဒီနေ့', fixtures: 'ပွဲစဉ်', results: '✅ ရလဒ်',
   news: '📰 သတင်း', transfers: '🔄 အပြောင်းအရွှေ့', analyses: '📝 သုံးသပ်ချက်',
 };
-const lastGroupTab = { matches: 'live', news: 'news' };
+const lastGroupTab = { matches: 'today', news: 'news' };
 function groupOfTab(tab) {
   for (const g of Object.keys(TAB_GROUPS)) if (TAB_GROUPS[g].includes(tab)) return g;
   return 'matches';
 }
+const tabScroll = {};
 function goTab(tab) {
+  tabScroll[state.tab] = window.scrollY;
   state.tab = tab; searchActive = false;
+  if (tab === 'live') { state.liveOnly = true; state.matchDay = 0; }
+  else if (tab === 'today') { state.liveOnly = false; state.matchDay = 0; }
+  else if (tab === 'fixtures') { state.liveOnly = false; state.matchDay = 1; }
+  else if (tab === 'results') { state.liveOnly = false; state.matchDay = -1; }
   try { location.hash = state.tab; } catch (e) {}
-  buildTabs(); loadTab();
+  buildTabs();
+  requestAnimationFrame(() => loadTab());
 }
 function buildTabs() {
   const group = groupOfTab(state.tab);
@@ -1647,6 +1766,11 @@ function buildTabs() {
   });
   const bar = document.getElementById('subTabBar');
   if (!bar) return;
+  if (group === 'matches') {
+    bar.style.display = '';
+    bar.innerHTML = `<button class="fm-livepill${state.liveOnly ? ' active' : ''}" onclick="fmToggleLive()"><span class="fm-livedot"></span>Live</button>` + fmDateStripHtml();
+    return;
+  }
   const subs = TAB_GROUPS[group];
   if (!subs || subs.length < 2) { bar.innerHTML = ''; bar.style.display = 'none'; return; }
   bar.style.display = '';
@@ -1662,8 +1786,8 @@ function armAutoRefresh() {
   if (state.timer) { clearInterval(state.timer); state.timer = null; }
   if (state.chatTimer) { clearInterval(state.chatTimer); state.chatTimer = null; }
   armClockTicker(false);
-  if (state.tab === 'live' || state.tab === 'today') {
-    if (state.tab === 'live') armClockTicker(true);
+  if (['live', 'today', 'fixtures', 'results'].includes(state.tab)) {
+    armClockTicker(true);
     const t = state.tab;
     state.timer = setInterval(() => { if (state.tab === t) loadTab(true); }, 60000);
   }
@@ -1877,8 +2001,10 @@ window.sendChat = sendChat;
 
 async function loadTab(quiet) {
   buildTabs();
-  if (!quiet) showLoading();
-  const keepY = quiet ? window.scrollY : 0;
+  const hasContent = content.innerHTML.trim() && !content.querySelector('.loading');
+  if (!quiet && !hasContent) showLoading();
+  if (!quiet && hasContent) content.classList.add('content-loading');
+  const keepY = quiet ? window.scrollY : (tabScroll[state.tab] || 0);
   armAutoRefresh();
   try {
     if (state.tab === 'live') await renderLive();
@@ -1896,39 +2022,13 @@ async function loadTab(quiet) {
   } catch (e) {
     if (!quiet) showError();
   }
-  if (quiet && keepY) window.scrollTo(0, keepY);
+  content.classList.remove('content-loading');
+  if (keepY) window.scrollTo(0, keepY);
+  else if (!quiet) window.scrollTo(0, 0);
 }
 
 /* ---------- today: live + today's fixtures + today's results, one screen ---------- */
-async function renderToday() {
-  const todayKey = yyyymmdd(new Date());
-  const ydayKey = yyyymmdd(new Date(Date.now() - 86400000));
-  const boards = await Promise.all([todayKey, ydayKey].map((ds) => fetchMerged(ds).catch(() => [])));
-  const seen = new Set(); const matches = [];
-  boards.forEach((evts) => evts.forEach((e) => {
-    const m = parseMatch(e);
-    if (!seen.has(m.id)) { seen.add(m.id); matches.push(m); }
-  }));
-  const ymdKey = (iso) => { const p = yangonParts(new Date(iso)); return `${p.year}${p.month}${p.day}`; };
-  const todays = matches.filter((m) => ymdKey(m.date) === todayKey)
-    .filter((m) => state.league === 'all' || EVENT_LEAGUE[m.id] === state.league);
-  const byDate = (a, b) => new Date(a.date) - new Date(b.date);
-  const live = todays.filter((m) => m.state === 'in').sort(byDate);
-  const upcoming = todays.filter((m) => m.state === 'pre').sort(byDate);
-  const done = todays.filter((m) => m.state === 'post').sort(byDate);
-  let html = `<h2 class="section-title">📅 ဒီနေ့ — ${leagueName()} — ${esc(fmtDate(new Date().toISOString()))}</h2>`;
-  html += `<div class="refresh-line">စက္ကန့် ၆၀ တိုင်း အလိုအလျောက် ပြန်ဆွဲမယ်<button onclick="loadTab()">🔄 ယခုပြန်ဆွဲမယ်</button></div>`;
-  if (!todays.length) {
-    html += `<div class="empty">ဒီနေ့ ပွဲစဉ် မတွေ့ပါ။<br>ပွဲစဉ် tab မှာ လာမယ့်ပွဲတွေ ကြည့်နိုင်ပါတယ်။</div>`;
-  } else {
-    if (live.length) html += `<div class="date-group">🔴 အခု ကစားနေတယ် (${live.length} ပွဲ)</div>` + live.map(matchCard).join('');
-    if (upcoming.length) html += `<div class="date-group">🕐 ဒီနေ့ လာမယ့်ပွဲများ (${upcoming.length} ပွဲ)</div>` + upcoming.map(matchCard).join('');
-    if (done.length) html += `<div class="date-group">✅ ဒီနေ့ ပြီးသွားတဲ့ပွဲများ (${done.length} ပွဲ)</div>` + done.map(matchCard).join('');
-  }
-  content.innerHTML = html;
-  stamp();
-}
-
+async function renderToday() { return renderMatches(); }
 /* ---------- transfers ---------- */
 async function renderTransfers() {
   let data = null;
@@ -1997,16 +2097,16 @@ window.doSearch = doSearch;
 
 try {
   const h = (location.hash || '').replace('#', '');
-  if (VALID_TABS.includes(h)) state.tab = h;
-  history.replaceState({ kzzGuard: 1 }, '', '#live');
-  history.pushState({ kzzRoot: 1 }, '', '#live');
-  if (state.tab !== 'live') history.pushState(null, '', '#' + state.tab);
+  if (VALID_TABS.includes(h)) { state.tab = h; if (h === 'live') state.liveOnly = true; if (h === 'fixtures') state.matchDay = 1; if (h === 'results') state.matchDay = -1; }
+  history.replaceState({ kzzGuard: 1 }, '', '#today');
+  history.pushState({ kzzRoot: 1 }, '', '#today');
+  if (state.tab !== 'today') history.pushState(null, '', '#' + state.tab);
 } catch (e) {}
 window.addEventListener('hashchange', () => {
   try {
     let h = (location.hash || '').replace('#', '');
-    if (!VALID_TABS.includes(h)) h = 'live';
-    if (h !== state.tab) { state.tab = h; searchActive = false; buildTabs(); loadTab(); }
+    if (!VALID_TABS.includes(h)) h = 'today';
+    if (h !== state.tab) { goTab(h); }
   } catch (e) {}
 });
 buildLeagues();
