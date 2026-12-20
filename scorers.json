@@ -6,36 +6,36 @@
     "rank": 1,
     "player": "Erling Haaland",
     "team": "မန်စီးတီး",
-    "goals": 13,
+    "goals": 15,
     "pid": "253989"
    },
    {
     "rank": 2,
+    "player": "Dominic Calvert-Lewin",
+    "team": "လိဒ်စ်ယူနိုက်တက်",
+    "goals": 9,
+    "pid": "197717"
+   },
+   {
+    "rank": 3,
     "player": "Nicolas Jackson",
     "team": "အက်စတွန်ဗီလာ",
     "goals": 9,
     "pid": "308524"
    },
    {
-    "rank": 3,
-    "player": "Dominic Calvert-Lewin",
-    "team": "လိဒ်စ်ယူနိုက်တက်",
-    "goals": 7,
-    "pid": "197717"
+    "rank": 4,
+    "player": "Harvey Barnes",
+    "team": "နယူးကာဆယ်",
+    "goals": 8,
+    "pid": "243386"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player": "Thierno Barry",
     "team": "အဲဗာတန်",
     "goals": 7,
     "pid": "301166"
-   },
-   {
-    "rank": 5,
-    "player": "Oliver McBurnie",
-    "team": "ဟားလ်စီးတီး",
-    "goals": 7,
-    "pid": "193010"
    },
    {
     "rank": 6,
@@ -46,31 +46,31 @@
    },
    {
     "rank": 7,
-    "player": "Morgan Rogers",
-    "team": "အက်စတွန်ဗီလာ",
-    "goals": 6,
-    "pid": "265653"
+    "player": "Oliver McBurnie",
+    "team": "ဟားလ်စီးတီး",
+    "goals": 7,
+    "pid": "193010"
    },
    {
     "rank": 8,
-    "player": "Harvey Barnes",
-    "team": "နယူးကာဆယ်",
-    "goals": 6,
-    "pid": "243386"
-   },
-   {
-    "rank": 9,
     "player": "Evanilson",
     "team": "ဘုန်းမောက်",
     "goals": 6,
     "pid": "102368"
    },
    {
-    "rank": 10,
+    "rank": 9,
     "player": "Marcus Tavernier",
     "team": "ဘုန်းမောက်",
     "goals": 6,
     "pid": "243364"
+   },
+   {
+    "rank": 10,
+    "player": "Morgan Rogers",
+    "team": "အက်စတွန်ဗီလာ",
+    "goals": 6,
+    "pid": "265653"
    }
   ],
   "esp.1": [
@@ -392,45 +392,45 @@
    },
    {
     "rank": 5,
+    "player": "Milan Zonneveld",
+    "team": "စပါတာရော့တာဒမ်",
+    "goals": 9,
+    "pid": "324585"
+   },
+   {
+    "rank": 6,
     "player": "Wout Weghorst",
     "team": "ထွမ်တေး",
     "goals": 9,
     "pid": "177042"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Julian Brandt",
     "team": "အေဂျက်စ်",
     "goals": 9,
     "pid": "197628"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Tolu Arokodare",
     "team": "အေဂျက်စ်",
     "goals": 9,
     "pid": "305372"
    },
    {
-    "rank": 8,
+    "rank": 9,
+    "player": "Mexx Meerdink",
+    "team": "အဲဇက်အယ်လ်ခ်မား",
+    "goals": 8,
+    "pid": "332465"
+   },
+   {
+    "rank": 10,
     "player": "Rafik El Arguioui",
     "team": "ကမ်ဘူး",
     "goals": 8,
     "pid": "337056"
-   },
-   {
-    "rank": 9,
-    "player": "Guus Til",
-    "team": "ပီအက်စ်ဗီ",
-    "goals": 8,
-    "pid": "240965"
-   },
-   {
-    "rank": 10,
-    "player": "Milan Zonneveld",
-    "team": "စပါတာရော့တာဒမ်",
-    "goals": 8,
-    "pid": "324585"
    }
   ],
   "por.1": [
@@ -654,73 +654,73 @@
   "eng.1": [
    {
     "rank": 1,
+    "player": "Florian Wirtz",
+    "team": "လီဗာပူး",
+    "assists": 6,
+    "pid": "303748"
+   },
+   {
+    "rank": 2,
     "player": "Declan Rice",
     "team": "အာဆင်နယ်",
     "assists": 6,
     "pid": "238262"
    },
    {
-    "rank": 2,
+    "rank": 3,
     "player": "Evanilson",
     "team": "ဘုန်းမောက်",
     "assists": 5,
     "pid": "102368"
    },
    {
-    "rank": 3,
-    "player": "Florian Wirtz",
-    "team": "လီဗာပူး",
+    "rank": 4,
+    "player": "Josko Gvardiol",
+    "team": "မန်စီးတီး",
     "assists": 5,
-    "pid": "303748"
+    "pid": "299910"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player": "John McGinn",
     "team": "အက်စတွန်ဗီလာ",
     "assists": 5,
     "pid": "162843"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player": "Pedro Neto",
     "team": "ချယ်လ်ဆီး",
     "assists": 5,
     "pid": "256115"
    },
    {
-    "rank": 6,
+    "rank": 7,
+    "player": "Bradley Barcola",
+    "team": "လီဗာပူး",
+    "assists": 5,
+    "pid": "328238"
+   },
+   {
+    "rank": 8,
     "player": "Johan Manzambi",
     "team": "အက်စတွန်ဗီလာ",
     "assists": 5,
     "pid": "386992"
    },
    {
-    "rank": 7,
+    "rank": 9,
     "player": "Pascal Gross",
     "team": "ဘရိုက်တန်",
     "assists": 4,
     "pid": "132659"
    },
    {
-    "rank": 8,
+    "rank": 10,
     "player": "Diego Gómez",
     "team": "ဘရိုက်တန်",
     "assists": 4,
     "pid": "192278"
-   },
-   {
-    "rank": 9,
-    "player": "Josko Gvardiol",
-    "team": "မန်စီးတီး",
-    "assists": 4,
-    "pid": "299910"
-   },
-   {
-    "rank": 10,
-    "player": "Morgan Gibbs-White",
-    "team": "နော်တင်ဟမ်ဖောရက်စ်",
-    "assists": 4,
-    "pid": "243396"
    }
   ],
   "esp.1": [
@@ -1056,24 +1056,24 @@
    },
    {
     "rank": 7,
+    "player": "Mateo Chávez",
+    "team": "အဲဇက်အယ်လ်ခ်မား",
+    "assists": 5,
+    "pid": "379193"
+   },
+   {
+    "rank": 8,
     "player": "Patrick Brouwer",
     "team": "တဲလ်စတာ",
     "assists": 5,
     "pid": "306445"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Mathis Suray",
     "team": "ဂိုးအဟက်အီးဂဲလ်",
     "assists": 5,
     "pid": "308091"
-   },
-   {
-    "rank": 9,
-    "player": "Mateo Chávez",
-    "team": "အဲဇက်အယ်လ်ခ်မား",
-    "assists": 5,
-    "pid": "379193"
    },
    {
     "rank": 10,
