@@ -1230,73 +1230,73 @@
   "uefa.europa": [
    {
     "rank": 1,
-    "player": "–",
+    "player": "Mikel Oyarzabal",
     "team": "ရီးရဲလ်ဆိုစီဒက်",
     "assists": 4,
-    "pid": ""
+    "pid": "229018"
    },
    {
     "rank": 2,
-    "player": "–",
+    "player": "Omari Hutchinson",
     "team": "အေစီမီလန်",
     "assists": 4,
-    "pid": ""
+    "pid": "322771"
    },
    {
     "rank": 3,
-    "player": "–",
+    "player": "Nicolaos Athanasiou",
     "team": "အိုအက်ဖ်အိုင်ခရီးတ်",
     "assists": 3,
-    "pid": ""
+    "pid": "312967"
    },
    {
     "rank": 4,
-    "player": "–",
+    "player": "Louis Patris",
     "team": "ယူနီယံစိန့်ဂီလွိုင်",
     "assists": 3,
-    "pid": ""
+    "pid": "306031"
    },
    {
     "rank": 5,
-    "player": "–",
+    "player": "Javier Vazquez",
     "team": "တိုရေးရင်ဆီ",
     "assists": 3,
-    "pid": ""
+    "pid": "266780"
    },
    {
     "rank": 6,
-    "player": "–",
+    "player": "Kristoffer Zachariassen",
     "team": "ဖီရန်စဗာရို့စ်",
     "assists": 3,
-    "pid": ""
+    "pid": "253991"
    },
    {
     "rank": 7,
-    "player": "–",
+    "player": "Tim Lemperle",
     "team": "ဟော့ဖန်ဟိမ်း",
     "assists": 3,
-    "pid": ""
+    "pid": "303792"
    },
    {
     "rank": 8,
-    "player": "–",
+    "player": "Junior Olaitan",
     "team": "ဘီရှစ်တပ်စ်",
     "assists": 3,
-    "pid": ""
+    "pid": "319985"
    },
    {
     "rank": 9,
-    "player": "–",
+    "player": "Randal Kolo Muani",
     "team": "ဂျူဗင်တပ်စ်",
     "assists": 3,
-    "pid": ""
+    "pid": "252971"
    },
    {
     "rank": 10,
-    "player": "–",
+    "player": "Andrej Kramaric",
     "team": "ဟော့ဖန်ဟိမ်း",
     "assists": 3,
-    "pid": ""
+    "pid": "139520"
    }
   ]
  }
