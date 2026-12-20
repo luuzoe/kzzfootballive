@@ -1046,3 +1046,17 @@ body { background: var(--fm-bg); color: var(--fm-text); }
 @media (prefers-reduced-motion: reduce) {
   .fm-livedot,.fm-pill-live,.fm-goal-flash,.fm-goal-flash .fm-score,.fm-crest,.fm-detail-crest,.fm-skel-line { animation: none !important; }
 }
+
+/* multi-follow + bell + player club (2026-12-21) */
+.fav-bar { flex-wrap: wrap; }
+#favChips { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.fav-chip { display: inline-flex; align-items: center; gap: 4px; background: #ffffff; border: 1px solid var(--line, #ddd); border-radius: 999px; padding: 2px 6px 2px 10px; font-size: 0.8rem; }
+.fav-chip button { font-size: 0.75rem; padding: 2px 4px; }
+#bellBtn { font-size: 1.05rem; }
+#bellBtn.bell-on { filter: none; }
+.follow-btn { margin-top: 8px; border: 1px solid var(--line, #ccc); background: #fff; border-radius: 999px; padding: 6px 14px; font-size: 0.85rem; cursor: pointer; }
+.follow-btn.following { background: #e9f7ee; border-color: #2e9e5b; color: #146c3c; }
+.player-club { display: flex; align-items: center; gap: 6px; margin-top: 4px; font-weight: 600; }
+.player-club-logo { width: 22px; height: 22px; object-fit: contain; }
+.player-stats { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 480px) { .player-stats { grid-template-columns: repeat(3, 1fr); } }

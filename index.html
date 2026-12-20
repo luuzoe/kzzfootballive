@@ -26,7 +26,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <script>try{if(localStorage.getItem("kzz-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
-<link rel="stylesheet" href="styles.css?v=745">
+<link rel="stylesheet" href="styles.css?v=746">
 <!-- Google tag (gtag.js) -->
 <script>window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-JP9TEN30QK';document.head.appendChild(s);},1500);});</script>
 <script>
@@ -61,8 +61,10 @@
 
 <div class="fav-bar" id="favBar">
   <span>⭐ အကြိုက်ဆုံး:</span>
-  <select id="favSelect"><option value="">— ရွေးပါ —</option></select>
-  <button id="favClear" title="ဖျက်မယ်" style="display:none">✕</button>
+  <select id="favSelect"><option value="">— အသင်း ထပ်ထည့်မယ် —</option></select>
+  <button id="bellBtn" onclick="toggleGoalNotify()" title="ဂိုး notification">🔕</button>
+  <button id="favClear" title="အကုန်ဖျက်မယ်" style="display:none">✕</button>
+  <span id="favChips"></span>
 </div>
 
 <div class="modal-backdrop" id="modalBackdrop" style="display:none">
@@ -86,6 +88,6 @@
   <button class="bnav-item" data-group="predictions"><span class="bnav-icon">🎯</span><span class="bnav-label">ခန့်မှန်း</span></button>
 </nav>
 
-<script defer src="app.js?v=773"></script>
+<script defer src="app.js?v=774"></script>
 </body>
 </html>
