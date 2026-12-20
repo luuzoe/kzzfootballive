@@ -1162,3 +1162,10 @@ button.fm-chev { border: 0; background: transparent; cursor: pointer; padding: 4
 .search-sec { margin: 16px 0 8px; font-size: 15px; }
 .search-player { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--line); color: var(--text); border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; font-family: inherit; font-size: 14.5px; font-weight: 700; cursor: pointer; text-align: left; }
 .search-player small { color: var(--muted); font-weight: 600; }
+
+/* Home/Away/Team-stats table modes (2026-12-21): six mode buttons must fit phone width */
+.table-modes { flex-wrap: wrap; border-radius: 16px; }
+.table-mode { padding: 6px 10px; font-size: 12px; }
+table.standings-home th:nth-child(n+3), table.standings-home td:nth-child(n+3),
+table.standings-away th:nth-child(n+3), table.standings-away td:nth-child(n+3),
+table.standings-stats th:nth-child(n+3), table.standings-stats td:nth-child(n+3) { width: 34px; }

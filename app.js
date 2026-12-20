@@ -595,12 +595,42 @@ function formDotsHtml(results) {
   return `<span class="form-dots">${results.map((r) => `<span class="fd ${cls[r] || 'fd-d'}" title="${r}">${r}</span>`).join('')}</span>`;
 }
 const TEAM_FORM_CACHE = {};
+const TEAM_SCHEDULE_CACHE = {};
+async function fetchTeamSchedule(leagueId, tid) {
+  const key = leagueId + '|' + tid;
+  if (TEAM_SCHEDULE_CACHE[key]) return TEAM_SCHEDULE_CACHE[key];
+  const d = await getJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${leagueId}/teams/${tid}/schedule`);
+  TEAM_SCHEDULE_CACHE[key] = d.events || [];
+  return TEAM_SCHEDULE_CACHE[key];
+}
+function teamSplit(events, tid, side) {
+  const r = { p: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0, cs: 0, fts: 0 };
+  (events || []).forEach((e) => {
+    const c = e.competitions && e.competitions[0];
+    if (!c || !c.status || !c.status.type || c.status.type.state !== 'post') return;
+    const cs = c.competitors || [];
+    const me = cs.find((x) => String(x.team && x.team.id) === String(tid));
+    const op = cs.find((x) => String(x.team && x.team.id) !== String(tid));
+    if (!me || !op) return;
+    if (side && me.homeAway !== side) return;
+    const ms = me.score && me.score.displayValue != null ? Number(me.score.displayValue) : NaN;
+    const os = op.score && op.score.displayValue != null ? Number(op.score.displayValue) : NaN;
+    if (Number.isNaN(ms) || Number.isNaN(os)) return;
+    r.p += 1; r.gf += ms; r.ga += os;
+    if (ms > os) r.w += 1; else if (ms < os) r.l += 1; else r.d += 1;
+    if (os === 0) r.cs += 1;
+    if (ms === 0) r.fts += 1;
+  });
+  r.gd = r.gf - r.ga;
+  r.pts = r.w * 3 + r.d;
+  return r;
+}
 async function fetchTeamForm(leagueId, tid) {
   const key = leagueId + '|' + tid;
   if (TEAM_FORM_CACHE[key]) return TEAM_FORM_CACHE[key];
   try {
-    const d = await getJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${leagueId}/teams/${tid}/schedule`);
-    const evs = (d.events || []).filter((e) => {
+    const allEvents = await fetchTeamSchedule(leagueId, tid);
+    const evs = allEvents.filter((e) => {
       const c = e.competitions && e.competitions[0];
       return c && c.status && c.status.type && c.status.type.state === 'post';
     }).sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 5).reverse();
@@ -683,26 +713,51 @@ async function renderStandings() {
     const got = await Promise.all(entries.map((en) => fetchTeamForm(state.league, (en.team || {}).id).catch(() => [])));
     entries.forEach((en, i) => { forms[(en.team || {}).id] = got[i]; });
   }
-  const modeBar = `<div class="table-modes">${[['short', tr('အတို', 'Short')], ['full', tr('အပြည့်', 'Full')], ['form', tr('ပုံစံ', 'Form')]].map(([m, lb]) =>
+  let splits = {};
+  let displayEntries = entries;
+  if (mode === 'home' || mode === 'away' || mode === 'stats') {
+    const got = await Promise.all(entries.map((en) => fetchTeamSchedule(state.league, (en.team || {}).id).catch(() => [])));
+    entries.forEach((en, i) => {
+      const tid = (en.team || {}).id;
+      splits[tid] = teamSplit(got[i], tid, mode === 'stats' ? null : mode);
+    });
+    if (mode !== 'stats') {
+      displayEntries = entries.slice().sort((a, b) => {
+        const sa = splits[(a.team || {}).id] || {};
+        const sb = splits[(b.team || {}).id] || {};
+        return (sb.pts - sa.pts) || (sb.gd - sa.gd) || (sb.gf - sa.gf);
+      });
+    }
+  }
+  const modeBar = `<div class="table-modes">${[['short', tr('အတို', 'Short')], ['full', tr('အပြည့်', 'Full')], ['form', tr('ပုံစံ', 'Form')], ['home', tr('အိမ်', 'Home')], ['away', tr('အဝေး', 'Away')], ['stats', tr('အသင်းစာရင်း', 'Team stats')]].map(([m, lb]) =>
     `<button class="table-mode${mode === m ? ' active' : ''}" onclick="setTableMode('${m}')">${lb}</button>`).join('')}</div>`;
   const headCols = mode === 'full'
     ? `<th>${tr('ပွဲ', 'P')}</th><th>${tr('နိုင်', 'W')}</th><th>${tr('သရေ', 'D')}</th><th>${tr('ရှုံး', 'L')}</th><th>GF</th><th>GA</th><th>${tr('ဂိုးကွာ', 'GD')}</th><th>${tr('မှတ်', 'Pts')}</th>`
     : mode === 'form'
       ? `<th>${tr('ပွဲ', 'P')}</th><th>${tr('ဂိုးကွာ', 'GD')}</th><th>${tr('မှတ်', 'Pts')}</th><th class="form-h">${tr('နောက်ဆုံး ၅ ပွဲ', 'Last 5')}</th>`
-      : `<th>${tr('ပွဲ', 'P')}</th><th>${tr('ဂိုးကွာ', 'GD')}</th><th>${tr('မှတ်', 'Pts')}</th>`;
-  const rows = entries.map((en) => {
+      : mode === 'home' || mode === 'away'
+        ? `<th>${tr('ပွဲ', 'P')}</th><th>${tr('နိုင်', 'W')}</th><th>${tr('သရေ', 'D')}</th><th>${tr('ရှုံး', 'L')}</th><th>${tr('ဂိုးကွာ', 'GD')}</th><th>${tr('မှတ်', 'Pts')}</th>`
+        : mode === 'stats'
+          ? `<th>GF</th><th>GA</th><th>${tr('ဂိုးမပေး', 'Clean sheets')}</th><th>${tr('ဂိုးမသွင်း', 'Failed to score')}</th>`
+          : `<th>${tr('ပွဲ', 'P')}</th><th>${tr('ဂိုးကွာ', 'GD')}</th><th>${tr('မှတ်', 'Pts')}</th>`;
+  const rows = displayEntries.map((en, rowIdx) => {
     const tm = en.team || {};
     const logo = tm.logos && tm.logos[0] ? `<img src="${esc(tm.logos[0].href)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">` : '';
     const tid = tm.id || '';
     const mm = esc(teamLabel(tid && TEAMS_MM[tid], tm.shortDisplayName || tm.displayName || ''));
-    const zn = zoneOfEntry(en) || zoneOfRank(state.league, Number(stat(en, 'rank')));
-    const cells = mode === 'full'
+    const zn = (mode === 'home' || mode === 'away') ? null : (zoneOfEntry(en) || zoneOfRank(state.league, Number(stat(en, 'rank'))));
+    const sp = splits[tid] || {};
+    const cells = mode === 'home' || mode === 'away'
+      ? `<td>${sp.p != null ? sp.p : '–'}</td><td>${sp.w != null ? sp.w : '–'}</td><td>${sp.d != null ? sp.d : '–'}</td><td>${sp.l != null ? sp.l : '–'}</td><td>${sp.gd != null ? (sp.gd > 0 ? '+' + sp.gd : sp.gd) : '–'}</td><td class="pts">${sp.pts != null ? sp.pts : '–'}</td>`
+      : mode === 'stats'
+        ? `<td>${sp.gf != null ? sp.gf : '–'}</td><td>${sp.ga != null ? sp.ga : '–'}</td><td>${sp.cs != null ? sp.cs : '–'}</td><td>${sp.fts != null ? sp.fts : '–'}</td>`
+        : mode === 'full'
       ? `<td>${esc(stat(en, 'gamesPlayed'))}</td><td>${esc(stat(en, 'wins'))}</td><td>${esc(stat(en, 'ties'))}</td><td>${esc(stat(en, 'losses'))}</td><td>${esc(stat(en, 'pointsFor'))}</td><td>${esc(stat(en, 'pointsAgainst'))}</td><td>${esc(stat(en, 'pointDifferential'))}</td><td class="pts">${esc(stat(en, 'points'))}</td>`
-      : mode === 'form'
-        ? `<td>${esc(stat(en, 'gamesPlayed'))}</td><td>${esc(stat(en, 'pointDifferential'))}</td><td class="pts">${esc(stat(en, 'points'))}</td><td class="form-c">${formDotsHtml(forms[tid])}</td>`
-        : `<td>${esc(stat(en, 'gamesPlayed'))}</td><td>${esc(stat(en, 'pointDifferential'))}</td><td class="pts">${esc(stat(en, 'points'))}</td>`;
+          : mode === 'form'
+            ? `<td>${esc(stat(en, 'gamesPlayed'))}</td><td>${esc(stat(en, 'pointDifferential'))}</td><td class="pts">${esc(stat(en, 'points'))}</td><td class="form-c">${formDotsHtml(forms[tid])}</td>`
+            : `<td>${esc(stat(en, 'gamesPlayed'))}</td><td>${esc(stat(en, 'pointDifferential'))}</td><td class="pts">${esc(stat(en, 'points'))}</td>`;
     return `<tr${zoneRowAttrs(zn, tid ? 'clickable-row' : '')}${tid ? ` onclick="openTeamDetail('${esc(tid)}')"` : ''}>
-      <td>${esc(stat(en, 'rank'))}</td>
+      <td>${(mode === 'home' || mode === 'away') ? rowIdx + 1 : esc(stat(en, 'rank'))}</td>
       <td class="team-cell">${logo}<span>${mm}</span></td>
       ${cells}
     </tr>`;
@@ -712,7 +767,7 @@ async function renderStandings() {
     <div class="table-wrap"><table class="standings standings-${mode}">
       <thead><tr><th>#</th><th style="text-align:left">${tr('အသင်း', 'Team')}</th>${headCols}</tr></thead>
       <tbody>${rows}</tbody>
-    </table></div>${zoneLegendHtml(entries.map((en) => zoneOfEntry(en) || zoneOfRank(state.league, Number(stat(en, 'rank')))))}`;
+    </table></div>${(mode === 'home' || mode === 'away') ? '' : zoneLegendHtml(entries.map((en) => zoneOfEntry(en) || zoneOfRank(state.league, Number(stat(en, 'rank')))))}`;
   stamp();
 }
 function setStandView(v) { state.standView = v; loadTab(); }
