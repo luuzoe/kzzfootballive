@@ -1107,3 +1107,12 @@ table.standings tr.zone-row td:first-child, .fm-table tr.zone-row td:first-child
 .zone-legend { padding: 10px 4px 2px; }
 .zone-legend-row { display: flex; align-items: center; gap: 9px; padding: 4px 2px; font-size: 13px; color: var(--muted); line-height: 1.4; }
 .zone-dot { width: 10px; height: 10px; border-radius: 50%; flex: 0 0 auto; }
+
+/* contrast fixes: prediction record + dark-on-dark audit (2026-12-21) */
+.pred-record { color: #eef5ef; }
+[data-theme="light"] .pred-record { background: #e8f5e9; border-color: #86c79a; color: #14532d; }
+[data-theme="light"] .pred-result.correct { color: #15803d; }
+[data-theme="light"] .pred-result.wrong { color: #dc2626; }
+[data-theme="light"] .like-btn.liked { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+[data-theme="light"] .comment-item { border-bottom-color: var(--line); }
+[data-theme="light"] .flag-hint { color: #b45309; }
