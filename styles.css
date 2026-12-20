@@ -602,3 +602,105 @@ body {
 /* 3. Hide always-visible scrollbars on the horizontal strips (scrolling still works) */
 .tab-bar, .league-bar { scrollbar-width: none; -ms-overflow-style: none; }
 .tab-bar::-webkit-scrollbar, .league-bar::-webkit-scrollbar { display: none; }
+
+/* ---------- Phase 1 FotMob-style UI (2026-12-21, appended last so it wins) ---------- */
+/* compact header */
+.site-header { padding: 10px 16px; }
+.brand { gap: 10px; }
+.brand-ball { width: 34px; height: 34px; border-radius: 9px; }
+.brand h1 { font-size: 19px; }
+.tagline { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 78vw; }
+.theme-btn { font-size: 15px; vertical-align: middle; }
+
+/* tidy league / search / fav strips */
+.league-bar { padding: 8px 12px 2px; gap: 6px; }
+.league-chip { padding: 6px 11px; font-size: 13px; border-radius: 999px; }
+.search-row { max-width: 900px; margin: 8px auto 0 !important; padding: 0 12px; }
+.search-row input { width: 100%; padding: 9px 12px; border-radius: 999px; font-size: 14px; }
+.fav-bar > span { white-space: nowrap; }
+.fav-bar select { min-width: 0; }
+.fav-bar { max-width: 900px; margin: 8px auto 0; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; }
+@media (max-width: 932px) { .fav-bar { margin-left: 12px; margin-right: 12px; } }
+
+/* sub-tab chips (matches / news groups), sticky under top */
+.subtab-bar {
+  max-width: 900px; margin: 0 auto; padding: 10px 12px 6px;
+  display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+  position: sticky; top: 0; z-index: 15;
+  background: rgba(10, 20, 16, 0.72);
+  background: color-mix(in srgb, var(--bg) 72%, transparent);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  backdrop-filter: blur(18px) saturate(180%);
+}
+.subtab-bar::-webkit-scrollbar { display: none; }
+.subtab-chip {
+  flex: 1 0 auto; min-width: max-content; white-space: nowrap; cursor: pointer;
+  background: var(--card); color: var(--muted);
+  border: 1px solid var(--line); border-radius: 999px;
+  padding: 8px 14px; font-size: 14px; font-family: inherit;
+  transition: transform 0.15s ease, background 0.2s ease, color 0.2s ease;
+}
+.subtab-chip:active { transform: scale(0.96); }
+.subtab-chip.active { background: var(--accent-dim); border-color: var(--accent); color: #fff; font-weight: 700; }
+
+/* bottom navigation */
+.bottom-nav {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+  display: flex; max-width: 900px; margin: 0 auto;
+  background: rgba(10, 20, 16, 0.88);
+  background: color-mix(in srgb, var(--bg2) 88%, transparent);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  border-top: 1px solid var(--line);
+  padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
+}
+.bnav-item {
+  flex: 1; display: flex; flex-direction: column; align-items: center; gap: 1px;
+  background: none; border: none; cursor: pointer; font-family: inherit;
+  color: var(--muted); padding: 4px 2px; border-radius: 12px;
+  transition: color 0.2s ease, transform 0.15s ease;
+}
+.bnav-item:active { transform: scale(0.94); }
+.bnav-icon { font-size: 20px; line-height: 1.15; filter: grayscale(0.6); opacity: 0.75; }
+.bnav-label { font-size: 11px; line-height: 1.2; white-space: nowrap; }
+.bnav-item.active { color: var(--accent); }
+.bnav-item.active .bnav-icon { filter: none; opacity: 1; }
+.bnav-item.active .bnav-label { font-weight: 700; }
+body { padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
+.site-footer { padding-bottom: 16px; }
+
+/* FotMob-style match cards */
+.content { padding: 12px 12px 24px; }
+.match-card { border-radius: 14px; padding: 12px 14px; margin-bottom: 8px; }
+.match-top { margin-bottom: 8px; font-size: 12px; }
+.match-teams { gap: 10px; }
+.team { font-size: 15px; font-weight: 500; min-width: 0; }
+.team > span { overflow: hidden; text-overflow: ellipsis; }
+.team img { width: 28px; height: 28px; flex: 0 0 auto; }
+.team.winner { font-weight: 800; }
+.team.loser { opacity: 0.55; }
+.match-score { font-size: 20px; padding: 4px 12px; border-radius: 10px; font-variant-numeric: tabular-nums; }
+.match-score .winner { color: var(--accent); }
+.match-score .loser { opacity: 0.55; }
+.match-card.live-now { border-color: var(--live); box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.45); }
+.badge-live { font-size: 12px; padding: 2px 9px; border-radius: 999px; }
+.match-clock { color: var(--live); font-weight: 700; font-size: 13px; margin: 6px 0 2px; }
+.match-venue { font-size: 11px; margin-top: 6px; }
+.tap-hint { font-size: 11px; margin-top: 6px; opacity: 0.8; }
+.date-group { margin: 16px 2px 8px; font-size: 14px; }
+.section-title { font-size: 17px; margin: 4px 2px 10px; }
+.refresh-line { margin: 0 2px 10px; }
+
+@media (max-width: 560px) {
+  .brand h1 { font-size: 17px; }
+  .team { font-size: 14px; gap: 7px; }
+  .team img { width: 24px; height: 24px; }
+  .match-score { font-size: 18px; padding: 4px 10px; }
+  .subtab-chip { font-size: 13px; padding: 7px 12px; }
+  .bnav-label { font-size: 10.5px; }
+}
+
+/* light theme adjustments for new chrome */
+[data-theme="light"] .bottom-nav { background: rgba(255, 255, 255, 0.9); }
+[data-theme="light"] .subtab-bar { background: rgba(255, 255, 255, 0.72); }
+[data-theme="light"] .match-score .winner { color: #15803d; }

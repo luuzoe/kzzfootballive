@@ -35,7 +35,7 @@ function leaguesOfText(txt) {
   return found;
 }
 
-const APP_VERSION = 127; // bump on every deploy
+const APP_VERSION = 128; // bump on every deploy
 
 const TABS = {
   live:        '🔴 တိုက်ရိုက်',
@@ -264,8 +264,12 @@ function matchCard(m) {
     : isPost
       ? `<span class="badge-ft">${esc(m.detail || 'FT')}</span>`
       : `<span class="badge-pre">${esc(fmtDateTime(m.date))}</span>`;
+  const hs = Number(m.homeScore); const as = Number(m.awayScore);
+  const hasScore = m.homeScore != null && m.awayScore != null && !Number.isNaN(hs) && !Number.isNaN(as);
+  const homeCls = hasScore && hs > as ? ' winner' : hasScore && hs < as ? ' loser' : '';
+  const awayCls = hasScore && as > hs ? ' winner' : hasScore && as < hs ? ' loser' : '';
   const score = (m.homeScore != null && m.awayScore != null)
-    ? `<div class="match-score">${esc(m.homeScore)} <span class="vs">-</span> ${esc(m.awayScore)}</div>`
+    ? `<div class="match-score"><span class="${homeCls.trim()}">${esc(m.homeScore)}</span> <span class="vs">-</span> <span class="${awayCls.trim()}">${esc(m.awayScore)}</span></div>`
     : `<div class="match-score"><span class="vs">VS</span></div>`;
   const logo = (tm) => tm.logo ? `<img src="${esc(tm.logo)}" alt="" loading="lazy" onerror="this.style.display='none'">` : '';
   const favBadge = (tm) => (favTeamId && String(tm.id) === String(favTeamId)) ? ' <span class="fav-star">⭐</span>' : '';
@@ -279,9 +283,9 @@ function matchCard(m) {
   <div class="match-card${isLive ? ' live-now' : ''}${isFavMatch(m) ? ' fav-match' : ''}" onclick="openMatchDetail('${esc(m.id)}')" style="cursor:pointer" title="အသေးစိတ်ကြည့်ရန် နှိပ်ပါ">
     <div class="match-top">${badge}<span>${esc(fmtDate(m.date))}</span>${!isLive && !isPost ? `<button class="remind-btn" onclick="event.stopPropagation();toggleReminder('${esc(m.id)}','${esc(teamMm(m.home))} vs ${esc(teamMm(m.away))}','${esc(m.date)}')" title="သတိပေးချက်">🔔</button>` : ''}</div>
     <div class="match-teams">
-      <div class="team home">${logo(m.home)}<span>${teamMm(m.home)}${favBadge(m.home)}</span></div>
+      <div class="team home${homeCls}">${logo(m.home)}<span>${teamMm(m.home)}${favBadge(m.home)}</span></div>
       ${score}
-      <div class="team away"><span>${teamMm(m.away)}${favBadge(m.away)}</span>${logo(m.away)}</div>
+      <div class="team away${awayCls}"><span>${teamMm(m.away)}${favBadge(m.away)}</span>${logo(m.away)}</div>
     </div>
     ${liveClock}
     ${m.venue ? `<div class="match-venue">🏟 ${esc(m.venue)}</div>` : ''}
@@ -1606,10 +1610,51 @@ window.addEventListener('popstate', (e) => {
   }
 });
 
+/* Phase 1 FotMob-style nav: 5 bottom-nav groups, sub-tabs as chips.
+   state.tab values and render functions are unchanged. */
+const TAB_GROUPS = {
+  matches: ['live', 'today', 'fixtures', 'results'],
+  standings: ['standings'],
+  news: ['news', 'transfers', 'analyses'],
+  highlights: ['highlights'],
+  predictions: ['predictions'],
+};
+const SUBTAB_LABELS = {
+  live: '🔴 Live', today: '📅 ဒီနေ့', fixtures: 'ပွဲစဉ်', results: '✅ ရလဒ်',
+  news: '📰 သတင်း', transfers: '🔄 အပြောင်းအရွှေ့', analyses: '📝 သုံးသပ်ချက်',
+};
+const lastGroupTab = { matches: 'live', news: 'news' };
+function groupOfTab(tab) {
+  for (const g of Object.keys(TAB_GROUPS)) if (TAB_GROUPS[g].includes(tab)) return g;
+  return 'matches';
+}
+function goTab(tab) {
+  state.tab = tab; searchActive = false;
+  try { location.hash = state.tab; } catch (e) {}
+  buildTabs(); loadTab();
+}
 function buildTabs() {
-  document.querySelectorAll('.tab').forEach((b) => {
-    b.classList.toggle('active', b.dataset.tab === state.tab);
-    b.onclick = () => { state.tab = b.dataset.tab; searchActive = false; try { location.hash = state.tab; } catch (e) {} buildTabs(); loadTab(); };
+  const group = groupOfTab(state.tab);
+  if (lastGroupTab[group] !== undefined) lastGroupTab[group] = state.tab;
+  document.querySelectorAll('.bnav-item').forEach((b) => {
+    b.classList.toggle('active', b.dataset.group === group);
+    b.onclick = () => {
+      const g = b.dataset.group;
+      const target = lastGroupTab[g] || TAB_GROUPS[g][0];
+      if (target === state.tab) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+      goTab(target);
+    };
+  });
+  const bar = document.getElementById('subTabBar');
+  if (!bar) return;
+  const subs = TAB_GROUPS[group];
+  if (!subs || subs.length < 2) { bar.innerHTML = ''; bar.style.display = 'none'; return; }
+  bar.style.display = '';
+  bar.innerHTML = subs.map((t) =>
+    `<button class="subtab-chip${t === state.tab ? ' active' : ''}" data-tab="${t}">${SUBTAB_LABELS[t] || t}</button>`
+  ).join('');
+  bar.querySelectorAll('.subtab-chip').forEach((b) => {
+    b.onclick = () => { if (b.dataset.tab !== state.tab) goTab(b.dataset.tab); };
   });
 }
 
