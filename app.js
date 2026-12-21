@@ -527,7 +527,7 @@ async function renderMatches() {
     if (finished) { paint(true); return; }
     if (paintQueued) return;
     paintQueued = true;
-    requestAnimationFrame(() => { paintQueued = false; paint(false); });
+    requestAnimationFrame(() => { paintQueued = false; if (doneCount < totalJobs) paint(false); });
   };
   const jobs = [];
   leagues.forEach((league) => dayList.forEach((ds) => jobs.push({ league, ds })));
