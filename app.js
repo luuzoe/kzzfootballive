@@ -1888,8 +1888,7 @@ function detailHtml(d) {
           const ps = {}; (p.stats || []).forEach((x) => { ps[x.name] = Number(x.displayValue) || 0; });
           const pIcons = `${ps.totalGoals ? '⚽'.repeat(Math.min(ps.totalGoals, 3)) : ''}${ps.yellowCards ? '🟨' : ''}${ps.redCards ? '🟥' : ''}${p.subbedOut ? '▼' : ''}`;
           const ucol = (r.uniform && r.uniform.color) ? '#' + r.uniform.color : '';
-          const hs = (a.headshot && a.headshot.href) || '';
-          return `<div class="fm-player"><span class="fm-player-dot" ${ucol ? `style="background:${esc(ucol)}"` : ''}><span class="fm-dot-j">${esc(playerInitials(a.displayName))}</span>${photoImg('fm-player-photo', a.displayName, hs)}<span class="fm-dot-badge">${esc(p.jersey != null ? p.jersey : '')}</span></span><span class="fm-player-name">${esc(last)}${pIcons ? `<small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span></div>`;
+          return `<div class="fm-player"><span class="fm-player-dot" ${ucol ? `style="background:${esc(ucol)}"` : ''}><span class="fm-dot-j">${esc(playerInitials(a.displayName))}</span>${photoImg('fm-player-photo', a.displayName)}<span class="fm-dot-badge">${esc(p.jersey != null ? p.jersey : '')}</span></span><span class="fm-player-name">${esc(last)}${pIcons ? `<small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span></div>`;
         }).join('')}</div>`).join('')}</div>`;
     }
     const listRows = starters.map((p) => {
@@ -1898,8 +1897,7 @@ function detailHtml(d) {
       const nameHtml = pid ? `<button class="player-link" onclick="event.stopPropagation();openPlayerDetail('${esc(pid)}')">${esc(a.displayName || '')}</button>` : esc(a.displayName || '');
       const ps = {}; (p.stats || []).forEach((x) => { ps[x.name] = Number(x.displayValue) || 0; });
       const pIcons = `${ps.totalGoals ? '⚽'.repeat(Math.min(ps.totalGoals, 3)) : ''}${ps.goalAssists ? '🅰️' : ''}${ps.yellowCards ? '🟨' : ''}${ps.redCards ? '🟥' : ''}${p.subbedOut ? '▼' : ''}`;
-      const hs2 = (a.headshot && a.headshot.href) || '';
-      return `<div class="fm-lu-row"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-ava"><span class="fm-lu-ini">${esc(playerInitials(a.displayName))}</span>${photoImg('fm-lu-photo', a.displayName, hs2)}</span><span class="fm-lu-n">${nameHtml}${pIcons ? ` <small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
+      return `<div class="fm-lu-row"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-ava"><span class="fm-lu-ini">${esc(playerInitials(a.displayName))}</span>${photoImg('fm-lu-photo', a.displayName)}</span><span class="fm-lu-n">${nameHtml}${pIcons ? ` <small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
     }).join('');
     const benchRows = bench.map((p) => {
       const a = p.athlete || {};
@@ -1907,8 +1905,7 @@ function detailHtml(d) {
       const ps = {}; (p.stats || []).forEach((x) => { ps[x.name] = Number(x.displayValue) || 0; });
       const pIcons = `${p.subbedIn ? '▲ ' : ''}${ps.totalGoals ? '⚽'.repeat(Math.min(ps.totalGoals, 3)) : ''}${ps.yellowCards ? '🟨' : ''}${ps.redCards ? '🟥' : ''}`;
       const nameHtml = pid ? `<button class="player-link" onclick="event.stopPropagation();openPlayerDetail('${esc(pid)}')">${esc(a.displayName || '')}</button>` : esc(a.displayName || '');
-      const hs3 = (a.headshot && a.headshot.href) || '';
-      return `<div class="fm-lu-row fm-bench"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-ava"><span class="fm-lu-ini">${esc(playerInitials(a.displayName))}</span>${photoImg('fm-lu-photo', a.displayName, hs3)}</span><span class="fm-lu-n">${nameHtml}${pIcons ? ` <small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
+      return `<div class="fm-lu-row fm-bench"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-ava"><span class="fm-lu-ini">${esc(playerInitials(a.displayName))}</span>${photoImg('fm-lu-photo', a.displayName)}</span><span class="fm-lu-n">${nameHtml}${pIcons ? ` <small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
     }).join('');
     return `<div class="fm-lineup-team">
       <div class="fm-lineup-title">${esc(tnm)}${r.formation ? ` <span class="fm-form">${esc(r.formation)}</span>` : ''}<span class="fm-team-rating" data-team="${esc(tnm)}"></span></div>
@@ -2064,7 +2061,9 @@ function detailHtml(d) {
 
 
 
-/* ---------- player photos: Sofascore -> ESPN headshot -> initials ---------- */
+/* ---------- player photos: Sofascore (current kit) -> initials ----------
+   ESPN/Wikipedia headshots are deliberately NOT used as a fallback:
+   they are often old-kit photos. No Sofascore photo = initials. */
 function playerInitials(n) {
   const parts = (n || '').trim().split(/\s+/).filter(Boolean);
   if (!parts.length) return '?';
@@ -2073,10 +2072,50 @@ function playerInitials(n) {
 function sofaPhotoCache() {
   try { return JSON.parse(localStorage.getItem('kzz-sofa-photos') || '{}'); } catch (e) { return {}; }
 }
-function photoImg(cls, name, espnHref) {
-  const sid = sofaPhotoCache()[xgNorm(name)];
+function nameTokens(n) { return xgNorm(n).split(' ').filter(Boolean); }
+function tokenSubset(a, b) { return a.length > 0 && a.every((t) => b.includes(t)); }
+/* Match an ESPN player name to a Sofascore player list [{name, id, ...}].
+   Handles dropped/added name parts and reordered names, e.g.
+   Alisson Becker->Alisson, Lee Kang-In->Kang-in Lee,
+   Mario Soriano Carreno->Mario Soriano, Chido Obi->Chido Obi-Martin,
+   Ronald Koeman->Ronald Koeman Jr, Romeo Hueso Moya->Romeo Hueso. */
+const COMMON_NAME_TOKENS = new Set(['silva', 'santos', 'souza', 'oliveira', 'pereira', 'costa', 'rodrigues', 'fernandes', 'goncalves', 'martins', 'moreira', 'almeida', 'ribeiro', 'carvalho', 'gomes', 'lopes', 'marques', 'ferreira', 'alves', 'monteiro', 'mendes', 'freitas', 'barbosa', 'pinto', 'cardoso', 'teixeira', 'correia', 'dias', 'araujo', 'nascimento', 'junior', 'neto', 'filho', 'pedro', 'joao', 'jose', 'carlos', 'mohamed', 'ahmed', 'ibrahim', 'kim', 'lee', 'park', 'choi', 'wang', 'zhang', 'liu', 'chen', 'yang', 'huang', 'zhou', 'song', 'tang', 'han', 'feng', 'deng', 'cao', 'peng', 'xiao', 'tian', 'dong', 'yuan', 'pan', 'jiang', 'cai', 'wei', 'ding', 'ren']);
+function matchPlayerName(name, sofaPlayers) {
+  const et = nameTokens(name);
+  if (!et.length || !sofaPlayers || !sofaPlayers.length) return null;
+  const cands = sofaPlayers.map((p) => ({ p, t: nameTokens(p.name) })).filter((x) => x.t.length);
+  const pool = cands.filter((x) => tokenSubset(et, x.t) || tokenSubset(x.t, et));
+  if (pool.length) {
+    pool.sort((a, b) => Math.abs(a.t.length - et.length) - Math.abs(b.t.length - et.length));
+    const best = Math.abs(pool[0].t.length - et.length);
+    const tied = pool.filter((x) => Math.abs(x.t.length - et.length) === best);
+    if (new Set(tied.map((x) => x.p.id)).size > 1) {
+      const exact = tied.filter((x) => x.t.length === et.length);
+      return exact.length === 1 ? exact[0].p : null; // ambiguous: initials beat a wrong photo
+    }
+    return pool[0].p;
+  }
+  // Last resort: one distinctive shared name part, unique in the squad
+  // (e.g. Zabi Gueu -> Patrick Zabi). Common surnames never qualify.
+  const shared = cands.filter((x) => x.t.some((t) => t.length >= 4 && et.includes(t)
+    && !COMMON_NAME_TOKENS.has(t)
+    && (t === et[et.length - 1] || t === x.t[x.t.length - 1])));
+  return new Set(shared.map((x) => x.p.id)).size === 1 ? shared[0].p : null;
+}
+function cachedSofaId(name) {
+  const cache = sofaPhotoCache();
+  if (cache[xgNorm(name)]) return cache[xgNorm(name)];
+  const et = nameTokens(name);
+  const hits = Object.keys(cache).filter((k) => {
+    const kt = k.split(' ').filter(Boolean);
+    return tokenSubset(et, kt) || tokenSubset(kt, et);
+  });
+  return new Set(hits.map((k) => cache[k])).size === 1 ? cache[hits[0]] : null;
+}
+function photoImg(cls, name) {
+  const sid = cachedSofaId(name);
   const src = sid ? `https://img.sofascore.com/api/v1/player/${sid}/image` : '';
-  return `<img class="${cls}" data-player="${esc(name || '')}"${espnHref ? ` data-espn="${esc(espnHref)}"` : ''}${sid ? ' data-sofa="1"' : ''}${src ? ` src="${esc(src)}"` : ' style="display:none"'} alt="" loading="lazy" onload="photoOk(this)" onerror="photoErr(this)">`;
+  return `<img class="${cls}" data-player="${esc(name || '')}"${sid ? ' data-sofa="1"' : ''}${src ? ` src="${esc(src)}"` : ' style="display:none"'} alt="" loading="lazy" onload="photoOk(this)" onerror="photoErr(this)">`;
 }
 function photoOk(img) {
   img.style.display = '';
@@ -2084,41 +2123,108 @@ function photoOk(img) {
   if (wrap) wrap.classList.add('has-photo');
 }
 function photoErr(img) {
-  const espn = img.dataset.espn;
-  if (img.dataset.sofa && espn && img.getAttribute('src') !== espn) {
-    delete img.dataset.sofa;
-    img.src = espn;
-    return;
-  }
   img.style.display = 'none';
   img.removeAttribute('src');
   const wrap = img.closest('.fm-player-dot, .fm-lu-ava');
   if (wrap) wrap.classList.remove('has-photo');
 }
-function applyEspnPhotoFallback() {
-  document.querySelectorAll('img.fm-player-photo, img.fm-lu-photo').forEach((img) => {
-    if (!img.getAttribute('src') && img.dataset.espn) img.src = img.dataset.espn;
-  });
-}
-function sofaNameKey(n) {
-  const parts = xgNorm(n).split(' ').filter(Boolean);
-  return parts.length ? parts[parts.length - 1] + '|' + parts[0][0] : '';
-}
 
 /* ---------- xG from Sofascore (real data, CORS-open) ---------- */
 const XG_CACHE = {};
 function xgNorm(n) {
-  return (n || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-    .replace(/\b(fc|cf|sc|ac|as|ss|us|rc|cd|ud|sd|de|la|the)\b/g, ' ')
+  return (n || '').toLowerCase()
+    .replace(/ß/g, 'ss').replace(/æ/g, 'ae').replace(/ø/g, 'o')
+    .replace(/đ/g, 'd').replace(/ł/g, 'l').replace(/þ/g, 'th').replace(/ð/g, 'd')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/\b(fc|cf|sc|ac|as|ss|us|rc|cd|ud|sd|de|la|the|afc|sv|vfb|vfl|tsg|fsv|bsc|ssc|acf|cfc|ogc|losc|rsc|krc|sl|ca|aj|sco|jk|fk|sk|bk|ff|cp|bc|club|calcio|stade)\b/g, ' ')
     .replace(/[^a-z0-9]+/g, ' ').trim();
 }
+/* Canonical team names so ESPN and Sofascore spellings meet in the middle:
+   Racing Santander / Real Racing Club, FC Cologne / 1. FC Köln,
+   Hamburg SV / Hamburger SV, Borussia Mönchengladbach / Borussia M'gladbach,
+   Ajax Amsterdam / AFC Ajax, Internazionale / Inter, Mainz / 1. FSV Mainz 05. */
+const TEAM_ALIAS = {
+  'm gladbach': 'monchengladbach', 'gladbach': 'monchengladbach',
+  'cologne': 'koln', 'hamburger': 'hamburg',
+  'internazionale': 'inter', 'inter milan': 'inter',
+  'psg': 'paris saint germain', 'lyonnais': 'lyon',
+  'rennais': 'rennes', 'brestois': 'brest',
+  'praha': 'prague', 'kiev': 'kyiv', 'kobenhavn': 'copenhagen',
+  'wolves': 'wolverhampton', 'utd': 'united',
+  'man utd': 'manchester united', 'man city': 'manchester city',
+  'tottenham hotspur': 'tottenham',
+  'bayern munchen': 'bayern', 'bayern munich': 'bayern',
+  'sporting lisbon': 'sporting',
+  'red bull salzburg': 'salzburg', 'rb salzburg': 'salzburg',
+  'nycfc': 'new york city', 'los angeles galaxy': 'galaxy',
+  'real racing': 'racing', 'rcd mallorca': 'mallorca', 'real mallorca': 'mallorca',
+};
+function teamCanon(n) {
+  let s = ' ' + xgNorm(n) + ' ';
+  Object.keys(TEAM_ALIAS).sort((a, b) => b.length - a.length).forEach((k) => {
+    s = s.split(' ' + k + ' ').join(' ' + TEAM_ALIAS[k] + ' ');
+  });
+  return s.trim().split(' ')
+    .filter((t) => t && !/^\d+$/.test(t) && t !== 'rb' && t !== 'sg')
+    .join(' ');
+}
+const GENERIC_TEAM_TOKENS = new Set(['united', 'city', 'town', 'union', 'dynamo', 'sparta', 'slavia', 'inter', 'paris', 'madrid', 'milan', 'roma', 'rovers', 'wanderers', 'county', 'albion']);
 function xgNameMatch(a, b) {
-  const x = xgNorm(a), y = xgNorm(b);
+  const x = teamCanon(a), y = teamCanon(b);
   if (!x || !y) return false;
   if (x === y) return true;
-  const alias = { 'internazionale': 'inter', 'inter': 'internazionale', 'atletico madrid': 'atletico madrid', 'paris saint germain': 'psg', 'psg': 'paris saint germain', 'manchester united': 'manchester united', 'manchester city': 'manchester city', 'tottenham hotspur': 'tottenham', 'tottenham': 'tottenham hotspur', 'bayern munich': 'bayern munchen', 'bayern munchen': 'bayern munich', 'borussia dortmund': 'borussia dortmund', 'bayer leverkusen': 'bayer 04 leverkusen', 'bayer 04 leverkusen': 'bayer leverkusen' };
-  if (alias[x] === y || alias[y] === x) return true;
-  return x.includes(y) || y.includes(x);
+  const xt = x.split(' '), yt = y.split(' ');
+  const shorter = xt.length <= yt.length ? xt : yt;
+  // A lone generic word (United, City, Inter...) must match exactly,
+  // never as a subset of another club's name.
+  if (shorter.length === 1 && GENERIC_TEAM_TOKENS.has(shorter[0])) return false;
+  return tokenSubset(xt, yt) || tokenSubset(yt, xt);
+}
+/* Find the Sofascore event for an ESPN fixture. The combined search misses
+   some fixtures (Lecce v Internazionale returns nothing useful), so fall
+   back to canonical-name and single-team searches, then to each matched
+   team's own event list. Both sides + kickoff window must agree. */
+const SOFA_EVENT_PROMISES = {};
+function sofaEventFor(homeName, awayName, kickoff) {
+  const key = homeName + '|' + awayName + '|' + kickoff;
+  if (!SOFA_EVENT_PROMISES[key]) SOFA_EVENT_PROMISES[key] = findSofaEvent(homeName, awayName, kickoff);
+  return SOFA_EVENT_PROMISES[key];
+}
+async function findSofaEvent(homeName, awayName, kickoff) {
+  const isMatch = (e) => e && e.homeTeam && e.awayTeam && e.startTimestamp
+    && Math.abs(e.startTimestamp * 1000 - kickoff) < 36 * 3600 * 1000
+    && xgNameMatch(e.homeTeam.name, homeName) && xgNameMatch(e.awayTeam.name, awayName);
+  const queries = [];
+  const addQ = (q) => { q = (q || '').trim(); if (q && !queries.includes(q)) queries.push(q); };
+  addQ(homeName + ' ' + awayName);
+  addQ(teamCanon(homeName) + ' ' + teamCanon(awayName));
+  addQ(homeName);
+  addQ(awayName);
+  addQ(teamCanon(homeName));
+  addQ(teamCanon(awayName));
+  const teamIds = [];
+  for (const q of queries) {
+    try {
+      const sr = await getJSON('https://www.sofascore.com/api/v1/search/all?q=' + encodeURIComponent(q));
+      const ents = ((sr && sr.results) || []).map((r) => r.entity).filter(Boolean);
+      const ev = ents.find(isMatch);
+      if (ev) return ev;
+      ents.forEach((e) => {
+        if (e.id && e.name && !e.homeTeam && !teamIds.includes(e.id)
+          && (xgNameMatch(e.name, homeName) || xgNameMatch(e.name, awayName))) teamIds.push(e.id);
+      });
+    } catch (e) { /* try next query */ }
+  }
+  for (const tid of teamIds.slice(0, 2)) {
+    for (const kind of ['next', 'previous']) {
+      try {
+        const d = await getJSON('https://www.sofascore.com/api/v1/team/' + tid + '/events/' + kind + '/0');
+        const ev = ((d && d.events) || []).find(isMatch);
+        if (ev) return ev;
+      } catch (e) { /* 404 when a side has no events */ }
+    }
+  }
+  return null;
 }
 async function loadXg(d) {
   try {
@@ -2135,12 +2241,7 @@ async function loadXg(d) {
     const cacheKey = homeName + '|' + awayName + '|' + (comp.date || '').slice(0, 10);
     let xg = XG_CACHE[cacheKey];
     if (!xg) {
-      const q = encodeURIComponent(homeName + ' ' + awayName);
-      const sr = await getJSON(`https://www.sofascore.com/api/v1/search/all?q=${q}`);
-      const ev = ((sr && sr.results) || []).map((r) => r.entity).filter(Boolean).find((e) =>
-        e.homeTeam && e.awayTeam && e.startTimestamp
-        && Math.abs(e.startTimestamp * 1000 - kickoff) < 36 * 3600 * 1000
-        && xgNameMatch(e.homeTeam.name, homeName) && xgNameMatch(e.awayTeam.name, awayName));
+      const ev = await sofaEventFor(homeName, awayName, kickoff);
       if (!ev) { slot.remove(); return; }
       const st = await getJSON(`https://www.sofascore.com/api/v1/event/${ev.id}/statistics`);
       const all = ((st && st.statistics) || []).find((x) => x.period === 'ALL');
@@ -2161,7 +2262,6 @@ async function loadXg(d) {
 }
 
 /* ---------- Sofascore extras: ratings, momentum, shot map, referee ---------- */
-const SOFA_CACHE = {};
 async function sofaEvent(d) {
   const comp = (d.header && d.header.competitions && d.header.competitions[0]) || {};
   const comps = comp.competitors || [];
@@ -2170,19 +2270,8 @@ async function sofaEvent(d) {
   const homeName = (hm.team && (hm.team.displayName || hm.team.name)) || '';
   const awayName = (aw.team && (aw.team.displayName || aw.team.name)) || '';
   const kickoff = comp.date ? new Date(comp.date).getTime() : 0;
-  const key = homeName + '|' + awayName + '|' + (comp.date || '').slice(0, 10);
-  if (SOFA_CACHE[key] !== undefined) return SOFA_CACHE[key];
-  let ev = null;
-  try {
-    const q = encodeURIComponent(homeName + ' ' + awayName);
-    const sr = await getJSON(`https://www.sofascore.com/api/v1/search/all?q=${q}`);
-    ev = ((sr && sr.results) || []).map((r) => r.entity).filter(Boolean).find((e) =>
-      e.homeTeam && e.awayTeam && e.startTimestamp
-      && Math.abs(e.startTimestamp * 1000 - kickoff) < 36 * 3600 * 1000
-      && xgNameMatch(e.homeTeam.name, homeName) && xgNameMatch(e.awayTeam.name, awayName)) || null;
-  } catch (e) { ev = null; }
-  SOFA_CACHE[key] = ev;
-  return ev;
+  if (!homeName || !awayName || !kickoff) return null;
+  try { return await sofaEventFor(homeName, awayName, kickoff); } catch (e) { return null; }
 }
 function ratingBadge(r) {
   const v = parseFloat(r);
@@ -2193,7 +2282,7 @@ function ratingBadge(r) {
 async function loadSofaExtras(d) {
   try {
     const ev = await sofaEvent(d);
-    if (!ev) { applyEspnPhotoFallback(); return; }
+    if (!ev) return; // initials stay; no old-kit ESPN fallback
     const base = `https://www.sofascore.com/api/v1/event/${ev.id}`;
     const [lu, graph, sm, evd, sofaStats] = await Promise.all([
       getJSON(base + '/lineups').catch(() => null),
@@ -2261,40 +2350,29 @@ async function loadSofaExtras(d) {
         });
       });
       rated.sort((a, b) => b.rating - a.rating);
-      // fill every player's rating badge in lineup
-      const ratingByName = {};
-      rated.forEach((p) => { ratingByName[xgNorm(p.name)] = p.rating; });
-      document.querySelectorAll('.fm-p-rating').forEach((el) => {
-        const r = ratingByName[xgNorm(el.dataset.player || '')];
-        if (r) el.innerHTML = ratingBadge(r);
-      });
-      const sofaIdByName = {};
-      const sofaIdByKey = {};
-      const sofaLastCount = {};
+      const sofaPlayers = [];
       [['home'], ['away']].forEach(([side]) => {
         ((lu[side] && lu[side].players) || []).forEach((p) => {
           if (p.player && p.player.id && p.player.name) {
-            sofaIdByName[xgNorm(p.player.name)] = p.player.id;
-            sofaIdByKey[sofaNameKey(p.player.name)] = p.player.id;
-            const last = xgNorm(p.player.name).split(' ').slice(-1)[0];
-            sofaLastCount[last] = (sofaLastCount[last] || 0) + 1;
-            if (sofaLastCount[last] === 1) sofaIdByKey[last + '|'] = p.player.id;
-            else delete sofaIdByKey[last + '|'];
+            sofaPlayers.push({ name: p.player.name, id: p.player.id, rating: p.statistics && p.statistics.rating });
           }
         });
+      });
+      // fill every player's rating badge in lineup (token-matched names)
+      document.querySelectorAll('.fm-p-rating').forEach((el) => {
+        const m = matchPlayerName(el.dataset.player || '', sofaPlayers);
+        if (m && m.rating) el.innerHTML = ratingBadge(m.rating);
       });
       const photoCache = sofaPhotoCache();
       let cacheDirty = false;
       document.querySelectorAll('img.fm-player-photo, img.fm-lu-photo').forEach((img) => {
         const nm = img.dataset.player || '';
-        const sid = sofaIdByName[xgNorm(nm)] || sofaIdByKey[sofaNameKey(nm)]
-          || sofaIdByKey[xgNorm(nm).split(' ').slice(-1)[0] + '|'];
-        if (!sid) return;
-        if (photoCache[xgNorm(nm)] !== sid) { photoCache[xgNorm(nm)] = sid; cacheDirty = true; }
-        const url = `https://img.sofascore.com/api/v1/player/${sid}/image`;
+        const m = matchPlayerName(nm, sofaPlayers);
+        if (!m) return; // initials stay; never an old-kit ESPN photo
+        if (photoCache[xgNorm(nm)] !== m.id) { photoCache[xgNorm(nm)] = m.id; cacheDirty = true; }
+        const url = `https://img.sofascore.com/api/v1/player/${m.id}/image`;
         if (img.getAttribute('src') !== url) { img.dataset.sofa = '1'; img.style.display = ''; img.src = url; }
       });
-      applyEspnPhotoFallback();
       if (cacheDirty) {
         try {
           const keys = Object.keys(photoCache);
@@ -2317,7 +2395,6 @@ async function loadSofaExtras(d) {
           rated.slice(0, 3).map((p) => `<div class="fm-top-row">${ratingBadge(p.rating)}<span class="fm-top-name">${esc(p.name)}<small>${esc(p.team)}${p.goals ? ' • ⚽ ' + p.goals : ''}${p.assists ? ' • 🅰️ ' + p.assists : ''}</small></span></div>`).join('') + '</div>';
       }
     }
-    if (!lu || (!lu.home && !lu.away)) applyEspnPhotoFallback();
     // momentum graph
     const momSlot = document.getElementById('fmMomentum');
     const pts = (graph && graph.graphPoints) || [];
@@ -2357,7 +2434,7 @@ async function loadSofaExtras(d) {
           <rect x="${W - 46}" y="${H / 2 - 44}" width="44" height="88" class="pitch-line"/>
           ${dots}</svg></div>`;
     }
-  } catch (e) { applyEspnPhotoFallback(); }
+  } catch (e) { /* initials stay */ }
 }
 
 /* ---------- goal alerts for favorite team ---------- */
@@ -2456,6 +2533,55 @@ const POS_MM_FULL = {
   'Centre Forward': 'တိုက်စစ်မှူး', 'Center Forward': 'တိုက်စစ်မှူး',
   'Second Striker': 'တိုက်စစ်မှူး',
 };
+/* Sofascore photo for the player detail page. Search progressively shorter
+   name forms (Alisson Becker only resolves as Alisson) and require a
+   token-subset name match, disambiguated by club when several players fit. */
+async function sofaPlayerPhoto(name, club) {
+  const cached = cachedSofaId(name);
+  if (cached) return 'https://img.sofascore.com/api/v1/player/' + cached + '/image';
+  const toks = (name || '').trim().split(/\s+/).filter(Boolean);
+  const queries = [];
+  const addQ = (q) => { q = (q || '').trim(); if (q && !queries.includes(q)) queries.push(q); };
+  addQ(name);
+  if (toks.length > 2) { addQ(toks[0] + ' ' + toks[1]); addQ(toks[toks.length - 2] + ' ' + toks[toks.length - 1]); }
+  if (toks.length > 1) { addQ(toks[0]); addQ(toks[toks.length - 1]); }
+  const et = nameTokens(name);
+  for (const q of queries.slice(0, 4)) {
+    try {
+      const sr = await getJSON('https://www.sofascore.com/api/v1/search/all?q=' + encodeURIComponent(q));
+      const players = ((sr && sr.results) || []).filter((r) => r.type === 'player')
+        .map((r) => r.entity).filter((p) => p && p.id && p.name);
+      const subset = players.filter((p) => {
+        const pt = nameTokens(p.name);
+        return tokenSubset(et, pt) || tokenSubset(pt, et);
+      });
+      const clubHits = club ? subset.filter((p) => p.team && xgNameMatch(p.team.name, club)) : [];
+      let hit = null;
+      if (clubHits.length === 1) hit = clubHits[0];
+      else if (!clubHits.length && subset.length === 1) hit = subset[0];
+      else if (subset.length > 1) {
+        const exact = subset.filter((p) => nameTokens(p.name).length === et.length);
+        if (exact.length === 1 && (!club || !exact[0].team || xgNameMatch(exact[0].team.name, club))) hit = exact[0];
+      }
+      if (!hit && club) {
+        // e.g. Zabi Gueu -> Patrick Zabi at the same club
+        const shared = players.filter((p) => p.team && xgNameMatch(p.team.name, club)
+          && nameTokens(p.name).some((t) => t.length >= 4 && et.includes(t) && !COMMON_NAME_TOKENS.has(t)));
+        if (new Set(shared.map((p) => p.id)).size === 1) hit = shared[0];
+      }
+      if (hit) {
+        try {
+          const cache = sofaPhotoCache();
+          cache[xgNorm(name)] = hit.id;
+          localStorage.setItem('kzz-sofa-photos', JSON.stringify(cache));
+        } catch (e) {}
+        return 'https://img.sofascore.com/api/v1/player/' + hit.id + '/image';
+      }
+    } catch (e) { /* try next query */ }
+  }
+  return '';
+}
+
 async function openPlayerDetail(pid) {
   const _seq = navPush();
   const bd = $('#modalBackdrop'), box = $('#modalBox');
@@ -2496,16 +2622,9 @@ async function openPlayerDetail(pid) {
       stats = {};
       d.statsSummary.statistics.forEach((st) => { stats[st.name] = st.displayValue; });
     }
-    let photoUrl = (d.headshot && d.headshot.href) || '';
-    if (!photoUrl) {
-      const wikiName = (d.displayName || d.fullName || '').replace(/ /g, '_');
-      if (wikiName) {
-        try {
-          const wd = await getJSON(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(wikiName)}`);
-          photoUrl = (wd.originalimage && wd.originalimage.source) || (wd.thumbnail && wd.thumbnail.source) || '';
-        } catch (e) {}
-      }
-    }
+    // Current-kit photo only: Sofascore, else the jersey placeholder.
+    // ESPN/Wikipedia headshots are often old-kit, so they are not used.
+    const photoUrl = await sofaPlayerPhoto(d.displayName || d.fullName || '', club);
     if (_seq !== window._viewSeq) return;
     box.innerHTML = playerDetailHtml(d, posName, photoUrl, { club, clubLogo, stats, recent, leagueName: (web && web.league && web.league.name) || '' });
   } catch (e) {
