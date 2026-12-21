@@ -1635,3 +1635,11 @@ body.app-shell {
 
 .social-row .like-btn, .social-row .share-btn { overflow: visible !important; }
 .social-row .share-btn:nth-child(2) { flex: 1.25 1 0 !important; }
+
+/* smaller type (Zaw 2026-12-21) */
+body { font-size: 12px !important; }
+.news-title, .pred-match { font-size: 14px !important; }
+.news-text, .fm-comm, .comment-item { font-size: 12.5px !important; }
+.fm-detail-score { font-size: 27px !important; }
+.bnav-label { font-size: 10px !important; }
+.social-row .like-btn, .social-row .share-btn { font-size: 11px !important; }
