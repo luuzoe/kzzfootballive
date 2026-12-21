@@ -366,7 +366,7 @@
     "rank": 1,
     "player": "Thom Van Bergen",
     "team": "ဂရိုနင်ဂန်",
-    "goals": 12,
+    "goals": 13,
     "pid": "351290"
    },
    {
@@ -399,38 +399,38 @@
    },
    {
     "rank": 6,
-    "player": "Wout Weghorst",
-    "team": "ထွမ်တေး",
-    "goals": 9,
-    "pid": "177042"
-   },
-   {
-    "rank": 7,
     "player": "Julian Brandt",
     "team": "အေဂျက်စ်",
     "goals": 9,
     "pid": "197628"
    },
    {
-    "rank": 8,
+    "rank": 7,
     "player": "Tolu Arokodare",
     "team": "အေဂျက်စ်",
     "goals": 9,
     "pid": "305372"
    },
    {
-    "rank": 9,
-    "player": "Mexx Meerdink",
-    "team": "အဲဇက်အယ်လ်ခ်မား",
-    "goals": 8,
-    "pid": "332465"
+    "rank": 8,
+    "player": "Wout Weghorst",
+    "team": "ထွမ်တေး",
+    "goals": 9,
+    "pid": "177042"
    },
    {
-    "rank": 10,
+    "rank": 9,
     "player": "Rafik El Arguioui",
     "team": "ကမ်ဘူး",
     "goals": 8,
     "pid": "337056"
+   },
+   {
+    "rank": 10,
+    "player": "Mexx Meerdink",
+    "team": "အဲဇက်အယ်လ်ခ်မား",
+    "goals": 8,
+    "pid": "332465"
    }
   ],
   "por.1": [
