@@ -155,7 +155,7 @@ function esc(s) {
 
 const JSON_CACHE = new Map();
 async function getJSON(url) {
-  const ttl = url.includes('scoreboard') ? 15000 : url.includes('summary') ? 30000 : url.includes('standings') ? 120000 : 60000;
+  const ttl = url.includes('scoreboard') ? 15000 : url.includes('summary') ? 30000 : url.includes('standings') ? 600000 : 60000;
   const hit = JSON_CACHE.get(url);
   if (hit && Date.now() - hit.t < ttl) return hit.d;
   const r = await fetch(url);
@@ -649,6 +649,13 @@ async function fetchTeamForm(leagueId, tid) {
     return form;
   } catch (e) { return []; }
 }
+async function mapLimit(items, limit, fn) {
+  const out = new Array(items.length); let i = 0;
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (i < items.length) { const k = i++; out[k] = await fn(items[k]).catch(() => []); }
+  }));
+  return out;
+}
 function setTableMode(m) { state.tableMode = m; loadTab(); }
 window.setTableMode = setTableMode;
 function openLeagueTable(lg) {
@@ -710,13 +717,13 @@ async function renderStandings() {
   const mode = state.tableMode || 'short';
   let forms = {};
   if (mode === 'form') {
-    const got = await Promise.all(entries.map((en) => fetchTeamForm(state.league, (en.team || {}).id).catch(() => [])));
+    const got = await mapLimit(entries, 6, (en) => fetchTeamForm(state.league, (en.team || {}).id));
     entries.forEach((en, i) => { forms[(en.team || {}).id] = got[i]; });
   }
   let splits = {};
   let displayEntries = entries;
   if (mode === 'home' || mode === 'away' || mode === 'stats') {
-    const got = await Promise.all(entries.map((en) => fetchTeamSchedule(state.league, (en.team || {}).id).catch(() => [])));
+    const got = await mapLimit(entries, 6, (en) => fetchTeamSchedule(state.league, (en.team || {}).id));
     entries.forEach((en, i) => {
       const tid = (en.team || {}).id;
       splits[tid] = teamSplit(got[i], tid, mode === 'stats' ? null : mode);
