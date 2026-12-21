@@ -2162,6 +2162,7 @@ function xgNorm(n) {
     .replace(/ß/g, 'ss').replace(/æ/g, 'ae').replace(/ø/g, 'o')
     .replace(/đ/g, 'd').replace(/ł/g, 'l').replace(/þ/g, 'th').replace(/ð/g, 'd')
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/\bst\b/g, 'saint')
     .replace(/\b(fc|cf|sc|ac|as|ss|us|rc|cd|ud|sd|de|la|the|afc|sv|vfb|vfl|tsg|fsv|bsc|ssc|acf|cfc|ogc|losc|rsc|krc|sl|ca|aj|sco|jk|fk|sk|bk|ff|cp|bc|club|calcio|stade)\b/g, ' ')
     .replace(/[^a-z0-9]+/g, ' ').trim();
 }

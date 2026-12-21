@@ -1,10 +1,10 @@
 /* KZZ Football Live service worker — offline shell, fresh data.
    Same-origin GETs: stale-while-revalidate (assets + JSON). Navigation: network-first.
    ESPN API calls go straight to the network (cross-origin, untouched). */
-const CACHE = 'kzz-v808';
-const STATICS = ['./', './index.html', './app.js?v=806', './styles.css?v=778', './manifest.json',
+const CACHE = 'kzz-v809';
+const STATICS = ['./', './index.html', './app.js?v=807', './styles.css?v=778', './manifest.json',
   './icon-192.png', './icon-512.png', './og-image.png',
-  './favicon.ico', './prediction_results.json'];
+  './favicon.ico', './player-photos.json', './prediction_results.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(STATICS)).then(() => self.skipWaiting()));
