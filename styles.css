@@ -2109,3 +2109,9 @@ img { max-width: 100%; }
 @keyframes kzzSwipeInRight { from { transform: translateX(-26px); } to { transform: translateX(0); } }
 .kzz-swipe-in-left { animation: kzzSwipeInLeft .22s ease-out; }
 .kzz-swipe-in-right { animation: kzzSwipeInRight .22s ease-out; }
+
+/* Perf pass 2026-12-21: no backdrop blur (heavy on phone GPU), cheap pulse */
+* { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+.fm-card { box-shadow: 0 1px 3px rgba(16,24,40,.06); }
+@keyframes fm-pulse { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+img { content-visibility: auto; }

@@ -179,15 +179,22 @@ function esc(s) {
 }
 
 const JSON_CACHE = new Map();
+const JSON_INFLIGHT = new Map();
 async function getJSON(url) {
   const ttl = url.includes('scoreboard') ? 15000 : url.includes('summary') ? 30000 : url.includes('standings') ? 600000 : 60000;
   const hit = JSON_CACHE.get(url);
   if (hit && Date.now() - hit.t < ttl) return hit.d;
-  const r = await fetch(url);
-  if (!r.ok) throw new Error('HTTP ' + r.status);
-  const d = await r.json();
-  JSON_CACHE.set(url, { t: Date.now(), d });
-  return d;
+  if (JSON_INFLIGHT.has(url)) return JSON_INFLIGHT.get(url);
+  const run = (async () => {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const d = await r.json();
+    if (JSON_CACHE.size > 220) JSON_CACHE.delete(JSON_CACHE.keys().next().value);
+    JSON_CACHE.set(url, { t: Date.now(), d });
+    return d;
+  })();
+  JSON_INFLIGHT.set(url, run);
+  try { return await run; } finally { JSON_INFLIGHT.delete(url); }
 }
 
 function parseMatch(e) {
@@ -490,11 +497,16 @@ window.fmToggleLive = fmToggleLive;
     const dx = e.touches[0].clientX - st.x;
     const dy = e.touches[0].clientY - st.y;
     if (!st.lock) {
-      if (Math.abs(dy) > 12 && Math.abs(dy) >= Math.abs(dx)) { st = null; return; }
-      if (Math.abs(dx) > 14 && Math.abs(dx) > Math.abs(dy) * 1.4) st.lock = 'h';
+      if (Math.abs(dy) > 10 && Math.abs(dy) >= Math.abs(dx)) { st = null; return; }
+      if (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy) * 1.3) st.lock = 'h';
       else return;
     }
-    if (st.lock === 'h') e.preventDefault();
+    if (st.lock === 'h') {
+      e.preventDefault();
+      const shift = Math.max(-90, Math.min(90, dx * 0.55));
+      content.style.transition = 'none';
+      content.style.transform = 'translateX(' + shift + 'px)';
+    }
   }, { passive: false });
   content.addEventListener('touchend', (e) => {
     if (!st) return;
@@ -504,8 +516,12 @@ window.fmToggleLive = fmToggleLive;
     if (!t) return;
     const dx = t.clientX - cur.x;
     const dy = t.clientY - cur.y;
-    if (Date.now() - cur.time > 700) return;
-    if (Math.abs(dx) < 55 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+    const dt = Date.now() - cur.time;
+    content.style.transition = 'transform .16s ease-out';
+    content.style.transform = '';
+    if (dt > 700) return;
+    const flick = Math.abs(dx) > 24 && dt < 260;
+    if ((Math.abs(dx) < 40 && !flick) || Math.abs(dx) < Math.abs(dy) * 1.3) return;
     const next = state.matchDay + (dx < 0 ? -1 : 1);
     if (next < -15 || next > 15) return;
     fmPickDay(next);
@@ -514,7 +530,7 @@ window.fmToggleLive = fmToggleLive;
     void content.offsetWidth;
     content.classList.add(dx < 0 ? 'kzz-swipe-in-left' : 'kzz-swipe-in-right');
   }, { passive: true });
-  content.addEventListener('touchcancel', () => { st = null; }, { passive: true });
+  content.addEventListener('touchcancel', () => { st = null; content.style.transition = 'transform .16s ease-out'; content.style.transform = ''; }, { passive: true });
   content.addEventListener('click', (e) => {
     if (Date.now() < suppressClickUntil) { e.preventDefault(); e.stopPropagation(); }
   }, true);
@@ -620,6 +636,8 @@ async function renderMatches() {
       const m2 = (b.getAttribute('onclick') || '').match(/openLeagueTable\('([^']+)'\)/);
       if (m2) collapsed.add(m2[1]);
     });
+    if (content._lastHtml === html && finished && content.querySelector('.fm-card, .fm-empty')) { stamp(); return; }
+    content._lastHtml = html;
     content.innerHTML = html;
     if (collapsed.size) {
       content.querySelectorAll('.fm-card .fm-card-title-btn').forEach((b) => {
@@ -630,11 +648,16 @@ async function renderMatches() {
     if (finished) stamp();
   };
   let paintQueued = false;
+  let lastPaint = 0;
   const queuePaint = (finished) => {
     if (finished) { paint(true); return; }
     if (paintQueued) return;
     paintQueued = true;
-    requestAnimationFrame(() => { paintQueued = false; if (doneCount < totalJobs) paint(false); });
+    const wait = Math.max(0, 220 - (Date.now() - lastPaint));
+    setTimeout(() => requestAnimationFrame(() => {
+      paintQueued = false; lastPaint = Date.now();
+      if (doneCount < totalJobs) paint(false);
+    }), wait);
   };
   const jobs = [];
   leagues.forEach((league) => dayList.forEach((ds) => jobs.push({ league, ds })));
@@ -2049,18 +2072,25 @@ window.fmDetailTab = fmDetailTab;
     const found = groupFor(target);
     if (!found) return;
     if (inHScroller(target, found.panel)) return;
-    st = { x: t.clientX, y: t.clientY, time: Date.now(), g: found.g, lock: '' };
+    st = { x: t.clientX, y: t.clientY, time: Date.now(), g: found.g, panel: found.panel, lock: '' };
   }, { passive: true });
   box.addEventListener('touchmove', (e) => {
     if (!st || e.touches.length !== 1) return;
     const dx = e.touches[0].clientX - st.x;
     const dy = e.touches[0].clientY - st.y;
     if (!st.lock) {
-      if (Math.abs(dy) > 12 && Math.abs(dy) >= Math.abs(dx)) { st = null; return; }
-      if (Math.abs(dx) > 14 && Math.abs(dx) > Math.abs(dy) * 1.4) st.lock = 'h';
+      if (Math.abs(dy) > 10 && Math.abs(dy) >= Math.abs(dx)) { st = null; return; }
+      if (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy) * 1.3) st.lock = 'h';
       else return;
     }
-    if (st.lock === 'h') e.preventDefault();
+    if (st.lock === 'h') {
+      e.preventDefault();
+      if (st.panel) {
+        const shift = Math.max(-90, Math.min(90, dx * 0.55));
+        st.panel.style.transition = 'none';
+        st.panel.style.transform = 'translateX(' + shift + 'px)';
+      }
+    }
   }, { passive: false });
   function endSwipe(e) {
     if (!st) return;
@@ -2070,8 +2100,11 @@ window.fmDetailTab = fmDetailTab;
     if (!t) return;
     const dx = t.clientX - cur.x;
     const dy = t.clientY - cur.y;
-    if (Date.now() - cur.time > 700) return;
-    if (Math.abs(dx) < 55 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+    const dt = Date.now() - cur.time;
+    if (cur.panel) { cur.panel.style.transition = 'transform .16s ease-out'; cur.panel.style.transform = ''; }
+    if (dt > 700) return;
+    const flick = Math.abs(dx) > 24 && dt < 260;
+    if ((Math.abs(dx) < 40 && !flick) || Math.abs(dx) < Math.abs(dy) * 1.3) return;
     const tabs = Array.from(box.querySelectorAll(cur.g.tab));
     const idx = tabs.findIndex((b) => b.classList.contains('active'));
     if (idx < 0) return;
@@ -2091,7 +2124,7 @@ window.fmDetailTab = fmDetailTab;
     }
   }
   box.addEventListener('touchend', endSwipe, { passive: true });
-  box.addEventListener('touchcancel', () => { st = null; }, { passive: true });
+  box.addEventListener('touchcancel', () => { if (st && st.panel) { st.panel.style.transition = 'transform .16s ease-out'; st.panel.style.transform = ''; } st = null; }, { passive: true });
   box.addEventListener('click', (e) => {
     if (Date.now() < suppressClickUntil) { e.preventDefault(); e.stopPropagation(); }
   }, true);
