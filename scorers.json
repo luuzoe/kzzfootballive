@@ -366,7 +366,7 @@
     "rank": 1,
     "player": "Thom Van Bergen",
     "team": "ဂရိုနင်ဂန်",
-    "goals": 13,
+    "goals": 12,
     "pid": "351290"
    },
    {
@@ -392,10 +392,10 @@
    },
    {
     "rank": 5,
-    "player": "Julian Brandt",
-    "team": "အေဂျက်စ်",
+    "player": "Milan Zonneveld",
+    "team": "စပါတာရော့တာဒမ်",
     "goals": 9,
-    "pid": "197628"
+    "pid": "324585"
    },
    {
     "rank": 6,
@@ -406,10 +406,10 @@
    },
    {
     "rank": 7,
-    "player": "Milan Zonneveld",
-    "team": "စပါတာရော့တာဒမ်",
+    "player": "Julian Brandt",
+    "team": "အေဂျက်စ်",
     "goals": 9,
-    "pid": "324585"
+    "pid": "197628"
    },
    {
     "rank": 8,
@@ -420,17 +420,17 @@
    },
    {
     "rank": 9,
+    "player": "Mexx Meerdink",
+    "team": "အဲဇက်အယ်လ်ခ်မား",
+    "goals": 8,
+    "pid": "332465"
+   },
+   {
+    "rank": 10,
     "player": "Rafik El Arguioui",
     "team": "ကမ်ဘူး",
     "goals": 8,
     "pid": "337056"
-   },
-   {
-    "rank": 10,
-    "player": "Guus Til",
-    "team": "ပီအက်စ်ဗီ",
-    "goals": 8,
-    "pid": "240965"
    }
   ],
   "por.1": [
