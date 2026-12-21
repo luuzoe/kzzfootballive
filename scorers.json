@@ -1128,31 +1128,31 @@
    },
    {
     "rank": 7,
+    "player": "Vangelis Pavlidis",
+    "team": "ဘန်ဖီကာ",
+    "assists": 4,
+    "pid": "220819"
+   },
+   {
+    "rank": 8,
     "player": "Murilo",
     "team": "ဂီလ်ဗီဆင်တေး",
     "assists": 4,
     "pid": "172285"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Gabri Veiga",
     "team": "ပေါ်တို",
     "assists": 4,
     "pid": "307381"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Geny Catamo",
     "team": "စပေါ်တင်း",
     "assists": 4,
     "pid": "296969"
-   },
-   {
-    "rank": 10,
-    "player": "Iván Fresneda",
-    "team": "စပေါ်တင်း",
-    "assists": 4,
-    "pid": "333209"
    }
   ],
   "uefa.champions": [
