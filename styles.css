@@ -2138,3 +2138,9 @@ img { content-visibility: auto; }
 .fm-h2h-more-title small{opacity:.6;font-weight:600}
 .fm-match-info{overflow-wrap:break-word}
 @media (max-width:380px){.fg-legend{gap:4px 9px;font-size:11.5px}.fee-chip{font-size:12px}}
+
+/* footer pinned to bottom of scroll area (Zaw 2026-12-21) */
+#scrollArea{display:flex;flex-direction:column}
+#scrollArea>.content{flex:0 0 auto;width:100%}
+.site-footer{margin-top:auto !important;width:100%;box-sizing:border-box;padding:14px 8px 18px !important;font-size:11px !important;line-height:1.5 !important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-footer p{white-space:nowrap}

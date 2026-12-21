@@ -3,8 +3,8 @@
    (fresh online, last saved data offline). Static assets: stale-while-revalidate.
    ESPN/Sofascore API GETs: network-first, cache fallback, so live scores stay
    fresh online and the last fetched data shows offline. Navigation: network-first. */
-const CACHE = 'kzz-v821';
-const STATICS = ['./', './index.html', './app.js?v=819', './styles.css?v=788', './manifest.json',
+const CACHE = 'kzz-v822';
+const STATICS = ['./', './index.html', './app.js?v=819', './styles.css?v=789', './manifest.json',
   './icon-192.png', './icon-512.png', './og-image.png', './favicon.ico',
   './teams_mm.json', './team_info.json', './news.json', './transfers.json',
   './analyses.json', './predictions.json', './prediction_results.json',
