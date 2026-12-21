@@ -1891,3 +1891,7 @@ img { max-width: 100%; }
 .player-head, .team-head { position: sticky; top: 0; z-index: 7; background: var(--fm-card); }
 .modal-head .modal-close { margin: 0 12px 10px; }
 .player-grid:empty, .team-info-grid:empty, .lg-card:empty { display: none !important; }
+
+.fm-loading-leagues { display: flex; align-items: center; gap: 8px; justify-content: center; color: var(--fm-muted); font-size: 12px; font-weight: 700; padding: 8px 12px; margin-bottom: 10px; }
+.fm-loading-leagues .fm-spin { width: 16px; height: 16px; flex: 0 0 auto; border-radius: 50%; border: 2.5px solid var(--fm-line); border-top-color: var(--fm-green, #00b140); animation: fm-spin-rot .8s linear infinite; }
+@keyframes fm-spin-rot { to { transform: rotate(360deg); } }

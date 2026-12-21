@@ -448,36 +448,107 @@ function fmToggleLive() {
   requestAnimationFrame(() => loadTab());
 }
 window.fmToggleLive = fmToggleLive;
+/* All-leagues match list: every league fetched (core first), rendered
+   progressively as boards return, cached 5 min per league+date.
+   Auto-refresh only re-fetches leagues with a live match (or expired cache). */
+const BOARD_CACHE = new Map();
+let matchRenderGen = 0;
+async function fetchLeagueBoard(league, ds, force) {
+  const key = league.id + '|' + ds;
+  const hit = BOARD_CACHE.get(key);
+  if (hit && !force && Date.now() - hit.t < 300000) return hit;
+  try {
+    const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${league.id}/scoreboard?dates=${ds}`);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const d = await r.json();
+    const events = (d && d.events) || [];
+    events.forEach((e) => { EVENT_LEAGUE[e.id] = league.id; });
+    const entry = { t: Date.now(), events, live: events.some((e) => e.status && e.status.type && e.status.type.state === 'in') };
+    BOARD_CACHE.set(key, entry);
+    return entry;
+  } catch (e) {
+    return hit || { t: 0, events: [], live: false, failed: true };
+  }
+}
 async function renderMatches() {
+  const gen = ++matchRenderGen;
   const off = state.matchDay || 0;
   const target = new Date(Date.now() + off * 86400000);
   const dayKey = yyyymmdd(target);
   const prevKey = yyyymmdd(new Date(target.getTime() - 86400000));
   const yangonHour = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', hour: '2-digit', hour12: false }).format(new Date()));
-  const dayList = (off > 0 || (state.liveOnly && yangonHour >= 6)) ? [dayKey] : [dayKey, prevKey];
-  const boards = await Promise.all(dayList.map((ds) => fetchMerged(ds).catch(() => [])));
-  const seen = new Set(); const all = [];
-  boards.forEach((evts) => evts.forEach((e) => {
-    const m = parseMatch(e);
-    if (!seen.has(m.id)) { seen.add(m.id); all.push(m); }
-  }));
+  const dayList = (state.liveOnly && yangonHour >= 6) ? [dayKey] : [dayKey, prevKey];
+  const leagues = state.league === 'all' ? LEAGUES : LEAGUES.filter((l) => l.id === state.league);
   const ymdKey = (iso) => { const p = yangonParts(new Date(iso)); return `${p.year}${p.month}${p.day}`; };
-  let matches = all.filter((m) => ymdKey(m.date) === dayKey);
-  if (state.liveOnly) matches = all.filter((m) => m.state === 'in');
-  if (state.league !== 'all') matches = matches.filter((m) => EVENT_LEAGUE[m.id] === state.league);
-  checkFavGoals(matches.filter((m) => m.state === 'in'));
-  const favMs = matches.filter(isFavMatch);
-  let html = '';
-  if (favMs.length) {
-    html += `<section class="fm-card fm-card-fav"><div class="fm-card-head fm-head-static"><span class="fm-card-title">⭐ ${esc(favDisplayName() || tr('အကြိုက်ဆုံး', 'Following'))}</span></div><div class="fm-rows">${favMs.map(fmRow).join('')}</div></section>`;
-  }
-  if (!matches.length) {
-    html += `<div class="fm-empty">${state.liveOnly ? tr('ယခု တိုက်ရိုက်ကစားနေတဲ့ပွဲ မရှိသေးပါ။', 'No live matches right now.') : tr('ဒီနေ့အတွက် ပွဲစဉ် မတွေ့ပါ။', 'No matches for this day.')}<br><span>${tr('ရက်စွဲ ပြောင်းပြီး ကြည့်နိုင်ပါတယ်။', 'Try another date.')}</span></div>`;
-  } else {
-    html += fmLeagueCards(matches);
-  }
-  content.innerHTML = html;
-  stamp();
+  const boards = new Map();
+  let doneCount = 0;
+  const totalJobs = leagues.length * dayList.length;
+  const paint = (finished) => {
+    if (gen !== matchRenderGen) return;
+    const seen = new Set(); const all = [];
+    boards.forEach((entry) => (entry.events || []).forEach((e) => {
+      const m = parseMatch(e);
+      if (!seen.has(m.id)) { seen.add(m.id); all.push(m); }
+    }));
+    let matches = all.filter((m) => ymdKey(m.date) === dayKey);
+    if (state.liveOnly) matches = all.filter((m) => m.state === 'in');
+    checkFavGoals(matches.filter((m) => m.state === 'in'));
+    const favMs = matches.filter(isFavMatch);
+    let html = '';
+    if (!finished) {
+      html += `<div class="fm-loading-leagues"><span class="fm-spin"></span>${tr('လိဂ်အစုံ ဆွဲနေသည်', 'Loading all leagues')}… ${doneCount}/${totalJobs}</div>`;
+    }
+    if (favMs.length) {
+      html += `<section class="fm-card fm-card-fav"><div class="fm-card-head fm-head-static"><span class="fm-card-title">⭐ ${esc(favDisplayName() || tr('အကြိုက်ဆုံး', 'Following'))}</span></div><div class="fm-rows">${favMs.map(fmRow).join('')}</div></section>`;
+    }
+    if (!matches.length) {
+      if (finished) {
+        html += `<div class="fm-empty">${state.liveOnly ? tr('ယခု တိုက်ရိုက်ကစားနေတဲ့ပွဲ မရှိသေးပါ။', 'No live matches right now.') : tr('ဒီနေ့အတွက် ပွဲစဉ် မတွေ့ပါ။', 'No matches for this day.')}<br><span>${tr('ရက်စွဲ ပြောင်းပြီး ကြည့်နိုင်ပါတယ်။', 'Try another date.')}</span></div>`;
+      }
+    } else {
+      html += fmLeagueCards(matches);
+    }
+    const collapsed = new Set();
+    content.querySelectorAll('.fm-card.fm-collapsed .fm-card-title-btn').forEach((b) => {
+      const m2 = (b.getAttribute('onclick') || '').match(/openLeagueTable\('([^']+)'\)/);
+      if (m2) collapsed.add(m2[1]);
+    });
+    content.innerHTML = html;
+    if (collapsed.size) {
+      content.querySelectorAll('.fm-card .fm-card-title-btn').forEach((b) => {
+        const m2 = (b.getAttribute('onclick') || '').match(/openLeagueTable\('([^']+)'\)/);
+        if (m2 && collapsed.has(m2[1])) b.closest('.fm-card').classList.add('fm-collapsed');
+      });
+    }
+    if (finished) stamp();
+  };
+  let paintQueued = false;
+  const queuePaint = (finished) => {
+    if (finished) { paint(true); return; }
+    if (paintQueued) return;
+    paintQueued = true;
+    requestAnimationFrame(() => { paintQueued = false; paint(false); });
+  };
+  const jobs = [];
+  leagues.forEach((league) => dayList.forEach((ds) => jobs.push({ league, ds })));
+  let idx = 0;
+  const worker = async () => {
+    while (idx < jobs.length) {
+      const job = jobs[idx++];
+      const key = job.league.id + '|' + job.ds;
+      const hit = BOARD_CACHE.get(key);
+      const fresh = hit && Date.now() - hit.t < 300000;
+      const force = !!(hit && hit.live);
+      const entry = await fetchLeagueBoard(job.league, job.ds, force && fresh);
+      if (gen !== matchRenderGen) return;
+      boards.set(key, entry);
+      doneCount++;
+      queuePaint(doneCount >= totalJobs);
+    }
+  };
+  paint(false);
+  await Promise.all(Array.from({ length: Math.min(8, jobs.length) }, () => worker()));
+  if (gen === matchRenderGen) paint(true);
 }
 function matchCard(m) { return fmRow(m); }
 
@@ -494,11 +565,11 @@ async function fetchScoreboard(dates) {
     const url = `https://site.api.espn.com/apis/site/v2/sports/soccer/${state.league}/scoreboard` + (dates ? `?dates=${dates}` : '');
     return getJSON(url);
   }
-  const results = await Promise.all(CORE_LEAGUES.map(l =>
+  const results = await Promise.all(LEAGUES.map(l =>
     getJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${l.id}/scoreboard` + (dates ? `?dates=${dates}` : '')).catch(() => null)
   ));
   const events = [];
-  results.forEach((r, i) => { if (r && r.events) r.events.forEach(e => { EVENT_LEAGUE[e.id] = CORE_LEAGUES[i].id; events.push(e); }); });
+  results.forEach((r, i) => { if (r && r.events) r.events.forEach(e => { EVENT_LEAGUE[e.id] = LEAGUES[i].id; events.push(e); }); });
   return { events };
 }
 function leagueName() {
