@@ -3532,7 +3532,7 @@ async function lgSeasonsHtml(lg) {
   return `<div class="lg-card"><div class="lg-card-title">${tr('ချန်ပီယံများ', 'Champions')}<span>${rows.length} ${tr('ရာသီ', 'seasons')}</span></div>` +
     (note ? `<div class="lg-note" style="padding:0 2px 6px">${esc(note)}</div>` : '') +
     rows.map(([season, winner, runner]) => `
-      <div class="lg-leader-row lg-season-row"><span class="lg-season">${esc(season)}</span>
+      <div class="lg-leader-row lg-season-row"><span class="lg-season">${esc(season)}${lg === 'eng.1' && parseInt(season, 10) < 1992 ? `<small style="display:block;font-size:9px;color:var(--fm-muted);font-weight:600">First Division</small>` : ''}</span>
       ${crest(winner)}
       <span class="lg-leader-name">🏆 ${esc(winner)}<small>${tr('ဒုတိယ', 'Runner-up')}: ${esc(runner)}</small></span></div>`).join('') +
     `</div>`;
