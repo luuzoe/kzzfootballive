@@ -3,21 +3,46 @@
    Predictions: local predictions.json (edit the file, re-upload to update). */
 
 const LEAGUES = [
-  { id: 'eng.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/23.png',          name: 'Premier League',   mm: 'အင်္ဂလန် ပရီးမီးယားလိဂ်', icon: '🇬🇧', country: 'England', countryMm: 'အင်္ဂလန်' },
-  { id: 'esp.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/15.png',          name: 'La Liga',          mm: 'စပိန် လာလီဂါ',           icon: '🇪🇸', country: 'Spain', countryMm: 'စပိန်' },
-  { id: 'ita.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/12.png',          name: 'Serie A',          mm: 'အီတလီ စီးရီးအေ',          icon: '🇮🇹', country: 'Italy', countryMm: 'အီတလီ' },
-  { id: 'ger.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/10.png',          name: 'Bundesliga',       mm: 'ဂျာမနီ ဘွန်ဒက်စ်လီဂါ',    icon: '🇩🇪', country: 'Germany', countryMm: 'ဂျာမနီ' },
-  { id: 'fra.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/9.png',          name: 'Ligue 1',          mm: 'ပြင်သစ် လီဂူး ၁',         icon: '🇫🇷', country: 'France', countryMm: 'ပြင်သစ်' },
-  { id: 'ned.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/11.png',          name: 'Eredivisie',       mm: 'နယ်သာလန် အရီဒီဗီစီ',      icon: '🇳🇱', country: 'Netherlands', countryMm: 'နယ်သာလန်' },
-  { id: 'por.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/14.png',          name: 'Primeira Liga',    mm: 'ပေါ်တူဂီ ပရိုင်းရာလီဂါ',   icon: '🇵🇹', country: 'Portugal', countryMm: 'ပေါ်တူဂီ' },
-  { id: 'uefa.champions', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2.png', name: 'Champions League', mm: 'ချန်ပီယံလိဂ်',            icon: '⭐', country: 'Europe', countryMm: 'ဥရောပ' },
-  { id: 'uefa.europa', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png',   name: 'Europa League',    mm: 'ယူရိုပါလိဂ်',             icon: '🟠', country: 'Europe', countryMm: 'ဥရောပ' },
+  { id: 'eng.1', core: true, logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/23.png',          name: 'Premier League',   mm: 'အင်္ဂလန် ပရီးမီးယားလိဂ်', icon: '🇬🇧', country: 'England', countryMm: 'အင်္ဂလန်' },
+  { id: 'esp.1', core: true, logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/15.png',          name: 'La Liga',          mm: 'စပိန် လာလီဂါ',           icon: '🇪🇸', country: 'Spain', countryMm: 'စပိန်' },
+  { id: 'ita.1', core: true, logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/12.png',          name: 'Serie A',          mm: 'အီတလီ စီးရီးအေ',          icon: '🇮🇹', country: 'Italy', countryMm: 'အီတလီ' },
+  { id: 'ger.1', core: true, logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/10.png',          name: 'Bundesliga',       mm: 'ဂျာမနီ ဘွန်ဒက်စ်လီဂါ',    icon: '🇩🇪', country: 'Germany', countryMm: 'ဂျာမနီ' },
+  { id: 'fra.1', core: true, logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/9.png',          name: 'Ligue 1',          mm: 'ပြင်သစ် လီဂူး ၁',         icon: '🇫🇷', country: 'France', countryMm: 'ပြင်သစ်' },
+  { id: 'ned.1', core: true, logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/11.png',          name: 'Eredivisie',       mm: 'နယ်သာလန် အရီဒီဗီစီ',      icon: '🇳🇱', country: 'Netherlands', countryMm: 'နယ်သာလန်' },
+  { id: 'por.1', core: true, logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/14.png',          name: 'Primeira Liga',    mm: 'ပေါ်တူဂီ ပရိုင်းရာလီဂါ',   icon: '🇵🇹', country: 'Portugal', countryMm: 'ပေါ်တူဂီ' },
+  { id: 'uefa.champions', core: true, logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2.png', name: 'Champions League', mm: 'ချန်ပီယံလိဂ်',            icon: '⭐', country: 'Europe', countryMm: 'ဥရောပ' },
+  { id: 'uefa.europa', core: true, logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png',   name: 'Europa League',    mm: 'ယူရိုပါလိဂ်',             icon: '🟠', country: 'Europe', countryMm: 'ဥရောပ' },
+  { id: 'eng.2', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/24.png', name: 'Championship', mm: 'အင်္ဂလန် ချန်ပီယံရှစ်', icon: '🇬🇧', country: 'England', countryMm: 'အင်္ဂလန်' },
+  { id: 'eng.fa', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/40.png', name: 'FA Cup', mm: 'အင်္ဂလန် FA ဖလား', icon: '🇬🇧', country: 'England', countryMm: 'အင်္ဂလန်' },
+  { id: 'eng.league_cup', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/41.png', name: 'EFL Cup', mm: 'အင်္ဂလန် EFL ဖလား', icon: '🇬🇧', country: 'England', countryMm: 'အင်္ဂလန်' },
+  { id: 'sco.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/45.png', name: 'Scottish Premiership', mm: 'စကော့တလန် ပရီးမီးယားရှစ်', icon: '🏴󠁧󠁢󠁳󠁣󠁴󠁿', country: 'Scotland', countryMm: 'စကော့တလန်' },
+  { id: 'tur.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/18.png', name: 'Süper Lig', mm: 'တူရကီ စူပါလိဂ်', icon: '🇹🇷', country: 'Turkey', countryMm: 'တူရကီ' },
+  { id: 'bel.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/6.png', name: 'Belgian Pro League', mm: 'ဘယ်လ်ဂျီယံ ပရိုလိဂ်', icon: '🇧🇪', country: 'Belgium', countryMm: 'ဘယ်လ်ဂျီယံ' },
+  { id: 'aut.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/5.png', name: 'Austrian Bundesliga', mm: 'ဩစတြီးယား ဘွန်ဒက်စ်လီဂါ', icon: '🇦🇹', country: 'Austria', countryMm: 'ဩစတြီးယား' },
+  { id: 'sui.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/17.png', name: 'Swiss Super League', mm: 'ဆွစ်ဇာလန် စူပါလိဂ်', icon: '🇨🇭', country: 'Switzerland', countryMm: 'ဆွစ်ဇာလန်' },
+  { id: 'gre.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/98.png', name: 'Greek Super League', mm: 'ဂရိ စူပါလိဂ်', icon: '🇬🇷', country: 'Greece', countryMm: 'ဂရိ' },
+  { id: 'den.1', logo: '', name: 'Danish Superliga', mm: 'ဒိန်းမတ် စူပါလီဂါ', icon: '🇩🇰', country: 'Denmark', countryMm: 'ဒိန်းမတ်' },
+  { id: 'nor.1', logo: '', name: 'Norwegian Eliteserien', mm: 'နော်ဝေ အီလစ်ဆီးရီးရင်', icon: '🇳🇴', country: 'Norway', countryMm: 'နော်ဝေ' },
+  { id: 'swe.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/16.png', name: 'Swedish Allsvenskan', mm: 'ဆွီဒင် အားလ်ဗင်စကန်', icon: '🇸🇪', country: 'Sweden', countryMm: 'ဆွီဒင်' },
+  { id: 'cze.1', logo: '', name: 'Czech First League', mm: 'ချက်ခ် ပထမလိဂ်', icon: '🇨🇿', country: 'Czechia', countryMm: 'ချက်ခ်' },
+  { id: 'rou.1', logo: '', name: 'Romanian Liga I', mm: 'ရိုမေးနီးယား လီဂါ ၁', icon: '🇷🇴', country: 'Romania', countryMm: 'ရိုမေးနီးယား' },
+  { id: 'usa.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/19.png', name: 'MLS', mm: 'အမေရိကန် MLS', icon: '🇺🇸', country: 'USA', countryMm: 'အမေရိကန်' },
+  { id: 'bra.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/85.png', name: 'Brazilian Serie A', mm: 'ဘရာဇီး စီးရီးအေ', icon: '🇧🇷', country: 'Brazil', countryMm: 'ဘရာဇီး' },
+  { id: 'arg.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/1.png', name: 'Argentina Primera', mm: 'အာဂျင်တီးနား ပရီမဲရာ', icon: '🇦🇷', country: 'Argentina', countryMm: 'အာဂျင်တီးနား' },
+  { id: 'mex.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/22.png', name: 'Liga MX', mm: 'မက္ကဆီကို လီဂါ MX', icon: '🇲🇽', country: 'Mexico', countryMm: 'မက္ကဆီကို' },
+  { id: 'ksa.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png', name: 'Saudi Pro League', mm: 'ဆော်ဒီ ပရိုလိဂ်', icon: '🇸🇦', country: 'Saudi Arabia', countryMm: 'ဆော်ဒီအာရေဗျ' },
+  { id: 'jpn.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2199.png', name: 'J1 League', mm: 'ဂျပန် J1 လိဂ်', icon: '🇯🇵', country: 'Japan', countryMm: 'ဂျပန်' },
+  { id: 'aus.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/1308.png', name: 'A-League', mm: 'ဩစတြေးလျ A လိဂ်', icon: '🇦🇺', country: 'Australia', countryMm: 'ဩစတြေးလျ' },
+  { id: 'chn.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2350.png', name: 'Chinese Super League', mm: 'တရုတ် စူပါလိဂ်', icon: '🇨🇳', country: 'China', countryMm: 'တရုတ်' },
+  { id: 'ind.1', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2334.png', name: 'Indian Super League', mm: 'အိန္ဒိယ စူပါလိဂ်', icon: '🇮🇳', country: 'India', countryMm: 'အိန္ဒိယ' },
+  { id: 'uefa.europa.conf', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png', name: 'Conference League', mm: 'ကွန်ဖရင့်လိဂ်', icon: '🟢', country: 'Europe', countryMm: 'ဥရောပ' },
 ];
-
+const CORE_LEAGUES = LEAGUES.filter((l) => l.core);
 
 // Team name -> league id (built 2026-10-25 from ESPN standings + teams_mm.json).
 // News/transfers items carry no league field, so their league is derived from team names in the text.
 const TEAM_LEAGUE = {"fulham":"eng.1","ဖူလ်ဟမ်":"eng.1","brighton & hove albion":"eng.1","ဘရိုက်တန်":"eng.1","tottenham hotspur":"eng.1","စပါး":"eng.1","coventry city":"eng.1","ကိုဗင်ထရီစီးတီး":"eng.1","afc bournemouth":"eng.1","ဘုန်းမောက်":"eng.1","newcastle united":"eng.1","နယူးကာဆယ်":"eng.1","brentford":"eng.1","ဘရန့်ဖို့ဒ်":"eng.1","liverpool":"eng.1","လီဗာပူး":"eng.1","manchester city":"eng.1","မန်စီးတီး":"eng.1","leeds united":"eng.1","လိဒ်စ်ယူနိုက်တက်":"eng.1","hull city":"eng.1","ဟားလ်စီးတီး":"eng.1","ipswich town":"eng.1","အစ်ဝစ်ချ်":"eng.1","arsenal":"eng.1","အာဆင်နယ်":"eng.1","sunderland":"eng.1","ဆန်းဒါးလန်း":"eng.1","nottingham forest":"eng.1","နော်တင်ဟမ်ဖောရက်စ်":"eng.1","manchester united":"eng.1","မန်ယူ":"eng.1","crystal palace":"eng.1","ခရစ္စတယ်ပဲလေ့စ်":"eng.1","everton":"eng.1","အဲဗာတန်":"eng.1","aston villa":"eng.1","အက်စတွန်ဗီလာ":"eng.1","chelsea":"eng.1","ချယ်လ်ဆီး":"eng.1","espanyol":"esp.1","အက်စ်ပန်ညောလ်":"esp.1","atlético madrid":"esp.1","အက်သလက်တီကိုမက်ဒရစ်":"esp.1","sevilla":"esp.1","ဆီဗီလာ":"esp.1","deportivo":"esp.1","ဒီပို့တီဗို":"esp.1","racing santander":"esp.1","ရေးစင်းဆန်တန်ဒါး":"esp.1","real betis":"esp.1","ရီးရဲလ်ဘက်တစ်":"esp.1","elche":"esp.1","အဲလ်ချီ":"esp.1","real madrid":"esp.1","ရီးယဲလ်":"esp.1","villarreal":"esp.1","ဗီလာရီးရဲလ်":"esp.1","celta vigo":"esp.1","ဆယ်လ်တာဗီဂို":"esp.1","levante":"esp.1","လီဗန်တေး":"esp.1","osasuna":"esp.1","အိုဆာဆူနာ":"esp.1","real sociedad":"esp.1","ရီးရဲလ်ဆိုစီဒက်":"esp.1","málaga":"esp.1","မာလာဂါ":"esp.1","valencia":"esp.1","ဗလန်စီယာ":"esp.1","rayo vallecano":"esp.1","ရာယိုဗယ်လီကာနို":"esp.1","alavés":"esp.1","အလာဗတ်စ်":"esp.1","getafe":"esp.1","ဂီတာဖေး":"esp.1","barcelona":"esp.1","ဘာစီလိုနာ":"esp.1","athletic club":"esp.1","အက်သလတစ်ဘီလ်ဘာအို":"esp.1","venezia":"ita.1","ဗင်နီဇီယာ":"ita.1","genoa":"ita.1","ဂျီနိုအာ":"ita.1","fiorentina":"ita.1","ဖီအိုရင်တီးနား":"ita.1","parma":"ita.1","ပါးမား":"ita.1","juventus":"ita.1","ဂျူဗင်တပ်စ်":"ita.1","napoli":"ita.1","နာပိုလီ":"ita.1","atalanta":"ita.1","အတ္တလန္တာ":"ita.1","torino":"ita.1","တိုရီနို":"ita.1","udinese":"ita.1","အူဒီနီဆီ":"ita.1","como":"ita.1","ကိုမို":"ita.1","sassuolo":"ita.1","ဆာဆူအိုလို":"ita.1","ac milan":"ita.1","အေစီမီလန်":"ita.1","cagliari":"ita.1","ကာဂလီယာရီ":"ita.1","internazionale":"ita.1","အင်တာ":"ita.1","bologna":"ita.1","ဘိုလော့နာ":"ita.1","monza":"ita.1","မွန်ဇာ":"ita.1","lecce":"ita.1","လက်ချီ":"ita.1","as roma":"ita.1","ရိုးမား":"ita.1","frosinone":"ita.1","ဖရိုစီနိုနီ":"ita.1","lazio":"ita.1","လာဇီယို":"ita.1","rb leipzig":"ger.1","လိုက်ပ်ဇစ်":"ger.1","eintracht frankfurt":"ger.1","ဖရန့်ဖတ်":"ger.1","fc augsburg":"ger.1","အော့စ်ဘတ်":"ger.1","hamburg sv":"ger.1","ဟမ်းဘတ်":"ger.1","1. fc union berlin":"ger.1","ယူနီယံဘာလင်":"ger.1","tsg hoffenheim":"ger.1","ဟော့ဖန်ဟိမ်း":"ger.1","schalke 04":"ger.1","ရှော်ကေး":"ger.1","sc paderborn 07":"ger.1","ပါဒါဘွန်း":"ger.1","borussia mönchengladbach":"ger.1","ဂလက်ဘတ်":"ger.1","fc cologne":"ger.1","ကိုလုံး":"ger.1","mainz":"ger.1","မိန့်ဇ်":"ger.1","vfb stuttgart":"ger.1","စတုဂတ်":"ger.1","werder bremen":"ger.1","ဝါဒါဘရီမင်":"ger.1","bayer leverkusen":"ger.1","လီဗာကူဆင်":"ger.1","bayern munich":"ger.1","ဘိုင်ယန်":"ger.1","sv elversberg":"ger.1","အဲလ်ဗားစ်ဘတ်":"ger.1","sc freiburg":"ger.1","ဖရိုင်းဘတ်":"ger.1","borussia dortmund":"ger.1","ဒေါ့မန်":"ger.1","lille":"fra.1","လိုင်လီ":"fra.1","paris fc":"fra.1","ပဲရစ်အက်ဖ်စီ":"fra.1","lens":"fra.1","လန့်စ်":"fra.1","angers":"fra.1","အွန်ဂျေး":"fra.1","lorient":"fra.1","လိုရီယန့်":"fra.1","as monaco":"fra.1","မိုနာကို":"fra.1","strasbourg":"fra.1","စထရာ့စ်ဘတ်":"fra.1","paris saint-germain":"fra.1","ပီအက်စ်ဂျီ":"fra.1","stade rennais":"fra.1","ရန်းစ်":"fra.1","brest":"fra.1","ဘရက်စ်":"fra.1","aj auxerre":"fra.1","အောက်ဆဲ":"fra.1","troyes":"fra.1","ထရွာ":"fra.1","le havre ac":"fra.1","လဟာဗေး":"fra.1","nice":"fra.1","နိစ်":"fra.1","le mans":"fra.1","လမန်း":"fra.1","lyon":"fra.1","လိုင်ယွန်":"fra.1","marseille":"fra.1","မာဆေး":"fra.1","toulouse":"fra.1","တူးလူး":"fra.1","heerenveen":"ned.1","ဟီရန်ဗိန်း":"ned.1","fc twente":"ned.1","ထွမ်တေး":"ned.1","fc utrecht":"ned.1","ယူထရက်ချ်":"ned.1","pec zwolle":"ned.1","ဇဝူးလီ":"ned.1","feyenoord rotterdam":"ned.1","ဖီယင်နော့":"ned.1","fc groningen":"ned.1","ဂရိုနင်ဂန်":"ned.1","sparta rotterdam":"ned.1","စပါတာရော့တာဒမ်":"ned.1","nec nijmegen":"ned.1","နိုင်မီဂန်":"ned.1","fortuna sittard":"ned.1","ဖော်ကျူနာစစ်တာ့ဒ်":"ned.1","ado den haag":"ned.1","ဒန်ဟက်":"ned.1","willem ii":"ned.1","ဝီလျံနှစ်":"ned.1","psv eindhoven":"ned.1","ပီအက်စ်ဗီ":"ned.1","sc cambuur":"ned.1","ကမ်ဘူး":"ned.1","excelsior":"ned.1","အက်ဆဲလ်ရှာ":"ned.1","telstar":"ned.1","တဲလ်စတာ":"ned.1","ajax amsterdam":"ned.1","အေဂျက်စ်":"ned.1","go ahead eagles":"ned.1","ဂိုးအဟက်အီးဂဲလ်":"ned.1","az alkmaar":"ned.1","အဲဇက်အယ်လ်ခ်မား":"ned.1","rio ave":"por.1","ရီယိုအဲဗီ":"por.1","arouca":"por.1","အာရူကာ":"por.1","fc porto":"por.1","ပေါ်တို":"por.1","braga":"por.1","ဘရာဂါ":"por.1","alverca":"por.1","အဲလ်ဗာကာ":"por.1","maritimo":"por.1","မာရီတီမို":"por.1","vitória de guimaraes":"por.1","ဂီမာရေးရှ်":"por.1","benfica":"por.1","ဘန်ဖီကာ":"por.1","c.d. nacional":"por.1","နာစီယွန်နယ်":"por.1","moreirense":"por.1","မိုရေးရင်ဆီ":"por.1","estrela":"por.1","အက်စ်ထရီလာ":"por.1","casa pia":"por.1","ကာဆာပီယာ":"por.1","estoril":"por.1","အက်စ်တိုရီလ်":"por.1","académico de viseu":"por.1","ဗီဆူး":"por.1","gil vicente":"por.1","ဂီလ်ဗီဆင်တေး":"por.1","santa clara":"por.1","ဆန်တာကလာရာ":"por.1","fc famalicao":"por.1","ဖာမလီကောင်":"por.1","sporting cp":"por.1","စပေါ်တင်း":"por.1","lask linz":"uefa.champions","လင့်ဇ်":"uefa.champions","viking fk":"uefa.champions","ဗိုက်ကင်းအက်ဖ်ကေ":"uefa.champions","galatasaray":"uefa.champions","ဂါလာတာဆာရေး":"uefa.champions","shakhtar donetsk":"uefa.champions","ရှက်တာဒိုးနက်စ်":"uefa.champions","aek athens":"uefa.champions","အေအီးကေအေသင်":"uefa.champions","fenerbahce":"uefa.champions","ဖီနာဘာချီ":"uefa.champions","bodo/glimt":"uefa.champions","ဘိုဒိုဂလင့်မ်":"uefa.champions","sabah fk":"uefa.champions","ဆာဘာ့ခ်":"uefa.champions","slavia prague":"uefa.champions","ဆလာဗီယာပရက်":"uefa.champions","slovan bratislava":"uefa.champions","ဆလိုဗန်ဘရာတစ်စလာဗာ":"uefa.champions","club brugge":"uefa.champions","ကလပ်ဘရုဂေး":"uefa.champions","viktoria plzen":"uefa.europa","ပယ်လ်ဇင်":"uefa.europa","anderlecht":"uefa.europa","အန်ဒါလက်ချ်":"uefa.europa","jagiellonia bialystok":"uefa.europa","ဂျာဂီလိုနီယာ":"uefa.europa","levski sofia":"uefa.europa","လက်ဗ်စကီဆိုဖီယာ":"uefa.europa","ofi crete":"uefa.europa","အိုအက်ဖ်အိုင်ခရီးတ်":"uefa.europa","union st.-gilloise":"uefa.europa","ယူနီယံစိန့်ဂီလွိုင်":"uefa.europa","torreense":"uefa.europa","တိုရေးရင်ဆီ":"uefa.europa","celtic":"uefa.europa","ဆဲလ်တစ်":"uefa.europa","dinamo zagreb":"uefa.europa","ဒီနာမိုဇာဂရက်":"uefa.europa","sk sturm graz":"uefa.europa","စတုန်းဂရက်ဇ်":"uefa.europa","lech poznan":"uefa.europa","ပိုဇနန်":"uefa.europa","omonia nicosia":"uefa.europa","အိုမိုနီယာ":"uefa.europa","olympiacos":"uefa.europa","အိုလံပီယာကို့စ်":"uefa.europa","rb salzburg":"uefa.europa","ဆဲလ်ဇ်ဘတ်":"uefa.europa","lillestrom":"uefa.europa","လိလ်စထရုမ်း":"uefa.europa","sparta prague":"uefa.europa","စပါတာပရက်":"uefa.europa","ferencvaros":"uefa.europa","ဖီရန်စဗာရို့စ်":"uefa.europa","hapoel be'er":"uefa.europa","ဟာပိုရယ်ဘီယာရှီဗာ":"uefa.europa","besiktas":"uefa.europa","ဘီရှစ်တပ်စ်":"uefa.europa","ararat-armenia":"uefa.europa","အာရာရတ်-အာမေးနီးယား":"uefa.europa","nk celje":"uefa.europa","ဆဲလ်ယဲ":"uefa.europa","inter":"ita.1","milan":"ita.1","spurs":"eng.1","man city":"eng.1","man utd":"eng.1","man united":"eng.1","barca":"esp.1","atletico":"esp.1","psg":"fra.1","bvb":"ger.1","bayern":"ger.1","juve":"ita.1"};
+Object.assign(TEAM_LEAGUE, { 'celtic':'sco.1','rangers':'sco.1','galatasaray':'tur.1','fenerbahce':'tur.1','besiktas':'tur.1','trabzonspor':'tur.1','club brugge':'bel.1','anderlecht':'bel.1','rb salzburg':'aut.1','sturm graz':'aut.1','olympiacos':'gre.1','panathinaikos':'gre.1','aek athens':'gre.1','fc copenhagen':'den.1','bodo/glimt':'nor.1','molde':'nor.1','malmo':'swe.1','slavia prague':'cze.1','sparta prague':'cze.1','inter miami':'usa.1','la galaxy':'usa.1','flamengo':'bra.1','palmeiras':'bra.1','boca juniors':'arg.1','river plate':'arg.1','club america':'mex.1','al-nassr':'ksa.1','al nassr':'ksa.1','al-hilal':'ksa.1','al hilal':'ksa.1','al-ittihad':'ksa.1','kawasaki frontale':'jpn.1','urawa red diamonds':'jpn.1','sydney fc':'aus.1','shanghai port':'chn.1','mumbai city':'ind.1' });
 function leagueIdOfName(nm) { const l = LEAGUES.find((x) => x.name === nm); return l ? l.id : null; }
 function leaguesOfText(txt) {
   const t = (txt || '').toLowerCase();
@@ -469,11 +494,11 @@ async function fetchScoreboard(dates) {
     const url = `https://site.api.espn.com/apis/site/v2/sports/soccer/${state.league}/scoreboard` + (dates ? `?dates=${dates}` : '');
     return getJSON(url);
   }
-  const results = await Promise.all(LEAGUES.map(l =>
+  const results = await Promise.all(CORE_LEAGUES.map(l =>
     getJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${l.id}/scoreboard` + (dates ? `?dates=${dates}` : '')).catch(() => null)
   ));
   const events = [];
-  results.forEach((r, i) => { if (r && r.events) r.events.forEach(e => { EVENT_LEAGUE[e.id] = LEAGUES[i].id; events.push(e); }); });
+  results.forEach((r, i) => { if (r && r.events) r.events.forEach(e => { EVENT_LEAGUE[e.id] = CORE_LEAGUES[i].id; events.push(e); }); });
   return { events };
 }
 function leagueName() {
@@ -726,8 +751,7 @@ async function renderStandings() {
     return;
   }
   const data = await getJSON(`https://site.web.api.espn.com/apis/v2/sports/soccer/${state.league}/standings`);
-  const child = data.children && data.children[0];
-  const entries = (child && child.standings && child.standings.entries) || [];
+  const entries = ((data && data.children) || []).flatMap((c) => (c.standings && c.standings.entries) || []);
   if (!entries.length) {
     content.innerHTML = `<h2 class="section-title">${leagueName()}</h2>${sub}<div class="empty">${tr('အဆင့်ဇယား မရသေးပါ။', 'Standings not available yet.')}</div>`;
     return;
@@ -823,9 +847,10 @@ async function renderAssists(sub) {
   showLoading(tr('Assist စာရင်း ဆွဲနေသည်…', 'Loading assists…'));
   try {
     const data = await getJSON('scorers.json');
-    const leaders = state.league === 'all'
+    let leaders = state.league === 'all'
       ? Object.entries(data.assists || {}).flatMap(([lg, arr]) => (arr || []).slice(0, 3).map((x) => ({ ...x, team: (x.team || '') }))).sort((a, b) => (b.assists || 0) - (a.assists || 0)).slice(0, 10)
       : ((data.assists || {})[state.league]) || [];
+    if (!leaders.length && state.league !== 'all') leaders = (await espnLeaders(state.league)).assists;
     const rows = leaders.slice(0, 15).map((l, i) => {
       const a = (l.assists != null && l.assists !== '–') ? l.assists : '–';
       const nm = l.pid ? `<button class="player-link" onclick="openPlayerDetail('${esc(l.pid)}')">${esc(l.player || '–')}</button>` : esc(l.player || '–');
@@ -851,6 +876,11 @@ async function renderGA(sub) {
       ((data.leagues || {})[lg] || []).forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { player: x.player, team: x.team, pid: x.pid, goals: 0, assists: 0 }; byPid[k].goals += Number(x.goals) || 0; });
       ((data.assists || {})[lg] || []).forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { player: x.player, team: x.team, pid: x.pid, goals: 0, assists: 0 }; byPid[k].assists += Number(x.assists) || 0; });
     });
+    if (!Object.keys(byPid).length && state.league !== 'all') {
+      const espn = await espnLeaders(state.league);
+      espn.scorers.forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { player: x.player, team: x.team, pid: x.pid, goals: 0, assists: 0 }; byPid[k].goals += Number(x.goals) || 0; });
+      espn.assists.forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { player: x.player, team: x.team, pid: x.pid, goals: 0, assists: 0 }; byPid[k].assists += Number(x.assists) || 0; });
+    }
     const leaders = Object.values(byPid).map((x) => ({ ...x, ga: x.goals + x.assists }))
       .sort((a, b) => b.ga - a.ga || b.goals - a.goals).slice(0, 15);
     const rows = leaders.map((l, i) => {
@@ -868,9 +898,10 @@ async function renderScorers(sub) {
   showLoading(tr('ဂိုးသွင်းစာရင်း ဆွဲနေသည်…', 'Loading scorers…'));
   try {
     const data = await getJSON('scorers.json'); // pre-built VM-side daily (no browser API issues)
-    const leaders = state.league === 'all'
+    let leaders = state.league === 'all'
       ? Object.entries(data.leagues || {}).flatMap(([lg, arr]) => (arr || []).slice(0, 3)).sort((a, b) => (b.goals || 0) - (a.goals || 0)).slice(0, 10)
       : ((data.leagues || {})[state.league]) || [];
+    if (!leaders.length && state.league !== 'all') leaders = (await espnLeaders(state.league)).scorers;
     const rows = leaders.slice(0, 15).map((l, i) => {
       const goals = (l.goals != null && l.goals !== '–') ? l.goals : '–';
       const nm = l.pid ? `<button class="player-link" onclick="openPlayerDetail('${esc(l.pid)}')">${esc(l.player || '–')}</button>` : esc(l.player || '–');
@@ -1224,7 +1255,7 @@ function toggleLang() {
   buildTabs();
   renderFavChips();
   populateFavSelect();
-  if (overlayIsOpen()) closeModal();
+  if (overlayIsOpen()) closeAllModal();
   loadTab();
 }
 window.toggleLang = toggleLang;
@@ -1437,7 +1468,7 @@ function mmEvent(k) {
 }
 
 async function openMatchDetail(eventId) {
-  pushOverlayHistory();
+  const _seq = navPush();
   const bd = $('#modalBackdrop'), box = $('#modalBox');
   box.innerHTML = `<div class="loading">${tr('အသေးစိတ်ဆွဲနေသည်…', 'Loading details…')}</div>`;
   bd.style.display = 'flex';
@@ -1458,6 +1489,7 @@ async function openMatchDetail(eventId) {
       }
     }
     if (!d) throw new Error('not found');
+    if (_seq !== window._viewSeq) return;
     box.innerHTML = detailHtml(d); pinDetailHead(); armClockTicker(true); tickClocks(); loadXg(d); loadSofaExtras(d);
     clearInterval(window._fmDetailTimer);
     const comp0 = d.header && d.header.competitions && d.header.competitions[0];
@@ -1484,7 +1516,7 @@ async function openMatchDetail(eventId) {
     box.innerHTML = `<div class="error">${tr('အသေးစိတ် ဆွဲမရသေးပါ။', 'Could not load details.')}<br><button onclick="closeModal()">${tr('ပိတ်မယ်', 'Close')}</button></div>`;
   }
 }
-function closeModal() { clearInterval(window._fmDetailTimer); closeOverlay(); }
+function closeModal() { navBack(); }
 
 /* ---------- team detail modal ---------- */
 const POS_MM = { GK: 'ဂိုးသမား', DF: 'နောက်တန်း', MF: 'ကွင်းလယ်', FW: 'တိုက်စစ်' };
@@ -1502,7 +1534,7 @@ async function ensureSquads() {
   try { const s = await getJSON('squads.json'); if (s) SQUADS = s; } catch (e) {}
 }
 function openTeamDetail(tid) {
-  pushOverlayHistory();
+  const _seq = navPush();
   const box = $('#modalBox');
   box.innerHTML = '<div class="loading">' + tr('အသင်းအချက်အလက် ဆွဲနေသည်…', 'Loading team…') + '</div>';
   $('#modalBackdrop').style.display = 'flex';
@@ -1519,6 +1551,7 @@ function openTeamDetail(tid) {
     getJSON('scorers.json').catch(() => null),
   ]).then(async ([news, sched, fixtures, form, scorers]) => {
       await ensureSquads();
+      if (_seq !== window._viewSeq) return;
       box.innerHTML = teamDetailHtml(tid, mm, en, (news && news.articles) || [], { sched, fixtures, form, lg, scorers });
     });
 }
@@ -2272,7 +2305,7 @@ const POS_MM_FULL = {
   'Second Striker': 'တိုက်စစ်မှူး',
 };
 async function openPlayerDetail(pid) {
-  pushOverlayHistory();
+  const _seq = navPush();
   const bd = $('#modalBackdrop'), box = $('#modalBox');
   box.innerHTML = `<div class="loading">${tr('ကစားသမားအချက်အလက် ဆွဲနေသည်…', 'Loading player…')}</div>`;
   bd.style.display = 'flex';
@@ -2321,6 +2354,7 @@ async function openPlayerDetail(pid) {
         } catch (e) {}
       }
     }
+    if (_seq !== window._viewSeq) return;
     box.innerHTML = playerDetailHtml(d, posName, photoUrl, { club, clubLogo, stats, recent, leagueName: (web && web.league && web.league.name) || '' });
   } catch (e) {
     box.innerHTML = `<div class="error">${tr('အချက်အလက် ဆွဲမရသေးပါ။', 'Could not load player.')}<br><button onclick="closeModal()">${tr('ပိတ်မယ်', 'Close')}</button></div>`;
@@ -2479,10 +2513,11 @@ function bindFav() {
 
 function buildLeagues() {
   const allBtn = `<button class="league-chip${state.league === 'all' ? ' active' : ''}" data-league="all">${tr('🌍 အားလုံး', '🌍 All')}</button>`;
+  const moreBtn = `<button class="league-chip league-more" onclick="openAllLeagues()">☰ ${tr('League အားလုံး', 'All leagues')}</button>`;
   $('#leagueBar').innerHTML = allBtn + LEAGUES.map((l) =>
     `<button class="league-chip${l.id === state.league ? ' active' : ''}" data-league="${l.id}">${l.icon} ${esc(leagueLabel(l))}</button>`
-  ).join('');
-  document.querySelectorAll('.league-chip').forEach((b) => b.addEventListener('click', () => {
+  ).join('') + moreBtn;
+  document.querySelectorAll('.league-chip[data-league]').forEach((b) => b.addEventListener('click', () => {
     const wasActive = state.league === b.dataset.league;
     state.league = b.dataset.league;
     state.standView = 'table';
@@ -2491,7 +2526,60 @@ function buildLeagues() {
     loadTab();
     if (wasActive && b.dataset.league !== 'all') openLeaguePage(b.dataset.league);
   }));
+  const act = document.querySelector('#leagueBar .league-chip.active');
+  if (act && state.league !== 'all') requestAnimationFrame(() => act.scrollIntoView({ inline: 'center', block: 'nearest' }));
 }
+/* All leagues page — grouped by country, searchable (FotMob-style) */
+function openAllLeagues() {
+  navPush();
+  const box = $('#modalBox');
+  $('#modalBackdrop').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+  box.scrollTop = 0;
+  box.innerHTML = `
+    <div class="lg-head">
+      <button class="fm-back lg-back" onclick="closeModal()" aria-label="Back">←</button>
+      <div class="lg-head-txt"><div class="lg-head-name">${tr('League အားလုံး', 'All leagues')}</div>
+      <div class="lg-head-sub">${LEAGUES.length} ${tr('လိဂ်', 'leagues')}</div></div>
+    </div>
+    <div class="alllg-search"><input id="allLgQ" type="search" placeholder="${tr('League ရှာမယ်…', 'Search leagues…')}" oninput="filterAllLeagues(this.value)"></div>
+    <div id="allLgBody" class="lg-body">${allLeaguesHtml('')}</div>`;
+}
+window.openAllLeagues = openAllLeagues;
+function allLeaguesHtml(q) {
+  q = (q || '').trim().toLowerCase();
+  const groups = new Map();
+  LEAGUES.forEach((l) => {
+    const hay = (l.name + ' ' + l.mm + ' ' + l.country + ' ' + l.countryMm).toLowerCase();
+    if (q && !hay.includes(q)) return;
+    const key = l.country;
+    if (!groups.has(key)) groups.set(key, { meta: l, items: [] });
+    groups.get(key).items.push(l);
+  });
+  if (!groups.size) return `<div class="empty">${tr('မတွေ့ပါ။', 'No leagues found.')}</div>`;
+  return [...groups.values()].map(({ meta, items }) => `
+    <div class="alllg-country">${meta.icon} ${esc(LANG === 'en' ? meta.country : meta.countryMm)}</div>
+    <div class="lg-card alllg-card">${items.map((l) => `
+      <button class="alllg-row" onclick="pickLeague('${l.id}')">
+        ${l.logo ? `<img src="${esc(l.logo)}" alt="" loading="lazy" onerror="this.remove()">` : `<span class="alllg-flag">${l.icon}</span>`}
+        <span class="alllg-name">${esc(leagueLabel(l))}</span>
+        <span class="alllg-chev">›</span>
+      </button>`).join('')}</div>`).join('');
+}
+function filterAllLeagues(q) {
+  const b = document.getElementById('allLgBody');
+  if (b) b.innerHTML = allLeaguesHtml(q);
+}
+window.filterAllLeagues = filterAllLeagues;
+function pickLeague(lg) {
+  state.league = lg;
+  state.standView = 'table';
+  buildLeagues();
+  populateFavSelect();
+  loadTab();
+  openLeaguePage(lg);
+}
+window.pickLeague = pickLeague;
 
 /* ---------- back-button handling ----------
    Phone Back must step back inside the site (close modal/search, previous
@@ -2527,6 +2615,54 @@ function closeOverlay() {
     try { history.back(); } catch (e) { suppressPop = false; }
   }
 }
+
+/* ---------- navigation stack (sheet pages: match/team/player/league) ---------- */
+const NAV_STACK = [];
+window._viewSeq = 0;
+function navSnapshot() {
+  const box = $('#modalBox');
+  let lg = null;
+  try { lg = JSON.parse(JSON.stringify(_lgPage || null)); } catch (e) {}
+  return { html: box ? box.innerHTML : '', scroll: box ? box.scrollTop : 0, lg, league: state.league };
+}
+function navPush() {
+  const bd = $('#modalBackdrop');
+  const open = bd && bd.style.display === 'flex';
+  if (open && $('#modalBox') && $('#modalBox').innerHTML.trim()) NAV_STACK.push(navSnapshot());
+  else { NAV_STACK.length = 0; pushOverlayHistory(); }
+  window._viewSeq++;
+  return window._viewSeq;
+}
+function navRestore(snap) {
+  const box = $('#modalBox');
+  if (!box) return;
+  clearInterval(window._fmDetailTimer);
+  window._viewSeq++;
+  if (snap.lg) { try { _lgPage = snap.lg; } catch (e) {} }
+  if (snap.league) state.league = snap.league;
+  box.innerHTML = snap.html;
+  $('#modalBackdrop').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+  requestAnimationFrame(() => { box.scrollTop = snap.scroll || 0; });
+  if (typeof loadAllSocial === 'function') loadAllSocial();
+  if (typeof pinDetailHead === 'function') pinDetailHead();
+}
+function navBack() {
+  clearInterval(window._fmDetailTimer);
+  if (NAV_STACK.length) { navRestore(NAV_STACK.pop()); return true; }
+  window._viewSeq++;
+  closeOverlay();
+  return false;
+}
+function closeAllModal() {
+  clearInterval(window._fmDetailTimer);
+  NAV_STACK.length = 0;
+  window._viewSeq++;
+  closeOverlay();
+}
+window.navBack = navBack;
+window.closeAllModal = closeAllModal;
+
 function showBackToast() {
   let t = document.getElementById('kzzBackToast');
   if (!t) {
@@ -2542,7 +2678,10 @@ function showBackToast() {
 }
 window.addEventListener('popstate', (e) => {
   if (suppressPop) { suppressPop = false; return; }
-  if (overlayIsOpen()) { overlayDepth = Math.max(0, overlayDepth - 1); hideOverlays(); return; }
+  if (overlayIsOpen()) {
+    if (NAV_STACK.length) { navRestore(NAV_STACK.pop()); try { history.pushState({ kzzOverlay: 1 }, '', location.href); } catch (err) {} return; }
+    overlayDepth = Math.max(0, overlayDepth - 1); hideOverlays(); return;
+  }
   if (searchActive) { searchActive = false; loadTab(); return; }
   if (e.state && e.state.kzzGuard) {
     const now = Date.now();
@@ -2902,7 +3041,7 @@ async function renderTransfers() {
 
 /* ---------- global team search ---------- */
 async function fetchMerged(ds) {
-  const leagues = state.league === 'all' ? LEAGUES : LEAGUES.filter((l) => l.id === state.league);
+  const leagues = state.league === 'all' ? CORE_LEAGUES : LEAGUES.filter((l) => l.id === state.league);
   const results = await Promise.all(leagues.map(l =>
     getJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${l.id}/scoreboard?dates=${ds}`).catch(() => null)
   ));
@@ -2986,7 +3125,7 @@ window.loadTab = loadTab;
 window.openMatchDetail = openMatchDetail;
 window.closeModal = closeModal;
 window.setStandView = setStandView;
-$('#modalBackdrop').addEventListener('click', (e) => { if (e.target.id === 'modalBackdrop') closeModal(); });
+$('#modalBackdrop').addEventListener('click', (e) => { if (e.target.id === 'modalBackdrop') closeAllModal(); });
 
 function showUpdateBanner() {
   if ($('#updateBanner')) return;
@@ -3148,20 +3287,19 @@ const LEAGUE_SEASONS = {
   'uefa.champions': [['2024/25','Paris Saint-Germain','Inter'],['2023/24','Real Madrid','Borussia Dortmund'],['2022/23','Manchester City','Inter'],['2021/22','Real Madrid','Liverpool'],['2020/21','Chelsea','Manchester City']],
   'uefa.europa': [['2024/25','Tottenham Hotspur','Manchester United'],['2023/24','Atalanta','Bayer Leverkusen'],['2022/23','Sevilla','AS Roma'],['2021/22','Eintracht Frankfurt','Rangers'],['2020/21','Villarreal','Manchester United']],
 };
-const SOFA_TOURNAMENT = { 'eng.1': 17, 'esp.1': 8, 'ita.1': 23, 'ger.1': 35, 'fra.1': 34, 'ned.1': 37, 'por.1': 238, 'uefa.champions': 7, 'uefa.europa': 679 };
+const SOFA_TOURNAMENT = { 'eng.1': 17, 'esp.1': 8, 'ita.1': 23, 'ger.1': 35, 'fra.1': 34, 'ned.1': 37, 'por.1': 238, 'uefa.champions': 7, 'uefa.europa': 679, 'eng.2': 18, 'sco.1': 36, 'tur.1': 52, 'bel.1': 38, 'nor.1': 20, 'swe.1': 40, 'usa.1': 242, 'bra.1': 325, 'uefa.europa.conf': 17015 };
 let _lgPage = { id: null, tab: 'table', tableMode: 'short', entries: null, expand: {} };
 function lgStat(en, n) { const s = (en.stats || []).find((x) => x.name === n); return s ? s.displayValue : '–'; }
 function lgNum(en, n) { const v = parseFloat(lgStat(en, n)); return isNaN(v) ? 0 : v; }
 async function lgEntries(lg) {
   const d = await getJSON(`https://site.web.api.espn.com/apis/v2/sports/soccer/${lg}/standings`);
-  const ch = d.children && d.children[0];
-  return (ch && ch.standings && ch.standings.entries) || [];
+  return ((d && d.children) || []).flatMap((c) => (c.standings && c.standings.entries) || []);
 }
 function openLeaguePage(lg) {
   const meta = LEAGUES.find((l) => l.id === lg);
   if (!meta) return;
+  navPush();
   _lgPage = { id: lg, tab: 'table', tableMode: 'short', entries: null, expand: {} };
-  pushOverlayHistory();
   const box = $('#modalBox');
   $('#modalBackdrop').style.display = 'flex';
   document.body.style.overflow = 'hidden';
@@ -3363,11 +3501,36 @@ function lgLeaderCard(key, title, rows, valLabel) {
     ${rows.length > 3 ? `<button class="lg-expand" onclick="lgExpand('${key}')">${open ? tr('ခေါက်မယ် ▴', 'Show less ▴') : tr('အကုန်ကြည့်မယ် ▾', 'Show all ▾')}</button>` : ''}
   </div>`;
 }
+
+/* ESPN statistics leaders (fallback for leagues not in scorers.json; may lag) */
+async function espnLeaders(lg) {
+  try {
+    const d = await getJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/statistics`);
+    const pick = (name, key) => {
+      const cat = ((d && d.stats) || []).find((x) => x.name === name);
+      return ((cat && cat.leaders) || []).map((l, i) => {
+        const a = l.athlete || {};
+        const tm = a.team || {};
+        return { rank: i + 1, player: a.displayName || a.shortName || '', pid: a.id || null,
+          team: tm.displayName || tm.name || '', [key]: Math.round(Number(l.value) || 0),
+          img: (tm.logos && tm.logos[0] && tm.logos[0].href) || (tm.id ? `https://a.espncdn.com/i/teamlogos/soccer/500/${tm.id}.png` : '') };
+      }).filter((x) => x.player);
+    };
+    return { scorers: pick('goalsLeaders', 'goals'), assists: pick('assistsLeaders', 'assists') };
+  } catch (e) { return { scorers: [], assists: [] }; }
+}
 async function lgPlayerStatsHtml(lg) {
   const data = await getJSON('scorers.json').catch(() => null);
   if (!data) return `<div class="empty">${tr('စာရင်း ဆွဲမရသေးပါ။', 'Could not load.')}</div>`;
-  const scorers = ((data.leagues || {})[lg] || []).map((x) => ({ ...x, val: x.goals, img: teamCrestByMm(x.team) }));
-  const assists = ((data.assists || {})[lg] || []).map((x) => ({ ...x, val: x.assists, img: teamCrestByMm(x.team) }));
+  let scorers = ((data.leagues || {})[lg] || []).map((x) => ({ ...x, val: x.goals, img: teamCrestByMm(x.team) }));
+  let assists = ((data.assists || {})[lg] || []).map((x) => ({ ...x, val: x.assists, img: teamCrestByMm(x.team) }));
+  let srcNote = '';
+  if (!scorers.length && !assists.length) {
+    const espn = await espnLeaders(lg);
+    scorers = espn.scorers.map((x) => ({ ...x, val: x.goals }));
+    assists = espn.assists.map((x) => ({ ...x, val: x.assists }));
+    if (scorers.length || assists.length) srcNote = `<div class="lg-note">${tr('အရင်းအမြစ်: ESPN', 'Source: ESPN')}</div>`;
+  }
   const byPid = {};
   scorers.forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { player: x.player, team: x.team, pid: x.pid, g: 0, a: 0 }; byPid[k].g += Number(x.goals) || 0; });
   assists.forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { player: x.player, team: x.team, pid: x.pid, g: 0, a: 0 }; byPid[k].a += Number(x.assists) || 0; });
@@ -3375,7 +3538,7 @@ async function lgPlayerStatsHtml(lg) {
   const html = lgLeaderCard('scorers', tr('ဂိုးသွင်းအများဆုံး', 'Top scorer'), scorers, tr('ဂိုး', 'Goals')) +
     lgLeaderCard('assists', tr('Assist အများဆုံး', 'Most assists'), assists, 'Assist') +
     lgLeaderCard('ga', tr('ဂိုး + Assist', 'Goals + Assists'), ga, 'G+A');
-  return html || `<div class="empty">${tr('စာရင်း မရသေးပါ။', 'Not available yet.')}</div>`;
+  return html ? html + srcNote : `<div class="empty">${tr('စာရင်း မရသေးပါ။', 'Not available yet.')}</div>`;
 }
 async function lgTeamStatsHtml(lg) {
   if (!_lgPage.entries) _lgPage.entries = await lgEntries(lg);
@@ -3502,6 +3665,11 @@ async function lgTotwHtml(lg) {
     const byPid = {};
     ((data.leagues || {})[lg] || []).forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { name: x.player, team: x.team, pid: x.pid, g: 0, a: 0 }; byPid[k].g += Number(x.goals) || 0; });
     ((data.assists || {})[lg] || []).forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { name: x.player, team: x.team, pid: x.pid, g: 0, a: 0 }; byPid[k].a += Number(x.assists) || 0; });
+    if (!Object.keys(byPid).length) {
+      const espn = await espnLeaders(lg);
+      espn.scorers.forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { name: x.player, team: x.team, pid: x.pid, g: 0, a: 0 }; byPid[k].g += Number(x.goals) || 0; });
+      espn.assists.forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { name: x.player, team: x.team, pid: x.pid, g: 0, a: 0 }; byPid[k].a += Number(x.assists) || 0; });
+    }
     const top = Object.values(byPid).sort((a, b) => (b.g + b.a) - (a.g + a.a) || b.g - a.g).slice(0, 11);
     if (top.length) {
       const rows = top.map((p, i) => `<div class="lg-leader-row"><span class="lg-leader-rank${i === 0 ? ' lg-leader-top' : ''}">${i + 1}</span>${teamCrestByMm(p.team) ? `<img class="lg-leader-img" src="${esc(teamCrestByMm(p.team))}" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="lg-leader-name">${esc(p.name)}<small>${esc(p.team || '')} • ⚽ ${p.g} • 🅰️ ${p.a}</small></span><b class="lg-leader-val">${p.g + p.a}</b></div>`).join('');
