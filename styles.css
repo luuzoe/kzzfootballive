@@ -1858,3 +1858,14 @@ img { max-width: 100%; }
 .totw-rating { position: absolute; left: -8px; top: -4px; background: #00b140; color: #fff; font-size: 10px; font-weight: 800; border-radius: 6px; padding: 1px 4px; }
 .totw-name { font-size: 11px; font-weight: 800; margin-top: 4px; overflow-wrap: break-word; line-height: 1.25; }
 .totw-team { font-size: 10px; opacity: .85; overflow-wrap: break-word; line-height: 1.25; }
+
+/* sticky headers (Zaw 2026-12-21): league/team/player/match headers + tabs pinned */
+.lg-head { position: sticky; top: 0; z-index: 8; height: 72px; }
+.lg-tabs { top: 72px !important; z-index: 7; }
+.team-head, .player-head { position: sticky; top: 0; z-index: 7; background: var(--fm-card); border-bottom: 1px solid var(--fm-line); }
+.modal-head { position: sticky; top: 0; z-index: 7; background: var(--fm-card); }
+.fm-detail-head { position: sticky; top: 53px; z-index: 6; }
+.fm-dtabs { top: 53px; }
+.lg-season-crest { width: 22px; height: 22px; object-fit: contain; flex: 0 0 auto; }
+.lg-season-row { padding-top: 7px; padding-bottom: 7px; }
+.fm-dtabs { top: var(--fm-head-h, 53px) !important; z-index: 6; }

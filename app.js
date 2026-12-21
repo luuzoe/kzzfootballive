@@ -1458,7 +1458,7 @@ async function openMatchDetail(eventId) {
       }
     }
     if (!d) throw new Error('not found');
-    box.innerHTML = detailHtml(d); armClockTicker(true); tickClocks(); loadXg(d); loadSofaExtras(d);
+    box.innerHTML = detailHtml(d); pinDetailHead(); armClockTicker(true); tickClocks(); loadXg(d); loadSofaExtras(d);
     clearInterval(window._fmDetailTimer);
     const comp0 = d.header && d.header.competitions && d.header.competitions[0];
     if (comp0 && comp0.status && comp0.status.type && comp0.status.type.state === 'in') {
@@ -1472,7 +1472,7 @@ async function openMatchDetail(eventId) {
           const active = box.querySelector('.fm-dtab.active');
           const activeLabel = active ? active.textContent : '';
           const y = box.scrollTop;
-          box.innerHTML = detailHtml(d2); tickClocks(); loadXg(d2); loadSofaExtras(d2);
+          box.innerHTML = detailHtml(d2); pinDetailHead(); tickClocks(); loadXg(d2); loadSofaExtras(d2);
           box.querySelectorAll('.fm-dtab').forEach((b) => { if (b.textContent === activeLabel) fmDetailTab(b.getAttribute('onclick').match(/'([^']+)'/)[1], b); });
           box.scrollTop = y;
           const c2 = d2.header.competitions[0];
@@ -1625,6 +1625,15 @@ function fmDetailTab(name, btn) {
   if (box) box.scrollTop = 0;
 }
 window.fmDetailTab = fmDetailTab;
+
+function pinDetailHead() {
+  requestAnimationFrame(() => {
+    const head = document.querySelector('.fm-detail-head');
+    const top = document.querySelector('.fm-detail-top');
+    if (head && top) document.documentElement.style.setProperty('--fm-head-h', (top.offsetHeight + head.offsetHeight) + 'px');
+  });
+}
+window.pinDetailHead = pinDetailHead;
 function detailHtml(d) {
   const h = d.header || {};
   const comp = (h.competitions && h.competitions[0]) || {};
@@ -3203,7 +3212,7 @@ async function lgRenderTab() {
     else if (tab === 'players') html = await lgPlayerStatsHtml(lg);
     else if (tab === 'teams') html = await lgTeamStatsHtml(lg);
     else if (tab === 'totw') html = await lgTotwHtml(lg);
-    else if (tab === 'seasons') html = lgSeasonsHtml(lg);
+    else if (tab === 'seasons') html = await lgSeasonsHtml(lg);
     if (_lgPage.id === lg && _lgPage.tab === tab && document.getElementById('lgBody')) {
       document.getElementById('lgBody').innerHTML = html;
       if (typeof loadAllSocial === 'function') loadAllSocial();
@@ -3387,63 +3396,144 @@ async function lgTeamStatsHtml(lg) {
     lgLeaderCard('tfts', tr('ဂိုးမသွင်းနိုင်ပွဲ', 'Failed to score'), mk((en, sp) => sp.fts || 0, 0), 'FTS') +
     lgLeaderCard('tgd', tr('ဂိုးကွာခြားချက်', 'Goal difference'), mk((en) => lgNum(en, 'pointDifferential'), 0), '+/-');
 }
+function totwPitchHtml(norm, title, sub) {
+  const line = (list) => `<div class="totw-line">${list.map((p) => `
+      <div class="totw-player">
+        <div class="totw-photo-wrap">
+          ${p.id ? `<img class="totw-photo" src="https://img.sofascore.com/api/v1/player/${esc(p.id)}/image" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}
+          ${p.teamId ? `<img class="totw-crest" src="https://img.sofascore.com/api/v1/team/${esc(p.teamId)}/image" alt="" loading="lazy" onerror="this.style.display='none'">` : (p.img ? `<img class="totw-crest" src="${esc(p.img)}" alt="" loading="lazy" onerror="this.style.display='none'">` : '')}
+          ${p.rating != null ? `<span class="totw-rating">${Number(p.rating).toFixed(1)}</span>` : ''}
+        </div>
+        <div class="totw-name">${esc(p.name)}</div>
+        <div class="totw-team">${esc(p.team || '')}</div>
+      </div>`).join('')}</div>`;
+  const byPos = (codes) => norm.filter((p) => codes.includes(p.pos));
+  const fwd = byPos(['F']), mid = byPos(['M']), def = byPos(['D']), gk = byPos(['G']);
+  let pitch;
+  if (gk.length && def.length && mid.length && fwd.length) {
+    pitch = `<div class="totw-pitch">${line(fwd)}${line(mid)}${line(def)}${line(gk)}</div>`;
+  } else {
+    pitch = `<div class="lg-card">${norm.map((p) => `<div class="lg-leader-row"><span class="lg-leader-rank">${esc(p.pos || '–')}</span><span class="lg-leader-name">${esc(p.name)}<small>${esc(p.team || '')}</small></span><b class="lg-leader-val">${p.rating != null ? Number(p.rating).toFixed(1) : ''}</b></div>`).join('')}</div>`;
+  }
+  return `<div class="lg-card-title" style="border:none">${esc(title)}<span>${esc(sub || '')}</span></div>${pitch}`;
+}
 async function lgTotwHtml(lg) {
   const tid = SOFA_TOURNAMENT[lg];
-  const empty = `<div class="empty">${tr('ဒီအပတ် TOTW data မရသေးပါ။', 'Team of the Week data is not available right now.')}</div>`;
-  if (!tid) return empty;
   const sofa = async (path) => {
     const r = await fetch(`https://www.sofascore.com/api/v1/${path}`);
     if (!r.ok) throw new Error('sofa ' + r.status);
     return r.json();
   };
+  const normPlayers = (players) => players.map((x) => {
+    const pl = x.player || x;
+    return {
+      id: pl.id, name: pl.shortName || pl.name || '', pos: (pl.position || x.position || '').toUpperCase(),
+      team: (x.team && x.team.name) || '', teamId: x.team && x.team.id,
+      rating: x.rating != null ? Number(x.rating) : (x.statistics && x.statistics.rating != null ? Number(x.statistics.rating) : null),
+    };
+  }).filter((p) => p.name);
+  if (tid) {
+    try {
+      const seasons = await sofa(`unique-tournament/${tid}/seasons`);
+      const sid = seasons && seasons.seasons && seasons.seasons[0] && seasons.seasons[0].id;
+      if (sid) {
+        // Official TOTW: periods list (newest first), each period id -> team-of-the-week/{id}
+        let periodIds = [];
+        try {
+          const pd = await sofa(`unique-tournament/${tid}/season/${sid}/team-of-the-week/periods`);
+          const periods = (pd && (pd.periods || pd.teamOfTheWeekPeriods || pd.rounds)) || (Array.isArray(pd) ? pd : []);
+          periodIds = periods.map((x) => (x && x.id != null ? x.id : x)).filter((x) => x != null);
+        } catch (e) { periodIds = []; }
+        if (!periodIds.length) {
+          try {
+            const rd = await sofa(`unique-tournament/${tid}/season/${sid}/team-of-the-week/rounds`);
+            const rounds = (rd && (rd.rounds || rd.teamOfTheWeekRounds)) || (Array.isArray(rd) ? rd : []);
+            periodIds = rounds.map((x) => (x && x.round != null ? x.round : x)).filter((x) => x != null).reverse();
+          } catch (e) { periodIds = []; }
+        }
+        for (const pid of periodIds.slice(0, 3)) {
+          try {
+            const d = await sofa(`unique-tournament/${tid}/season/${sid}/team-of-the-week/${pid}`);
+            const players = (d && (d.players || (d.teamOfTheWeek && d.teamOfTheWeek.players))) || [];
+            const norm = normPlayers(players);
+            if (norm.length >= 11) {
+              const formation = (d && (d.formation || (d.teamOfTheWeek && d.teamOfTheWeek.formation))) || '';
+              return totwPitchHtml(norm, `${tr('အပတ် အကောင်းဆုံးအသင်း', 'Team of the Week')}${formation ? ' • ' + formation : ''}`, 'Sofascore') +
+                `<div class="lg-note">${tr('Sofascore rating အပေါ် အခြေခံသည်', 'Based on Sofascore ratings')}</div>`;
+            }
+          } catch (e) { /* try previous period */ }
+        }
+        // Fallback: Best XI computed from latest finished round match ratings
+        try {
+          const rd = await sofa(`unique-tournament/${tid}/season/${sid}/rounds`);
+          const cur = rd && rd.currentRound && rd.currentRound.round;
+          const roundNums = ((rd && rd.rounds) || []).map((x) => x.round).filter((x) => x != null);
+          const tryRounds = [...new Set([cur, cur - 1, ...roundNums.slice(-3).reverse()])].filter((x) => x != null && x > 0);
+          for (const rn of tryRounds.slice(0, 3)) {
+            const ed = await sofa(`unique-tournament/${tid}/season/${sid}/events/round/${rn}`).catch(() => null);
+            const events = ((ed && ed.events) || []).filter((e) => e.status && e.status.type === 'finished');
+            if (events.length < 3) continue;
+            const lineups = await mapLimit(events.slice(0, 12), 4, (e) => sofa(`event/${e.id}/lineups`).catch(() => null));
+            const pool = [];
+            lineups.forEach((lu, i) => {
+              if (!lu) return;
+              [['home', events[i].homeTeam], ['away', events[i].awayTeam]].forEach(([side, team]) => {
+                ((lu[side] && lu[side].players) || []).forEach((x) => {
+                  const pl = x.player || {};
+                  const rating = x.statistics && x.statistics.rating != null ? Number(x.statistics.rating) : null;
+                  if (rating != null && pl.name) pool.push({ id: pl.id, name: pl.shortName || pl.name, pos: (pl.position || '').toUpperCase(), team: (team && team.name) || '', teamId: team && team.id, rating });
+                });
+              });
+            });
+            const pick = (pos, n) => pool.filter((p) => p.pos === pos).sort((a, b) => b.rating - a.rating).slice(0, n);
+            const xi = [...pick('G', 1), ...pick('D', 4), ...pick('M', 3), ...pick('F', 3)];
+            if (xi.length >= 11) {
+              return totwPitchHtml(xi, `${tr('အပတ် အကောင်းဆုံးအသင်း', 'Team of the Week')} — ${tr('အပတ်', 'Round')} ${rn}`, 'Sofascore') +
+                `<div class="lg-note">${tr('နောက်ဆုံးပွဲစဉ် Sofascore rating များမှ တွက်ထားသည်', 'Computed from latest round Sofascore ratings')}</div>`;
+            }
+          }
+        } catch (e) { /* fall through to scorers */ }
+      }
+    } catch (e) { /* fall through to scorers */ }
+  }
+  // Final fallback: season top performers from scorers data, honestly labelled
   try {
-    const seasons = await sofa(`unique-tournament/${tid}/seasons`);
-    const sid = seasons && seasons.seasons && seasons.seasons[0] && seasons.seasons[0].id;
-    if (!sid) return empty;
-    const roundsD = await sofa(`unique-tournament/${tid}/season/${sid}/team-of-the-week`);
-    const rounds = (roundsD && (roundsD.rounds || roundsD.teamOfTheWeekRounds)) || [];
-    let round = roundsD && (roundsD.latestRound || (rounds.length ? (rounds[rounds.length - 1].round != null ? rounds[rounds.length - 1].round : rounds[rounds.length - 1]) : null));
-    if (round == null) return empty;
-    const d = await sofa(`unique-tournament/${tid}/season/${sid}/team-of-the-week/${round}`);
-    const players = (d && (d.players || (d.teamOfTheWeek && d.teamOfTheWeek.players))) || [];
-    if (!players.length) return empty;
-    const formation = (d && (d.formation || (d.teamOfTheWeek && d.teamOfTheWeek.formation))) || '';
-    const norm = players.map((x) => {
-      const pl = x.player || x;
-      return {
-        id: pl.id, name: pl.shortName || pl.name || '', pos: (pl.position || x.position || '').toUpperCase(),
-        team: (x.team && x.team.name) || '', teamId: x.team && x.team.id,
-        rating: x.rating != null ? Number(x.rating) : null,
-      };
-    });
-    const line = (list) => `<div class="totw-line">${list.map((p) => `
-      <div class="totw-player">
-        <div class="totw-photo-wrap">
-          ${p.id ? `<img class="totw-photo" src="https://img.sofascore.com/api/v1/player/${esc(p.id)}/image" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}
-          ${p.teamId ? `<img class="totw-crest" src="https://img.sofascore.com/api/v1/team/${esc(p.teamId)}/image" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}
-          ${p.rating != null ? `<span class="totw-rating">${p.rating.toFixed(1)}</span>` : ''}
-        </div>
-        <div class="totw-name">${esc(p.name)}</div>
-        <div class="totw-team">${esc(p.team)}</div>
-      </div>`).join('')}</div>`;
-    const byPos = (codes) => norm.filter((p) => codes.includes(p.pos));
-    let fwd = byPos(['F']), mid = byPos(['M']), def = byPos(['D']), gk = byPos(['G']);
-    let pitch = '';
-    if (gk.length && def.length && mid.length && fwd.length) {
-      pitch = `<div class="totw-pitch">${line(fwd)}${line(mid)}${line(def)}${line(gk)}</div>`;
-    } else {
-      pitch = `<div class="lg-card">${norm.map((p) => `<div class="lg-leader-row"><span class="lg-leader-rank">${esc(p.pos)}</span><span class="lg-leader-name">${esc(p.name)}<small>${esc(p.team)}</small></span><b class="lg-leader-val">${p.rating != null ? p.rating.toFixed(1) : ''}</b></div>`).join('')}</div>`;
+    const data = await getJSON('scorers.json');
+    const byPid = {};
+    ((data.leagues || {})[lg] || []).forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { name: x.player, team: x.team, pid: x.pid, g: 0, a: 0 }; byPid[k].g += Number(x.goals) || 0; });
+    ((data.assists || {})[lg] || []).forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { name: x.player, team: x.team, pid: x.pid, g: 0, a: 0 }; byPid[k].a += Number(x.assists) || 0; });
+    const top = Object.values(byPid).sort((a, b) => (b.g + b.a) - (a.g + a.a) || b.g - a.g).slice(0, 11);
+    if (top.length) {
+      const rows = top.map((p, i) => `<div class="lg-leader-row"><span class="lg-leader-rank${i === 0 ? ' lg-leader-top' : ''}">${i + 1}</span>${teamCrestByMm(p.team) ? `<img class="lg-leader-img" src="${esc(teamCrestByMm(p.team))}" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="lg-leader-name">${esc(p.name)}<small>${esc(p.team || '')} • ⚽ ${p.g} • 🅰️ ${p.a}</small></span><b class="lg-leader-val">${p.g + p.a}</b></div>`).join('');
+      return `<div class="lg-card"><div class="lg-card-title">${tr('ဒီရာသီ ထိပ်ဆုံး ကစားသမားများ', 'Top performers this season')}<span>G+A</span></div>${rows}</div>` +
+        `<div class="lg-note">${tr('TOTW data မရသေးလို့ ဂိုး+Assist ထိပ်ဆုံးများကို ပြထားသည်', 'Team of the Week unavailable — showing top goal contributors instead')}</div>`;
     }
-    return `<div class="lg-card-title" style="border:none">${tr('အပတ် အကောင်းဆုံးအသင်း', 'Team of the Week')} — ${tr('အပတ်', 'Round')} ${esc(round)}${formation ? ' • ' + esc(formation) : ''}<span>Sofascore</span></div>${pitch}
-      <div class="lg-note">${tr('Sofascore rating အပေါ် အခြေခံသည်', 'Based on Sofascore ratings')}</div>`;
-  } catch (e) { return empty; }
+  } catch (e) { /* empty below */ }
+  return `<div class="empty">${tr('ဒီအပတ် TOTW data မရသေးပါ။', 'Team of the Week data is not available right now.')}</div>`;
 }
-function lgSeasonsHtml(lg) {
-  const rows = LEAGUE_SEASONS[lg] || [];
+
+let _seasonsData = null;
+async function lgSeasonsHtml(lg) {
+  let rows = null, note = '';
+  try {
+    if (!_seasonsData) _seasonsData = await getJSON('seasons.json');
+    rows = _seasonsData && _seasonsData.leagues && _seasonsData.leagues[lg];
+    const n = _seasonsData && _seasonsData.notes && _seasonsData.notes[lg];
+    if (n) note = LANG === 'en' ? n[0] : n[1];
+  } catch (e) { rows = null; }
+  if (!rows || !rows.length) rows = LEAGUE_SEASONS[lg] || [];
   if (!rows.length) return `<div class="empty">${tr('ရာသီစာရင်း မရသေးပါ။', 'Seasons not available.')}</div>`;
-  return `<div class="lg-card"><div class="lg-card-title">${tr('ချန်ပီယံများ', 'Champions')}<span></span></div>` +
+  const byEn = {};
+  Object.entries(TEAMS_MM || {}).forEach(([id, r]) => { if (r && r.en) byEn[r.en.toLowerCase()] = id; });
+  const crest = (name) => {
+    const id = byEn[String(name || '').toLowerCase()];
+    return id ? `<img class="lg-season-crest" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(id)}.png" alt="" loading="lazy" onerror="this.remove()">` : '';
+  };
+  return `<div class="lg-card"><div class="lg-card-title">${tr('ချန်ပီယံများ', 'Champions')}<span>${rows.length} ${tr('ရာသီ', 'seasons')}</span></div>` +
+    (note ? `<div class="lg-note" style="padding:0 2px 6px">${esc(note)}</div>` : '') +
     rows.map(([season, winner, runner]) => `
-      <div class="lg-leader-row"><span class="lg-season">${esc(season)}</span>
+      <div class="lg-leader-row lg-season-row"><span class="lg-season">${esc(season)}</span>
+      ${crest(winner)}
       <span class="lg-leader-name">🏆 ${esc(winner)}<small>${tr('ဒုတိယ', 'Runner-up')}: ${esc(runner)}</small></span></div>`).join('') +
     `</div>`;
 }
