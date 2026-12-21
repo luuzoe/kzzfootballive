@@ -381,7 +381,7 @@ function fmRow(m) {
     ? `<span class="fm-center"><span class="fm-score${isLive ? ' fm-score-live' : ''}">${esc(m.homeScore)} - ${esc(m.awayScore)}</span>${htTxt}${pensTxt}</span>`
     : `<span class="fm-ko">${esc(fmKickTime(m.date))}</span>`;
   const redIcon = (n) => n ? `<span class="fm-redcard" title="${tr('အနီကတ်', 'Red card')}"></span>`.repeat(Math.min(n, 3)) : '';
-  const logo = (tm) => tm.logo ? `<img class="fm-crest" src="${esc(tm.logo)}" alt="" loading="lazy" decoding="async" onerror="this.style.visibility='hidden'">` : '<span class="fm-crest"></span>';
+  const logo = (tm) => tm.logo ? `<img class="fm-crest fm-crest-tap" src="${esc(tm.logo)}" alt="" loading="lazy" decoding="async" ${tm.id ? `onclick="event.stopPropagation();openTeamDetail('${esc(tm.id)}')"` : ''} onerror="this.style.visibility='hidden'">` : '<span class="fm-crest"></span>';
   const star = (tm) => isFollowed(tm.id) ? '<span class="fav-star">⭐</span>' : '';
   return `<div class="fm-row${goalFlash ? ' fm-goal-flash' : ''}${isLive ? ' fm-row-live' : ''}${isFavMatch(m) ? ' fm-row-fav' : ''}" onclick="openMatchDetail('${esc(m.id)}')">
     ${fmPill(m)}
@@ -904,7 +904,7 @@ function scorerTeamCell(team) {
     Object.entries(TEAMS_MM || {}).forEach(([id, r]) => { if (r && r.mm) TEAM_BY_MM[r.mm] = { id, abbr: r.abbr || '' }; });
   }
   const rec = TEAM_BY_MM[team];
-  if (rec) return `<span class="sc-team" title="${esc(team)}"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(rec.id)}.png" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>${esc(rec.abbr || team)}</span></span>`;
+  if (rec) return `<span class="sc-team" title="${esc(team)}"><img class="fm-crest-tap" onclick="event.stopPropagation();openTeamDetail('${esc(rec.id)}')" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(rec.id)}.png" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>${esc(rec.abbr || team)}</span></span>`;
   return `<span class="sc-team"><span>${esc(team || '–')}</span></span>`;
 }
 function scorerTable(lastLabel, rowsHtml) {
@@ -1637,22 +1637,38 @@ window.tpPhotoErr = tpPhotoErr;
 function tpEventRow(ctx, e) {
   const c = (e.competitions && e.competitions[0]) || {};
   const cs = c.competitors || [];
+  const home = cs.find((x) => x.homeAway === 'home') || cs[0] || {};
+  const away = cs.find((x) => x.homeAway === 'away') || cs[1] || {};
   const me = cs.find((x) => String(x.team && x.team.id) === String(ctx.tid)) || {};
   const op = cs.find((x) => String(x.team && x.team.id) !== String(ctx.tid)) || {};
-  const opName = (op.team && (op.team.shortDisplayName || op.team.displayName)) || '';
-  const opId = op.team && op.team.id;
   const st = c.status && c.status.type && c.status.type.state;
-  const ha = me.homeAway === 'home' ? tr('အိမ်', 'H') : tr('အဝေး', 'A');
-  let right = `<span class="tp-date">${esc(fmtDateTime(e.date))}</span>`;
-  if (st === 'post' && me.score && op.score) {
-    const ms = Number(me.score.displayValue), os = Number(op.score.displayValue);
+  const crest = (x) => {
+    const t = x.team || {};
+    return t.id ? `<img class="tp-crest fm-crest-tap" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(t.id)}.png" alt="" loading="lazy" onclick="event.stopPropagation();openTeamDetail('${esc(t.id)}')" onerror="this.style.visibility='hidden'">` : '<span class="tp-crest"></span>';
+  };
+  const nm = (x) => {
+    const t = x.team || {};
+    if (String(t.id) === String(ctx.tid) && ctx.name) return ctx.name;
+    const rec = TEAMS_MM[t.id];
+    return LANG === 'en' ? (t.shortDisplayName || t.displayName || '') : ((rec && rec.mm) || t.shortDisplayName || t.displayName || '');
+  };
+  let center;
+  if (st === 'post' && home.score && away.score) {
+    const ms = Number(me.score && me.score.displayValue), os = Number(op.score && op.score.displayValue);
     const res = ms > os ? 'W' : ms < os ? 'L' : 'D';
-    right = `<span class="fd ${res === 'W' ? 'fd-w' : res === 'L' ? 'fd-l' : 'fd-d'}">${res}</span><b>${esc(me.score.displayValue)} - ${esc(op.score.displayValue)}</b>`;
+    center = `<span class="tp-mid"><b>${esc(home.score.displayValue)} - ${esc(away.score.displayValue)}</b><span class="fd ${res === 'W' ? 'fd-w' : res === 'L' ? 'fd-l' : 'fd-d'}">${res}</span><small>${esc(fmtDateTime(e.date))}</small></span>`;
+  } else if (st === 'in' && home.score && away.score) {
+    center = `<span class="tp-mid"><b class="tp-live-score">${esc(home.score.displayValue)} - ${esc(away.score.displayValue)}</b><small class="tp-live-txt">● LIVE</small></span>`;
+  } else {
+    center = `<span class="tp-mid"><b class="tp-ko">${esc(fmKickTime(e.date))}</b><small>${esc(fmtDateTime(e.date))}</small></span>`;
   }
-  return `<div class="tp-row" onclick="openMatchDetail('${esc(e.id)}')">
-    <span class="tp-ha">${ha}</span>
-    ${opId ? `<img class="tp-crest" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(opId)}.png" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}
-    <span class="tp-op">${esc(opName)}</span>${right}</div>`;
+  const winH = st === 'post' && home.score && away.score && Number(home.score.displayValue) > Number(away.score.displayValue);
+  const winA = st === 'post' && home.score && away.score && Number(away.score.displayValue) > Number(home.score.displayValue);
+  return `<div class="tp-match-row" onclick="openMatchDetail('${esc(e.id)}')">
+    <span class="tp-side tp-side-home${winH ? ' tp-win' : ''}"><span class="tp-side-name">${esc(nm(home))}</span>${crest(home)}</span>
+    ${center}
+    <span class="tp-side tp-side-away${winA ? ' tp-win' : ''}">${crest(away)}<span class="tp-side-name">${esc(nm(away))}</span></span>
+  </div>`;
 }
 async function tpLoadTable() {
   const ctx = window._teamCtx; if (!ctx || ctx.tableLoaded) return;
@@ -1681,7 +1697,7 @@ function tpNextMatch(ctx, e, tid, myName) {
   const side = (x) => {
     const t = x.team || {};
     const nm = String(t.id) === String(tid) ? myName : (t.shortDisplayName || t.displayName || '');
-    return `<div class="tp-next-side"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(t.id || '')}.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>${esc(nm)}</span></div>`;
+    return `<div class="tp-next-side"><img class="fm-crest-tap" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(t.id || '')}.png" alt="" loading="lazy" ${t.id ? `onclick="event.stopPropagation();openTeamDetail('${esc(t.id)}')"` : ''} onerror="this.style.visibility='hidden'"><span>${esc(nm)}</span></div>`;
   };
   const venue = (c.venue && (c.venue.fullName || (c.venue.address && c.venue.address.city))) || '';
   return `<div class="tp-next" onclick="openMatchDetail('${esc(e.id)}')">${side(home)}<div class="tp-next-mid"><b>VS</b><span>${esc(fmtDateTime(e.date))}</span>${venue ? `<small>🏟 ${esc(venue)}</small>` : ''}</div>${side(away)}</div>`;
@@ -1728,7 +1744,7 @@ function teamDetailHtml(tid, mm, en, articles, extra) {
   const team = (extra.teamInfo && extra.teamInfo.team) || {};
   const color = team.color ? '#' + team.color : '#0a7a3d';
   const name = LANG === 'en' ? (en || team.displayName || mm) : (mm || en || team.displayName || '');
-  const ctx = { tid, lg: extra.lg, tableLoaded: false };
+  const ctx = { tid, lg: extra.lg, tableLoaded: false, name };
   window._teamCtx = ctx;
   const results = extra.results || [];
   const upcoming = ((extra.fixtures && extra.fixtures.events) || []).filter((e) => new Date(e.date) > Date.now())
@@ -2078,7 +2094,7 @@ function detailHtml(d) {
         const rec = e.id && TEAMS_MM[e.id];
         const tn = teamLabel(rec, e.team);
         const zn = zoneOfEntry(e) || zoneOfRank(EVENT_LEAGUE[h.id] || EVENT_LEAGUE[comp.id] || state.league, Number(stat(e, 'rank')));
-        return `<tr${zoneRowAttrs(zn, hl ? 'fm-table-hl' : '')}><td>${esc(stat(e, 'rank'))}</td><td class="fm-tl"><span class="fm-tl-in">${e.id ? `<img class="fm-tl-crest" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(e.id)}.png" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="fm-tl-name">${esc(tn)}</span></span></td><td>${esc(stat(e, 'gamesPlayed'))}</td><td>${esc(stat(e, 'wins'))}</td><td>${esc(stat(e, 'ties'))}</td><td>${esc(stat(e, 'losses'))}</td><td>${esc(stat(e, 'pointDifferential'))}</td><td><b>${esc(stat(e, 'points'))}</b></td></tr>`;
+        return `<tr${zoneRowAttrs(zn, hl ? 'fm-table-hl' : '')}><td>${esc(stat(e, 'rank'))}</td><td class="fm-tl"><span class="fm-tl-in">${e.id ? `<img class="fm-tl-crest fm-crest-tap" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(e.id)}.png" alt="" loading="lazy" onclick="event.stopPropagation();openTeamDetail('${esc(e.id)}')" onerror="this.remove()">` : ''}<span class="fm-tl-name">${esc(tn)}</span></span></td><td>${esc(stat(e, 'gamesPlayed'))}</td><td>${esc(stat(e, 'wins'))}</td><td>${esc(stat(e, 'ties'))}</td><td>${esc(stat(e, 'losses'))}</td><td>${esc(stat(e, 'pointDifferential'))}</td><td><b>${esc(stat(e, 'points'))}</b></td></tr>`;
       }).join('')
     }</tbody></table></div>${zoneLegendHtml(entries.map((e) => zoneOfEntry(e) || zoneOfRank(EVENT_LEAGUE[h.id] || EVENT_LEAGUE[comp.id] || state.league, Number(stat(e, 'rank')))))}`;
   }
@@ -2147,8 +2163,8 @@ function detailHtml(d) {
       const date = (ev.date || '').slice(0, 10);
       const hn = (hc.team || {}).displayName || '';
       const an = (ac.team || {}).displayName || '';
-      const hLogo = (hc.team && hc.team.id) ? `<img class="fm-h2h-crest" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(hc.team.id)}.png" alt="" loading="lazy" onerror="this.style.display='none'">` : '';
-      const aLogo = (ac.team && ac.team.id) ? `<img class="fm-h2h-crest" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(ac.team.id)}.png" alt="" loading="lazy" onerror="this.style.display='none'">` : '';
+      const hLogo = (hc.team && hc.team.id) ? `<img class="fm-h2h-crest fm-crest-tap" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(hc.team.id)}.png" alt="" loading="lazy" onclick="event.stopPropagation();openTeamDetail('${esc(hc.team.id)}')" onerror="this.style.display='none'">` : '';
+      const aLogo = (ac.team && ac.team.id) ? `<img class="fm-h2h-crest fm-crest-tap" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(ac.team.id)}.png" alt="" loading="lazy" onclick="event.stopPropagation();openTeamDetail('${esc(ac.team.id)}')" onerror="this.style.display='none'">` : '';
       return `<div class="fm-h2h-row"><span class="fm-h2h-date">${esc(date)}</span><span class="fm-h2h-match">${hLogo}${esc(hn)} <b>${esc(hc.score != null ? hc.score : '?')} - ${esc(ac.score != null ? ac.score : '?')}</b> ${esc(an)}${aLogo}</span></div>`;
     }).join('');
     const tot = wH + dr + wA || 1;
@@ -2180,7 +2196,7 @@ function detailHtml(d) {
     </div>
     <div class="fm-detail-head">
       <div class="fm-detail-side">
-        ${logoOf(hm) ? `<img class="fm-detail-crest" src="${esc(logoOf(hm))}" alt="">` : ''}
+        ${logoOf(hm) ? `<img class="fm-detail-crest fm-crest-tap" src="${esc(logoOf(hm))}" alt="" ${homeId ? `onclick="openTeamDetail('${esc(homeId)}')"` : ''}>` : ''}
         <div class="fm-detail-name" ${homeId ? `onclick="openTeamDetail('${esc(homeId)}')"` : ''}>${esc(nm(hm))}</div>
         ${hm.records && hm.records[0] ? `<div class="fm-detail-record">${esc(hm.records[0].summary || '')}</div>` : ''}
         ${formDotsHtml(formOf(homeId))}
@@ -2193,7 +2209,7 @@ function detailHtml(d) {
         ${(() => { const lgId = EVENT_LEAGUE[h.id] || EVENT_LEAGUE[comp.id] || state.league; const isCup = /^(eng\.fa|eng\.league_cup|uefa\.)/.test(lgId || ''); const nt = (comp.notes || []).map((n) => n.text).filter(Boolean).join(' '); const show = nt && (isCup || /aggregate/i.test(nt)) && !/^(eng\.1|esp\.1|ita\.1|ger\.1|fra\.1|ned\.1|por\.1)$/.test(lgId || ''); return show ? `<div class="fm-detail-agg">${esc(nt)}</div>` : ''; })()}
       </div>
       <div class="fm-detail-side">
-        ${logoOf(aw) ? `<img class="fm-detail-crest" src="${esc(logoOf(aw))}" alt="">` : ''}
+        ${logoOf(aw) ? `<img class="fm-detail-crest fm-crest-tap" src="${esc(logoOf(aw))}" alt="" ${awayId ? `onclick="openTeamDetail('${esc(awayId)}')"` : ''}>` : ''}
         <div class="fm-detail-name" ${awayId ? `onclick="openTeamDetail('${esc(awayId)}')"` : ''}>${esc(nm(aw))}</div>
         ${aw.records && aw.records[0] ? `<div class="fm-detail-record">${esc(aw.records[0].summary || '')}</div>` : ''}
         ${formDotsHtml(formOf(awayId))}
