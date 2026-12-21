@@ -1897,6 +1897,99 @@ function fmDetailTab(name, btn) {
 }
 window.fmDetailTab = fmDetailTab;
 
+/* Swipe left/right on detail content to move between tabs (Zaw 2026-12-21):
+   match Facts->Commentary->Lineup->Table->Stats->H2H, same for team/league.
+   Vertical scroll and inner horizontal scrollers (tables, card rows) keep
+   their own gestures; tab-bar taps are untouched. */
+(function installDetailSwipe() {
+  if (window.__kzzDetailSwipe) return;
+  window.__kzzDetailSwipe = true;
+  const box = document.getElementById('modalBox');
+  if (!box) return;
+  const GROUPS = [
+    { panel: '.fm-dpanel', tab: '.fm-dtab' },
+    { panel: '.tp-panel', tab: '.tp-tab' },
+    { panel: '.lg-body', tab: '.lg-tab' },
+  ];
+  let st = null;
+  let suppressClickUntil = 0;
+  function groupFor(target) {
+    for (const g of GROUPS) {
+      const panel = target.closest ? target.closest(g.panel) : null;
+      if (panel) return { g, panel };
+    }
+    return null;
+  }
+  function inHScroller(target, panel) {
+    let el = target;
+    while (el && el !== panel) {
+      if (el.scrollWidth > el.clientWidth + 4) {
+        const ox = getComputedStyle(el).overflowX;
+        if (ox === 'auto' || ox === 'scroll') return true;
+      }
+      el = el.parentElement;
+    }
+    return false;
+  }
+  box.addEventListener('touchstart', (e) => {
+    st = null;
+    if (e.touches.length !== 1) return;
+    const t = e.touches[0];
+    if (t.clientX < 20 || t.clientX > window.innerWidth - 20) return;
+    const target = e.target;
+    if (!target.closest) return;
+    if (target.closest('input, textarea, select, iframe, video')) return;
+    const found = groupFor(target);
+    if (!found) return;
+    if (inHScroller(target, found.panel)) return;
+    st = { x: t.clientX, y: t.clientY, time: Date.now(), g: found.g, lock: '' };
+  }, { passive: true });
+  box.addEventListener('touchmove', (e) => {
+    if (!st || e.touches.length !== 1) return;
+    const dx = e.touches[0].clientX - st.x;
+    const dy = e.touches[0].clientY - st.y;
+    if (!st.lock) {
+      if (Math.abs(dy) > 12 && Math.abs(dy) >= Math.abs(dx)) { st = null; return; }
+      if (Math.abs(dx) > 14 && Math.abs(dx) > Math.abs(dy) * 1.4) st.lock = 'h';
+      else return;
+    }
+    if (st.lock === 'h') e.preventDefault();
+  }, { passive: false });
+  function endSwipe(e) {
+    if (!st) return;
+    const cur = st;
+    st = null;
+    const t = e.changedTouches && e.changedTouches[0];
+    if (!t) return;
+    const dx = t.clientX - cur.x;
+    const dy = t.clientY - cur.y;
+    if (Date.now() - cur.time > 700) return;
+    if (Math.abs(dx) < 55 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+    const tabs = Array.from(box.querySelectorAll(cur.g.tab));
+    const idx = tabs.findIndex((b) => b.classList.contains('active'));
+    if (idx < 0) return;
+    const next = idx + (dx < 0 ? 1 : -1);
+    if (next < 0 || next >= tabs.length) return;
+    tabs[next].click();
+    suppressClickUntil = Date.now() + 400;
+    const bar = tabs[next].parentElement;
+    if (bar && bar.scrollWidth > bar.clientWidth) {
+      bar.scrollTo({ left: tabs[next].offsetLeft - (bar.clientWidth - tabs[next].clientWidth) / 2, behavior: 'smooth' });
+    }
+    const panel = box.querySelector(cur.g.panel + ':not([style*="display: none"]):not([style*="display:none"])') || box.querySelector(cur.g.panel);
+    if (panel) {
+      panel.classList.remove('kzz-swipe-in-left', 'kzz-swipe-in-right');
+      void panel.offsetWidth;
+      panel.classList.add(dx < 0 ? 'kzz-swipe-in-left' : 'kzz-swipe-in-right');
+    }
+  }
+  box.addEventListener('touchend', endSwipe, { passive: true });
+  box.addEventListener('touchcancel', () => { st = null; }, { passive: true });
+  box.addEventListener('click', (e) => {
+    if (Date.now() < suppressClickUntil) { e.preventDefault(); e.stopPropagation(); }
+  }, true);
+})();
+
 function pinDetailHead() {
   requestAnimationFrame(() => {
     const head = document.querySelector('.fm-detail-head');
