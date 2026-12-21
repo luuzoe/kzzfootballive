@@ -1643,3 +1643,18 @@ body { font-size: 12px !important; }
 .fm-detail-score { font-size: 27px !important; }
 .bnav-label { font-size: 10px !important; }
 .social-row .like-btn, .social-row .share-btn { font-size: 11px !important; }
+
+/* pull-to-refresh spinner (Zaw 2026-12-21) */
+#scrollArea { position: relative; }
+#ptrIndicator {
+  position: absolute; top: 0; left: 50%; z-index: 60;
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--fm-card); color: var(--fm-green);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.22);
+  display: flex; align-items: center; justify-content: center;
+  transform: translate(-50%, -54px); opacity: 0;
+  pointer-events: none; will-change: transform, opacity;
+}
+#ptrIndicator svg { width: 24px; height: 24px; display: block; }
+#ptrIndicator.ptr-spinning svg { animation: ptr-spin 0.75s linear infinite; }
+@keyframes ptr-spin { to { transform: rotate(360deg); } }

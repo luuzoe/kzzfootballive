@@ -3018,3 +3018,97 @@ function showUpdateBanner() {
   }
 })();
 
+
+/* ===== pull-to-refresh (Zaw 2026-12-21) =====
+   Pull down at the top of #scrollArea: green spinner circle follows the
+   finger with rubber-band resistance; release past the threshold soft-
+   refreshes the current tab (caches cleared, scroll position kept). */
+(function initPullToRefresh() {
+  const area = document.getElementById('scrollArea');
+  if (!area) return;
+  const ptr = document.createElement('div');
+  ptr.id = 'ptrIndicator';
+  ptr.setAttribute('aria-hidden', 'true');
+  ptr.innerHTML = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-opacity="0.18" stroke-width="2.6"/><path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>';
+  area.appendChild(ptr);
+  const THRESHOLD = 64;
+  const MAX_PULL = 104;
+  let startX = 0;
+  let startY = 0;
+  let tracking = false;
+  let pulling = false;
+  let refreshing = false;
+  let pullDist = 0;
+  function modalOpen() {
+    const bd = document.getElementById('modalBackdrop');
+    return bd && bd.style.display !== 'none' && bd.style.display !== '';
+  }
+  function setIndicator(dist, animate) {
+    ptr.style.transition = animate ? 'transform 0.28s ease, opacity 0.28s ease' : 'none';
+    ptr.style.transform = 'translate(-50%, ' + (dist - 54) + 'px)';
+    ptr.style.opacity = dist <= 4 ? '0' : String(Math.min(1, dist / 40));
+    const svg = ptr.querySelector('svg');
+    if (svg && !refreshing) svg.style.transform = 'rotate(' + Math.round(dist * 3.2) + 'deg)';
+  }
+  function reset(animate) {
+    pulling = false;
+    tracking = false;
+    pullDist = 0;
+    ptr.classList.remove('ptr-spinning');
+    setIndicator(0, animate);
+  }
+  async function doRefresh() {
+    refreshing = true;
+    ptr.classList.add('ptr-spinning');
+    setIndicator(THRESHOLD, true);
+    const started = Date.now();
+    try {
+      JSON_CACHE.clear();
+      Object.keys(TEAM_FORM_CACHE).forEach((k) => { delete TEAM_FORM_CACHE[k]; });
+      Object.keys(TEAM_SCHEDULE_CACHE).forEach((k) => { delete TEAM_SCHEDULE_CACHE[k]; });
+    } catch (e) {}
+    try {
+      if (searchActive) {
+        const inp = document.getElementById('globalSearch');
+        await doSearch(inp ? inp.value : '');
+      } else {
+        await loadTab(true);
+      }
+    } catch (e) {}
+    const wait = Math.max(0, 650 - (Date.now() - started));
+    setTimeout(() => { refreshing = false; reset(true); }, wait);
+  }
+  area.addEventListener('touchstart', (e) => {
+    if (refreshing || e.touches.length !== 1) return;
+    if (area.scrollTop > 0 || modalOpen()) return;
+    if (e.target.closest && e.target.closest('input, textarea, select')) return;
+    startX = e.touches[0].clientX;
+    startY = e.touches[0].clientY;
+    tracking = true;
+    pulling = false;
+    pullDist = 0;
+  }, { passive: true });
+  area.addEventListener('touchmove', (e) => {
+    if (!tracking || refreshing || e.touches.length !== 1) return;
+    const dx = e.touches[0].clientX - startX;
+    const dy = e.touches[0].clientY - startY;
+    if (!pulling) {
+      if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) { tracking = false; return; }
+      if (dy > 8 && area.scrollTop <= 0) pulling = true;
+      else if (dy < -8) { tracking = false; return; }
+      else return;
+    }
+    if (dy <= 0) { reset(true); return; }
+    e.preventDefault();
+    pullDist = Math.min(MAX_PULL, dy * 0.48);
+    setIndicator(pullDist, false);
+  }, { passive: false });
+  function onEnd() {
+    if (!tracking || refreshing) return;
+    tracking = false;
+    if (pulling && pullDist >= THRESHOLD) { pulling = false; doRefresh(); }
+    else reset(true);
+  }
+  area.addEventListener('touchend', onEnd, { passive: true });
+  area.addEventListener('touchcancel', () => { if (!refreshing) reset(true); }, { passive: true });
+})();
