@@ -1632,3 +1632,6 @@ body.app-shell {
 .fm-rows .fm-row:last-child { border-radius: 0 0 14px 14px; }
 .bottom-nav { flex: 0 0 auto !important; min-height: calc(62px + env(safe-area-inset-bottom, 0px)) !important; }
 .bnav-label { line-height: 1.35 !important; }
+
+.social-row .like-btn, .social-row .share-btn { overflow: visible !important; }
+.social-row .share-btn:nth-child(2) { flex: 1.25 1 0 !important; }
