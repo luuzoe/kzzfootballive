@@ -93,7 +93,7 @@ function toggleFollow(id) {
 window.toggleFollow = toggleFollow;
 function renderFavChips() {
   const wrap = document.getElementById('favChips');
-  if (!wrap) return;
+  if (!wrap) { updateBellBtn(); return; }
   wrap.innerHTML = favTeamIds.map((id) => {
     const rec = TEAMS_MM[id];
     const nm = teamLabel(rec, id);
