@@ -1,8 +1,8 @@
 /* KZZ Football Live service worker — offline shell, fresh data.
    Same-origin GETs: stale-while-revalidate (assets + JSON). Navigation: network-first.
    ESPN API calls go straight to the network (cross-origin, untouched). */
-const CACHE = 'kzz-v811';
-const STATICS = ['./', './index.html', './app.js?v=810', './styles.css?v=781', './manifest.json',
+const CACHE = 'kzz-v813';
+const STATICS = ['./', './index.html', './app.js?v=811', './styles.css?v=782', './manifest.json',
   './icon-192.png', './icon-512.png', './og-image.png',
   './favicon.ico', './player-photos.json', './prediction_results.json'];
 
