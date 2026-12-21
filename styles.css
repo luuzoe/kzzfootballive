@@ -2105,7 +2105,7 @@ img { max-width: 100%; }
 .lineup-match .loading::before,.tp-card .loading::before{width:26px;height:26px;border-width:3px}
 
 /* Detail tab swipe slide-in (2026-12-21) */
-@keyframes kzzSwipeInLeft { from { opacity: .35; transform: translateX(26px); } to { opacity: 1; transform: translateX(0); } }
-@keyframes kzzSwipeInRight { from { opacity: .35; transform: translateX(-26px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes kzzSwipeInLeft { from { transform: translateX(26px); } to { transform: translateX(0); } }
+@keyframes kzzSwipeInRight { from { transform: translateX(-26px); } to { transform: translateX(0); } }
 .kzz-swipe-in-left { animation: kzzSwipeInLeft .22s ease-out; }
 .kzz-swipe-in-right { animation: kzzSwipeInRight .22s ease-out; }

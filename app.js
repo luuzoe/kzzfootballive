@@ -523,11 +523,14 @@ window.fmToggleLive = fmToggleLive;
    progressively as boards return, cached 5 min per league+date.
    Auto-refresh only re-fetches leagues with a live match (or expired cache). */
 const BOARD_CACHE = new Map();
+const BOARD_INFLIGHT = new Map();
 let matchRenderGen = 0;
 async function fetchLeagueBoard(league, ds, force) {
   const key = league.id + '|' + ds;
   const hit = BOARD_CACHE.get(key);
   if (hit && !force && Date.now() - hit.t < 300000) return hit;
+  if (BOARD_INFLIGHT.has(key)) return BOARD_INFLIGHT.get(key);
+  const run = (async () => {
   try {
     const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${league.id}/scoreboard?dates=${ds}`);
     if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -540,6 +543,35 @@ async function fetchLeagueBoard(league, ds, force) {
   } catch (e) {
     return hit || { t: 0, events: [], live: false, failed: true };
   }
+  })();
+  BOARD_INFLIGHT.set(key, run);
+  try { return await run; } finally { BOARD_INFLIGHT.delete(key); }
+}
+/* Preload neighbouring days in the background so swiping shows matches
+   instantly from cache — no loading banner, no faded list (Zaw 2026-12-21). */
+const PRELOADED_DAYS = new Map();
+function preloadAdjacentDays(off) {
+  [-1, 1].forEach((d) => {
+    const o = off + d;
+    if (o < -15 || o > 15) return;
+    const last = PRELOADED_DAYS.get(o) || 0;
+    if (Date.now() - last < 240000) return;
+    PRELOADED_DAYS.set(o, Date.now());
+    const target = new Date(Date.now() + o * 86400000);
+    const keys = [yyyymmdd(target), yyyymmdd(new Date(target.getTime() - 86400000))];
+    const jobs = [];
+    LEAGUES.forEach((league) => keys.forEach((ds) => jobs.push({ league, ds })));
+    let idx = 0;
+    const worker = async () => {
+      while (idx < jobs.length) {
+        const job = jobs[idx++];
+        await fetchLeagueBoard(job.league, job.ds, false);
+      }
+    };
+    const start = () => { Promise.all(Array.from({ length: 8 }, () => worker())).catch(() => {}); };
+    if (window.requestIdleCallback) requestIdleCallback(start, { timeout: 3000 });
+    else setTimeout(start, 600);
+  });
 }
 async function renderMatches() {
   const gen = ++matchRenderGen;
@@ -552,6 +584,10 @@ async function renderMatches() {
   const leagues = state.league === 'all' ? LEAGUES : LEAGUES.filter((l) => l.id === state.league);
   const ymdKey = (iso) => { const p = yangonParts(new Date(iso)); return `${p.year}${p.month}${p.day}`; };
   const boards = new Map();
+  leagues.forEach((league) => dayList.forEach((ds) => {
+    const hit = BOARD_CACHE.get(league.id + '|' + ds);
+    if (hit) boards.set(league.id + '|' + ds, hit);
+  }));
   let doneCount = 0;
   const totalJobs = leagues.length * dayList.length;
   const paint = (finished) => {
@@ -566,8 +602,8 @@ async function renderMatches() {
     checkFavGoals(matches.filter((m) => m.state === 'in'));
     const favMs = matches.filter(isFavMatch);
     let html = '';
-    if (!finished) {
-      html += `<div class="fm-loading-leagues"><span class="fm-spin"></span>${tr('လိဂ်အစုံ ဆွဲနေသည်', 'Loading all leagues')}… ${doneCount}/${totalJobs}</div>`;
+    if (!finished && !matches.length) {
+      html += `<div class="fm-loading-leagues"><span class="fm-spin"></span>${tr('ပွဲများ ဆွဲနေသည်', 'Loading matches')}…</div>`;
     }
     if (favMs.length) {
       html += `<section class="fm-card fm-card-fav"><div class="fm-card-head fm-head-static"><span class="fm-card-title">⭐ ${esc(favDisplayName() || tr('အကြိုက်ဆုံး', 'Following'))}</span></div><div class="fm-rows">${favMs.map(fmRow).join('')}</div></section>`;
@@ -618,8 +654,8 @@ async function renderMatches() {
     }
   };
   paint(false);
-  await Promise.all(Array.from({ length: Math.min(8, jobs.length) }, () => worker()));
-  if (gen === matchRenderGen) paint(true);
+  await Promise.all(Array.from({ length: Math.min(16, jobs.length) }, () => worker()));
+  if (gen === matchRenderGen) { paint(true); preloadAdjacentDays(off); }
 }
 function matchCard(m) { return fmRow(m); }
 
