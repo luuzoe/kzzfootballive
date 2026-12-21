@@ -1509,3 +1509,57 @@ body { font-size: 13px !important; }
 .news-title, .pred-match { font-size: 15px !important; }
 .fm-detail-score { font-size: 30px !important; }
 .bnav-label { font-size: 10.5px !important; }
+
+/* ===== app-shell layout (2026-12-21): nav can never disappear =====
+   Android in-app browsers drop position:fixed bars while scrolling.
+   Body is a 100dvh flex column; only #scrollArea scrolls; the bottom
+   nav is a normal flex child pinned by layout, not by fixed. */
+html, body { height: 100%; }
+body.app-shell {
+  display: flex; flex-direction: column;
+  height: 100vh; height: 100dvh;
+  overflow: hidden;
+  padding-bottom: 0 !important;
+}
+.site-header, .league-bar, .subtab-bar, .search-row, .fav-bar {
+  flex: 0 0 auto;
+  background: var(--fm-bg);
+}
+.site-header { background: var(--fm-card); }
+[data-theme="light"] .site-header { background: #ffffff; }
+.league-bar, .subtab-bar { width: 100%; position: static; }
+#scrollArea {
+  flex: 1 1 auto; min-height: 0;
+  overflow-y: auto; overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+.bottom-nav {
+  position: static !important;
+  flex: 0 0 auto;
+  width: 100%;
+  transform: none !important;
+  will-change: auto;
+  z-index: auto !important;
+}
+.site-footer { padding-bottom: 18px !important; }
+.modal-backdrop { z-index: 1000; }
+/* sticky league headers inside scroll area: solid bg, no ghost overlap */
+.fm-card-head { background: var(--fm-card) !important; }
+
+/* match rows: fuller team names, wrap instead of truncating */
+.fm-row {
+  display: grid; align-items: center; gap: 5px;
+  grid-template-columns: 34px minmax(0, 1fr) 20px 46px 20px minmax(0, 1fr) auto;
+  padding: 9px 10px;
+}
+.fm-team {
+  font-size: 12.5px; line-height: 1.25;
+  white-space: normal; overflow: visible; text-overflow: clip;
+  overflow-wrap: break-word; min-width: 0;
+}
+.fm-crest { width: 20px; height: 20px; }
+.fm-pill { min-width: 30px; font-size: 11px; padding: 3px 4px; }
+.fm-score { font-size: 14px; }
+.fm-ko { font-size: 12px; }
+.fm-bell { padding: 2px; font-size: 12px; }

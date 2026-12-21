@@ -2389,8 +2389,11 @@ function groupOfTab(tab) {
   return 'matches';
 }
 const tabScroll = {};
+function scrollEl() { return document.getElementById('scrollArea'); }
+function scrollYNow() { const el = scrollEl(); return el ? el.scrollTop : window.scrollY; }
+function scrollToY(y, smooth) { const el = scrollEl(); if (el) el.scrollTo({ top: y, behavior: smooth ? 'smooth' : 'auto' }); else window.scrollTo(0, y); }
 function goTab(tab) {
-  tabScroll[state.tab] = window.scrollY;
+  tabScroll[state.tab] = scrollYNow();
   state.tab = tab; searchActive = false;
   if (tab === 'live') { state.liveOnly = true; state.matchDay = 0; }
   else if (tab === 'today') { state.liveOnly = false; state.matchDay = 0; }
@@ -2408,7 +2411,7 @@ function buildTabs() {
     b.onclick = () => {
       const g = b.dataset.group;
       const target = lastGroupTab[g] || TAB_GROUPS[g][0];
-      if (target === state.tab) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+      if (target === state.tab) { scrollToY(0, true); return; }
       goTab(target);
     };
   });
@@ -2652,7 +2655,7 @@ async function loadTab(quiet) {
   const hasContent = content.innerHTML.trim() && !content.querySelector('.loading');
   if (!quiet && !hasContent) showLoading();
   if (!quiet && hasContent) content.classList.add('content-loading');
-  const keepY = quiet ? window.scrollY : (tabScroll[state.tab] || 0);
+  const keepY = quiet ? scrollYNow() : (tabScroll[state.tab] || 0);
   armAutoRefresh();
   try {
     if (state.tab === 'live') await renderLive();
@@ -2671,8 +2674,8 @@ async function loadTab(quiet) {
     if (!quiet) showError();
   }
   content.classList.remove('content-loading');
-  if (keepY) window.scrollTo(0, keepY);
-  else if (!quiet) window.scrollTo(0, 0);
+  if (keepY) scrollToY(keepY);
+  else if (!quiet) scrollToY(0);
 }
 
 /* ---------- today: live + today's fixtures + today's results, one screen ---------- */
