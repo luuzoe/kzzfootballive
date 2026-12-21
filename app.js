@@ -1873,13 +1873,15 @@ function teamDetailHtml(tid, mm, en, articles, extra) {
   return `
   <div class="tp-head" style="background:linear-gradient(120deg, ${esc(color)} 0%, #111827 92%)">
     <img class="tp-head-watermark" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(tid)}.png" alt="" onerror="this.style.display='none'">
-    <button class="tp-back" onclick="closeModal()">←</button>
-    <img class="tp-head-crest" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(tid)}.png" alt="" onerror="this.style.display='none'">
-    <div class="tp-head-info"><div class="tp-head-name">${esc(name)}</div>
-      <div class="tp-head-sub">${esc(lgObj.icon || '')} ${esc(LANG === 'en' ? (lgObj.country || '') : (lgObj.countryMm || ''))} · ${esc(LANG === 'en' ? (lgObj.name || '') : (lgObj.mm || ''))}</div>
-      ${split.p ? `<div class="tp-head-chips"><span>${split.w}W · ${split.d}D · ${split.l}L</span><span>⚽ ${split.gf}</span><span>${split.pts} ${tr('မှတ်', 'pts')}</span></div>` : ''}
+    <div class="tp-head-row">
+      <button class="tp-back" onclick="closeModal()" aria-label="Back">←</button>
+      <img class="tp-head-crest" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(tid)}.png" alt="" onerror="this.style.display='none'">
+      <div class="tp-head-info"><div class="tp-head-name">${esc(name)}</div>
+        <div class="tp-head-sub">${esc(lgObj.icon || '')} ${esc(LANG === 'en' ? (lgObj.country || '') : (lgObj.countryMm || ''))} · ${esc(LANG === 'en' ? (lgObj.name || '') : (lgObj.mm || ''))}</div>
+      </div>
+      <button class="follow-btn${isFollowed(tid) ? ' following' : ''}" onclick="toggleFollow('${esc(tid)}');openTeamDetail('${esc(tid)}')">${isFollowed(tid) ? '⭐' : '☆'} ${tr('Follow', 'Follow')}</button>
     </div>
-    <button class="follow-btn${isFollowed(tid) ? ' following' : ''}" onclick="toggleFollow('${esc(tid)}');openTeamDetail('${esc(tid)}')">${isFollowed(tid) ? '⭐' : '☆'} ${tr('Follow', 'Follow')}</button>
+    ${split.p ? `<div class="tp-head-chips"><span>${split.w}W · ${split.d}D · ${split.l}L</span><span>⚽ ${split.gf}</span><span>${split.pts} ${tr('မှတ်', 'pts')}</span></div>` : ''}
   </div>
   <div class="tp-tabs">${tabs.map(([k, label], i) => `<button class="tp-tab${i === 0 ? ' active' : ''}" onclick="tpTab('${k}', this)">${esc(label)}</button>`).join('')}</div>
   ${tabs.map(([k], i) => `<div class="tp-panel" data-panel="${k}"${i === 0 ? '' : ' style="display:none"'}>${panels[k]}</div>`).join('')}`;
@@ -3126,6 +3128,12 @@ function closeAllModal() {
   closeOverlay();
 }
 window.navBack = navBack;
+/* APK hardware Back bridge: WebView canGoBack misses pushState overlays */
+window.kzzHandleBack = function () {
+  if (overlayIsOpen()) { navBack(); return true; }
+  if (searchActive) { searchActive = false; loadTab(); return true; }
+  return false;
+};
 window.closeAllModal = closeAllModal;
 
 function showBackToast() {
