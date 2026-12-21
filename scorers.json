@@ -1014,66 +1014,66 @@
   "ned.1": [
    {
     "rank": 1,
+    "player": "Sondre Ørjasaeter",
+    "team": "ထွမ်တေး",
+    "assists": 9,
+    "pid": "379956"
+   },
+   {
+    "rank": 2,
     "player": "Oscar Gloukh",
     "team": "အေဂျက်စ်",
     "assists": 9,
     "pid": "325609"
    },
    {
-    "rank": 2,
+    "rank": 3,
+    "player": "Levi Smans",
+    "team": "ဟီရန်ဗိန်း",
+    "assists": 7,
+    "pid": "324739"
+   },
+   {
+    "rank": 4,
     "player": "Irakli Yegoian",
     "team": "အက်ဆဲလ်ရှာ",
     "assists": 7,
     "pid": "343207"
    },
    {
-    "rank": 3,
-    "player": "Sondre Ørjasaeter",
-    "team": "ထွမ်တေး",
-    "assists": 7,
-    "pid": "379956"
-   },
-   {
-    "rank": 4,
+    "rank": 5,
     "player": "Givairo Read",
     "team": "ဖီယင်နော့",
-    "assists": 6,
+    "assists": 7,
     "pid": "337084"
    },
    {
-    "rank": 5,
-    "player": "Levi Smans",
-    "team": "ဟီရန်ဗိန်း",
-    "assists": 6,
-    "pid": "324739"
-   },
-   {
     "rank": 6,
-    "player": "Jacob Trenskow",
-    "team": "ဟီရန်ဗိန်း",
-    "assists": 5,
-    "pid": "308051"
+    "player": "Esmir Bajraktarevic",
+    "team": "ပီအက်စ်ဗီ",
+    "assists": 6,
+    "pid": "325410"
    },
    {
     "rank": 7,
-    "player": "Mateo Chávez",
-    "team": "အဲဇက်အယ်လ်ခ်မား",
-    "assists": 5,
-    "pid": "379193"
-   },
-   {
-    "rank": 8,
     "player": "Patrick Brouwer",
     "team": "တဲလ်စတာ",
-    "assists": 5,
+    "assists": 6,
     "pid": "306445"
    },
    {
+    "rank": 8,
+    "player": "Ruben Van Bommel",
+    "team": "ပီအက်စ်ဗီ",
+    "assists": 6,
+    "pid": "340252"
+   },
+   {
     "rank": 9,
-    "player": "Mathis Suray",
-    "team": "ဂိုးအဟက်အီးဂဲလ်",
+    "player": "Younes Taha",
+    "team": "ထွမ်တေး",
     "assists": 5,
-    "pid": "308091"
+    "pid": "324583"
    },
    {
     "rank": 10,
