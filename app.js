@@ -540,11 +540,61 @@ window.fmToggleLive = fmToggleLive;
    Auto-refresh only re-fetches leagues with a live match (or expired cache). */
 const BOARD_CACHE = new Map();
 const BOARD_INFLIGHT = new Map();
+/* Persist boards (slim events) so far dates open instantly next time too. */
+function slimEvent(e) {
+  const c = (e.competitions && e.competitions[0]) || {};
+  return { id: e.id, date: e.date, status: e.status, competitions: [{
+    altGameNote: c.altGameNote, notes: c.notes,
+    competitors: (c.competitors || []).map((x) => ({ homeAway: x.homeAway, score: x.score,
+      shootoutScore: x.shootoutScore, records: x.records,
+      team: x.team ? { id: x.team.id, abbreviation: x.team.abbreviation,
+        shortDisplayName: x.team.shortDisplayName, displayName: x.team.displayName,
+        logo: x.team.logo, logos: x.team.logos } : null })),
+    details: (c.details || []).filter((d) => d && (d.scoringPlay || d.redCard)).map((d) => ({
+      scoringPlay: d.scoringPlay, redCard: d.redCard, ownGoal: d.ownGoal, penaltyKick: d.penaltyKick,
+      clock: d.clock, team: d.team ? { id: d.team.id } : null,
+      athletesInvolved: (d.athletesInvolved || []).slice(0, 1).map((a) => ({
+        displayName: a.displayName, team: a.team ? { id: a.team.id } : null })) }))
+  }] };
+}
+let boardSaveTimer = 0;
+function persistBoards() {
+  clearTimeout(boardSaveTimer);
+  boardSaveTimer = setTimeout(() => {
+    try {
+      const cutoff = yyyymmdd(new Date(Date.now() - 9 * 86400000));
+      const limit = yyyymmdd(new Date(Date.now() + 9 * 86400000));
+      const out = {};
+      BOARD_CACHE.forEach((v, k) => {
+        const ds = k.split('|')[1];
+        if (ds >= cutoff && ds <= limit) out[k] = { t: v.t, live: !!v.live, events: (v.events || []).map(slimEvent) };
+      });
+      localStorage.setItem('kzz-boards-v1', JSON.stringify(out));
+    } catch (e) { try { localStorage.removeItem('kzz-boards-v1'); } catch (e2) {} }
+  }, 800);
+}
+try {
+  const savedBoards = JSON.parse(localStorage.getItem('kzz-boards-v1') || '{}');
+  Object.keys(savedBoards).forEach((k) => {
+    const v = savedBoards[k];
+    if (v && Array.isArray(v.events)) {
+      BOARD_CACHE.set(k, v);
+      v.events.forEach((e) => { EVENT_LEAGUE[e.id] = k.split('|')[0]; });
+    }
+  });
+} catch (e) {}
+function boardTTL(ds) {
+  const today = yyyymmdd(new Date());
+  const tomorrow = yyyymmdd(new Date(Date.now() + 86400000));
+  if (ds < today) return 6 * 3600000;
+  if (ds > tomorrow) return 30 * 60000;
+  return 300000;
+}
 let matchRenderGen = 0;
 async function fetchLeagueBoard(league, ds, force) {
   const key = league.id + '|' + ds;
   const hit = BOARD_CACHE.get(key);
-  if (hit && !force && Date.now() - hit.t < 300000) return hit;
+  if (hit && !force && Date.now() - hit.t < boardTTL(ds)) return hit;
   if (BOARD_INFLIGHT.has(key)) return BOARD_INFLIGHT.get(key);
   const run = (async () => {
   try {
@@ -555,6 +605,7 @@ async function fetchLeagueBoard(league, ds, force) {
     events.forEach((e) => { EVENT_LEAGUE[e.id] = league.id; });
     const entry = { t: Date.now(), events, live: events.some((e) => e.status && e.status.type && e.status.type.state === 'in') };
     BOARD_CACHE.set(key, entry);
+    persistBoards();
     return entry;
   } catch (e) {
     return hit || { t: 0, events: [], live: false, failed: true };
@@ -566,28 +617,42 @@ async function fetchLeagueBoard(league, ds, force) {
 /* Preload neighbouring days in the background so swiping shows matches
    instantly from cache — no loading banner, no faded list (Zaw 2026-12-21). */
 const PRELOADED_DAYS = new Map();
+let preloadQueue = [];
+let preloadRunning = false;
 function preloadAdjacentDays(off) {
-  [-1, 1].forEach((d) => {
-    const o = off + d;
+  const order = [];
+  for (let d = 1; d <= 7; d++) { order.push(off - d); order.push(off + d); }
+  order.forEach((o) => {
     if (o < -15 || o > 15) return;
     const last = PRELOADED_DAYS.get(o) || 0;
-    if (Date.now() - last < 240000) return;
-    PRELOADED_DAYS.set(o, Date.now());
-    const target = new Date(Date.now() + o * 86400000);
-    const keys = [yyyymmdd(target), yyyymmdd(new Date(target.getTime() - 86400000))];
-    const jobs = [];
-    LEAGUES.forEach((league) => keys.forEach((ds) => jobs.push({ league, ds })));
-    let idx = 0;
-    const worker = async () => {
-      while (idx < jobs.length) {
-        const job = jobs[idx++];
-        await fetchLeagueBoard(job.league, job.ds, false);
-      }
-    };
-    const start = () => { Promise.all(Array.from({ length: 8 }, () => worker())).catch(() => {}); };
-    if (window.requestIdleCallback) requestIdleCallback(start, { timeout: 3000 });
-    else setTimeout(start, 600);
+    if (Date.now() - last < 1500000) return;
+    if (!preloadQueue.includes(o)) preloadQueue.push(o);
   });
+  if (preloadRunning) return;
+  preloadRunning = true;
+  const step = async () => {
+    while (preloadQueue.length) {
+      const o = preloadQueue.shift();
+      PRELOADED_DAYS.set(o, Date.now());
+      const target = new Date(Date.now() + o * 86400000);
+      const keys = [yyyymmdd(target), yyyymmdd(new Date(target.getTime() - 86400000))];
+      const jobs = [];
+      LEAGUES.forEach((league) => keys.forEach((ds) => jobs.push({ league, ds })));
+      let idx = 0;
+      const worker = async () => {
+        while (idx < jobs.length) {
+          const job = jobs[idx++];
+          await fetchLeagueBoard(job.league, job.ds, false);
+        }
+      };
+      await Promise.all(Array.from({ length: 6 }, () => worker())).catch(() => {});
+      await new Promise((r) => setTimeout(r, 400));
+    }
+    preloadRunning = false;
+  };
+  const start = () => { step().catch(() => { preloadRunning = false; }); };
+  if (window.requestIdleCallback) requestIdleCallback(start, { timeout: 4000 });
+  else setTimeout(start, 800);
 }
 async function renderMatches() {
   const gen = ++matchRenderGen;
@@ -618,8 +683,8 @@ async function renderMatches() {
     checkFavGoals(matches.filter((m) => m.state === 'in'));
     const favMs = matches.filter(isFavMatch);
     let html = '';
-    if (!finished && !matches.length) {
-      html += `<div class="fm-loading-leagues"><span class="fm-spin"></span>${tr('ပွဲများ ဆွဲနေသည်', 'Loading matches')}…</div>`;
+    if (!finished) {
+      html += '<div class="fm-top-spin" aria-label="loading"><span class="fm-spin"></span></div>';
     }
     if (favMs.length) {
       html += `<section class="fm-card fm-card-fav"><div class="fm-card-head fm-head-static"><span class="fm-card-title">⭐ ${esc(favDisplayName() || tr('အကြိုက်ဆုံး', 'Following'))}</span></div><div class="fm-rows">${favMs.map(fmRow).join('')}</div></section>`;
@@ -667,7 +732,7 @@ async function renderMatches() {
       const job = jobs[idx++];
       const key = job.league.id + '|' + job.ds;
       const hit = BOARD_CACHE.get(key);
-      const fresh = hit && Date.now() - hit.t < 300000;
+      const fresh = hit && Date.now() - hit.t < boardTTL(job.ds);
       const force = !!(hit && hit.live);
       const entry = await fetchLeagueBoard(job.league, job.ds, force && fresh);
       if (gen !== matchRenderGen) return;
