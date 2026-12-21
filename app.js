@@ -1673,6 +1673,19 @@ async function tpLoadTable() {
       }).join('') + '</tbody></table>';
   } catch (e) { el.innerHTML = `<div class="empty">${tr('အဆင့်ဇယား မရသေးပါ။', 'Table not available.')}</div>`; }
 }
+function tpNextMatch(ctx, e, tid, myName) {
+  const c = (e.competitions && e.competitions[0]) || {};
+  const cs = c.competitors || [];
+  const home = cs.find((x) => x.homeAway === 'home') || cs[0] || {};
+  const away = cs.find((x) => x.homeAway === 'away') || cs[1] || {};
+  const side = (x) => {
+    const t = x.team || {};
+    const nm = String(t.id) === String(tid) ? myName : (t.shortDisplayName || t.displayName || '');
+    return `<div class="tp-next-side"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(t.id || '')}.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>${esc(nm)}</span></div>`;
+  };
+  const venue = (c.venue && (c.venue.fullName || (c.venue.address && c.venue.address.city))) || '';
+  return `<div class="tp-next" onclick="openMatchDetail('${esc(e.id)}')">${side(home)}<div class="tp-next-mid"><b>VS</b><span>${esc(fmtDateTime(e.date))}</span>${venue ? `<small>🏟 ${esc(venue)}</small>` : ''}</div>${side(away)}</div>`;
+}
 function openTeamDetail(tid) {
   const _seq = navPush();
   const box = $('#modalBox');
@@ -1727,9 +1740,10 @@ function teamDetailHtml(tid, mm, en, articles, extra) {
   const info = TEAM_INFO[tid] || null;
   const mine = ((extra.scorers && extra.scorers.leagues && extra.scorers.leagues[extra.lg]) || []).filter((x) => x.team === mm);
   const mineA = ((extra.scorers && extra.scorers.assists && extra.scorers.assists[extra.lg]) || []).filter((x) => x.team === mm);
-  const topHtml = (mine.length || mineA.length) ? `<div class="tp-card"><h4>🎯 ${tr('ထိပ်ဆုံး ကစားသမားများ', 'Top players')}</h4>` +
-    mine.slice(0, 5).map((x) => `<div class="tp-row">${tpPhoto(x.player)}<span class="tp-op">${esc(x.player)}</span><b>⚽ ${esc(x.goals)}</b></div>`).join('') +
-    mineA.slice(0, 5).map((x) => `<div class="tp-row">${tpPhoto(x.player)}<span class="tp-op">${esc(x.player)}</span><b>🅰️ ${esc(x.assists)}</b></div>`).join('') + '</div>' : '';
+  const topCard = (x, icon, val, label) => `<div class="tp-top-card">${tpPhoto(x.player, 'tp-top-photo')}<div class="tp-top-name">${esc(x.player)}</div><div class="tp-top-stat">${icon} <b>${esc(val)}</b> <span>${label}</span></div></div>`;
+  const topHtml = (mine.length || mineA.length) ? `<div class="tp-card"><h4>🎯 ${tr('ထိပ်ဆုံး ကစားသမားများ', 'Top players')}</h4><div class="tp-top-scroll">` +
+    mine.slice(0, 5).map((x) => topCard(x, '⚽', x.goals, tr('ဂိုး', 'goals'))).join('') +
+    mineA.slice(0, 5).map((x) => topCard(x, '🅰️', x.assists, tr('assist', 'assists'))).join('') + '</div></div>' : '';
   const seasonMini = split.p ? `<div class="tp-card"><h4>📊 ${tr('ရာသီ အကျဉ်း', 'Season summary')}</h4>
     <div class="team-stats-grid">
       <div><span>${tr('ပွဲ', 'Played')}</span><b>${split.p}</b></div>
@@ -1754,8 +1768,8 @@ function teamDetailHtml(tid, mm, en, articles, extra) {
       }).join('')}</div>`).join('')}</div></div>`;
   }
   const overview = `
-    ${upcoming.length ? `<div class="tp-card"><h4>📅 ${tr('နောက်ပွဲ', 'Next match')}</h4>${tpEventRow(ctx, upcoming[0])}
-      ${upcoming.length > 1 ? `<h4>${tr('နောက်လာမည့် ၃ ပွဲ', 'Next 3 fixtures')}</h4>${upcoming.slice(0, 3).map((e) => tpEventRow(ctx, e)).join('')}` : ''}</div>` : ''}
+    ${upcoming.length ? `<div class="tp-card tp-next-card"><h4>📅 ${tr('နောက်ပွဲ', 'Next match')}</h4>${tpNextMatch(ctx, upcoming[0], tid, name)}
+      ${upcoming.length > 1 ? `<h4>${tr('နောက်လာမည့် ပွဲများ', 'Coming up')}</h4>${upcoming.slice(1, 4).map((e) => tpEventRow(ctx, e)).join('')}` : ''}</div>` : ''}
     ${results.length ? `<div class="tp-card"><h4>✅ ${tr('နောက်ဆုံး ၅ ပွဲ', 'Last 5')}</h4>
       ${extra.form && extra.form.length ? `<div class="team-form-row">${formDotsHtml(extra.form)}</div>` : ''}
       ${results.slice(0, 5).map((e) => tpEventRow(ctx, e)).join('')}</div>` : ''}
@@ -1770,13 +1784,13 @@ function teamDetailHtml(tid, mm, en, articles, extra) {
     return (en && t.includes(en.toLowerCase())) || (mm && t.includes(mm));
   }).slice(0, 10);
   const newsPanel = newsItems.length ? newsItems.map((n) => `
-    <div class="tp-news">${n.img || n.image ? `<img src="${esc(n.img || n.image)}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}
+    <div class="tp-news tp-card">${n.img || n.image ? `<img src="${esc(n.img || n.image)}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}
     <div><b>${esc(LANG === 'en' ? (n.title || n.title_mm || '') : (n.title_mm || n.title || ''))}</b>
     <span>${esc((LANG === 'en' ? (n.body || n.body_mm || '') : (n.body_mm || n.body || '')).slice(0, 140))}</span></div></div>`).join('')
     : `<div class="empty">${tr('အသင်းသတင်း မရှိသေးပါ။', 'No team news yet.')}</div>`;
   const matchesPanel = `
-    ${upcoming.length ? `<h4>📅 ${tr('နောက်ပွဲများ', 'Upcoming')}</h4>${upcoming.slice(0, 15).map((e) => tpEventRow(ctx, e)).join('')}` : ''}
-    ${results.length ? `<h4>✅ ${tr('ရလဒ်များ', 'Results')}</h4>${results.slice(0, 20).map((e) => tpEventRow(ctx, e)).join('')}` : ''}
+    ${upcoming.length ? `<div class="tp-card"><h4>📅 ${tr('နောက်ပွဲများ', 'Upcoming')}</h4>${upcoming.slice(0, 15).map((e) => tpEventRow(ctx, e)).join('')}</div>` : ''}
+    ${results.length ? `<div class="tp-card"><h4>✅ ${tr('ရလဒ်များ', 'Results')}</h4>${results.slice(0, 20).map((e) => tpEventRow(ctx, e)).join('')}</div>` : ''}
     ${!upcoming.length && !results.length ? `<div class="empty">${tr('ပွဲစဉ် မရသေးပါ။', 'No matches available.')}</div>` : ''}`;
   const bar = (label, v, max) => `<div class="tp-bar-row"><span>${label}</span><div class="tp-bar"><i style="width:${max ? Math.round(v / max * 100) : 0}%"></i></div><b>${v}</b></div>`;
   const statsPanel = split.p ? `
@@ -1802,7 +1816,7 @@ function teamDetailHtml(tid, mm, en, articles, extra) {
     return (en && t.includes(en.toLowerCase())) || (mm && t.includes(mm));
   }).slice(0, 10);
   const transfersPanel = trItems.length ? trItems.map((n) => `
-    <div class="tp-news"><div><b>${esc(LANG === 'en' ? (n.title_en || n.title_mm || '') : (n.title_mm || n.title_en || ''))}</b>
+    <div class="tp-news tp-card"><div><b>${esc(LANG === 'en' ? (n.title_en || n.title_mm || '') : (n.title_mm || n.title_en || ''))}</b>
     <span>${esc((n.body_mm || '').slice(0, 160))}</span><small>${esc(n.source || '')}</small></div></div>`).join('')
     : `<div class="empty">${tr('အပြောင်းအရွှေ့ သတင်း မရှိသေးပါ။', 'No transfer news yet.')}</div>`;
   let squadPanel = '';
@@ -1812,20 +1826,22 @@ function teamDetailHtml(tid, mm, en, articles, extra) {
     squadPanel = Object.keys(groups).map((pos) => {
       if (!groups[pos].length) return '';
       const label = LANG === 'en' ? ({ GK: 'Goalkeepers', DF: 'Defenders', MF: 'Midfielders', FW: 'Forwards' }[pos] || pos) : (POS_MM[pos] || pos);
-      return `<h4>${esc(label)}</h4>` + groups[pos].map((p) =>
-        `<div class="tp-row"><span class="squad-num">${esc(p.n || '–')}</span>${tpPhoto(p.name)}<span class="tp-op">${esc(p.name)}</span><span class="squad-nat">${esc(p.nat || '')}</span></div>`).join('');
+      return `<div class="tp-card tp-squad-card"><h4><span class="tp-pos-dot tp-pos-${pos.toLowerCase()}"></span>${esc(label)} <span class="tp-count">${groups[pos].length}</span></h4>` + groups[pos].map((p) =>
+        `<div class="tp-row tp-squad-row"><span class="tp-squad-ava">${tpPhoto(p.name, 'tp-photo tp-squad-photo')}<span class="tp-squad-num">${esc(p.n || '–')}</span></span><span class="tp-op"><b>${esc(p.name)}</b><small>${esc(pos)}${p.nat ? ' · ' + esc(p.nat) : ''}</small></span></div>`).join('') + '</div>';
     }).join('');
   } else squadPanel = `<div class="empty">${tr('လူစာရင်း မရသေးပါ။', 'Squad not available.')}</div>`;
   const trophyKey = Object.keys(TROPHIES_DATA || {}).find((k) => xgNorm(k) === xgNorm(en || '') || teamCanon(k) === teamCanon(en || ''));
   const trophyData = trophyKey ? TROPHIES_DATA[trophyKey] : null;
   let trophiesPanel = '';
   if (trophyData && trophyData.competitions && trophyData.competitions.length) {
-    trophiesPanel = trophyData.competitions.map((c) => `
-      <div class="tp-card"><h4>🏆 ${esc(LANG === 'en' ? c.name : (c.name_mm || c.name))}</h4>
-      <div class="tp-row"><span class="tp-op">🥇 ${tr('ချန်ပီယံ', 'Winner')}</span><b>${esc(c.winner)}</b></div>
-      ${c.winnerYears && c.winnerYears.length ? `<div class="tp-years">${esc(c.winnerYears.join(', '))}</div>` : ''}
-      <div class="tp-row"><span class="tp-op">🥈 ${tr('ဒုတိယ', 'Runner-up')}</span><b>${esc(c.runnerup)}</b></div>
-      ${c.runnerupYears && c.runnerupYears.length ? `<div class="tp-years">${esc(c.runnerupYears.join(', '))}</div>` : ''}
+    const totalTitles = trophyData.competitions.reduce((a, c) => a + (Number(c.winner) || 0), 0);
+    trophiesPanel = `<div class="tp-trophy-hero"><div class="tp-trophy-big">🏆</div><div><b>${totalTitles}</b><span>${tr('ဖလား စုစုပေါင်း', 'total titles')}</span></div></div>` +
+    trophyData.competitions.map((c) => `
+      <div class="tp-card tp-trophy-card"><div class="tp-trophy-head"><span class="tp-trophy-ico">🏆</span><h4>${esc(LANG === 'en' ? c.name : (c.name_mm || c.name))}</h4><span class="tp-trophy-count">${esc(c.winner)}</span></div>
+      <div class="tp-row"><span class="tp-op">🥇 ${tr('ချန်ပီယံ', 'Winner')}</span><b>${esc(c.winner)} ${tr('ကြိမ်', 'times')}</b></div>
+      ${c.winnerYears && c.winnerYears.length ? `<div class="tp-years">${c.winnerYears.map((y) => `<span class="tp-year-chip">${esc(y)}</span>`).join('')}</div>` : ''}
+      <div class="tp-row"><span class="tp-op">🥈 ${tr('ဒုတိယ', 'Runner-up')}</span><b>${esc(c.runnerup)} ${tr('ကြိမ်', 'times')}</b></div>
+      ${c.runnerupYears && c.runnerupYears.length ? `<div class="tp-years tp-years-dim">${c.runnerupYears.map((y) => `<span class="tp-year-chip">${esc(y)}</span>`).join('')}</div>` : ''}
       </div>`).join('');
   } else if (info && info.trophies && info.trophies.length) {
     trophiesPanel = `<div class="tp-card">` + info.trophies.filter((t) => Number(t.c) > 0).map((t) =>
@@ -1837,13 +1853,16 @@ function teamDetailHtml(tid, mm, en, articles, extra) {
     ['stats', tr('စာရင်း', 'Stats')], ['transfers', tr('အပြောင်းအရွှေ့', 'Transfers')],
     ['squad', tr('လူစာရင်း', 'Squad')], ['trophies', tr('ဖလား', 'Trophies')],
   ];
-  const panels = { overview, news: newsPanel, matches: matchesPanel, table: '<div id="tpTableBody"><div class="loading">' + tr('ဆွဲနေသည်…', 'Loading…') + '</div></div>', stats: statsPanel, transfers: transfersPanel, squad: squadPanel, trophies: trophiesPanel };
+  const panels = { overview, news: newsPanel, matches: matchesPanel, table: '<div class="tp-card tp-table-card"><div id="tpTableBody"><div class="loading">' + tr('ဆွဲနေသည်…', 'Loading…') + '</div></div></div>', stats: statsPanel, transfers: transfersPanel, squad: squadPanel, trophies: trophiesPanel };
   return `
-  <div class="tp-head" style="background:linear-gradient(135deg, ${esc(color)}, #111827)">
+  <div class="tp-head" style="background:linear-gradient(120deg, ${esc(color)} 0%, #111827 92%)">
+    <img class="tp-head-watermark" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(tid)}.png" alt="" onerror="this.style.display='none'">
     <button class="tp-back" onclick="closeModal()">←</button>
     <img class="tp-head-crest" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(tid)}.png" alt="" onerror="this.style.display='none'">
     <div class="tp-head-info"><div class="tp-head-name">${esc(name)}</div>
-      <div class="tp-head-sub">${esc(lgObj.icon || '')} ${esc(LANG === 'en' ? (lgObj.country || '') : (lgObj.countryMm || ''))} · ${esc(LANG === 'en' ? (lgObj.name || '') : (lgObj.mm || ''))}</div></div>
+      <div class="tp-head-sub">${esc(lgObj.icon || '')} ${esc(LANG === 'en' ? (lgObj.country || '') : (lgObj.countryMm || ''))} · ${esc(LANG === 'en' ? (lgObj.name || '') : (lgObj.mm || ''))}</div>
+      ${split.p ? `<div class="tp-head-chips"><span>${split.w}W · ${split.d}D · ${split.l}L</span><span>⚽ ${split.gf}</span><span>${split.pts} ${tr('မှတ်', 'pts')}</span></div>` : ''}
+    </div>
     <button class="follow-btn${isFollowed(tid) ? ' following' : ''}" onclick="toggleFollow('${esc(tid)}');openTeamDetail('${esc(tid)}')">${isFollowed(tid) ? '⭐' : '☆'} ${tr('Follow', 'Follow')}</button>
   </div>
   <div class="tp-tabs">${tabs.map(([k, label], i) => `<button class="tp-tab${i === 0 ? ' active' : ''}" onclick="tpTab('${k}', this)">${esc(label)}</button>`).join('')}</div>
