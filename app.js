@@ -3020,7 +3020,9 @@ function showUpdateBanner() {
 
 
 /* ===== pull-to-refresh (Zaw 2026-12-21) =====
-   Pull down at the top of #scrollArea: green spinner circle follows the
+   Pull down at the top of #scrollArea: the whole top stack (header,
+   league/subtab bars, search, content) slides down and the green spinner
+   circle is revealed ABOVE the KZZ Football Live header, following the
    finger with rubber-band resistance; release past the threshold soft-
    refreshes the current tab (caches cleared, scroll position kept). */
 (function initPullToRefresh() {
@@ -3030,7 +3032,8 @@ function showUpdateBanner() {
   ptr.id = 'ptrIndicator';
   ptr.setAttribute('aria-hidden', 'true');
   ptr.innerHTML = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-opacity="0.18" stroke-width="2.6"/><path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>';
-  area.appendChild(ptr);
+  document.body.appendChild(ptr);
+  const shiftEls = Array.from(document.querySelectorAll('.site-header, .league-bar, .subtab-bar, .search-row, #scrollArea'));
   const THRESHOLD = 64;
   const MAX_PULL = 104;
   let startX = 0;
@@ -3045,7 +3048,11 @@ function showUpdateBanner() {
   }
   function setIndicator(dist, animate) {
     ptr.style.transition = animate ? 'transform 0.28s ease, opacity 0.28s ease' : 'none';
-    ptr.style.transform = 'translate(-50%, ' + (dist - 54) + 'px)';
+    ptr.style.transform = 'translate(-50%, ' + Math.round((dist - 40) / 2) + 'px)';
+    shiftEls.forEach((el) => {
+      el.style.transition = animate ? 'transform 0.28s ease' : 'none';
+      el.style.transform = dist > 0 ? 'translateY(' + dist + 'px)' : '';
+    });
     ptr.style.opacity = dist <= 4 ? '0' : String(Math.min(1, dist / 40));
     const svg = ptr.querySelector('svg');
     if (svg && !refreshing) svg.style.transform = 'rotate(' + Math.round(dist * 3.2) + 'deg)';
