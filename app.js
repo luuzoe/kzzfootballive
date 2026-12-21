@@ -6,7 +6,7 @@ const LEAGUES = [
   { id: 'eng.1',          name: 'Premier League',   mm: 'အင်္ဂလန် ပရီးမီးယားလိဂ်', icon: '🇬🇧', country: 'England', countryMm: 'အင်္ဂလန်' },
   { id: 'esp.1',          name: 'La Liga',          mm: 'စပိန် လာလီဂါ',           icon: '🇪🇸', country: 'Spain', countryMm: 'စပိန်' },
   { id: 'ita.1',          name: 'Serie A',          mm: 'အီတလီ စီးရီးအေ',          icon: '🇮🇹', country: 'Italy', countryMm: 'အီတလီ' },
-  { id: 'ger.1',          name: 'Bundesliga',       mm: 'ဂျာမန် ဘွန်ဒက်စ်လီဂါ',    icon: '🇩🇪', country: 'Germany', countryMm: 'ဂျာမနီ' },
+  { id: 'ger.1',          name: 'Bundesliga',       mm: 'ဂျာမနီ ဘွန်ဒက်စ်လီဂါ',    icon: '🇩🇪', country: 'Germany', countryMm: 'ဂျာမနီ' },
   { id: 'fra.1',          name: 'Ligue 1',          mm: 'ပြင်သစ် လီဂူး ၁',         icon: '🇫🇷', country: 'France', countryMm: 'ပြင်သစ်' },
   { id: 'ned.1',          name: 'Eredivisie',       mm: 'နယ်သာလန် အရီဒီဗီစီ',      icon: '🇳🇱', country: 'Netherlands', countryMm: 'နယ်သာလန်' },
   { id: 'por.1',          name: 'Primeira Liga',    mm: 'ပေါ်တူဂီ ပရိုင်းရာလီဂါ',   icon: '🇵🇹', country: 'Portugal', countryMm: 'ပေါ်တူဂီ' },

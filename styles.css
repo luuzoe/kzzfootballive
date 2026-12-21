@@ -1625,3 +1625,10 @@ body.app-shell {
 .team-stats-grid > div { background: var(--fm-bg); border-radius: 10px; padding: 9px 6px; text-align: center; }
 .team-stats-grid span { display: block; font-size: 11px; color: var(--fm-muted); font-weight: 700; }
 .team-stats-grid b { font-size: 16px; }
+
+/* audit fixes 2026-12-21 (v791): sticky league head + tab labels */
+.fm-card { overflow: visible !important; }
+.fm-card-head { position: sticky !important; top: 0; z-index: 3; background: var(--fm-card) !important; border-radius: 14px 14px 0 0; }
+.fm-rows .fm-row:last-child { border-radius: 0 0 14px 14px; }
+.bottom-nav { flex: 0 0 auto !important; min-height: calc(62px + env(safe-area-inset-bottom, 0px)) !important; }
+.bnav-label { line-height: 1.35 !important; }
