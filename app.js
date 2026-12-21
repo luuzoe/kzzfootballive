@@ -376,7 +376,7 @@ function fmLeagueCards(matches) {
 function fmDateStripHtml() {
   const labels = { '-2': null, '-1': tr('မနေ့', 'Yesterday'), '0': tr('ဒီနေ့', 'Today'), '1': tr('မနက်ဖြန်', 'Tomorrow'), '2': null, '3': null };
   let items = '';
-  for (let off = -2; off <= 3; off++) {
+  for (let off = -15; off <= 15; off++) {
     const d = new Date(Date.now() + off * 86400000);
     const p = yangonParts(d);
     const wd = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', weekday: 'short' }).format(d);
@@ -2427,6 +2427,7 @@ function buildTabs() {
   if (group === 'matches') {
     bar.style.display = '';
     bar.innerHTML = `<button class="fm-livepill${state.liveOnly ? ' active' : ''}" onclick="fmToggleLive()"><span class="fm-livedot"></span>Live</button>` + fmDateStripHtml();
+    requestAnimationFrame(() => { const a = bar.querySelector('.fm-date.active'); if (a) a.scrollIntoView({ inline: 'center', block: 'nearest' }); });
     return;
   }
   const subs = TAB_GROUPS[group];
