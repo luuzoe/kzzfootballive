@@ -1951,3 +1951,11 @@ img { max-width: 100%; }
 .fm-detail-top { position: sticky; top: 0; z-index: 7; background: var(--fm-card); }
 .fm-detail-head { position: static !important; }
 .fm-dtabs { top: 54px !important; z-index: 6; background: var(--fm-bg); }
+
+/* player photos: badge only with photo, initials otherwise */
+.fm-dot-badge { display: none; }
+.fm-player-dot.has-photo .fm-dot-badge { display: inline-flex; }
+.fm-dot-j { font-size: 12px; letter-spacing: .5px; }
+.fm-lu-ava { display: inline-flex; align-items: center; justify-content: center; }
+.fm-lu-ini { font-size: 10px; font-weight: 800; color: var(--fm-muted, #6b7280); }
+.fm-lu-photo { position: absolute; inset: 0; }

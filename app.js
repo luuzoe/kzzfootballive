@@ -1888,8 +1888,8 @@ function detailHtml(d) {
           const ps = {}; (p.stats || []).forEach((x) => { ps[x.name] = Number(x.displayValue) || 0; });
           const pIcons = `${ps.totalGoals ? '⚽'.repeat(Math.min(ps.totalGoals, 3)) : ''}${ps.yellowCards ? '🟨' : ''}${ps.redCards ? '🟥' : ''}${p.subbedOut ? '▼' : ''}`;
           const ucol = (r.uniform && r.uniform.color) ? '#' + r.uniform.color : '';
-          const hs = (a.headshot && a.headshot.href) || (a.id ? `https://a.espncdn.com/i/headshots/soccer/players/full/${a.id}.png` : '');
-          return `<div class="fm-player"><span class="fm-player-dot" ${ucol ? `style="background:${esc(ucol)}"` : ''}><span class="fm-dot-j">${esc(p.jersey != null ? p.jersey : '')}</span>${hs ? `<img class="fm-player-photo" data-player="${esc(a.displayName || '')}" src="${esc(hs)}" alt="" loading="lazy" onerror="this.remove()">` : `<img class="fm-player-photo" data-player="${esc(a.displayName || '')}" alt="" loading="lazy" style="display:none" onerror="this.remove()">`}<span class="fm-dot-badge">${esc(p.jersey != null ? p.jersey : '')}</span></span><span class="fm-player-name">${esc(last)}${pIcons ? `<small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span></div>`;
+          const hs = (a.headshot && a.headshot.href) || '';
+          return `<div class="fm-player"><span class="fm-player-dot" ${ucol ? `style="background:${esc(ucol)}"` : ''}><span class="fm-dot-j">${esc(playerInitials(a.displayName))}</span>${photoImg('fm-player-photo', a.displayName, hs)}<span class="fm-dot-badge">${esc(p.jersey != null ? p.jersey : '')}</span></span><span class="fm-player-name">${esc(last)}${pIcons ? `<small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span></div>`;
         }).join('')}</div>`).join('')}</div>`;
     }
     const listRows = starters.map((p) => {
@@ -1898,8 +1898,8 @@ function detailHtml(d) {
       const nameHtml = pid ? `<button class="player-link" onclick="event.stopPropagation();openPlayerDetail('${esc(pid)}')">${esc(a.displayName || '')}</button>` : esc(a.displayName || '');
       const ps = {}; (p.stats || []).forEach((x) => { ps[x.name] = Number(x.displayValue) || 0; });
       const pIcons = `${ps.totalGoals ? '⚽'.repeat(Math.min(ps.totalGoals, 3)) : ''}${ps.goalAssists ? '🅰️' : ''}${ps.yellowCards ? '🟨' : ''}${ps.redCards ? '🟥' : ''}${p.subbedOut ? '▼' : ''}`;
-      const hs2 = (a.headshot && a.headshot.href) || (a.id ? `https://a.espncdn.com/i/headshots/soccer/players/full/${a.id}.png` : '');
-      return `<div class="fm-lu-row"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-ava">${hs2 ? `<img class="fm-lu-photo" data-player="${esc(a.displayName || '')}" src="${esc(hs2)}" alt="" loading="lazy" onerror="this.remove()">` : `<img class="fm-lu-photo" data-player="${esc(a.displayName || '')}" alt="" loading="lazy" style="display:none" onerror="this.remove()">`}</span><span class="fm-lu-n">${nameHtml}${pIcons ? ` <small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
+      const hs2 = (a.headshot && a.headshot.href) || '';
+      return `<div class="fm-lu-row"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-ava"><span class="fm-lu-ini">${esc(playerInitials(a.displayName))}</span>${photoImg('fm-lu-photo', a.displayName, hs2)}</span><span class="fm-lu-n">${nameHtml}${pIcons ? ` <small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
     }).join('');
     const benchRows = bench.map((p) => {
       const a = p.athlete || {};
@@ -1907,8 +1907,8 @@ function detailHtml(d) {
       const ps = {}; (p.stats || []).forEach((x) => { ps[x.name] = Number(x.displayValue) || 0; });
       const pIcons = `${p.subbedIn ? '▲ ' : ''}${ps.totalGoals ? '⚽'.repeat(Math.min(ps.totalGoals, 3)) : ''}${ps.yellowCards ? '🟨' : ''}${ps.redCards ? '🟥' : ''}`;
       const nameHtml = pid ? `<button class="player-link" onclick="event.stopPropagation();openPlayerDetail('${esc(pid)}')">${esc(a.displayName || '')}</button>` : esc(a.displayName || '');
-      const hs3 = (a.headshot && a.headshot.href) || (a.id ? `https://a.espncdn.com/i/headshots/soccer/players/full/${a.id}.png` : '');
-      return `<div class="fm-lu-row fm-bench"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-ava">${hs3 ? `<img class="fm-lu-photo" data-player="${esc(a.displayName || '')}" src="${esc(hs3)}" alt="" loading="lazy" onerror="this.remove()">` : `<img class="fm-lu-photo" data-player="${esc(a.displayName || '')}" alt="" loading="lazy" style="display:none" onerror="this.remove()">`}</span><span class="fm-lu-n">${nameHtml}${pIcons ? ` <small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
+      const hs3 = (a.headshot && a.headshot.href) || '';
+      return `<div class="fm-lu-row fm-bench"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-ava"><span class="fm-lu-ini">${esc(playerInitials(a.displayName))}</span>${photoImg('fm-lu-photo', a.displayName, hs3)}</span><span class="fm-lu-n">${nameHtml}${pIcons ? ` <small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
     }).join('');
     return `<div class="fm-lineup-team">
       <div class="fm-lineup-title">${esc(tnm)}${r.formation ? ` <span class="fm-form">${esc(r.formation)}</span>` : ''}<span class="fm-team-rating" data-team="${esc(tnm)}"></span></div>
@@ -2063,6 +2063,48 @@ function detailHtml(d) {
 }
 
 
+
+/* ---------- player photos: Sofascore -> ESPN headshot -> initials ---------- */
+function playerInitials(n) {
+  const parts = (n || '').trim().split(/\s+/).filter(Boolean);
+  if (!parts.length) return '?';
+  return (parts[0][0] + (parts.length > 1 ? parts[parts.length - 1][0] : '')).toUpperCase();
+}
+function sofaPhotoCache() {
+  try { return JSON.parse(localStorage.getItem('kzz-sofa-photos') || '{}'); } catch (e) { return {}; }
+}
+function photoImg(cls, name, espnHref) {
+  const sid = sofaPhotoCache()[xgNorm(name)];
+  const src = sid ? `https://img.sofascore.com/api/v1/player/${sid}/image` : '';
+  return `<img class="${cls}" data-player="${esc(name || '')}"${espnHref ? ` data-espn="${esc(espnHref)}"` : ''}${sid ? ' data-sofa="1"' : ''}${src ? ` src="${esc(src)}"` : ' style="display:none"'} alt="" loading="lazy" onload="photoOk(this)" onerror="photoErr(this)">`;
+}
+function photoOk(img) {
+  img.style.display = '';
+  const wrap = img.closest('.fm-player-dot, .fm-lu-ava');
+  if (wrap) wrap.classList.add('has-photo');
+}
+function photoErr(img) {
+  const espn = img.dataset.espn;
+  if (img.dataset.sofa && espn && img.getAttribute('src') !== espn) {
+    delete img.dataset.sofa;
+    img.src = espn;
+    return;
+  }
+  img.style.display = 'none';
+  img.removeAttribute('src');
+  const wrap = img.closest('.fm-player-dot, .fm-lu-ava');
+  if (wrap) wrap.classList.remove('has-photo');
+}
+function applyEspnPhotoFallback() {
+  document.querySelectorAll('img.fm-player-photo, img.fm-lu-photo').forEach((img) => {
+    if (!img.getAttribute('src') && img.dataset.espn) img.src = img.dataset.espn;
+  });
+}
+function sofaNameKey(n) {
+  const parts = xgNorm(n).split(' ').filter(Boolean);
+  return parts.length ? parts[parts.length - 1] + '|' + parts[0][0] : '';
+}
+
 /* ---------- xG from Sofascore (real data, CORS-open) ---------- */
 const XG_CACHE = {};
 function xgNorm(n) {
@@ -2151,7 +2193,7 @@ function ratingBadge(r) {
 async function loadSofaExtras(d) {
   try {
     const ev = await sofaEvent(d);
-    if (!ev) return;
+    if (!ev) { applyEspnPhotoFallback(); return; }
     const base = `https://www.sofascore.com/api/v1/event/${ev.id}`;
     const [lu, graph, sm, evd, sofaStats] = await Promise.all([
       getJSON(base + '/lineups').catch(() => null),
@@ -2227,17 +2269,39 @@ async function loadSofaExtras(d) {
         if (r) el.innerHTML = ratingBadge(r);
       });
       const sofaIdByName = {};
+      const sofaIdByKey = {};
+      const sofaLastCount = {};
       [['home'], ['away']].forEach(([side]) => {
         ((lu[side] && lu[side].players) || []).forEach((p) => {
-          if (p.player && p.player.id && p.player.name) sofaIdByName[xgNorm(p.player.name)] = p.player.id;
+          if (p.player && p.player.id && p.player.name) {
+            sofaIdByName[xgNorm(p.player.name)] = p.player.id;
+            sofaIdByKey[sofaNameKey(p.player.name)] = p.player.id;
+            const last = xgNorm(p.player.name).split(' ').slice(-1)[0];
+            sofaLastCount[last] = (sofaLastCount[last] || 0) + 1;
+            if (sofaLastCount[last] === 1) sofaIdByKey[last + '|'] = p.player.id;
+            else delete sofaIdByKey[last + '|'];
+          }
         });
       });
+      const photoCache = sofaPhotoCache();
+      let cacheDirty = false;
       document.querySelectorAll('img.fm-player-photo, img.fm-lu-photo').forEach((img) => {
-        const sid = sofaIdByName[xgNorm(img.dataset.player || '')];
+        const nm = img.dataset.player || '';
+        const sid = sofaIdByName[xgNorm(nm)] || sofaIdByKey[sofaNameKey(nm)]
+          || sofaIdByKey[xgNorm(nm).split(' ').slice(-1)[0] + '|'];
         if (!sid) return;
-        const url = `https://api.sofascore.app/api/v1/player/${sid}/image`;
-        if (img.getAttribute('src') !== url) { img.style.display = ''; img.src = url; }
+        if (photoCache[xgNorm(nm)] !== sid) { photoCache[xgNorm(nm)] = sid; cacheDirty = true; }
+        const url = `https://img.sofascore.com/api/v1/player/${sid}/image`;
+        if (img.getAttribute('src') !== url) { img.dataset.sofa = '1'; img.style.display = ''; img.src = url; }
       });
+      applyEspnPhotoFallback();
+      if (cacheDirty) {
+        try {
+          const keys = Object.keys(photoCache);
+          if (keys.length > 800) keys.slice(0, keys.length - 800).forEach((k) => delete photoCache[k]);
+          localStorage.setItem('kzz-sofa-photos', JSON.stringify(photoCache));
+        } catch (e) {}
+      }
       // missing players (injured/suspended)
       [['home', ev.homeTeam], ['away', ev.awayTeam]].forEach(([side, tm]) => {
         const miss = ((lu[side] && lu[side].missingPlayers) || []).map((x) => x.player && x.player.name).filter(Boolean);
@@ -2253,6 +2317,7 @@ async function loadSofaExtras(d) {
           rated.slice(0, 3).map((p) => `<div class="fm-top-row">${ratingBadge(p.rating)}<span class="fm-top-name">${esc(p.name)}<small>${esc(p.team)}${p.goals ? ' • ⚽ ' + p.goals : ''}${p.assists ? ' • 🅰️ ' + p.assists : ''}</small></span></div>`).join('') + '</div>';
       }
     }
+    if (!lu || (!lu.home && !lu.away)) applyEspnPhotoFallback();
     // momentum graph
     const momSlot = document.getElementById('fmMomentum');
     const pts = (graph && graph.graphPoints) || [];
@@ -2292,7 +2357,7 @@ async function loadSofaExtras(d) {
           <rect x="${W - 46}" y="${H / 2 - 44}" width="44" height="88" class="pitch-line"/>
           ${dots}</svg></div>`;
     }
-  } catch (e) {}
+  } catch (e) { applyEspnPhotoFallback(); }
 }
 
 /* ---------- goal alerts for favorite team ---------- */
