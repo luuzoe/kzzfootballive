@@ -358,7 +358,6 @@ function fmRow(m) {
   const redIcon = (n) => n ? `<span class="fm-redcard" title="${tr('အနီကတ်', 'Red card')}"></span>`.repeat(Math.min(n, 3)) : '';
   const logo = (tm) => tm.logo ? `<img class="fm-crest" src="${esc(tm.logo)}" alt="" loading="lazy" decoding="async" onerror="this.style.visibility='hidden'">` : '<span class="fm-crest"></span>';
   const star = (tm) => isFollowed(tm.id) ? '<span class="fav-star">⭐</span>' : '';
-  const bell = m.state === 'pre' ? `<button class="fm-bell" onclick="event.stopPropagation();toggleReminder('${esc(m.id)}','${esc(m.home.full)} vs ${esc(m.away.full)}','${esc(m.date)}')" title="${tr('သတိပေးချက်', 'Reminder')}">🔔</button>` : '';
   return `<div class="fm-row${goalFlash ? ' fm-goal-flash' : ''}${isLive ? ' fm-row-live' : ''}${isFavMatch(m) ? ' fm-row-fav' : ''}" onclick="openMatchDetail('${esc(m.id)}')">
     ${fmPill(m)}
     <span class="fm-team fm-home${homeCls}">${star(m.home)}${teamMm(m.home)}${redIcon(m.reds && m.reds.home)}</span>
@@ -366,7 +365,6 @@ function fmRow(m) {
     ${center}
     ${logo(m.away)}
     <span class="fm-team fm-away${awayCls}">${redIcon(m.reds && m.reds.away)}${teamMm(m.away)}${star(m.away)}</span>
-    ${bell}
   </div>`;
 }
 function fmLeagueCards(matches) {
