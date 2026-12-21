@@ -1298,7 +1298,7 @@ function applyStaticLang() {
   const tag = document.querySelector('.tagline');
   if (tag) tag.textContent = tr('ဘောလုံးတိုက်ရိုက် — Live Scores • Fixtures • Standings • Predictions', 'Live Scores • Fixtures • Standings • Predictions');
   const gs = document.getElementById('globalSearch');
-  if (gs) gs.placeholder = tr('အသင်း ရှာမယ်... (ဥပမာ: Arsenal, ရီးရဲလ်)', 'Search team... (e.g. Arsenal, Real Madrid)');
+  if (gs) gs.placeholder = tr('အသင်းရှာမည်', 'Search team');
   const fl = document.getElementById('favLabel');
   if (fl) fl.innerHTML = '<span class="fav-star-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span>' + tr('အကြိုက်ဆုံး', 'Following');
   const fc = document.getElementById('favClear');

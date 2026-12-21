@@ -2095,3 +2095,11 @@ img { max-width: 100%; }
 .tp-head-chips span{white-space:nowrap}
 .tp-tabs{top:104px}
 @media (max-width:380px){.tp-head .tp-head-crest{flex-basis:42px;width:42px;height:42px}.tp-head-name{font-size:16.5px}.tp-head .follow-btn{padding:6px 9px;font-size:12px}.tp-head-chips{margin-left:0}}
+
+/* ===== loading-center-fix (2026-12-21 Zaw): loading text center of screen + spinner ===== */
+.loading{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:55dvh;text-align:center;padding:24px 16px;box-sizing:border-box}
+.loading::before{content:"";width:38px;height:38px;flex:0 0 auto;border-radius:50%;border:4px solid var(--fm-line);border-top-color:var(--fm-green,#00b140);animation:fm-spin-rot .8s linear infinite}
+.modal>.loading{min-height:82dvh}
+.lg-body>.loading{min-height:50dvh}
+.lineup-match .loading,.tp-card .loading{min-height:150px}
+.lineup-match .loading::before,.tp-card .loading::before{width:26px;height:26px;border-width:3px}
