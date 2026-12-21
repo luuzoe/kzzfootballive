@@ -457,7 +457,7 @@ function fmToggleLive() {
 window.fmToggleLive = fmToggleLive;
 
 /* Swipe on the match list body changes day (Zaw 2026-12-21):
-   swipe left = previous day, swipe right = next day. Attached to #content
+   swipe left = next day (tomorrow), swipe right = previous day (yesterday). Attached to #content
    only, so league chips and the date strip keep their own horizontal
    scroll. Vertical scroll and inner horizontal scrollers are untouched. */
 (function installMatchDaySwipe() {
@@ -522,7 +522,7 @@ window.fmToggleLive = fmToggleLive;
     if (dt > 700) return;
     const flick = Math.abs(dx) > 24 && dt < 260;
     if ((Math.abs(dx) < 40 && !flick) || Math.abs(dx) < Math.abs(dy) * 1.3) return;
-    const next = state.matchDay + (dx < 0 ? -1 : 1);
+    const next = state.matchDay + (dx < 0 ? 1 : -1);
     if (next < -15 || next > 15) return;
     fmPickDay(next);
     suppressClickUntil = Date.now() + 400;
