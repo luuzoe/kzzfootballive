@@ -1272,7 +1272,7 @@ async function renderHighlights() {
   const videos = [
 { id: "Y4707hCQ3as", title: "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 20, 2026" },
 { id: "GMQVzvfaQkw", title: "Points Shared In Four-Goal Thriller | ATALANTA-NAPOLI | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 20, 2026" },
-{ id: "J5kEB0Bv27U", title: "Arsenal vs Manchester United 3-2 • HIGHLIGHTS & All Goals • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 20, 2026" },
+{ id: "q8cYJ7AG1v8", title: "Arsenal 3-2 Man Utd | Highlights", channel: "Manchester United", date: "Dec 20, 2026" },
 { id: "4YJIo8-_ikU", title: "CELTA 0 - 2 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 20, 2026" },
 { id: "dnrP90hkw84", title: "FC BARCELONA 3 vs 0 REAL SOCIEDAD | LALIGA 2026/27 MD17", channel: "FC Barcelona", date: "Dec 19, 2026" },
 { id: "DRkPbLWzwuU", title: "Saint Pierre Milizac vs PSG 0-6 Highlights | Coupe de France 2026/27", channel: "Cric7 Cool", date: "Dec 19, 2026" },
