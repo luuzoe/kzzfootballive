@@ -1840,3 +1840,21 @@ img { max-width: 100%; }
 .lg-season { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: var(--fm-muted); min-width: 52px; }
 .lg-note { font-size: 11px; color: var(--fm-muted); padding: 8px 0; }
 .lg-body .news-card { margin-left: 0; margin-right: 0; }
+
+/* league page fixes 2026-12-21 */
+.lg-back { background: rgba(255,255,255,.16) !important; border-color: rgba(255,255,255,.35) !important; color: #fff !important; }
+.lg-head-icon { display: flex; align-items: center; gap: 8px; }
+.lg-head-logo { width: 44px; height: 44px; object-fit: contain; background: #fff; border-radius: 12px; padding: 4px; box-sizing: border-box; }
+.lg-head-flag { font-size: 26px; line-height: 1; }
+.lg-leader-img { width: 30px; height: 30px; object-fit: contain; flex: 0 0 auto; border-radius: 50%; background: var(--fm-bg); padding: 2px; box-sizing: border-box; }
+.lg-leader-ava { width: 30px; height: 30px; flex: 0 0 auto; border-radius: 50%; background: var(--fm-green); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; }
+.totw-pitch { background: linear-gradient(180deg, #1a7a3c, #145c2d); border-radius: var(--kzz-radius); padding: 16px 6px 12px; margin-bottom: 12px; overflow: hidden; }
+.totw-line { display: flex; justify-content: space-evenly; gap: 4px; margin-bottom: 14px; }
+.totw-line:last-child { margin-bottom: 2px; }
+.totw-player { flex: 1 1 0; min-width: 0; text-align: center; color: #fff; }
+.totw-photo-wrap { position: relative; width: 46px; height: 46px; margin: 0 auto; }
+.totw-photo { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; background: rgba(255,255,255,.2); border: 2px solid rgba(255,255,255,.7); box-sizing: border-box; }
+.totw-crest { position: absolute; right: -6px; bottom: -2px; width: 18px; height: 18px; object-fit: contain; background: #fff; border-radius: 50%; padding: 1px; box-sizing: border-box; }
+.totw-rating { position: absolute; left: -8px; top: -4px; background: #00b140; color: #fff; font-size: 10px; font-weight: 800; border-radius: 6px; padding: 1px 4px; }
+.totw-name { font-size: 11px; font-weight: 800; margin-top: 4px; overflow-wrap: break-word; line-height: 1.25; }
+.totw-team { font-size: 10px; opacity: .85; overflow-wrap: break-word; line-height: 1.25; }
