@@ -1644,7 +1644,7 @@ body { font-size: 12px !important; }
 .bnav-label { font-size: 10px !important; }
 .social-row .like-btn, .social-row .share-btn { font-size: 11px !important; }
 
-/* pull-to-refresh spinner (Zaw 2026-12-21): above the header, top of screen */
+/* pull-to-refresh spinner (Zaw 2026-12-21): below the KZZ header */
 #ptrIndicator {
   position: fixed; top: env(safe-area-inset-top, 0px); left: 50%; z-index: 900;
   width: 40px; height: 40px; border-radius: 50%;
