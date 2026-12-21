@@ -448,6 +448,77 @@ function fmToggleLive() {
   requestAnimationFrame(() => loadTab());
 }
 window.fmToggleLive = fmToggleLive;
+
+/* Swipe on the match list body changes day (Zaw 2026-12-21):
+   swipe left = previous day, swipe right = next day. Attached to #content
+   only, so league chips and the date strip keep their own horizontal
+   scroll. Vertical scroll and inner horizontal scrollers are untouched. */
+(function installMatchDaySwipe() {
+  if (window.__kzzDaySwipe) return;
+  window.__kzzDaySwipe = true;
+  const content = document.getElementById('content');
+  if (!content) return;
+  let st = null;
+  let suppressClickUntil = 0;
+  function inHScroller(target) {
+    let el = target;
+    while (el && el !== content) {
+      if (el.scrollWidth > el.clientWidth + 4) {
+        const ox = getComputedStyle(el).overflowX;
+        if (ox === 'auto' || ox === 'scroll') return true;
+      }
+      el = el.parentElement;
+    }
+    return false;
+  }
+  content.addEventListener('touchstart', (e) => {
+    st = null;
+    if (e.touches.length !== 1) return;
+    if (!['live', 'today', 'fixtures', 'results'].includes(state.tab)) return;
+    if (typeof searchActive !== 'undefined' && searchActive) return;
+    const bd = document.getElementById('modalBackdrop');
+    if (bd && bd.style.display !== 'none') return;
+    const t = e.touches[0];
+    if (t.clientX < 20 || t.clientX > window.innerWidth - 20) return;
+    if (!e.target.closest) return;
+    if (e.target.closest('input, textarea, select, iframe, video')) return;
+    if (inHScroller(e.target)) return;
+    st = { x: t.clientX, y: t.clientY, time: Date.now(), lock: '' };
+  }, { passive: true });
+  content.addEventListener('touchmove', (e) => {
+    if (!st || e.touches.length !== 1) return;
+    const dx = e.touches[0].clientX - st.x;
+    const dy = e.touches[0].clientY - st.y;
+    if (!st.lock) {
+      if (Math.abs(dy) > 12 && Math.abs(dy) >= Math.abs(dx)) { st = null; return; }
+      if (Math.abs(dx) > 14 && Math.abs(dx) > Math.abs(dy) * 1.4) st.lock = 'h';
+      else return;
+    }
+    if (st.lock === 'h') e.preventDefault();
+  }, { passive: false });
+  content.addEventListener('touchend', (e) => {
+    if (!st) return;
+    const cur = st;
+    st = null;
+    const t = e.changedTouches && e.changedTouches[0];
+    if (!t) return;
+    const dx = t.clientX - cur.x;
+    const dy = t.clientY - cur.y;
+    if (Date.now() - cur.time > 700) return;
+    if (Math.abs(dx) < 55 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+    const next = state.matchDay + (dx < 0 ? -1 : 1);
+    if (next < -15 || next > 15) return;
+    fmPickDay(next);
+    suppressClickUntil = Date.now() + 400;
+    content.classList.remove('kzz-swipe-in-left', 'kzz-swipe-in-right');
+    void content.offsetWidth;
+    content.classList.add(dx < 0 ? 'kzz-swipe-in-left' : 'kzz-swipe-in-right');
+  }, { passive: true });
+  content.addEventListener('touchcancel', () => { st = null; }, { passive: true });
+  content.addEventListener('click', (e) => {
+    if (Date.now() < suppressClickUntil) { e.preventDefault(); e.stopPropagation(); }
+  }, true);
+})();
 /* All-leagues match list: every league fetched (core first), rendered
    progressively as boards return, cached 5 min per league+date.
    Auto-refresh only re-fetches leagues with a live match (or expired cache). */
