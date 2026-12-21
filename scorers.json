@@ -32,45 +32,45 @@
    },
    {
     "rank": 5,
+    "player": "Alysson",
+    "team": "အက်စတွန်ဗီလာ",
+    "goals": 8,
+    "pid": "382839"
+   },
+   {
+    "rank": 6,
     "player": "Bruno Fernandes",
     "team": "မန်ယူ",
     "goals": 7,
     "pid": "124091"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Oliver McBurnie",
     "team": "ဟားလ်စီးတီး",
     "goals": 7,
     "pid": "193010"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Thierno Barry",
     "team": "အဲဗာတန်",
     "goals": 7,
     "pid": "301166"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Alexander Isak",
     "team": "လီဗာပူး",
     "goals": 7,
     "pid": "235662"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Evanilson",
     "team": "ဘုန်းမောက်",
     "goals": 6,
     "pid": "102368"
-   },
-   {
-    "rank": 10,
-    "player": "Pascal Gross",
-    "team": "ဘရိုက်တန်",
-    "goals": 6,
-    "pid": "132659"
    }
   ],
   "esp.1": [
@@ -654,31 +654,31 @@
   "eng.1": [
    {
     "rank": 1,
+    "player": "Johan Manzambi",
+    "team": "အက်စတွန်ဗီလာ",
+    "assists": 7,
+    "pid": "386992"
+   },
+   {
+    "rank": 2,
     "player": "Florian Wirtz",
     "team": "လီဗာပူး",
     "assists": 6,
     "pid": "303748"
    },
    {
-    "rank": 2,
+    "rank": 3,
     "player": "Declan Rice",
     "team": "အာဆင်နယ်",
     "assists": 6,
     "pid": "238262"
    },
    {
-    "rank": 3,
+    "rank": 4,
     "player": "Evanilson",
     "team": "ဘုန်းမောက်",
     "assists": 5,
     "pid": "102368"
-   },
-   {
-    "rank": 4,
-    "player": "Johan Manzambi",
-    "team": "အက်စတွန်ဗီလာ",
-    "assists": 5,
-    "pid": "386992"
    },
    {
     "rank": 5,
