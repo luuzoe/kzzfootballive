@@ -1959,3 +1959,41 @@ img { max-width: 100%; }
 .fm-lu-ava { display: inline-flex; align-items: center; justify-content: center; }
 .fm-lu-ini { font-size: 10px; font-weight: 800; color: var(--fm-muted, #6b7280); }
 .fm-lu-photo { position: absolute; inset: 0; }
+
+/* FotMob team page */
+.tp-head{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:14px 12px;color:#fff;border-radius:0 0 16px 16px}
+.tp-back{background:rgba(255,255,255,.18);color:#fff;border:0;width:34px;height:34px;border-radius:50%;font-size:18px;flex:none}
+.tp-head-crest{width:52px;height:52px;object-fit:contain;flex:none}
+.tp-head-info{flex:1;min-width:0}.tp-head-name{font-size:19px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp-head-sub{font-size:12px;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp-head .follow-btn{flex:none;background:#fff;color:#111;border:0;border-radius:999px;padding:7px 12px;font-weight:700}
+.tp-tabs{position:sticky;top:80px;z-index:5;display:flex;gap:2px;overflow-x:auto;background:var(--card,#fff);padding:6px 8px;border-bottom:1px solid rgba(0,0,0,.08);scrollbar-width:none}
+.tp-tabs::-webkit-scrollbar{display:none}
+.tp-tab{flex:none;border:0;background:none;padding:8px 10px;font-size:13px;font-weight:600;color:inherit;opacity:.65;border-bottom:2px solid transparent}
+.tp-tab.active{opacity:1;color:#0a7a3d;border-bottom-color:#0a7a3d}
+.tp-panel{padding:10px 12px 24px;overflow-x:hidden}
+.tp-card{background:var(--card,#fff);border-radius:14px;padding:12px;margin-bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.tp-panel h4{margin:12px 0 8px;font-size:14px}.tp-card h4{margin-top:0}
+.tp-row{display:flex;align-items:center;gap:8px;padding:8px 2px;border-bottom:1px solid rgba(0,0,0,.05);font-size:13px;min-width:0}
+.tp-row:last-child{border-bottom:0}.tp-op{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tp-ha{font-size:11px;opacity:.6;flex:none}.tp-date{font-size:11px;opacity:.65;flex:none}
+.tp-crest{width:22px;height:22px;object-fit:contain;flex:none}
+.tp-photo{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:none;background:#e5e7eb}
+.tp-initials{display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#555}
+.tp-news{display:flex;gap:10px;padding:10px 2px;border-bottom:1px solid rgba(0,0,0,.06)}
+.tp-news img{width:84px;height:60px;object-fit:cover;border-radius:10px;flex:none}
+.tp-news b{display:block;font-size:13px;line-height:1.35}.tp-news span{display:block;font-size:12px;opacity:.7;margin-top:3px;line-height:1.4}
+.tp-news small{opacity:.55}
+.tp-table{width:100%;border-collapse:collapse;font-size:12.5px}
+.tp-table th,.tp-table td{padding:7px 4px;text-align:center;border-bottom:1px solid rgba(0,0,0,.05)}
+.tp-table .tp-tname{text-align:left;white-space:nowrap}.tp-table .tp-tname .tp-crest{vertical-align:middle;margin-right:6px}
+.tp-table tr.tp-mine{background:rgba(10,122,61,.12);font-weight:700}
+.tp-bar-row{display:flex;align-items:center;gap:8px;font-size:12.5px;padding:5px 0}
+.tp-bar-row>span{width:110px;flex:none}.tp-bar{flex:1;height:10px;background:rgba(0,0,0,.08);border-radius:99px;overflow:hidden}
+.tp-bar i{display:block;height:100%;background:#0a7a3d;border-radius:99px}
+.tp-pitch{background:linear-gradient(#159947,#0d7a38);border-radius:14px;padding:14px 6px}
+.tp-pitch-row{display:flex;justify-content:space-evenly;margin:10px 0}
+.tp-pitch-player{display:flex;flex-direction:column;align-items:center;gap:3px;width:64px}
+.tp-pitch-photo{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #fff;background:#e5e7eb}
+.tp-pitch-player span{color:#fff;font-size:10.5px;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.5);max-width:64px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tp-years{font-size:11.5px;opacity:.65;line-height:1.6;padding:2px 2px 8px;word-break:break-word}
