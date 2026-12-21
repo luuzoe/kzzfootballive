@@ -2102,15 +2102,40 @@ function matchPlayerName(name, sofaPlayers) {
     && (t === et[et.length - 1] || t === x.t[x.t.length - 1])));
   return new Set(shared.map((x) => x.p.id)).size === 1 ? shared[0].p : null;
 }
-function cachedSofaId(name) {
-  const cache = sofaPhotoCache();
-  if (cache[xgNorm(name)]) return cache[xgNorm(name)];
+/* Static precomputed photos (player-photos.json, built server-side):
+   client-side Sofascore API fetch fails in some WebViews/networks, so the
+   static map is the primary source; live Sofascore is only an enhancement. */
+let STATIC_PHOTOS = null;
+let STATIC_PHOTOS_PROMISE = null;
+function loadStaticPhotos() {
+  if (!STATIC_PHOTOS_PROMISE) {
+    STATIC_PHOTOS_PROMISE = fetch('player-photos.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => { STATIC_PHOTOS = (d && d.players) || {}; applyStaticPhotos(); return STATIC_PHOTOS; })
+      .catch(() => { STATIC_PHOTOS = {}; return STATIC_PHOTOS; });
+  }
+  return STATIC_PHOTOS_PROMISE;
+}
+function applyStaticPhotos() {
+  document.querySelectorAll('img.fm-player-photo, img.fm-lu-photo').forEach((img) => {
+    if (img.getAttribute('src')) return;
+    const sid = cachedSofaId(img.dataset.player || '');
+    if (sid) { img.dataset.sofa = '1'; img.style.display = ''; img.src = `https://img.sofascore.com/api/v1/player/${sid}/image`; }
+  });
+}
+function lookupPhotoMap(map, name) {
+  if (!map) return null;
+  if (map[xgNorm(name)]) return map[xgNorm(name)];
   const et = nameTokens(name);
-  const hits = Object.keys(cache).filter((k) => {
+  if (!et.length) return null;
+  const hits = Object.keys(map).filter((k) => {
     const kt = k.split(' ').filter(Boolean);
     return tokenSubset(et, kt) || tokenSubset(kt, et);
   });
-  return new Set(hits.map((k) => cache[k])).size === 1 ? cache[hits[0]] : null;
+  return new Set(hits.map((k) => map[k])).size === 1 ? map[hits[0]] : null;
+}
+function cachedSofaId(name) {
+  return lookupPhotoMap(STATIC_PHOTOS, name) || lookupPhotoMap(sofaPhotoCache(), name);
 }
 function photoImg(cls, name) {
   const sid = cachedSofaId(name);
@@ -2128,6 +2153,7 @@ function photoErr(img) {
   const wrap = img.closest('.fm-player-dot, .fm-lu-ava');
   if (wrap) wrap.classList.remove('has-photo');
 }
+loadStaticPhotos();
 
 /* ---------- xG from Sofascore (real data, CORS-open) ---------- */
 const XG_CACHE = {};
@@ -2281,8 +2307,9 @@ function ratingBadge(r) {
 }
 async function loadSofaExtras(d) {
   try {
+    await loadStaticPhotos(); applyStaticPhotos();
     const ev = await sofaEvent(d);
-    if (!ev) return; // initials stay; no old-kit ESPN fallback
+    if (!ev) return; // static photos already shown; no old-kit ESPN fallback
     const base = `https://www.sofascore.com/api/v1/event/${ev.id}`;
     const [lu, graph, sm, evd, sofaStats] = await Promise.all([
       getJSON(base + '/lineups').catch(() => null),
@@ -2537,6 +2564,7 @@ const POS_MM_FULL = {
    name forms (Alisson Becker only resolves as Alisson) and require a
    token-subset name match, disambiguated by club when several players fit. */
 async function sofaPlayerPhoto(name, club) {
+  await loadStaticPhotos();
   const cached = cachedSofaId(name);
   if (cached) return 'https://img.sofascore.com/api/v1/player/' + cached + '/image';
   const toks = (name || '').trim().split(/\s+/).filter(Boolean);
