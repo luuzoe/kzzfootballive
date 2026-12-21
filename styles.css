@@ -1503,3 +1503,9 @@ table.standings td.pts { font-weight: 800; }
 
 /* tab bar must stay visible while scrolling */
 .bottom-nav { position: fixed !important; left: 0; right: 0; bottom: 0; z-index: 999 !important; transform: translateZ(0); will-change: transform; visibility: visible !important; opacity: 1 !important; }
+
+/* compact type (Zaw 2026-12-21: font felt bigger) */
+body { font-size: 13px !important; }
+.news-title, .pred-match { font-size: 15px !important; }
+.fm-detail-score { font-size: 30px !important; }
+.bnav-label { font-size: 10.5px !important; }
