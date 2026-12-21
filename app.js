@@ -681,7 +681,7 @@ window.setTableMode = setTableMode;
 function openLeagueTable(lg) {
   state.league = lg; state.standView = 'table';
   buildLeagues();
-  goTab('standings');
+  openLeaguePage(lg);
 }
 window.openLeagueTable = openLeagueTable;
 
@@ -2473,11 +2473,13 @@ function buildLeagues() {
     `<button class="league-chip${l.id === state.league ? ' active' : ''}" data-league="${l.id}">${l.icon} ${esc(leagueLabel(l))}</button>`
   ).join('');
   document.querySelectorAll('.league-chip').forEach((b) => b.addEventListener('click', () => {
+    const wasActive = state.league === b.dataset.league;
     state.league = b.dataset.league;
     state.standView = 'table';
     buildLeagues();
     populateFavSelect();
     loadTab();
+    if (wasActive && b.dataset.league !== 'all') openLeaguePage(b.dataset.league);
   }));
 }
 
@@ -3121,3 +3123,278 @@ function showUpdateBanner() {
   area.addEventListener('touchend', onEnd, { passive: true });
   area.addEventListener('touchcancel', () => { if (!refreshing) reset(true); }, { passive: true });
 })();
+
+/* ===== League detail page (FotMob-style, Zaw 2026-12-21) ===== */
+const LEAGUE_SEASONS = {
+  'eng.1': [['2024/25','Liverpool','Arsenal'],['2023/24','Manchester City','Arsenal'],['2022/23','Manchester City','Arsenal'],['2021/22','Manchester City','Liverpool'],['2020/21','Manchester City','Manchester United']],
+  'esp.1': [['2024/25','Barcelona','Real Madrid'],['2023/24','Real Madrid','Barcelona'],['2022/23','Barcelona','Real Madrid'],['2021/22','Real Madrid','Barcelona'],['2020/21','Atlético Madrid','Real Madrid']],
+  'ita.1': [['2024/25','Napoli','Inter'],['2023/24','Inter','AC Milan'],['2022/23','Napoli','Lazio'],['2021/22','AC Milan','Inter'],['2020/21','Inter','AC Milan']],
+  'ger.1': [['2024/25','Bayern Munich','Bayer Leverkusen'],['2023/24','Bayer Leverkusen','VfB Stuttgart'],['2022/23','Bayern Munich','Borussia Dortmund'],['2021/22','Bayern Munich','Borussia Dortmund'],['2020/21','Bayern Munich','RB Leipzig']],
+  'fra.1': [['2024/25','Paris Saint-Germain','Marseille'],['2023/24','Paris Saint-Germain','Monaco'],['2022/23','Paris Saint-Germain','Lens'],['2021/22','Paris Saint-Germain','Marseille'],['2020/21','Lille','Paris Saint-Germain']],
+  'ned.1': [['2024/25','PSV Eindhoven','Ajax'],['2023/24','PSV Eindhoven','Feyenoord'],['2022/23','Feyenoord','PSV Eindhoven'],['2021/22','Ajax','PSV Eindhoven'],['2020/21','Ajax','PSV Eindhoven']],
+  'por.1': [['2024/25','Sporting CP','Benfica'],['2023/24','Sporting CP','Benfica'],['2022/23','Benfica','FC Porto'],['2021/22','FC Porto','Sporting CP'],['2020/21','Sporting CP','FC Porto']],
+  'uefa.champions': [['2024/25','Paris Saint-Germain','Inter'],['2023/24','Real Madrid','Borussia Dortmund'],['2022/23','Manchester City','Inter'],['2021/22','Real Madrid','Liverpool'],['2020/21','Chelsea','Manchester City']],
+  'uefa.europa': [['2024/25','Tottenham Hotspur','Manchester United'],['2023/24','Atalanta','Bayer Leverkusen'],['2022/23','Sevilla','AS Roma'],['2021/22','Eintracht Frankfurt','Rangers'],['2020/21','Villarreal','Manchester United']],
+};
+const SOFA_TOURNAMENT = { 'eng.1': 17, 'esp.1': 8, 'ita.1': 23, 'ger.1': 35, 'fra.1': 34, 'ned.1': 37, 'por.1': 238, 'uefa.champions': 7, 'uefa.europa': 679 };
+let _lgPage = { id: null, tab: 'table', tableMode: 'short', entries: null, expand: {} };
+function lgStat(en, n) { const s = (en.stats || []).find((x) => x.name === n); return s ? s.displayValue : '–'; }
+function lgNum(en, n) { const v = parseFloat(lgStat(en, n)); return isNaN(v) ? 0 : v; }
+async function lgEntries(lg) {
+  const d = await getJSON(`https://site.web.api.espn.com/apis/v2/sports/soccer/${lg}/standings`);
+  const ch = d.children && d.children[0];
+  return (ch && ch.standings && ch.standings.entries) || [];
+}
+function openLeaguePage(lg) {
+  const meta = LEAGUES.find((l) => l.id === lg);
+  if (!meta) return;
+  _lgPage = { id: lg, tab: 'table', tableMode: 'short', entries: null, expand: {} };
+  pushOverlayHistory();
+  const box = $('#modalBox');
+  $('#modalBackdrop').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+  box.scrollTop = 0;
+  lgRenderShell(meta);
+  lgRenderTab();
+}
+window.openLeaguePage = openLeaguePage;
+function lgRenderShell(meta) {
+  const box = $('#modalBox');
+  const tabs = [
+    ['table', tr('အဆင့်', 'Table')], ['fixtures', tr('ပွဲစဉ်', 'Fixtures')],
+    ['news', tr('သတင်း', 'News')], ['players', tr('ကစားသမား', 'Player stats')],
+    ['teams', tr('အသင်း', 'Team stats')], ['transfers', tr('အပြောင်းအရွှေ့', 'Transfers')],
+    ['totw', 'TOTW'], ['seasons', tr('ရာသီများ', 'Seasons')],
+  ];
+  box.innerHTML = `
+    <div class="lg-head">
+      <button class="fm-back lg-back" onclick="closeModal()" aria-label="Back">←</button>
+      <div class="lg-head-icon">${meta.icon}</div>
+      <div class="lg-head-txt">
+        <div class="lg-head-name">${esc(leagueLabel(meta))}</div>
+        <div class="lg-head-sub">${esc(LANG === 'en' ? meta.country : meta.countryMm)} • 2026/27</div>
+      </div>
+    </div>
+    <div class="lg-tabs">${tabs.map(([k, label]) =>
+      `<button class="lg-tab${_lgPage.tab === k ? ' active' : ''}" onclick="lgSetTab('${k}')">${esc(label)}</button>`).join('')}</div>
+    <div id="lgBody" class="lg-body"><div class="loading">${tr('ဆွဲနေသည်…', 'Loading…')}</div></div>`;
+}
+function lgSetTab(k) {
+  _lgPage.tab = k;
+  document.querySelectorAll('.lg-tab').forEach((b) => b.classList.toggle('active', b.getAttribute('onclick') === `lgSetTab('${k}')`));
+  const body = document.getElementById('lgBody');
+  if (body) body.innerHTML = `<div class="loading">${tr('ဆွဲနေသည်…', 'Loading…')}</div>`;
+  lgRenderTab();
+}
+window.lgSetTab = lgSetTab;
+async function lgRenderTab() {
+  const lg = _lgPage.id, tab = _lgPage.tab;
+  const body = document.getElementById('lgBody');
+  if (!body) return;
+  try {
+    let html = '';
+    if (tab === 'table') html = await lgTableHtml(lg);
+    else if (tab === 'fixtures') html = await lgFixturesHtml(lg);
+    else if (tab === 'news') html = await lgNewsHtml(lg, 'news.json', 'news');
+    else if (tab === 'transfers') html = await lgNewsHtml(lg, 'transfers.json', 'transfers');
+    else if (tab === 'players') html = await lgPlayerStatsHtml(lg);
+    else if (tab === 'teams') html = await lgTeamStatsHtml(lg);
+    else if (tab === 'totw') html = await lgTotwHtml(lg);
+    else if (tab === 'seasons') html = lgSeasonsHtml(lg);
+    if (_lgPage.id === lg && _lgPage.tab === tab && document.getElementById('lgBody')) {
+      document.getElementById('lgBody').innerHTML = html;
+      if (typeof loadAllSocial === 'function') loadAllSocial();
+    }
+  } catch (e) {
+    if (document.getElementById('lgBody')) document.getElementById('lgBody').innerHTML =
+      `<div class="empty">${tr('ဆွဲမရသေးပါ။ နောက်မှ ပြန်စမ်းပါ။', 'Could not load. Try again later.')}</div>`;
+  }
+}
+function lgSetTableMode(m) { _lgPage.tableMode = m; lgRenderTab(); }
+window.lgSetTableMode = lgSetTableMode;
+async function lgTableHtml(lg) {
+  if (!_lgPage.entries) _lgPage.entries = await lgEntries(lg);
+  const entries = _lgPage.entries;
+  if (!entries.length) return `<div class="empty">${tr('အဆင့်ဇယား မရသေးပါ။', 'Standings not available yet.')}</div>`;
+  const mode = _lgPage.tableMode;
+  const modes = [['short', tr('အတို', 'Short')], ['full', tr('အပြည့်', 'Full')], ['form', 'Form'], ['home', tr('အိမ်', 'Home')], ['away', tr('အဝေး', 'Away')]];
+  const modeBar = `<div class="lg-modes">${modes.map(([k, l]) =>
+    `<button class="lg-mode${mode === k ? ' active' : ''}" onclick="lgSetTableMode('${k}')">${esc(l)}</button>`).join('')}</div>`;
+  let rows = entries, splits = {}, forms = {};
+  if (mode === 'form') {
+    const got = await mapLimit(entries, 6, (en) => fetchTeamForm(lg, (en.team || {}).id));
+    entries.forEach((en, i) => { forms[(en.team || {}).id] = got[i]; });
+  }
+  if (mode === 'home' || mode === 'away') {
+    const got = await mapLimit(entries, 6, (en) => fetchTeamSchedule(lg, (en.team || {}).id));
+    entries.forEach((en, i) => { const tid = (en.team || {}).id; splits[tid] = teamSplit(got[i], tid, mode); });
+    rows = entries.slice().sort((a, b) => {
+      const sa = splits[(a.team || {}).id] || {}, sb = splits[(b.team || {}).id] || {};
+      return (sb.pts - sa.pts) || (sb.gd - sa.gd) || (sb.gf - sa.gf);
+    });
+  }
+  const head = mode === 'short'
+    ? `<th>#</th><th class="lg-th-team">${tr('အသင်း', 'Team')}</th><th>${tr('ပွဲ', 'P')}</th><th>+/-</th><th>${tr('မှတ်', 'Pts')}</th>`
+    : mode === 'form'
+      ? `<th>#</th><th class="lg-th-team">${tr('အသင်း', 'Team')}</th><th>${tr('ပွဲ', 'P')}</th><th>${tr('မှတ်', 'Pts')}</th><th>Form</th>`
+      : `<th>#</th><th class="lg-th-team">${tr('အသင်း', 'Team')}</th><th>${tr('ပွဲ', 'P')}</th><th>${tr('နိုင်', 'W')}</th><th>${tr('သရေ', 'D')}</th><th>${tr('ရှုံး', 'L')}</th><th>GF</th><th>GA</th><th>+/-</th><th>${tr('မှတ်', 'Pts')}</th>`;
+  const body = rows.map((en, i) => {
+    const tm = en.team || {};
+    const logo = tm.logos && tm.logos[0] ? `<img src="${esc(tm.logos[0].href)}" alt="" loading="lazy" onerror="this.style.display='none'">` : '';
+    const name = esc(teamLabel(tm.id && TEAMS_MM[tm.id], tm.shortDisplayName || tm.displayName || ''));
+    const zn = (mode === 'home' || mode === 'away') ? null : zoneOfEntry(en);
+    const sp = splits[tm.id];
+    const cells = mode === 'short'
+      ? `<td>${esc(lgStat(en, 'gamesPlayed'))}</td><td>${esc(lgStat(en, 'pointDifferential'))}</td><td class="lg-pts">${esc(lgStat(en, 'points'))}</td>`
+      : mode === 'form'
+        ? `<td>${esc(lgStat(en, 'gamesPlayed'))}</td><td class="lg-pts">${esc(lgStat(en, 'points'))}</td><td>${formDotsHtml(forms[tm.id] || [])}</td>`
+        : sp
+          ? `<td>${sp.p}</td><td>${sp.w}</td><td>${sp.d}</td><td>${sp.l}</td><td>${sp.gf}</td><td>${sp.ga}</td><td>${sp.gd > 0 ? '+' : ''}${sp.gd}</td><td class="lg-pts">${sp.pts}</td>`
+          : `<td>${esc(lgStat(en, 'gamesPlayed'))}</td><td>${esc(lgStat(en, 'wins'))}</td><td>${esc(lgStat(en, 'ties'))}</td><td>${esc(lgStat(en, 'losses'))}</td><td>${esc(lgStat(en, 'pointsFor'))}</td><td>${esc(lgStat(en, 'pointsAgainst'))}</td><td>${esc(lgStat(en, 'pointDifferential'))}</td><td class="lg-pts">${esc(lgStat(en, 'points'))}</td>`;
+    return `<tr${zn ? ` class="zone-row" style="--zone:${zn.color}"` : ''}>
+      <td class="lg-rank">${mode === 'home' || mode === 'away' ? i + 1 : esc(lgStat(en, 'rank'))}</td>
+      <td class="team-cell"><button class="lg-team-btn" onclick="openTeamDetail('${esc(tm.id)}')">${logo}<span>${name}</span></button></td>${cells}</tr>`;
+  }).join('');
+  return `${modeBar}<div class="table-wrap lg-table-wrap"><table class="standings lg-table"><tr>${head}</tr>${body}</table></div>` +
+    ((mode === 'home' || mode === 'away') ? '' : zoneLegendHtml(entries.map(zoneOfEntry)));
+}
+async function lgFixturesHtml(lg) {
+  const fmt = (d) => d.toISOString().slice(0, 10).replace(/-/g, '');
+  const from = new Date(Date.now() - 14 * 86400000), to = new Date(Date.now() + 21 * 86400000);
+  const d = await getJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/scoreboard?dates=${fmt(from)}-${fmt(to)}&limit=300`);
+  const events = (d && d.events) || [];
+  if (!events.length) return `<div class="empty">${tr('ပွဲစဉ် မရှိသေးပါ။', 'No fixtures in this window.')}</div>`;
+  events.forEach((e) => { EVENT_LEAGUE[e.id] = lg; });
+  const byDay = {};
+  events.slice().sort((a, b) => new Date(a.date) - new Date(b.date)).forEach((e) => {
+    const day = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', weekday: 'short', day: 'numeric', month: 'short' }).format(new Date(e.date));
+    (byDay[day] = byDay[day] || []).push(e);
+  });
+  return Object.keys(byDay).map((day) => {
+    const rows = byDay[day].map((e) => {
+      const c = (e.competitions && e.competitions[0]) || {};
+      const cs = c.competitors || [];
+      const home = cs.find((x) => x.homeAway === 'home') || cs[0] || {};
+      const away = cs.find((x) => x.homeAway === 'away') || cs[1] || {};
+      const st = (c.status && c.status.type) || {};
+      const mid = st.state === 'pre'
+        ? esc(new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(e.date)))
+        : `${esc(home.score != null ? home.score : '–')} - ${esc(away.score != null ? away.score : '–')}`;
+      const badge = st.state === 'in' ? `<span class="lg-live">${esc((c.status && c.status.displayClock) || 'LIVE')}</span>`
+        : st.state === 'post' ? '<span class="lg-ft">FT</span>' : '';
+      const nm = (x) => esc(teamLabel(x.team && TEAMS_MM[x.team.id], (x.team && (x.team.shortDisplayName || x.team.displayName)) || ''));
+      const logo = (x) => x.team && x.team.logo ? `<img src="${esc(x.team.logo)}" alt="" loading="lazy" onerror="this.style.display='none'">` : '';
+      return `<button class="lg-fix-row" onclick="openMatchDetail('${esc(e.id)}')">
+        <span class="lg-fix-team lg-fix-home">${nm(home)}${logo(home)}</span>
+        <span class="lg-fix-mid">${mid}${badge}</span>
+        <span class="lg-fix-team">${logo(away)}${nm(away)}</span></button>`;
+    }).join('');
+    return `<div class="lg-day">${esc(day)}</div><div class="lg-card">${rows}</div>`;
+  }).join('');
+}
+async function lgNewsHtml(lg, file, key) {
+  const data = await getJSON(file).catch(() => null);
+  const items = ((data && data[key]) || []).filter((n) => {
+    const ls = leaguesOfText([n.title, n.body, n.title_mm, n.body_mm, n.title_en, n.body_en].filter(Boolean).join(' '));
+    return ls.has(lg);
+  });
+  if (!items.length) return `<div class="empty">${tr('ဒီလိဂ်အတွက် သတင်း မရှိသေးပါ။', 'No stories for this league yet.')}</div>`;
+  return items.map((n) => {
+    const nTitle = contentField(n, 'title_mm', ['title_en', 'title']);
+    const body = esc(contentField(n, 'body_mm', ['body_en', 'body'])).replace(/\n/g, '<br>');
+    const when = n.published ? esc(new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Yangon', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(n.published))) : '';
+    return `<article class="news-card">
+      ${n.image ? `<img class="news-img" src="${esc(n.image)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">` : ''}
+      <div class="news-body"><h3 class="news-title">${esc(nTitle)}</h3>
+      <div class="news-text">${body}</div>
+      <div class="news-meta">📰 ${esc(n.source || '')}${when ? ' • ' + when : ''}</div>
+      ${typeof socialButtons === 'function' ? socialButtons(n.id || '', nTitle) : ''}</div></article>`;
+  }).join('');
+}
+function lgExpand(key) { _lgPage.expand[key] = !_lgPage.expand[key]; lgRenderTab(); }
+window.lgExpand = lgExpand;
+function lgLeaderCard(key, title, rows, valLabel) {
+  if (!rows.length) return '';
+  const open = _lgPage.expand[key];
+  const shown = open ? rows.slice(0, 15) : rows.slice(0, 3);
+  const body = shown.map((r, i) => `
+    <div class="lg-leader-row">
+      <span class="lg-leader-rank${i === 0 ? ' lg-leader-top' : ''}">${i + 1}</span>
+      <span class="lg-leader-name">${r.pid ? `<button class="player-link" onclick="openPlayerDetail('${esc(r.pid)}')">${esc(r.player)}</button>` : esc(r.player)}<small>${esc(r.team || '')}</small></span>
+      <b class="lg-leader-val">${esc(r.val)}</b>
+    </div>`).join('');
+  return `<div class="lg-card lg-leader-card">
+    <div class="lg-card-title">${esc(title)}<span>${esc(valLabel)}</span></div>${body}
+    ${rows.length > 3 ? `<button class="lg-expand" onclick="lgExpand('${key}')">${open ? tr('ခေါက်မယ် ▴', 'Show less ▴') : tr('အကုန်ကြည့်မယ် ▾', 'Show all ▾')}</button>` : ''}
+  </div>`;
+}
+async function lgPlayerStatsHtml(lg) {
+  const data = await getJSON('scorers.json').catch(() => null);
+  if (!data) return `<div class="empty">${tr('စာရင်း ဆွဲမရသေးပါ။', 'Could not load.')}</div>`;
+  const scorers = ((data.leagues || {})[lg] || []).map((x) => ({ ...x, val: x.goals }));
+  const assists = ((data.assists || {})[lg] || []).map((x) => ({ ...x, val: x.assists }));
+  const byPid = {};
+  scorers.forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { player: x.player, team: x.team, pid: x.pid, g: 0, a: 0 }; byPid[k].g += Number(x.goals) || 0; });
+  assists.forEach((x) => { const k = x.pid || x.player; byPid[k] = byPid[k] || { player: x.player, team: x.team, pid: x.pid, g: 0, a: 0 }; byPid[k].a += Number(x.assists) || 0; });
+  const ga = Object.values(byPid).map((x) => ({ ...x, val: x.g + x.a })).sort((a, b) => b.val - a.val || b.g - a.g);
+  const html = lgLeaderCard('scorers', tr('ဂိုးသွင်းအများဆုံး', 'Top scorer'), scorers, tr('ဂိုး', 'Goals')) +
+    lgLeaderCard('assists', tr('Assist အများဆုံး', 'Most assists'), assists, 'Assist') +
+    lgLeaderCard('ga', tr('ဂိုး + Assist', 'Goals + Assists'), ga, 'G+A');
+  return html || `<div class="empty">${tr('စာရင်း မရသေးပါ။', 'Not available yet.')}</div>`;
+}
+async function lgTeamStatsHtml(lg) {
+  if (!_lgPage.entries) _lgPage.entries = await lgEntries(lg);
+  const entries = _lgPage.entries.filter((en) => lgNum(en, 'gamesPlayed') > 0);
+  if (!entries.length) return `<div class="empty">${tr('စာရင်း မရသေးပါ။', 'Not available yet.')}</div>`;
+  const got = await mapLimit(entries, 6, (en) => fetchTeamSchedule(lg, (en.team || {}).id));
+  const splits = {};
+  entries.forEach((en, i) => { const tid = (en.team || {}).id; splits[tid] = teamSplit(got[i], tid, null); });
+  const mk = (fn, dec) => entries.map((en) => {
+    const tm = en.team || {};
+    return { player: teamLabel(tm.id && TEAMS_MM[tm.id], tm.shortDisplayName || tm.displayName || ''), team: '', pid: null, val: fn(en, splits[tm.id] || {}).toFixed(dec) };
+  }).sort((a, b) => parseFloat(b.val) - parseFloat(a.val));
+  const p = (en) => Math.max(1, lgNum(en, 'gamesPlayed'));
+  return lgLeaderCard('tgf', tr('ပွဲတိုင်း သွင်းဂိုး', 'Goals per match'), mk((en) => lgNum(en, 'pointsFor') / p(en), 2), tr('ဂိုး/ပွဲ', 'Goals')) +
+    lgLeaderCard('tga', tr('ပွဲတိုင်း ပေးဂိုး (နည်းလေ ကောင်းလေ)', 'Conceded per match (lower is better)'),
+      mk((en) => lgNum(en, 'pointsAgainst') / p(en), 2).sort((a, b) => parseFloat(a.val) - parseFloat(b.val)), tr('ဂိုး/ပွဲ', 'Goals')) +
+    lgLeaderCard('tcs', tr('ဂိုးမပေးရပွဲ', 'Clean sheets'), mk((en, sp) => sp.cs || 0, 0), 'CS') +
+    lgLeaderCard('tfts', tr('ဂိုးမသွင်းနိုင်ပွဲ', 'Failed to score'), mk((en, sp) => sp.fts || 0, 0), 'FTS') +
+    lgLeaderCard('tgd', tr('ဂိုးကွာခြားချက်', 'Goal difference'), mk((en) => lgNum(en, 'pointDifferential'), 0), '+/-');
+}
+async function lgTotwHtml(lg) {
+  const tid = SOFA_TOURNAMENT[lg];
+  const empty = `<div class="empty">${tr('ဒီအပတ် TOTW data မရသေးပါ။', 'Team of the Week data is not available right now.')}</div>`;
+  if (!tid) return empty;
+  try {
+    const r1 = await fetch(`https://api.sofascore.com/api/v1/unique-tournament/${tid}/team-of-the-week/rounds`);
+    if (!r1.ok) return empty;
+    const rounds = await r1.json();
+    const list = (rounds && (rounds.rounds || rounds.teamOfTheWeekRounds)) || [];
+    if (!list.length) return empty;
+    const latest = list[list.length - 1];
+    const rid = latest.id || latest.round;
+    const r2 = await fetch(`https://api.sofascore.com/api/v1/unique-tournament/${tid}/team-of-the-week/${rid}`);
+    if (!r2.ok) return empty;
+    const d = await r2.json();
+    const players = (d && (d.players || (d.teamOfTheWeek && d.teamOfTheWeek.players))) || [];
+    if (!players.length) return empty;
+    const rows = players.map((x) => {
+      const pl = x.player || x;
+      const rating = x.rating != null ? Number(x.rating).toFixed(2) : '';
+      return `<div class="lg-leader-row"><span class="lg-leader-rank">${esc(pl.position || '')}</span>
+        <span class="lg-leader-name">${esc(pl.name || '')}<small>${esc((x.team && x.team.name) || '')}</small></span>
+        <b class="lg-leader-val">${esc(rating)}</b></div>`;
+    }).join('');
+    return `<div class="lg-card"><div class="lg-card-title">${tr('အပတ် အကောင်းဆုံးအသင်း', 'Team of the Week')}<span>Rating</span></div>${rows}
+      <div class="lg-note">${tr('Sofascore rating အပေါ် အခြေခံသည်', 'Based on Sofascore ratings')}</div></div>`;
+  } catch (e) { return empty; }
+}
+function lgSeasonsHtml(lg) {
+  const rows = LEAGUE_SEASONS[lg] || [];
+  if (!rows.length) return `<div class="empty">${tr('ရာသီစာရင်း မရသေးပါ။', 'Seasons not available.')}</div>`;
+  return `<div class="lg-card"><div class="lg-card-title">${tr('ချန်ပီယံများ', 'Champions')}<span></span></div>` +
+    rows.map(([season, winner, runner]) => `
+      <div class="lg-leader-row"><span class="lg-season">${esc(season)}</span>
+      <span class="lg-leader-name">🏆 ${esc(winner)}<small>${tr('ဒုတိယ', 'Runner-up')}: ${esc(runner)}</small></span></div>`).join('') +
+    `</div>`;
+}
