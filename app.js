@@ -1779,7 +1779,8 @@ function detailHtml(d) {
     const p = (k.participants && k.participants[0] && k.participants[0].athlete) || {};
     const ast = (k.participants && k.participants[1] && k.participants[1].athlete) || {};
     const pen = /penalty/.test((k.type && k.type.type) || '') ? ' (P)' : /own/.test((k.type && k.type.type) || '') ? ' (OG)' : '';
-    return `<div class="fm-scorer">⚽ ${esc(p.displayName || '')} ${esc((k.clock && k.clock.displayValue) || '')}${pen}${ast.displayName ? `<small>(${esc(ast.displayName)})</small>` : ''}</div>`;
+    const shortNm = (n) => { const w = String(n || '').trim().split(/\s+/); return w.length > 1 ? w.slice(-1)[0] : (w[0] || ''); };
+    return `<div class="fm-scorer">⚽ ${esc(shortNm(p.displayName))} ${esc((k.clock && k.clock.displayValue) || '')}${pen}${ast.displayName ? ` <small>(${esc(shortNm(ast.displayName))})</small>` : ''}</div>`;
   }).join('');
 
   let factsHtml = '';
@@ -1887,7 +1888,8 @@ function detailHtml(d) {
           const ps = {}; (p.stats || []).forEach((x) => { ps[x.name] = Number(x.displayValue) || 0; });
           const pIcons = `${ps.totalGoals ? '⚽'.repeat(Math.min(ps.totalGoals, 3)) : ''}${ps.yellowCards ? '🟨' : ''}${ps.redCards ? '🟥' : ''}${p.subbedOut ? '▼' : ''}`;
           const ucol = (r.uniform && r.uniform.color) ? '#' + r.uniform.color : '';
-          return `<div class="fm-player"><span class="fm-player-dot" ${ucol ? `style="background:${esc(ucol)}"` : ''}>${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-player-name">${esc(last)}${pIcons ? `<small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span></div>`;
+          const hs = (a.headshot && a.headshot.href) || (a.id ? `https://a.espncdn.com/i/headshots/soccer/players/full/${a.id}.png` : '');
+          return `<div class="fm-player"><span class="fm-player-dot" ${ucol ? `style="background:${esc(ucol)}"` : ''}><span class="fm-dot-j">${esc(p.jersey != null ? p.jersey : '')}</span>${hs ? `<img class="fm-player-photo" data-player="${esc(a.displayName || '')}" src="${esc(hs)}" alt="" loading="lazy" onerror="this.remove()">` : `<img class="fm-player-photo" data-player="${esc(a.displayName || '')}" alt="" loading="lazy" style="display:none" onerror="this.remove()">`}<span class="fm-dot-badge">${esc(p.jersey != null ? p.jersey : '')}</span></span><span class="fm-player-name">${esc(last)}${pIcons ? `<small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span></div>`;
         }).join('')}</div>`).join('')}</div>`;
     }
     const listRows = starters.map((p) => {
@@ -1896,7 +1898,8 @@ function detailHtml(d) {
       const nameHtml = pid ? `<button class="player-link" onclick="event.stopPropagation();openPlayerDetail('${esc(pid)}')">${esc(a.displayName || '')}</button>` : esc(a.displayName || '');
       const ps = {}; (p.stats || []).forEach((x) => { ps[x.name] = Number(x.displayValue) || 0; });
       const pIcons = `${ps.totalGoals ? '⚽'.repeat(Math.min(ps.totalGoals, 3)) : ''}${ps.goalAssists ? '🅰️' : ''}${ps.yellowCards ? '🟨' : ''}${ps.redCards ? '🟥' : ''}${p.subbedOut ? '▼' : ''}`;
-      return `<div class="fm-lu-row"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-n">${nameHtml}${pIcons ? ` <small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
+      const hs2 = (a.headshot && a.headshot.href) || (a.id ? `https://a.espncdn.com/i/headshots/soccer/players/full/${a.id}.png` : '');
+      return `<div class="fm-lu-row"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-ava">${hs2 ? `<img class="fm-lu-photo" data-player="${esc(a.displayName || '')}" src="${esc(hs2)}" alt="" loading="lazy" onerror="this.remove()">` : `<img class="fm-lu-photo" data-player="${esc(a.displayName || '')}" alt="" loading="lazy" style="display:none" onerror="this.remove()">`}</span><span class="fm-lu-n">${nameHtml}${pIcons ? ` <small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
     }).join('');
     const benchRows = bench.map((p) => {
       const a = p.athlete || {};
@@ -1904,7 +1907,8 @@ function detailHtml(d) {
       const ps = {}; (p.stats || []).forEach((x) => { ps[x.name] = Number(x.displayValue) || 0; });
       const pIcons = `${p.subbedIn ? '▲ ' : ''}${ps.totalGoals ? '⚽'.repeat(Math.min(ps.totalGoals, 3)) : ''}${ps.yellowCards ? '🟨' : ''}${ps.redCards ? '🟥' : ''}`;
       const nameHtml = pid ? `<button class="player-link" onclick="event.stopPropagation();openPlayerDetail('${esc(pid)}')">${esc(a.displayName || '')}</button>` : esc(a.displayName || '');
-      return `<div class="fm-lu-row fm-bench"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-n">${nameHtml}${pIcons ? ` <small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
+      const hs3 = (a.headshot && a.headshot.href) || (a.id ? `https://a.espncdn.com/i/headshots/soccer/players/full/${a.id}.png` : '');
+      return `<div class="fm-lu-row fm-bench"><span class="fm-lu-j">${esc(p.jersey != null ? p.jersey : '')}</span><span class="fm-lu-ava">${hs3 ? `<img class="fm-lu-photo" data-player="${esc(a.displayName || '')}" src="${esc(hs3)}" alt="" loading="lazy" onerror="this.remove()">` : `<img class="fm-lu-photo" data-player="${esc(a.displayName || '')}" alt="" loading="lazy" style="display:none" onerror="this.remove()">`}</span><span class="fm-lu-n">${nameHtml}${pIcons ? ` <small class="fm-p-icons">${pIcons}</small>` : ''}</span><span class="fm-p-rating" data-player="${esc(a.displayName || '')}"></span><span class="fm-lu-pos">${esc((p.position && p.position.abbreviation) || '')}</span></div>`;
     }).join('');
     return `<div class="fm-lineup-team">
       <div class="fm-lineup-title">${esc(tnm)}${r.formation ? ` <span class="fm-form">${esc(r.formation)}</span>` : ''}<span class="fm-team-rating" data-team="${esc(tnm)}"></span></div>
@@ -1922,15 +1926,15 @@ function detailHtml(d) {
   if (entries.length) {
     const stat = (e, n) => { const s = (e.stats || []).find((x) => x.name === n); return s ? s.displayValue : '–'; };
     tableHtml = `<div class="fm-table-title">${esc((d.standings && d.standings.header) || tr('အဆင့်ဇယား', 'Standings'))}</div>
-    <table class="fm-table"><thead><tr><th>#</th><th class="fm-tl">${tr('အသင်း', 'Team')}</th><th>${tr('ပွဲ', 'P')}</th><th>${tr('နိုင်', 'W')}</th><th>${tr('သရေ', 'D')}</th><th>${tr('ရှုံး', 'L')}</th><th>GD</th><th>${tr('မှတ်', 'Pts')}</th></tr></thead><tbody>${
+    <div class="fm-table-wrap"><table class="fm-table"><thead><tr><th>#</th><th class="fm-tl">${tr('အသင်း', 'Team')}</th><th>${tr('ပွဲ', 'P')}</th><th>${tr('နိုင်', 'W')}</th><th>${tr('သရေ', 'D')}</th><th>${tr('ရှုံး', 'L')}</th><th>GD</th><th>${tr('မှတ်', 'Pts')}</th></tr></thead><tbody>${
       entries.map((e) => {
         const hl = String(e.id) === homeId || String(e.id) === awayId;
         const rec = e.id && TEAMS_MM[e.id];
         const tn = teamLabel(rec, e.team);
         const zn = zoneOfEntry(e) || zoneOfRank(EVENT_LEAGUE[h.id] || EVENT_LEAGUE[comp.id] || state.league, Number(stat(e, 'rank')));
-        return `<tr${zoneRowAttrs(zn, hl ? 'fm-table-hl' : '')}><td>${esc(stat(e, 'rank'))}</td><td class="fm-tl">${esc(tn)}</td><td>${esc(stat(e, 'gamesPlayed'))}</td><td>${esc(stat(e, 'wins'))}</td><td>${esc(stat(e, 'ties'))}</td><td>${esc(stat(e, 'losses'))}</td><td>${esc(stat(e, 'pointDifferential'))}</td><td><b>${esc(stat(e, 'points'))}</b></td></tr>`;
+        return `<tr${zoneRowAttrs(zn, hl ? 'fm-table-hl' : '')}><td>${esc(stat(e, 'rank'))}</td><td class="fm-tl"><span class="fm-tl-in">${e.id ? `<img class="fm-tl-crest" src="https://a.espncdn.com/i/teamlogos/soccer/500/${esc(e.id)}.png" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="fm-tl-name">${esc(tn)}</span></span></td><td>${esc(stat(e, 'gamesPlayed'))}</td><td>${esc(stat(e, 'wins'))}</td><td>${esc(stat(e, 'ties'))}</td><td>${esc(stat(e, 'losses'))}</td><td>${esc(stat(e, 'pointDifferential'))}</td><td><b>${esc(stat(e, 'points'))}</b></td></tr>`;
       }).join('')
-    }</tbody></table>${zoneLegendHtml(entries.map((e) => zoneOfEntry(e) || zoneOfRank(EVENT_LEAGUE[h.id] || EVENT_LEAGUE[comp.id] || state.league, Number(stat(e, 'rank')))))}`;
+    }</tbody></table></div>${zoneLegendHtml(entries.map((e) => zoneOfEntry(e) || zoneOfRank(EVENT_LEAGUE[h.id] || EVENT_LEAGUE[comp.id] || state.league, Number(stat(e, 'rank')))))}`;
   }
 
   const xgSlot = (stateName !== 'pre')
@@ -2040,7 +2044,7 @@ function detailHtml(d) {
         <div class="fm-detail-score">${esc(hm.score != null ? hm.score : '–')} - ${esc(aw.score != null ? aw.score : '–')}</div>
         <div class="fm-detail-status${stateName === 'in' ? ' fm-live-txt' : ''}">${statusHtml}</div>
         ${(() => { const lh = hm.linescores && hm.linescores[0] && hm.linescores[0].displayValue; const la = aw.linescores && aw.linescores[0] && aw.linescores[0].displayValue; return (lh != null && la != null && stateName !== 'pre') ? `<div class="fm-detail-ht">HT ${esc(lh)} - ${esc(la)}</div>` : ''; })()}
-        ${comp.notes && comp.notes.length ? `<div class="fm-detail-agg">${esc(comp.notes.map((n) => n.text).filter(Boolean).join(' '))}</div>` : ''}
+        ${(() => { const lgId = EVENT_LEAGUE[h.id] || EVENT_LEAGUE[comp.id] || state.league; const isCup = /^(eng\.fa|eng\.league_cup|uefa\.)/.test(lgId || ''); const nt = (comp.notes || []).map((n) => n.text).filter(Boolean).join(' '); const show = nt && (isCup || /aggregate/i.test(nt)) && !/^(eng\.1|esp\.1|ita\.1|ger\.1|fra\.1|ned\.1|por\.1)$/.test(lgId || ''); return show ? `<div class="fm-detail-agg">${esc(nt)}</div>` : ''; })()}
       </div>
       <div class="fm-detail-side">
         ${logoOf(aw) ? `<img class="fm-detail-crest" src="${esc(logoOf(aw))}" alt="">` : ''}
@@ -2221,6 +2225,18 @@ async function loadSofaExtras(d) {
       document.querySelectorAll('.fm-p-rating').forEach((el) => {
         const r = ratingByName[xgNorm(el.dataset.player || '')];
         if (r) el.innerHTML = ratingBadge(r);
+      });
+      const sofaIdByName = {};
+      [['home'], ['away']].forEach(([side]) => {
+        ((lu[side] && lu[side].players) || []).forEach((p) => {
+          if (p.player && p.player.id && p.player.name) sofaIdByName[xgNorm(p.player.name)] = p.player.id;
+        });
+      });
+      document.querySelectorAll('img.fm-player-photo, img.fm-lu-photo').forEach((img) => {
+        const sid = sofaIdByName[xgNorm(img.dataset.player || '')];
+        if (!sid) return;
+        const url = `https://api.sofascore.app/api/v1/player/${sid}/image`;
+        if (img.getAttribute('src') !== url) { img.style.display = ''; img.src = url; }
       });
       // missing players (injured/suspended)
       [['home', ev.homeTeam], ['away', ev.awayTeam]].forEach(([side, tm]) => {

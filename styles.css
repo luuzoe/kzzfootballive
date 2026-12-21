@@ -1895,3 +1895,59 @@ img { max-width: 100%; }
 .fm-loading-leagues { display: flex; align-items: center; gap: 8px; justify-content: center; color: var(--fm-muted); font-size: 12px; font-weight: 700; padding: 8px 12px; margin-bottom: 10px; }
 .fm-loading-leagues .fm-spin { width: 16px; height: 16px; flex: 0 0 auto; border-radius: 50%; border: 2.5px solid var(--fm-line); border-top-color: var(--fm-green, #00b140); animation: fm-spin-rot .8s linear infinite; }
 @keyframes fm-spin-rot { to { transform: rotate(360deg); } }
+
+/* match detail mess fix (2026-12-21 Zaw): table, photos, scorers, facts, sticky */
+.fm-dpanel { padding: 10px 10px 24px; }
+/* 1 detail table: name column wide, numbers narrow, no vertical names */
+.fm-table-wrap { background: var(--fm-card); border: 1px solid var(--fm-line); border-radius: 12px; overflow: hidden; }
+.fm-table { table-layout: fixed; width: 100%; font-size: 12.5px; border: none; border-radius: 0; }
+.fm-table th, .fm-table td { padding: 7px 3px; word-break: normal; overflow-wrap: normal; }
+.fm-table th:nth-child(1), .fm-table td:nth-child(1) { width: 26px; }
+.fm-table th:nth-child(2), .fm-table td:nth-child(2) { width: auto; min-width: 110px; }
+.fm-table th:nth-child(n+3), .fm-table td:nth-child(n+3) { width: 30px; white-space: nowrap; }
+.fm-table th:nth-child(8), .fm-table td:nth-child(8) { width: 34px; }
+.fm-table td.fm-tl { text-align: left; white-space: normal; overflow-wrap: normal; word-break: normal; line-height: 1.25; }
+.fm-tl-in { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.fm-tl-crest { width: 20px; height: 20px; object-fit: contain; flex: 0 0 auto; }
+.fm-tl-name { min-width: 0; overflow-wrap: break-word; word-break: normal; }
+.fm-table-title { font-size: 14px; margin: 2px 2px 8px; }
+/* 3 header scorers one compact line */
+.fm-scorer { font-size: 11px; line-height: 1.45; margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; overflow-wrap: normal; }
+.fm-scorer small { font-size: 10.5px; }
+.fm-detail-head { padding: 10px 8px 8px !important; }
+.fm-detail-name { font-size: 13.5px; margin-top: 4px; }
+.fm-detail-crest { width: 42px !important; height: 42px !important; }
+.fm-detail-score { font-size: 28px; }
+/* 5 facts compact rows, no tall empty cards */
+.fm-fact { padding: 6px 8px; margin-bottom: 5px; gap: 7px; border-radius: 9px; font-size: 12.5px; }
+.fm-fact-min { flex: 0 0 36px; min-width: 36px; font-size: 12px; }
+.fm-fact-ic { flex: 0 0 20px; font-size: 13px; }
+.fm-fact-txt { font-size: 12.5px; line-height: 1.3; }
+.fm-fact-txt small { display: inline; font-size: 11px; margin-left: 5px; }
+.fm-fact-score { font-size: 12px; flex: 0 0 auto; }
+.fm-fact-divider { margin: 8px 2px 5px; padding: 4px 0 2px; font-size: 11px; }
+.fm-comm { padding: 6px 8px; margin-bottom: 5px; gap: 7px; border-radius: 9px; }
+.fm-comm-txt { font-size: 12.5px; line-height: 1.45; }
+.fm-stat { padding: 6px 10px; margin-bottom: 5px; }
+.fm-h2h-row { padding: 7px 9px; margin-bottom: 5px; font-size: 12.5px; }
+.fm-h2h-sum { padding: 10px 8px; margin-bottom: 7px; }
+.fm-h2h-sum b { font-size: 21px; }
+/* 2 lineup pitch green + player photos */
+.fm-pitch { background: linear-gradient(180deg, #1a9e4b 0%, #14853d 50%, #1a9e4b 100%) !important; padding: 12px 4px; margin-bottom: 10px; }
+.fm-pitch-row { margin: 7px 0; }
+.fm-player { width: 62px; }
+.fm-player-dot { position: relative; width: 40px; height: 40px; overflow: visible; flex: 0 0 auto; }
+.fm-dot-j { font-size: 13px; font-weight: 900; }
+.fm-player-photo { position: absolute; inset: 0; width: 40px; height: 40px; border-radius: 50%; object-fit: cover; background: #e5e7eb; }
+.fm-dot-badge { position: absolute; right: -5px; bottom: -4px; min-width: 16px; height: 16px; padding: 0 3px; border-radius: 999px; background: #111827; color: #fff; font-size: 9.5px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; border: 1.5px solid #fff; box-sizing: border-box; z-index: 2; }
+.fm-player-name { max-width: 62px; font-size: 9.5px; }
+.fm-lu-row { padding: 5px 2px; gap: 7px; font-size: 13px; }
+.fm-lu-j { flex: 0 0 24px; font-size: 12.5px; }
+.fm-lu-ava { position: relative; flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: var(--fm-bg); border: 1px solid var(--fm-line); overflow: hidden; }
+.fm-lu-photo { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; display: block; }
+.fm-lineup-team { padding: 10px 10px; margin-bottom: 10px; }
+.fm-lineup-title { font-size: 14px; margin-bottom: 7px; }
+/* 6 sticky: top bar pinned, head not sticky (was covering panel title), tabs under top bar */
+.fm-detail-top { position: sticky; top: 0; z-index: 7; background: var(--fm-card); }
+.fm-detail-head { position: static !important; }
+.fm-dtabs { top: 54px !important; z-index: 6; background: var(--fm-bg); }
