@@ -1,1 +1,8399 @@
-{"source": "Wikipedia champions lists (Dutch runners-up cross-checked)", "notes": {"eng.1": ["English top flight since 1888/89 · First Division before 1992 · no champion 1915-19 & 1939-46 (wars)", "အင်္ဂလန် ထိပ်တန်း ၁၈၈၈/၈၉ ကစပြီး · ၁၉၉၂ မတိုင်ခင် First Division · စစ်ကြောင့် ၁၉၁၅-၁၉ နှင့် ၁၉၃၉-၄၆ ချန်ပီယံ မရှိ"], "esp.1": ["La Liga since 1929", "La Liga ၁၉၂၉ ကစပြီး"], "ita.1": ["Serie A since 1929/30", "Serie A ၁၉၂၉/၃၀ ကစပြီး"], "ger.1": ["Bundesliga since 1963/64", "Bundesliga ၁၉၆၃/၆၄ ကစပြီး"], "fra.1": ["Ligue 1 since 1932/33", "Ligue 1 ၁၉၃၂/၃၃ ကစပြီး"], "ned.1": ["Eredivisie since 1956/57", "Eredivisie ၁၉၅၆/၅၇ ကစပြီး"], "por.1": ["Primeira Liga since 1934/35", "Primeira Liga ၁၉၃၄/၃၅ ကစပြီး"], "uefa.champions": ["European Cup / Champions League since 1955/56", "European Cup / Champions League ၁၉၅၅/၅၆ ကစပြီး"], "uefa.europa": ["UEFA Cup / Europa League since 1971/72", "UEFA Cup / Europa League ၁၉၇၁/၇၂ ကစပြီး"]}, "leagues": {"eng.1": [["2025/26", "Arsenal", "Manchester City"], ["2024/25", "Liverpool", "Arsenal"], ["2023/24", "Manchester City", "Arsenal"], ["2022/23", "Manchester City", "Arsenal"], ["2021/22", "Manchester City", "Liverpool"], ["2020/21", "Manchester City", "Manchester United"], ["2019/20", "Liverpool", "Manchester City"], ["2018/19", "Manchester City", "Liverpool"], ["2017/18", "Manchester City", "Manchester United"], ["2016/17", "Chelsea", "Tottenham Hotspur"], ["2015/16", "Leicester City", "Arsenal"], ["2014/15", "Chelsea", "Manchester City"], ["2013/14", "Manchester City", "Liverpool"], ["2012/13", "Manchester United", "Manchester City"], ["2011/12", "Manchester City", "Manchester United"], ["2010/11", "Manchester United", "Chelsea"], ["2009/10", "Chelsea", "Manchester United"], ["2008/09", "Manchester United", "Liverpool"], ["2007/08", "Manchester United", "Chelsea"], ["2006/07", "Manchester United", "Chelsea"], ["2005/06", "Chelsea", "Manchester United"], ["2004/05", "Chelsea", "Arsenal"], ["2003/04", "Arsenal", "Chelsea"], ["2002/03", "Manchester United", "Arsenal"], ["2001/02", "Arsenal", "Liverpool"], ["2000/01", "Manchester United", "Arsenal"], ["1999/00", "Manchester United", "Arsenal"], ["1998/99", "Manchester United", "Arsenal"], ["1997/98", "Arsenal", "Manchester United"], ["1996/97", "Manchester United", "Newcastle United"], ["1995/96", "Manchester United", "Newcastle United"], ["1994/95", "Blackburn Rovers", "Manchester United"], ["1993/94", "Manchester United", "Blackburn Rovers"], ["1992/93", "Manchester United", "Aston Villa"], ["1991/92", "Leeds United", "Manchester United"], ["1990/91", "Arsenal", "Liverpool"], ["1989/90", "Liverpool", "Aston Villa"], ["1988/89", "Arsenal", "Liverpool"], ["1987/88", "Liverpool", "Manchester United"], ["1986/87", "Everton", "Liverpool"], ["1985/86", "Liverpool", "Everton"], ["1984/85", "Everton", "Liverpool"], ["1983/84", "Liverpool", "Southampton"], ["1982/83", "Liverpool", "Watford"], ["1981/82", "Liverpool", "Ipswich Town"], ["1980/81", "Aston Villa", "Ipswich Town"], ["1979/80", "Liverpool", "Manchester United"], ["1978/79", "Liverpool", "Nottingham Forest"], ["1977/78", "Nottingham Forest", "Liverpool"], ["1976/77", "Liverpool", "Manchester City"], ["1975/76", "Liverpool", "Queens Park Rangers"], ["1974/75", "Derby County", "Liverpool"], ["1973/74", "Leeds United", "Liverpool"], ["1972/73", "Liverpool", "Arsenal"], ["1971/72", "Derby County", "Leeds United"], ["1970/71", "Arsenal", "Leeds United"], ["1969/70", "Everton", "Leeds United"], ["1968/69", "Leeds United", "Liverpool"], ["1967/68", "Manchester City", "Manchester United"], ["1966/67", "Manchester United", "Nottingham Forest"], ["1965/66", "Liverpool", "Leeds United"], ["1964/65", "Manchester United", "Leeds United"], ["1963/64", "Liverpool", "Manchester United"], ["1962/63", "Everton", "Tottenham Hotspur"], ["1961/62", "Ipswich Town", "Burnley"], ["1960/61", "Tottenham Hotspur", "Sheffield Wednesday"], ["1959/60", "Burnley", "Wolverhampton Wanderers"], ["1958/59", "Wolverhampton Wanderers", "Manchester United"], ["1957/58", "Wolverhampton Wanderers", "Preston North End"], ["1956/57", "Manchester United", "Tottenham Hotspur"], ["1955/56", "Manchester United", "Blackpool"], ["1954/55", "Chelsea", "Wolverhampton Wanderers"], ["1953/54", "Wolverhampton Wanderers", "West Bromwich Albion"], ["1952/53", "Arsenal", "Preston North End"], ["1951/52", "Manchester United", "Tottenham Hotspur"], ["1950/51", "Tottenham Hotspur", "Manchester United"], ["1949/50", "Portsmouth", "Wolverhampton Wanderers"], ["1948/49", "Portsmouth", "Manchester United"], ["1947/48", "Arsenal", "Manchester United"], ["1946/47", "Liverpool", "Manchester United"], ["1938/39", "Everton", "Wolverhampton Wanderers"], ["1937/38", "Arsenal", "Wolverhampton Wanderers"], ["1936/37", "Manchester City", "Charlton Athletic"], ["1935/36", "Sunderland", "Derby County"], ["1934/35", "Arsenal", "Sunderland"], ["1933/34", "Arsenal", "Huddersfield Town"], ["1932/33", "Arsenal", "Aston Villa"], ["1931/32", "Everton", "Arsenal"], ["1930/31", "Arsenal", "Aston Villa"], ["1929/30", "Sheffield Wednesday", "Derby County"], ["1928/29", "Sheffield Wednesday", "Leicester City"], ["1927/28", "Everton", "Huddersfield Town"], ["1926/27", "Newcastle United", "Huddersfield Town"], ["1925/26", "Huddersfield Town", "Arsenal"], ["1924/25", "Huddersfield Town", "West Bromwich Albion"], ["1923/24", "Huddersfield Town", "Cardiff City"], ["1922/23", "Liverpool", "Sunderland"], ["1921/22", "Liverpool", "Tottenham Hotspur"], ["1920/21", "Burnley", "Manchester City"], ["1919/20", "West Bromwich Albion", "Burnley"], ["1914/15", "Everton", "Oldham Athletic"], ["1913/14", "Blackburn Rovers", "Aston Villa"], ["1912/13", "Sunderland", "Aston Villa"], ["1911/12", "Blackburn Rovers", "Everton"], ["1910/11", "Manchester United", "Aston Villa"], ["1909/10", "Aston Villa", "Liverpool"], ["1908/09", "Newcastle United", "Everton"], ["1907/08", "Manchester United", "Aston Villa"], ["1906/07", "Newcastle United", "Bristol City"], ["1905/06", "Liverpool", "Preston North End"], ["1904/05", "Newcastle United", "Everton"], ["1903/04", "Sheffield Wednesday", "Manchester City"], ["1902/03", "Sheffield Wednesday", "Aston Villa"], ["1901/02", "Sunderland", "Everton"], ["1900/01", "Liverpool", "Sunderland"], ["1899/00", "Aston Villa", "Sheffield United"], ["1898/99", "Aston Villa", "Liverpool"], ["1897/98", "Sheffield United", "Sunderland"], ["1896/97", "Aston Villa", "Sheffield United"], ["1895/96", "Aston Villa", "Derby County"], ["1894/95", "Sunderland", "Everton"], ["1893/94", "Aston Villa", "Sunderland"], ["1892/93", "Sunderland", "Preston North End"], ["1891/92", "Sunderland", "Preston North End"], ["1890/91", "Everton", "Preston North End"], ["1889/90", "Preston North End", "Everton"], ["1888/89", "Preston North End", "Aston Villa"]], "esp.1": [["2025/26", "Barcelona", "Real Madrid"], ["2024/25", "Barcelona", "Real Madrid"], ["2023/24", "Real Madrid", "Barcelona"], ["2022/23", "Barcelona", "Real Madrid"], ["2021/22", "Real Madrid", "Barcelona"], ["2020/21", "Atlético Madrid", "Real Madrid"], ["2019/20", "Real Madrid", "Barcelona"], ["2018/19", "Barcelona", "Atlético Madrid"], ["2017/18", "Barcelona", "Atlético Madrid"], ["2016/17", "Real Madrid", "Barcelona"], ["2015/16", "Barcelona", "Real Madrid"], ["2014/15", "Barcelona", "Real Madrid"], ["2013/14", "Atlético Madrid", "Barcelona"], ["2012/13", "Barcelona", "Real Madrid"], ["2011/12", "Real Madrid", "Barcelona"], ["2010/11", "Barcelona", "Real Madrid"], ["2009/10", "Barcelona", "Real Madrid"], ["2008/09", "Barcelona", "Real Madrid"], ["2007/08", "Real Madrid", "Villarreal"], ["2006/07", "Real Madrid", "Barcelona"], ["2005/06", "Barcelona", "Real Madrid"], ["2004/05", "Barcelona", "Real Madrid"], ["2003/04", "Valencia", "Barcelona"], ["2002/03", "Real Madrid", "Real Sociedad"], ["2001/02", "Valencia", "Deportivo La Coruña"], ["2000/01", "Real Madrid", "Deportivo La Coruña"], ["1999/00", "Deportivo La Coruña", "Barcelona"], ["1998/99", "Barcelona", "Real Madrid"], ["1997/98", "Barcelona", "Athletic Bilbao"], ["1996/97", "Real Madrid", "Barcelona"], ["1995/96", "Atlético Madrid", "Valencia"], ["1994/95", "Real Madrid", "Deportivo La Coruña"], ["1993/94", "Barcelona", "Deportivo La Coruña"], ["1992/93", "Barcelona", "Real Madrid"], ["1991/92", "Barcelona", "Real Madrid"], ["1990/91", "Barcelona", "Atlético Madrid"], ["1989/90", "Real Madrid", "Valencia"], ["1988/89", "Real Madrid", "Barcelona"], ["1987/88", "Real Madrid", "Real Sociedad"], ["1986/87", "Real Madrid", "Barcelona"], ["1985/86", "Real Madrid", "Barcelona"], ["1984/85", "Barcelona", "Atlético Madrid"], ["1983/84", "Athletic Bilbao", "Real Madrid"], ["1982/83", "Athletic Bilbao", "Real Madrid"], ["1981/82", "Real Sociedad", "Barcelona"], ["1980/81", "Real Sociedad", "Real Madrid"], ["1979/80", "Real Madrid", "Real Sociedad"], ["1978/79", "Real Madrid", "Sporting Gijón"], ["1977/78", "Real Madrid", "Barcelona"], ["1976/77", "Atlético Madrid", "Barcelona"], ["1975/76", "Real Madrid", "Barcelona"], ["1974/75", "Real Madrid", "Zaragoza"], ["1973/74", "Barcelona", "Atlético Madrid"], ["1972/73", "Atlético Madrid", "Barcelona"], ["1971/72", "Real Madrid", "Valencia"], ["1970/71", "Valencia", "Barcelona"], ["1969/70", "Atlético Madrid", "Athletic Bilbao"], ["1968/69", "Real Madrid", "Las Palmas"], ["1967/68", "Real Madrid", "Barcelona"], ["1966/67", "Real Madrid", "Barcelona"], ["1965/66", "Atlético Madrid", "Real Madrid"], ["1964/65", "Real Madrid", "Atlético Madrid"], ["1963/64", "Real Madrid", "Barcelona"], ["1962/63", "Real Madrid", "Atlético Madrid"], ["1961/62", "Real Madrid", "Barcelona"], ["1960/61", "Real Madrid", "Atlético Madrid"], ["1959/60", "Barcelona", "Real Madrid"], ["1958/59", "Barcelona", "Real Madrid"], ["1957/58", "Real Madrid", "Atlético Madrid"], ["1956/57", "Real Madrid", "Sevilla"], ["1955/56", "Athletic Bilbao", "Barcelona"], ["1954/55", "Real Madrid", "Barcelona"], ["1953/54", "Real Madrid", "Barcelona"], ["1952/53", "Barcelona", "Valencia"], ["1951/52", "Barcelona", "Athletic Bilbao"], ["1950/51", "Atlético Madrid", "Sevilla"], ["1949/50", "Atlético Madrid", "Deportivo La Coruña"], ["1948/49", "Barcelona", "Valencia"], ["1947/48", "Barcelona", "Valencia"], ["1946/47", "Valencia", "Athletic Bilbao"], ["1945/46", "Sevilla", "Barcelona"], ["1944/45", "Barcelona", "Real Madrid"], ["1943/44", "Valencia", "Atlético Madrid"], ["1942/43", "Athletic Bilbao", "Sevilla"], ["1941/42", "Valencia", "Real Madrid"], ["1940/41", "Atlético Madrid", "Athletic Bilbao"], ["1939/40", "Atlético Madrid", "Sevilla"], ["1935/36", "Athletic Bilbao", "Real Madrid"], ["1934/35", "Real Betis", "Real Madrid"], ["1933/34", "Athletic Bilbao", "Real Madrid"], ["1932/33", "Real Madrid", "Athletic Bilbao"], ["1931/32", "Real Madrid", "Athletic Bilbao"], ["1930/31", "Athletic Bilbao", "Racing Santander"], ["1929/30", "Athletic Bilbao", "Barcelona"], ["1929", "Barcelona", "Real Madrid"]], "ita.1": [["2025/26", "Internazionale", "Napoli"], ["2024/25", "Napoli", "Internazionale"], ["2023/24", "Internazionale", "AC Milan"], ["2022/23", "Napoli", "Lazio"], ["2021/22", "AC Milan", "Internazionale"], ["2020/21", "Internazionale", "AC Milan"], ["2019/20", "Juventus", "Internazionale"], ["2018/19", "Juventus", "Napoli"], ["2017/18", "Juventus", "Napoli"], ["2016/17", "Juventus", "Roma"], ["2015/16", "Juventus", "Napoli"], ["2014/15", "Juventus", "Roma"], ["2013/14", "Juventus", "Roma"], ["2012/13", "Juventus", "Napoli"], ["2011/12", "Juventus", "AC Milan"], ["2010/11", "AC Milan", "Internazionale"], ["2009/10", "Internazionale", "Roma"], ["2008/09", "Internazionale", "Juventus"], ["2007/08", "Internazionale", "Roma"], ["2006/07", "Internazionale", "Roma"], ["2005/06", "Internazionale", "Roma"], ["2003/04", "AC Milan", "Roma"], ["2002/03", "Juventus", "Internazionale"], ["2001/02", "Juventus", "Roma"], ["2000/01", "Roma", "Juventus"], ["1999/00", "Lazio", "Juventus"], ["1998/99", "AC Milan", "Lazio"], ["1997/98", "Juventus", "Internazionale"], ["1996/97", "Juventus", "Parma"], ["1995/96", "AC Milan", "Juventus"], ["1994/95", "Juventus", "Parma"], ["1993/94", "AC Milan", "Juventus"], ["1992/93", "AC Milan", "Internazionale"], ["1991/92", "AC Milan", "Juventus"], ["1990/91", "Sampdoria", "AC Milan"], ["1989/90", "Napoli", "AC Milan"], ["1988/89", "Internazionale", "Napoli"], ["1987/88", "AC Milan", "Napoli"], ["1986/87", "Napoli", "Juventus"], ["1985/86", "Juventus", "Roma"], ["1984/85", "Hellas Verona", "Torino"], ["1983/84", "Juventus", "Roma"], ["1982/83", "Roma", "Juventus"], ["1981/82", "Juventus", "Fiorentina"], ["1980/81", "Juventus", "Roma"], ["1979/80", "Internazionale", "Juventus"], ["1978/79", "AC Milan", "Perugia"], ["1977/78", "Juventus", "Vicenza/Torino"], ["1976/77", "Juventus", "Torino"], ["1975/76", "Torino", "Juventus"], ["1974/75", "Juventus", "Napoli"], ["1973/74", "Lazio", "Juventus"], ["1972/73", "Juventus", "AC Milan"], ["1971/72", "Juventus", "Milan/Torino"], ["1970/71", "Internazionale", "AC Milan"], ["1969/70", "Cagliari", "Internazionale"], ["1968/69", "Fiorentina", "Cagliari"], ["1967/68", "AC Milan", "Napoli"], ["1966/67", "Juventus", "Internazionale"], ["1965/66", "Internazionale", "Bologna"], ["1964/65", "Internazionale", "AC Milan"], ["1963/64", "Bologna", "Internazionale"], ["1962/63", "Internazionale", "Juventus"], ["1961/62", "AC Milan", "Internazionale"], ["1960/61", "Juventus", "AC Milan"], ["1959/60", "Juventus", "Fiorentina"], ["1958/59", "AC Milan", "Fiorentina"], ["1957/58", "Juventus", "Fiorentina"], ["1956/57", "AC Milan", "Fiorentina"], ["1955/56", "Fiorentina", "AC Milan"], ["1954/55", "AC Milan", "Udinese"], ["1953/54", "Internazionale", "Juventus"], ["1952/53", "Internazionale", "Juventus"], ["1951/52", "Juventus", "AC Milan"], ["1950/51", "AC Milan", "Internazionale"], ["1949/50", "Juventus", "AC Milan"], ["1948/49", "Torino", "Internazionale"], ["1947/48", "Torino", "Milan/Juventus/Triestina"], ["1946/47", "Torino", "Juventus"], ["1945/46", "Torino", "Juventus"], ["1942/43", "Torino", "Livorno"], ["1941/42", "Roma", "Torino"], ["1940/41", "Bologna", "Internazionale"], ["1939/40", "Internazionale", "Bologna"], ["1938/39", "Bologna", "Torino"], ["1937/38", "Internazionale", "Juventus"], ["1936/37", "Bologna", "Lazio"], ["1935/36", "Bologna", "Roma"], ["1934/35", "Juventus", "Internazionale"], ["1933/34", "Juventus", "Internazionale"], ["1932/33", "Juventus", "Internazionale"], ["1931/32", "Juventus", "Bologna"], ["1930/31", "Juventus", "Roma"], ["1929/30", "Internazionale", "Genoa"]], "ger.1": [["2025/26", "Bayern Munich", "Borussia Dortmund"], ["2024/25", "Bayern Munich", "Bayer Leverkusen"], ["2023/24", "Bayer Leverkusen", "VfB Stuttgart"], ["2022/23", "Bayern Munich", "Borussia Dortmund"], ["2021/22", "Bayern Munich", "Borussia Dortmund"], ["2020/21", "Bayern Munich", "RB Leipzig"], ["2019/20", "Bayern Munich", "Borussia Dortmund"], ["2018/19", "Bayern Munich", "Borussia Dortmund"], ["2017/18", "Bayern Munich", "Schalke 04"], ["2016/17", "Bayern Munich", "RB Leipzig"], ["2015/16", "Bayern Munich", "Borussia Dortmund"], ["2014/15", "Bayern Munich", "VfL Wolfsburg"], ["2013/14", "Bayern Munich", "Borussia Dortmund"], ["2012/13", "Bayern Munich", "Borussia Dortmund"], ["2011/12", "Borussia Dortmund", "Bayern Munich"], ["2010/11", "Borussia Dortmund", "Bayer Leverkusen"], ["2009/10", "Bayern Munich", "Schalke 04"], ["2008/09", "VfL Wolfsburg", "Bayern Munich"], ["2007/08", "Bayern Munich", "Werder Bremen"], ["2006/07", "VfB Stuttgart", "Schalke 04"], ["2005/06", "Bayern Munich", "Werder Bremen"], ["2004/05", "Bayern Munich", "Schalke 04"], ["2003/04", "Werder Bremen", "Bayern Munich"], ["2002/03", "Bayern Munich", "VfB Stuttgart"], ["2001/02", "Borussia Dortmund", "Bayer Leverkusen"], ["2000/01", "Bayern Munich", "Schalke 04"], ["1999/00", "Bayern Munich", "Bayer Leverkusen"], ["1998/99", "Bayern Munich", "Bayer Leverkusen"], ["1997/98", "1. FC Kaiserslautern", "Bayern Munich"], ["1996/97", "Bayern Munich", "Bayer Leverkusen"], ["1995/96", "Borussia Dortmund", "Bayern Munich"], ["1994/95", "Borussia Dortmund", "Werder Bremen"], ["1993/94", "Bayern Munich", "1. FC Kaiserslautern"], ["1992/93", "Werder Bremen", "Bayern Munich"], ["1991/92", "VfB Stuttgart", "Borussia Dortmund"], ["1990/91", "1. FC Kaiserslautern", "Bayern Munich"], ["1989/90", "Bayern Munich", "1. FC Köln"], ["1988/89", "Bayern Munich", "1. FC Köln"], ["1987/88", "Werder Bremen", "Bayern Munich"], ["1986/87", "Bayern Munich", "Hamburger SV"], ["1985/86", "Bayern Munich", "Werder Bremen"], ["1984/85", "Bayern Munich", "Werder Bremen"], ["1983/84", "VfB Stuttgart", "Hamburger SV"], ["1982/83", "Hamburger SV", "Werder Bremen"], ["1981/82", "Hamburger SV", "1. FC Köln"], ["1980/81", "Bayern Munich", "Hamburger SV"], ["1979/80", "Bayern Munich", "Hamburger SV"], ["1978/79", "Hamburger SV", "VfB Stuttgart"], ["1977/78", "1. FC Köln", "Borussia Mönchengladbach"], ["1976/77", "Borussia Mönchengladbach", "Schalke 04"], ["1975/76", "Borussia Mönchengladbach", "Hamburger SV"], ["1974/75", "Borussia Mönchengladbach", "Hertha BSC"], ["1973/74", "Bayern Munich", "Borussia Mönchengladbach"], ["1972/73", "Bayern Munich", "1. FC Köln"], ["1971/72", "Bayern Munich", "Schalke 04"], ["1970/71", "Borussia Mönchengladbach", "Bayern Munich"], ["1969/70", "Borussia Mönchengladbach", "Bayern Munich"], ["1968/69", "Bayern Munich", "Alemannia Aachen"], ["1967/68", "1. FC Nürnberg", "Werder Bremen"], ["1966/67", "Eintracht Braunschweig", "TSV 1860 Munich"], ["1965/66", "TSV 1860 Munich", "Borussia Dortmund"], ["1964/65", "Werder Bremen", "1. FC Köln"], ["1963/64", "1. FC Köln", "Meidericher SV"]], "fra.1": [["2025/26", "Paris Saint-Germain", "Lens"], ["2024/25", "Paris Saint-Germain", "Marseille"], ["2023/24", "Paris Saint-Germain", "Monaco"], ["2022/23", "Paris Saint-Germain", "Lens"], ["2021/22", "Paris Saint-Germain", "Marseille"], ["2020/21", "Lille", "Paris Saint-Germain"], ["2019/20", "Paris Saint-Germain", "Marseille"], ["2018/19", "Paris Saint-Germain", "Lille"], ["2017/18", "Paris Saint-Germain", "Monaco"], ["2016/17", "Monaco", "Paris Saint-Germain"], ["2015/16", "Paris Saint-Germain", "Lyon"], ["2014/15", "Paris Saint-Germain", "Lyon"], ["2013/14", "Paris Saint-Germain", "Monaco"], ["2012/13", "Paris Saint-Germain", "Marseille"], ["2011/12", "Montpellier", "Paris Saint-Germain"], ["2010/11", "Lille", "Marseille"], ["2009/10", "Marseille", "Lyon"], ["2008/09", "Bordeaux", "Marseille"], ["2007/08", "Lyon", "Bordeaux"], ["2006/07", "Lyon", "Marseille"], ["2005/06", "Lyon", "Bordeaux"], ["2004/05", "Lyon", "Lille"], ["2003/04", "Lyon", "Paris Saint-Germain"], ["2002/03", "Lyon", "Monaco"], ["2001/02", "Lyon", "Lens"], ["2000/01", "Nantes", "Lyon"], ["1999/00", "Monaco", "Paris Saint-Germain"], ["1998/99", "Bordeaux", "Marseille"], ["1997/98", "Lens", "Metz"], ["1996/97", "Monaco", "Paris Saint-Germain"], ["1995/96", "Auxerre", "Paris Saint-Germain"], ["1994/95", "Nantes", "Lyon"], ["1993/94", "Paris Saint-Germain", "Marseille"], ["1992/93", "—", "Paris Saint-Germain"], ["1991/92", "Marseille", "Monaco"], ["1990/91", "Marseille", "Monaco"], ["1989/90", "Marseille", "Bordeaux"], ["1988/89", "Marseille", "Paris Saint-Germain"], ["1987/88", "Monaco", "Bordeaux"], ["1986/87", "Bordeaux", "Marseille"], ["1985/86", "Paris Saint-Germain", "Nantes"], ["1984/85", "Bordeaux", "Nantes"], ["1983/84", "Bordeaux", "Monaco"], ["1982/83", "Nantes", "Bordeaux"], ["1981/82", "Monaco", "Saint-Étienne"], ["1980/81", "Saint-Étienne", "Nantes"], ["1979/80", "Nantes", "Sochaux"], ["1978/79", "Strasbourg", "Nantes"], ["1977/78", "Monaco", "Nantes"], ["1976/77", "Nantes", "Lens"], ["1975/76", "Saint-Étienne", "Nice"], ["1974/75", "Saint-Étienne", "Marseille"], ["1973/74", "Saint-Étienne", "Nantes"], ["1972/73", "Nantes", "Nice"], ["1971/72", "Marseille", "Nîmes"], ["1970/71", "Marseille", "Saint-Étienne"], ["1969/70", "Saint-Étienne", "Marseille"], ["1968/69", "Saint-Étienne", "Bordeaux"], ["1967/68", "Saint-Étienne", "Nice"], ["1966/67", "Saint-Étienne", "Nantes"], ["1965/66", "Nantes", "Bordeaux"], ["1964/65", "Nantes", "Bordeaux"], ["1963/64", "Saint-Étienne", "Monaco"], ["1962/63", "Monaco", "Reims"], ["1961/62", "Reims", "RC Paris"], ["1960/61", "Monaco", "RC Paris"], ["1959/60", "Reims", "Nîmes"], ["1958/59", "Nice", "Nîmes"], ["1957/58", "Reims", "Nîmes"], ["1956/57", "Saint-Étienne", "Lens"], ["1955/56", "Nice", "Lens"], ["1954/55", "Reims", "Toulouse"], ["1953/54", "Lille", "Reims"], ["1952/53", "Reims", "Sochaux"], ["1951/52", "Nice", "Bordeaux"], ["1950/51", "Nice", "Lille"], ["1949/50", "Bordeaux", "Lille"], ["1948/49", "Reims", "Lille"], ["1947/48", "Marseille", "Lille"], ["1946/47", "Roubaix–Tourcoing", "Reims"], ["1945/46", "Lille", "Saint-Étienne"], ["1938/39", "Sète", "Marseille"], ["1937/38", "Sochaux", "Marseille"], ["1936/37", "Marseille", "Sochaux"], ["1935/36", "RC Paris", "Olympique Lillois"], ["1934/35", "Sochaux", "Strasbourg"], ["1933/34", "Sète", "Fives"], ["1932/33", "Olympique Lillois", "Cannes"]], "por.1": [["2025/26", "FC Porto", "Sporting CP"], ["2024/25", "Sporting CP", "Benfica"], ["2023/24", "Sporting CP", "Benfica"], ["2022/23", "Benfica", "FC Porto"], ["2021/22", "FC Porto", "Sporting CP"], ["2020/21", "Sporting CP", "FC Porto"], ["2019/20", "FC Porto", "Benfica"], ["2018/19", "Benfica", "FC Porto"], ["2017/18", "FC Porto", "Benfica"], ["2016/17", "Benfica", "FC Porto"], ["2015/16", "Benfica", "Sporting CP"], ["2014/15", "Benfica", "FC Porto"], ["2013/14", "Benfica", "Sporting CP"], ["2012/13", "FC Porto", "Benfica"], ["2011/12", "FC Porto", "Benfica"], ["2010/11", "FC Porto", "Benfica"], ["2009/10", "Benfica", "Braga"], ["2008/09", "FC Porto", "Sporting CP"], ["2007/08", "FC Porto", "Sporting CP"], ["2006/07", "FC Porto", "Sporting CP"], ["2005/06", "FC Porto", "Sporting CP"], ["2004/05", "Benfica", "FC Porto"], ["2003/04", "FC Porto", "Benfica"], ["2002/03", "FC Porto", "Benfica"], ["2001/02", "Sporting CP", "Boavista"], ["2000/01", "Boavista", "FC Porto"], ["1999/00", "Sporting CP", "FC Porto"], ["1998/99", "FC Porto", "Boavista"], ["1997/98", "FC Porto", "Benfica"], ["1996/97", "FC Porto", "Sporting CP"], ["1995/96", "FC Porto", "Benfica"], ["1994/95", "FC Porto", "Sporting CP"], ["1993/94", "Benfica", "FC Porto"], ["1992/93", "FC Porto", "Benfica"], ["1991/92", "FC Porto", "Benfica"], ["1990/91", "Benfica", "FC Porto"], ["1989/90", "FC Porto", "Benfica"], ["1988/89", "Benfica", "FC Porto"], ["1987/88", "FC Porto", "Benfica"], ["1986/87", "Benfica", "FC Porto"], ["1985/86", "FC Porto", "Benfica"], ["1984/85", "FC Porto", "Sporting CP"], ["1983/84", "Benfica", "FC Porto"], ["1982/83", "Benfica", "FC Porto"], ["1981/82", "Sporting CP", "Benfica"], ["1980/81", "Benfica", "FC Porto"], ["1979/80", "Sporting CP", "FC Porto"], ["1978/79", "FC Porto", "Benfica"], ["1977/78", "FC Porto", "Benfica"], ["1976/77", "Benfica", "Sporting CP"], ["1975/76", "Benfica", "Boavista"], ["1974/75", "Benfica", "FC Porto"], ["1973/74", "Sporting CP", "Benfica"], ["1972/73", "Benfica", "Belenenses"], ["1971/72", "Benfica", "Vitória de Setúbal"], ["1970/71", "Benfica", "Sporting CP"], ["1969/70", "Sporting CP", "Benfica"], ["1968/69", "Benfica", "FC Porto"], ["1967/68", "Benfica", "Sporting CP"], ["1966/67", "Benfica", "Académica de Coimbra"], ["1965/66", "Sporting CP", "Benfica"], ["1964/65", "Benfica", "FC Porto"], ["1963/64", "Benfica", "FC Porto"], ["1962/63", "Benfica", "FC Porto"], ["1961/62", "Sporting CP", "FC Porto"], ["1960/61", "Benfica", "Sporting CP"], ["1959/60", "Benfica", "Sporting CP"], ["1958/59", "FC Porto", "Benfica"], ["1957/58", "Sporting CP", "FC Porto"], ["1956/57", "Benfica", "FC Porto"], ["1955/56", "FC Porto", "Benfica"], ["1954/55", "Benfica", "Belenenses"], ["1953/54", "Sporting CP", "FC Porto"], ["1952/53", "Sporting CP", "Benfica"], ["1951/52", "Sporting CP", "Benfica"], ["1950/51", "Sporting CP", "FC Porto"], ["1949/50", "Benfica", "Sporting CP"], ["1948/49", "Sporting CP", "Benfica"], ["1947/48", "Sporting CP", "Benfica"], ["1946/47", "Sporting CP", "Benfica"], ["1945/46", "Belenenses", "Benfica"], ["1944/45", "Benfica", "Belenenses"], ["1943/44", "Sporting CP", "Benfica"], ["1942/43", "Benfica", "Sporting CP"], ["1941/42", "Benfica", "Sporting CP"], ["1940/41", "Sporting CP", "FC Porto"], ["1939/40", "FC Porto", "Sporting CP"], ["1938/39", "FC Porto", "Sporting CP"], ["1937/38", "Benfica", "FC Porto"], ["1936/37", "Benfica", "Belenenses"], ["1935/36", "Benfica", "FC Porto"], ["1934/35", "FC Porto", "Sporting CP"]], "uefa.champions": [["2025/26", "Paris Saint-Germain", "Arsenal"], ["2024/25", "Paris Saint-Germain", "Inter"], ["2023/24", "Real Madrid", "Borussia Dortmund"], ["2022/23", "Manchester City", "Inter"], ["2021/22", "Real Madrid", "Liverpool"], ["2020/21", "Chelsea", "Manchester City"], ["2019/20", "Bayern Munich", "Paris Saint-Germain"], ["2018/19", "Liverpool", "Tottenham Hotspur"], ["2017/18", "Real Madrid", "Liverpool"], ["2016/17", "Real Madrid", "Juventus"], ["2015/16", "Real Madrid", "Atlético Madrid"], ["2014/15", "Barcelona", "Juventus"], ["2013/14", "Real Madrid", "Atlético Madrid"], ["2012/13", "Bayern Munich", "Borussia Dortmund"], ["2011/12", "Chelsea", "Bayern Munich"], ["2010/11", "Barcelona", "Manchester United"], ["2009/10", "Inter", "Bayern Munich"], ["2008/09", "Barcelona", "Manchester United"], ["2007/08", "Manchester United", "Chelsea"], ["2006/07", "AC Milan", "Liverpool"], ["2005/06", "Barcelona", "Arsenal"], ["2004/05", "Liverpool", "AC Milan"], ["2003/04", "FC Porto", "Monaco"], ["2002/03", "AC Milan", "Juventus"], ["2001/02", "Real Madrid", "Bayer Leverkusen"], ["2000/01", "Bayern Munich", "Valencia"], ["1999/00", "Real Madrid", "Valencia"], ["1998/99", "Manchester United", "Bayern Munich"], ["1997/98", "Real Madrid", "Juventus"], ["1996/97", "Borussia Dortmund", "Juventus"], ["1995/96", "Juventus", "Ajax"], ["1994/95", "Ajax", "AC Milan"], ["1993/94", "AC Milan", "Barcelona"], ["1992/93", "Marseille", "AC Milan"], ["1991/92", "Barcelona", "Sampdoria"], ["1990/91", "Red Star Belgrade", "Marseille"], ["1989/90", "AC Milan", "Benfica"], ["1988/89", "AC Milan", "Steaua București"], ["1987/88", "PSV Eindhoven", "Benfica"], ["1986/87", "FC Porto", "Bayern Munich"], ["1985/86", "Steaua București", "Barcelona"], ["1984/85", "Juventus", "Liverpool"], ["1983/84", "Liverpool", "Roma"], ["1982/83", "Hamburger SV", "Juventus"], ["1981/82", "Aston Villa", "Bayern Munich"], ["1980/81", "Liverpool", "Real Madrid"], ["1979/80", "Nottingham Forest", "Hamburger SV"], ["1978/79", "Nottingham Forest", "Malmö FF"], ["1977/78", "Liverpool", "Club Brugge"], ["1976/77", "Liverpool", "Borussia Mönchengladbach"], ["1975/76", "Bayern Munich", "Saint-Étienne"], ["1974/75", "Bayern Munich", "Leeds United"], ["1973/74", "Bayern Munich", "Atlético Madrid"], ["1972/73", "Ajax", "Juventus"], ["1971/72", "Ajax", "Inter"], ["1970/71", "Ajax", "Panathinaikos"], ["1969/70", "Feyenoord", "Celtic"], ["1968/69", "AC Milan", "Ajax"], ["1967/68", "Manchester United", "Benfica"], ["1966/67", "Celtic", "Inter"], ["1965/66", "Real Madrid", "Partizan"], ["1964/65", "Inter", "Benfica"], ["1963/64", "Inter", "Real Madrid"], ["1962/63", "AC Milan", "Benfica"], ["1961/62", "Benfica", "Real Madrid"], ["1960/61", "Benfica", "Barcelona"], ["1959/60", "Real Madrid", "Eintracht Frankfurt"], ["1958/59", "Real Madrid", "Reims"], ["1957/58", "Real Madrid", "AC Milan"], ["1956/57", "Real Madrid", "Fiorentina"], ["1955/56", "Real Madrid", "Reims"]], "uefa.europa": [["2025/26", "Aston Villa", "SC Freiburg"], ["2024/25", "Tottenham Hotspur", "Manchester United"], ["2023/24", "Atalanta", "Bayer Leverkusen"], ["2022/23", "Sevilla", "Roma"], ["2021/22", "Eintracht Frankfurt", "Rangers"], ["2020/21", "Villarreal", "Manchester United"], ["2019/20", "Sevilla", "Inter"], ["2018/19", "Chelsea", "Arsenal"], ["2017/18", "Atlético Madrid", "Marseille"], ["2016/17", "Manchester United", "Ajax"], ["2015/16", "Sevilla", "Liverpool"], ["2014/15", "Sevilla", "Dnipro Dnipropetrovsk"], ["2013/14", "Sevilla", "Benfica"], ["2012/13", "Chelsea", "Benfica"], ["2011/12", "Atlético Madrid", "Athletic Bilbao"], ["2010/11", "FC Porto", "Braga"], ["2009/10", "Atlético Madrid", "Fulham"], ["2008/09", "Shakhtar Donetsk", "Werder Bremen"], ["2007/08", "Zenit Saint Petersburg", "Rangers"], ["2006/07", "Sevilla", "Espanyol"], ["2005/06", "Sevilla", "Middlesbrough"], ["2004/05", "CSKA Moscow", "Sporting CP"], ["2003/04", "Valencia", "Marseille"], ["2002/03", "FC Porto", "Celtic"], ["2001/02", "Feyenoord", "Borussia Dortmund"], ["2000/01", "Liverpool", "Alavés"], ["1999/00", "Galatasaray", "Arsenal"], ["1998/99", "Parma", "Marseille"], ["1997/98", "Inter", "Lazio"], ["1996/97", "Schalke 04", "Inter"], ["1995/96", "Bayern Munich", "Bordeaux"], ["1994/95", "Parma", "Juventus"], ["1993/94", "Inter", "Austria Salzburg"], ["1992/93", "Juventus", "Borussia Dortmund"], ["1991/92", "Ajax #", "Torino"], ["1990/91", "Inter", "Roma"], ["1989/90", "Juventus", "Fiorentina"], ["1988/89", "Napoli", "VfB Stuttgart"], ["1987/88", "Bayer Leverkusen", "Espanyol"], ["1986/87", "IFK Göteborg", "Dundee United"], ["1985/86", "Real Madrid", "1. FC Köln"], ["1984/85", "Real Madrid", "Videoton"], ["1983/84", "Tottenham Hotspur", "Anderlecht"], ["1982/83", "Anderlecht", "Benfica"], ["1981/82", "IFK Göteborg", "Hamburger SV"], ["1980/81", "Ipswich Town", "AZ Alkmaar"], ["1979/80", "Eintracht Frankfurt #", "Borussia Mönchengladbach"], ["1978/79", "Borussia Mönchengladbach", "Red Star Belgrade"], ["1977/78", "PSV Eindhoven", "Bastia"], ["1976/77", "Juventus #", "Athletic Bilbao"], ["1975/76", "Liverpool", "Club Brugge"], ["1974/75", "Borussia Mönchengladbach", "FC Twente"], ["1973/74", "Feyenoord", "Tottenham Hotspur"], ["1972/73", "Liverpool", "Borussia Mönchengladbach"], ["1971/72", "Tottenham Hotspur", "Wolverhampton Wanderers"]], "ned.1": [["2025/26", "PSV Eindhoven", "Feyenoord"], ["2024/25", "PSV Eindhoven", "Ajax"], ["2023/24", "PSV Eindhoven", "Feyenoord"], ["2022/23", "Feyenoord", "PSV Eindhoven"], ["2021/22", "Ajax", "PSV Eindhoven"], ["2020/21", "Ajax", "PSV Eindhoven"], ["2019/20", "—", "—"], ["2018/19", "Ajax", "PSV Eindhoven"], ["2017/18", "PSV Eindhoven", "Ajax"], ["2016/17", "Feyenoord", "Ajax"], ["2015/16", "PSV Eindhoven", "Ajax"], ["2014/15", "PSV Eindhoven", "Ajax"], ["2013/14", "Ajax", "Feyenoord"], ["2012/13", "Ajax", "PSV Eindhoven"], ["2011/12", "Ajax", "Feyenoord"], ["2010/11", "Ajax", "FC Twente"], ["2009/10", "FC Twente", "Ajax"], ["2008/09", "AZ Alkmaar", "FC Twente"], ["2007/08", "PSV Eindhoven", "FC Twente"], ["2006/07", "PSV Eindhoven", "Ajax"], ["2005/06", "PSV Eindhoven", "Ajax"], ["2004/05", "PSV Eindhoven", "Ajax"], ["2003/04", "Ajax", "PSV Eindhoven"], ["2002/03", "PSV Eindhoven", "Ajax"], ["2001/02", "Ajax", "PSV Eindhoven"], ["2000/01", "PSV Eindhoven", "Feyenoord"], ["1999/00", "PSV Eindhoven", "Heerenveen"], ["1998/99", "Feyenoord", "Willem II"], ["1997/98", "Ajax", "PSV Eindhoven"], ["1996/97", "PSV Eindhoven", "Feyenoord"], ["1995/96", "Ajax", "PSV Eindhoven"], ["1994/95", "Ajax", "Roda JC"], ["1993/94", "Ajax", "Feyenoord"], ["1992/93", "Feyenoord", "PSV Eindhoven"], ["1991/92", "PSV Eindhoven", "Ajax"], ["1990/91", "PSV Eindhoven", "Ajax"], ["1989/90", "Ajax", "PSV Eindhoven"], ["1988/89", "PSV Eindhoven", "Ajax"], ["1987/88", "PSV Eindhoven", "Ajax"], ["1986/87", "PSV Eindhoven", "Ajax"], ["1985/86", "PSV Eindhoven", "Ajax"], ["1984/85", "Ajax", "PSV Eindhoven"], ["1983/84", "Feyenoord", "PSV Eindhoven"], ["1982/83", "Ajax", "Feyenoord"], ["1981/82", "Ajax", "PSV Eindhoven"], ["1980/81", "AZ Alkmaar", "Ajax"], ["1979/80", "Ajax", "AZ Alkmaar"], ["1978/79", "Ajax", "Feyenoord"], ["1977/78", "PSV Eindhoven", "Ajax"], ["1976/77", "Ajax", "PSV Eindhoven"], ["1975/76", "PSV Eindhoven", "Feyenoord"], ["1974/75", "PSV Eindhoven", "Feyenoord"], ["1973/74", "Feyenoord", "FC Twente"], ["1972/73", "Ajax", "Feyenoord"], ["1971/72", "Ajax", "Feyenoord"], ["1970/71", "Feyenoord", "Ajax"], ["1969/70", "Ajax", "Feyenoord"], ["1968/69", "Feyenoord", "Ajax"], ["1967/68", "Ajax", "Feyenoord"], ["1966/67", "Ajax", "Feyenoord"], ["1965/66", "Ajax", "Feyenoord"], ["1964/65", "Feyenoord", "DWS Amsterdam"], ["1963/64", "DWS Amsterdam", "PSV Eindhoven"], ["1962/63", "PSV Eindhoven", "Ajax"], ["1961/62", "Feyenoord", "PSV Eindhoven"], ["1960/61", "Feyenoord", "Ajax"], ["1959/60", "Ajax", "Feyenoord"], ["1958/59", "Sparta Rotterdam", "Rapid JC"], ["1957/58", "D.O.S.", "SC Enschede"], ["1956/57", "Ajax", "Fortuna '54"]]}}
+{
+ "source": "Wikipedia champions lists (Dutch runners-up cross-checked)",
+ "notes": {
+  "eng.1": [
+   "English top flight since 1888/89 · First Division before 1992 · no champion 1915-19 & 1939-46 (wars)",
+   "အင်္ဂလန် ထိပ်တန်း ၁၈၈၈/၈၉ ကစပြီး · ၁၉၉၂ မတိုင်ခင် First Division · စစ်ကြောင့် ၁၉၁၅-၁၉ နှင့် ၁၉၃၉-၄၆ ချန်ပီယံ မရှိ"
+  ],
+  "esp.1": [
+   "La Liga since 1929",
+   "La Liga ၁၉၂၉ ကစပြီး"
+  ],
+  "ita.1": [
+   "Serie A since 1929/30",
+   "Serie A ၁၉၂၉/၃၀ ကစပြီး"
+  ],
+  "ger.1": [
+   "Bundesliga since 1963/64",
+   "Bundesliga ၁၉၆၃/၆၄ ကစပြီး"
+  ],
+  "fra.1": [
+   "Ligue 1 since 1932/33",
+   "Ligue 1 ၁၉၃၂/၃၃ ကစပြီး"
+  ],
+  "ned.1": [
+   "Eredivisie since 1956/57",
+   "Eredivisie ၁၉၅၆/၅၇ ကစပြီး"
+  ],
+  "por.1": [
+   "Primeira Liga since 1934/35",
+   "Primeira Liga ၁၉၃၄/၃၅ ကစပြီး"
+  ],
+  "uefa.champions": [
+   "European Cup / Champions League since 1955/56",
+   "European Cup / Champions League ၁၉၅၅/၅၆ ကစပြီး"
+  ],
+  "uefa.europa": [
+   "UEFA Cup / Europa League since 1971/72",
+   "UEFA Cup / Europa League ၁၉၇၁/၇၂ ကစပြီး"
+  ]
+ },
+ "leagues": {
+  "eng.1": [
+   [
+    "2025/26",
+    "Arsenal",
+    "Manchester City"
+   ],
+   [
+    "2024/25",
+    "Liverpool",
+    "Arsenal"
+   ],
+   [
+    "2023/24",
+    "Manchester City",
+    "Arsenal"
+   ],
+   [
+    "2022/23",
+    "Manchester City",
+    "Arsenal"
+   ],
+   [
+    "2021/22",
+    "Manchester City",
+    "Liverpool"
+   ],
+   [
+    "2020/21",
+    "Manchester City",
+    "Manchester United"
+   ],
+   [
+    "2019/20",
+    "Liverpool",
+    "Manchester City"
+   ],
+   [
+    "2018/19",
+    "Manchester City",
+    "Liverpool"
+   ],
+   [
+    "2017/18",
+    "Manchester City",
+    "Manchester United"
+   ],
+   [
+    "2016/17",
+    "Chelsea",
+    "Tottenham Hotspur"
+   ],
+   [
+    "2015/16",
+    "Leicester City",
+    "Arsenal"
+   ],
+   [
+    "2014/15",
+    "Chelsea",
+    "Manchester City"
+   ],
+   [
+    "2013/14",
+    "Manchester City",
+    "Liverpool"
+   ],
+   [
+    "2012/13",
+    "Manchester United",
+    "Manchester City"
+   ],
+   [
+    "2011/12",
+    "Manchester City",
+    "Manchester United"
+   ],
+   [
+    "2010/11",
+    "Manchester United",
+    "Chelsea"
+   ],
+   [
+    "2009/10",
+    "Chelsea",
+    "Manchester United"
+   ],
+   [
+    "2008/09",
+    "Manchester United",
+    "Liverpool"
+   ],
+   [
+    "2007/08",
+    "Manchester United",
+    "Chelsea"
+   ],
+   [
+    "2006/07",
+    "Manchester United",
+    "Chelsea"
+   ],
+   [
+    "2005/06",
+    "Chelsea",
+    "Manchester United"
+   ],
+   [
+    "2004/05",
+    "Chelsea",
+    "Arsenal"
+   ],
+   [
+    "2003/04",
+    "Arsenal",
+    "Chelsea"
+   ],
+   [
+    "2002/03",
+    "Manchester United",
+    "Arsenal"
+   ],
+   [
+    "2001/02",
+    "Arsenal",
+    "Liverpool"
+   ],
+   [
+    "2000/01",
+    "Manchester United",
+    "Arsenal"
+   ],
+   [
+    "1999/00",
+    "Manchester United",
+    "Arsenal"
+   ],
+   [
+    "1998/99",
+    "Manchester United",
+    "Arsenal"
+   ],
+   [
+    "1997/98",
+    "Arsenal",
+    "Manchester United"
+   ],
+   [
+    "1996/97",
+    "Manchester United",
+    "Newcastle United"
+   ],
+   [
+    "1995/96",
+    "Manchester United",
+    "Newcastle United"
+   ],
+   [
+    "1994/95",
+    "Blackburn Rovers",
+    "Manchester United"
+   ],
+   [
+    "1993/94",
+    "Manchester United",
+    "Blackburn Rovers"
+   ],
+   [
+    "1992/93",
+    "Manchester United",
+    "Aston Villa"
+   ],
+   [
+    "1991/92",
+    "Leeds United",
+    "Manchester United"
+   ],
+   [
+    "1990/91",
+    "Arsenal",
+    "Liverpool"
+   ],
+   [
+    "1989/90",
+    "Liverpool",
+    "Aston Villa"
+   ],
+   [
+    "1988/89",
+    "Arsenal",
+    "Liverpool"
+   ],
+   [
+    "1987/88",
+    "Liverpool",
+    "Manchester United"
+   ],
+   [
+    "1986/87",
+    "Everton",
+    "Liverpool"
+   ],
+   [
+    "1985/86",
+    "Liverpool",
+    "Everton"
+   ],
+   [
+    "1984/85",
+    "Everton",
+    "Liverpool"
+   ],
+   [
+    "1983/84",
+    "Liverpool",
+    "Southampton"
+   ],
+   [
+    "1982/83",
+    "Liverpool",
+    "Watford"
+   ],
+   [
+    "1981/82",
+    "Liverpool",
+    "Ipswich Town"
+   ],
+   [
+    "1980/81",
+    "Aston Villa",
+    "Ipswich Town"
+   ],
+   [
+    "1979/80",
+    "Liverpool",
+    "Manchester United"
+   ],
+   [
+    "1978/79",
+    "Liverpool",
+    "Nottingham Forest"
+   ],
+   [
+    "1977/78",
+    "Nottingham Forest",
+    "Liverpool"
+   ],
+   [
+    "1976/77",
+    "Liverpool",
+    "Manchester City"
+   ],
+   [
+    "1975/76",
+    "Liverpool",
+    "Queens Park Rangers"
+   ],
+   [
+    "1974/75",
+    "Derby County",
+    "Liverpool"
+   ],
+   [
+    "1973/74",
+    "Leeds United",
+    "Liverpool"
+   ],
+   [
+    "1972/73",
+    "Liverpool",
+    "Arsenal"
+   ],
+   [
+    "1971/72",
+    "Derby County",
+    "Leeds United"
+   ],
+   [
+    "1970/71",
+    "Arsenal",
+    "Leeds United"
+   ],
+   [
+    "1969/70",
+    "Everton",
+    "Leeds United"
+   ],
+   [
+    "1968/69",
+    "Leeds United",
+    "Liverpool"
+   ],
+   [
+    "1967/68",
+    "Manchester City",
+    "Manchester United"
+   ],
+   [
+    "1966/67",
+    "Manchester United",
+    "Nottingham Forest"
+   ],
+   [
+    "1965/66",
+    "Liverpool",
+    "Leeds United"
+   ],
+   [
+    "1964/65",
+    "Manchester United",
+    "Leeds United"
+   ],
+   [
+    "1963/64",
+    "Liverpool",
+    "Manchester United"
+   ],
+   [
+    "1962/63",
+    "Everton",
+    "Tottenham Hotspur"
+   ],
+   [
+    "1961/62",
+    "Ipswich Town",
+    "Burnley"
+   ],
+   [
+    "1960/61",
+    "Tottenham Hotspur",
+    "Sheffield Wednesday"
+   ],
+   [
+    "1959/60",
+    "Burnley",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "1958/59",
+    "Wolverhampton Wanderers",
+    "Manchester United"
+   ],
+   [
+    "1957/58",
+    "Wolverhampton Wanderers",
+    "Preston North End"
+   ],
+   [
+    "1956/57",
+    "Manchester United",
+    "Tottenham Hotspur"
+   ],
+   [
+    "1955/56",
+    "Manchester United",
+    "Blackpool"
+   ],
+   [
+    "1954/55",
+    "Chelsea",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "1953/54",
+    "Wolverhampton Wanderers",
+    "West Bromwich Albion"
+   ],
+   [
+    "1952/53",
+    "Arsenal",
+    "Preston North End"
+   ],
+   [
+    "1951/52",
+    "Manchester United",
+    "Tottenham Hotspur"
+   ],
+   [
+    "1950/51",
+    "Tottenham Hotspur",
+    "Manchester United"
+   ],
+   [
+    "1949/50",
+    "Portsmouth",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "1948/49",
+    "Portsmouth",
+    "Manchester United"
+   ],
+   [
+    "1947/48",
+    "Arsenal",
+    "Manchester United"
+   ],
+   [
+    "1946/47",
+    "Liverpool",
+    "Manchester United"
+   ],
+   [
+    "1938/39",
+    "Everton",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "1937/38",
+    "Arsenal",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "1936/37",
+    "Manchester City",
+    "Charlton Athletic"
+   ],
+   [
+    "1935/36",
+    "Sunderland",
+    "Derby County"
+   ],
+   [
+    "1934/35",
+    "Arsenal",
+    "Sunderland"
+   ],
+   [
+    "1933/34",
+    "Arsenal",
+    "Huddersfield Town"
+   ],
+   [
+    "1932/33",
+    "Arsenal",
+    "Aston Villa"
+   ],
+   [
+    "1931/32",
+    "Everton",
+    "Arsenal"
+   ],
+   [
+    "1930/31",
+    "Arsenal",
+    "Aston Villa"
+   ],
+   [
+    "1929/30",
+    "Sheffield Wednesday",
+    "Derby County"
+   ],
+   [
+    "1928/29",
+    "Sheffield Wednesday",
+    "Leicester City"
+   ],
+   [
+    "1927/28",
+    "Everton",
+    "Huddersfield Town"
+   ],
+   [
+    "1926/27",
+    "Newcastle United",
+    "Huddersfield Town"
+   ],
+   [
+    "1925/26",
+    "Huddersfield Town",
+    "Arsenal"
+   ],
+   [
+    "1924/25",
+    "Huddersfield Town",
+    "West Bromwich Albion"
+   ],
+   [
+    "1923/24",
+    "Huddersfield Town",
+    "Cardiff City"
+   ],
+   [
+    "1922/23",
+    "Liverpool",
+    "Sunderland"
+   ],
+   [
+    "1921/22",
+    "Liverpool",
+    "Tottenham Hotspur"
+   ],
+   [
+    "1920/21",
+    "Burnley",
+    "Manchester City"
+   ],
+   [
+    "1919/20",
+    "West Bromwich Albion",
+    "Burnley"
+   ],
+   [
+    "1914/15",
+    "Everton",
+    "Oldham Athletic"
+   ],
+   [
+    "1913/14",
+    "Blackburn Rovers",
+    "Aston Villa"
+   ],
+   [
+    "1912/13",
+    "Sunderland",
+    "Aston Villa"
+   ],
+   [
+    "1911/12",
+    "Blackburn Rovers",
+    "Everton"
+   ],
+   [
+    "1910/11",
+    "Manchester United",
+    "Aston Villa"
+   ],
+   [
+    "1909/10",
+    "Aston Villa",
+    "Liverpool"
+   ],
+   [
+    "1908/09",
+    "Newcastle United",
+    "Everton"
+   ],
+   [
+    "1907/08",
+    "Manchester United",
+    "Aston Villa"
+   ],
+   [
+    "1906/07",
+    "Newcastle United",
+    "Bristol City"
+   ],
+   [
+    "1905/06",
+    "Liverpool",
+    "Preston North End"
+   ],
+   [
+    "1904/05",
+    "Newcastle United",
+    "Everton"
+   ],
+   [
+    "1903/04",
+    "Sheffield Wednesday",
+    "Manchester City"
+   ],
+   [
+    "1902/03",
+    "Sheffield Wednesday",
+    "Aston Villa"
+   ],
+   [
+    "1901/02",
+    "Sunderland",
+    "Everton"
+   ],
+   [
+    "1900/01",
+    "Liverpool",
+    "Sunderland"
+   ],
+   [
+    "1899/00",
+    "Aston Villa",
+    "Sheffield United"
+   ],
+   [
+    "1898/99",
+    "Aston Villa",
+    "Liverpool"
+   ],
+   [
+    "1897/98",
+    "Sheffield United",
+    "Sunderland"
+   ],
+   [
+    "1896/97",
+    "Aston Villa",
+    "Sheffield United"
+   ],
+   [
+    "1895/96",
+    "Aston Villa",
+    "Derby County"
+   ],
+   [
+    "1894/95",
+    "Sunderland",
+    "Everton"
+   ],
+   [
+    "1893/94",
+    "Aston Villa",
+    "Sunderland"
+   ],
+   [
+    "1892/93",
+    "Sunderland",
+    "Preston North End"
+   ],
+   [
+    "1891/92",
+    "Sunderland",
+    "Preston North End"
+   ],
+   [
+    "1890/91",
+    "Everton",
+    "Preston North End"
+   ],
+   [
+    "1889/90",
+    "Preston North End",
+    "Everton"
+   ],
+   [
+    "1888/89",
+    "Preston North End",
+    "Aston Villa"
+   ]
+  ],
+  "esp.1": [
+   [
+    "2025/26",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2024/25",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2023/24",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "2022/23",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2021/22",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "2020/21",
+    "Atlético Madrid",
+    "Real Madrid"
+   ],
+   [
+    "2019/20",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "2018/19",
+    "Barcelona",
+    "Atlético Madrid"
+   ],
+   [
+    "2017/18",
+    "Barcelona",
+    "Atlético Madrid"
+   ],
+   [
+    "2016/17",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "2015/16",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2014/15",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2013/14",
+    "Atlético Madrid",
+    "Barcelona"
+   ],
+   [
+    "2012/13",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2011/12",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "2010/11",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2009/10",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2008/09",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2007/08",
+    "Real Madrid",
+    "Villarreal"
+   ],
+   [
+    "2006/07",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "2005/06",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2004/05",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2003/04",
+    "Valencia",
+    "Barcelona"
+   ],
+   [
+    "2002/03",
+    "Real Madrid",
+    "Real Sociedad"
+   ],
+   [
+    "2001/02",
+    "Valencia",
+    "Deportivo La Coruña"
+   ],
+   [
+    "2000/01",
+    "Real Madrid",
+    "Deportivo La Coruña"
+   ],
+   [
+    "1999/00",
+    "Deportivo La Coruña",
+    "Barcelona"
+   ],
+   [
+    "1998/99",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "1997/98",
+    "Barcelona",
+    "Athletic Bilbao"
+   ],
+   [
+    "1996/97",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "1995/96",
+    "Atlético Madrid",
+    "Valencia"
+   ],
+   [
+    "1994/95",
+    "Real Madrid",
+    "Deportivo La Coruña"
+   ],
+   [
+    "1993/94",
+    "Barcelona",
+    "Deportivo La Coruña"
+   ],
+   [
+    "1992/93",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "1991/92",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "1990/91",
+    "Barcelona",
+    "Atlético Madrid"
+   ],
+   [
+    "1989/90",
+    "Real Madrid",
+    "Valencia"
+   ],
+   [
+    "1988/89",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "1987/88",
+    "Real Madrid",
+    "Real Sociedad"
+   ],
+   [
+    "1986/87",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "1985/86",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "1984/85",
+    "Barcelona",
+    "Atlético Madrid"
+   ],
+   [
+    "1983/84",
+    "Athletic Bilbao",
+    "Real Madrid"
+   ],
+   [
+    "1982/83",
+    "Athletic Bilbao",
+    "Real Madrid"
+   ],
+   [
+    "1981/82",
+    "Real Sociedad",
+    "Barcelona"
+   ],
+   [
+    "1980/81",
+    "Real Sociedad",
+    "Real Madrid"
+   ],
+   [
+    "1979/80",
+    "Real Madrid",
+    "Real Sociedad"
+   ],
+   [
+    "1978/79",
+    "Real Madrid",
+    "Sporting Gijón"
+   ],
+   [
+    "1977/78",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "1976/77",
+    "Atlético Madrid",
+    "Barcelona"
+   ],
+   [
+    "1975/76",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "1974/75",
+    "Real Madrid",
+    "Zaragoza"
+   ],
+   [
+    "1973/74",
+    "Barcelona",
+    "Atlético Madrid"
+   ],
+   [
+    "1972/73",
+    "Atlético Madrid",
+    "Barcelona"
+   ],
+   [
+    "1971/72",
+    "Real Madrid",
+    "Valencia"
+   ],
+   [
+    "1970/71",
+    "Valencia",
+    "Barcelona"
+   ],
+   [
+    "1969/70",
+    "Atlético Madrid",
+    "Athletic Bilbao"
+   ],
+   [
+    "1968/69",
+    "Real Madrid",
+    "Las Palmas"
+   ],
+   [
+    "1967/68",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "1966/67",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "1965/66",
+    "Atlético Madrid",
+    "Real Madrid"
+   ],
+   [
+    "1964/65",
+    "Real Madrid",
+    "Atlético Madrid"
+   ],
+   [
+    "1963/64",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "1962/63",
+    "Real Madrid",
+    "Atlético Madrid"
+   ],
+   [
+    "1961/62",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "1960/61",
+    "Real Madrid",
+    "Atlético Madrid"
+   ],
+   [
+    "1959/60",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "1958/59",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "1957/58",
+    "Real Madrid",
+    "Atlético Madrid"
+   ],
+   [
+    "1956/57",
+    "Real Madrid",
+    "Sevilla"
+   ],
+   [
+    "1955/56",
+    "Athletic Bilbao",
+    "Barcelona"
+   ],
+   [
+    "1954/55",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "1953/54",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "1952/53",
+    "Barcelona",
+    "Valencia"
+   ],
+   [
+    "1951/52",
+    "Barcelona",
+    "Athletic Bilbao"
+   ],
+   [
+    "1950/51",
+    "Atlético Madrid",
+    "Sevilla"
+   ],
+   [
+    "1949/50",
+    "Atlético Madrid",
+    "Deportivo La Coruña"
+   ],
+   [
+    "1948/49",
+    "Barcelona",
+    "Valencia"
+   ],
+   [
+    "1947/48",
+    "Barcelona",
+    "Valencia"
+   ],
+   [
+    "1946/47",
+    "Valencia",
+    "Athletic Bilbao"
+   ],
+   [
+    "1945/46",
+    "Sevilla",
+    "Barcelona"
+   ],
+   [
+    "1944/45",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "1943/44",
+    "Valencia",
+    "Atlético Madrid"
+   ],
+   [
+    "1942/43",
+    "Athletic Bilbao",
+    "Sevilla"
+   ],
+   [
+    "1941/42",
+    "Valencia",
+    "Real Madrid"
+   ],
+   [
+    "1940/41",
+    "Atlético Madrid",
+    "Athletic Bilbao"
+   ],
+   [
+    "1939/40",
+    "Atlético Madrid",
+    "Sevilla"
+   ],
+   [
+    "1935/36",
+    "Athletic Bilbao",
+    "Real Madrid"
+   ],
+   [
+    "1934/35",
+    "Real Betis",
+    "Real Madrid"
+   ],
+   [
+    "1933/34",
+    "Athletic Bilbao",
+    "Real Madrid"
+   ],
+   [
+    "1932/33",
+    "Real Madrid",
+    "Athletic Bilbao"
+   ],
+   [
+    "1931/32",
+    "Real Madrid",
+    "Athletic Bilbao"
+   ],
+   [
+    "1930/31",
+    "Athletic Bilbao",
+    "Racing Santander"
+   ],
+   [
+    "1929/30",
+    "Athletic Bilbao",
+    "Barcelona"
+   ],
+   [
+    "1929",
+    "Barcelona",
+    "Real Madrid"
+   ]
+  ],
+  "ita.1": [
+   [
+    "2025/26",
+    "Internazionale",
+    "Napoli"
+   ],
+   [
+    "2024/25",
+    "Napoli",
+    "Internazionale"
+   ],
+   [
+    "2023/24",
+    "Internazionale",
+    "AC Milan"
+   ],
+   [
+    "2022/23",
+    "Napoli",
+    "Lazio"
+   ],
+   [
+    "2021/22",
+    "AC Milan",
+    "Internazionale"
+   ],
+   [
+    "2020/21",
+    "Internazionale",
+    "AC Milan"
+   ],
+   [
+    "2019/20",
+    "Juventus",
+    "Internazionale"
+   ],
+   [
+    "2018/19",
+    "Juventus",
+    "Napoli"
+   ],
+   [
+    "2017/18",
+    "Juventus",
+    "Napoli"
+   ],
+   [
+    "2016/17",
+    "Juventus",
+    "Roma"
+   ],
+   [
+    "2015/16",
+    "Juventus",
+    "Napoli"
+   ],
+   [
+    "2014/15",
+    "Juventus",
+    "Roma"
+   ],
+   [
+    "2013/14",
+    "Juventus",
+    "Roma"
+   ],
+   [
+    "2012/13",
+    "Juventus",
+    "Napoli"
+   ],
+   [
+    "2011/12",
+    "Juventus",
+    "AC Milan"
+   ],
+   [
+    "2010/11",
+    "AC Milan",
+    "Internazionale"
+   ],
+   [
+    "2009/10",
+    "Internazionale",
+    "Roma"
+   ],
+   [
+    "2008/09",
+    "Internazionale",
+    "Juventus"
+   ],
+   [
+    "2007/08",
+    "Internazionale",
+    "Roma"
+   ],
+   [
+    "2006/07",
+    "Internazionale",
+    "Roma"
+   ],
+   [
+    "2005/06",
+    "Internazionale",
+    "Roma"
+   ],
+   [
+    "2003/04",
+    "AC Milan",
+    "Roma"
+   ],
+   [
+    "2002/03",
+    "Juventus",
+    "Internazionale"
+   ],
+   [
+    "2001/02",
+    "Juventus",
+    "Roma"
+   ],
+   [
+    "2000/01",
+    "Roma",
+    "Juventus"
+   ],
+   [
+    "1999/00",
+    "Lazio",
+    "Juventus"
+   ],
+   [
+    "1998/99",
+    "AC Milan",
+    "Lazio"
+   ],
+   [
+    "1997/98",
+    "Juventus",
+    "Internazionale"
+   ],
+   [
+    "1996/97",
+    "Juventus",
+    "Parma"
+   ],
+   [
+    "1995/96",
+    "AC Milan",
+    "Juventus"
+   ],
+   [
+    "1994/95",
+    "Juventus",
+    "Parma"
+   ],
+   [
+    "1993/94",
+    "AC Milan",
+    "Juventus"
+   ],
+   [
+    "1992/93",
+    "AC Milan",
+    "Internazionale"
+   ],
+   [
+    "1991/92",
+    "AC Milan",
+    "Juventus"
+   ],
+   [
+    "1990/91",
+    "Sampdoria",
+    "AC Milan"
+   ],
+   [
+    "1989/90",
+    "Napoli",
+    "AC Milan"
+   ],
+   [
+    "1988/89",
+    "Internazionale",
+    "Napoli"
+   ],
+   [
+    "1987/88",
+    "AC Milan",
+    "Napoli"
+   ],
+   [
+    "1986/87",
+    "Napoli",
+    "Juventus"
+   ],
+   [
+    "1985/86",
+    "Juventus",
+    "Roma"
+   ],
+   [
+    "1984/85",
+    "Hellas Verona",
+    "Torino"
+   ],
+   [
+    "1983/84",
+    "Juventus",
+    "Roma"
+   ],
+   [
+    "1982/83",
+    "Roma",
+    "Juventus"
+   ],
+   [
+    "1981/82",
+    "Juventus",
+    "Fiorentina"
+   ],
+   [
+    "1980/81",
+    "Juventus",
+    "Roma"
+   ],
+   [
+    "1979/80",
+    "Internazionale",
+    "Juventus"
+   ],
+   [
+    "1978/79",
+    "AC Milan",
+    "Perugia"
+   ],
+   [
+    "1977/78",
+    "Juventus",
+    "Vicenza/Torino"
+   ],
+   [
+    "1976/77",
+    "Juventus",
+    "Torino"
+   ],
+   [
+    "1975/76",
+    "Torino",
+    "Juventus"
+   ],
+   [
+    "1974/75",
+    "Juventus",
+    "Napoli"
+   ],
+   [
+    "1973/74",
+    "Lazio",
+    "Juventus"
+   ],
+   [
+    "1972/73",
+    "Juventus",
+    "AC Milan"
+   ],
+   [
+    "1971/72",
+    "Juventus",
+    "Milan/Torino"
+   ],
+   [
+    "1970/71",
+    "Internazionale",
+    "AC Milan"
+   ],
+   [
+    "1969/70",
+    "Cagliari",
+    "Internazionale"
+   ],
+   [
+    "1968/69",
+    "Fiorentina",
+    "Cagliari"
+   ],
+   [
+    "1967/68",
+    "AC Milan",
+    "Napoli"
+   ],
+   [
+    "1966/67",
+    "Juventus",
+    "Internazionale"
+   ],
+   [
+    "1965/66",
+    "Internazionale",
+    "Bologna"
+   ],
+   [
+    "1964/65",
+    "Internazionale",
+    "AC Milan"
+   ],
+   [
+    "1963/64",
+    "Bologna",
+    "Internazionale"
+   ],
+   [
+    "1962/63",
+    "Internazionale",
+    "Juventus"
+   ],
+   [
+    "1961/62",
+    "AC Milan",
+    "Internazionale"
+   ],
+   [
+    "1960/61",
+    "Juventus",
+    "AC Milan"
+   ],
+   [
+    "1959/60",
+    "Juventus",
+    "Fiorentina"
+   ],
+   [
+    "1958/59",
+    "AC Milan",
+    "Fiorentina"
+   ],
+   [
+    "1957/58",
+    "Juventus",
+    "Fiorentina"
+   ],
+   [
+    "1956/57",
+    "AC Milan",
+    "Fiorentina"
+   ],
+   [
+    "1955/56",
+    "Fiorentina",
+    "AC Milan"
+   ],
+   [
+    "1954/55",
+    "AC Milan",
+    "Udinese"
+   ],
+   [
+    "1953/54",
+    "Internazionale",
+    "Juventus"
+   ],
+   [
+    "1952/53",
+    "Internazionale",
+    "Juventus"
+   ],
+   [
+    "1951/52",
+    "Juventus",
+    "AC Milan"
+   ],
+   [
+    "1950/51",
+    "AC Milan",
+    "Internazionale"
+   ],
+   [
+    "1949/50",
+    "Juventus",
+    "AC Milan"
+   ],
+   [
+    "1948/49",
+    "Torino",
+    "Internazionale"
+   ],
+   [
+    "1947/48",
+    "Torino",
+    "Milan/Juventus/Triestina"
+   ],
+   [
+    "1946/47",
+    "Torino",
+    "Juventus"
+   ],
+   [
+    "1945/46",
+    "Torino",
+    "Juventus"
+   ],
+   [
+    "1942/43",
+    "Torino",
+    "Livorno"
+   ],
+   [
+    "1941/42",
+    "Roma",
+    "Torino"
+   ],
+   [
+    "1940/41",
+    "Bologna",
+    "Internazionale"
+   ],
+   [
+    "1939/40",
+    "Internazionale",
+    "Bologna"
+   ],
+   [
+    "1938/39",
+    "Bologna",
+    "Torino"
+   ],
+   [
+    "1937/38",
+    "Internazionale",
+    "Juventus"
+   ],
+   [
+    "1936/37",
+    "Bologna",
+    "Lazio"
+   ],
+   [
+    "1935/36",
+    "Bologna",
+    "Roma"
+   ],
+   [
+    "1934/35",
+    "Juventus",
+    "Internazionale"
+   ],
+   [
+    "1933/34",
+    "Juventus",
+    "Internazionale"
+   ],
+   [
+    "1932/33",
+    "Juventus",
+    "Internazionale"
+   ],
+   [
+    "1931/32",
+    "Juventus",
+    "Bologna"
+   ],
+   [
+    "1930/31",
+    "Juventus",
+    "Roma"
+   ],
+   [
+    "1929/30",
+    "Internazionale",
+    "Genoa"
+   ],
+   [
+    "2004/05",
+    "Juventus",
+    "AC Milan"
+   ]
+  ],
+  "ger.1": [
+   [
+    "2025/26",
+    "Bayern Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "2024/25",
+    "Bayern Munich",
+    "Bayer Leverkusen"
+   ],
+   [
+    "2023/24",
+    "Bayer Leverkusen",
+    "VfB Stuttgart"
+   ],
+   [
+    "2022/23",
+    "Bayern Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "2021/22",
+    "Bayern Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "2020/21",
+    "Bayern Munich",
+    "RB Leipzig"
+   ],
+   [
+    "2019/20",
+    "Bayern Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "2018/19",
+    "Bayern Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "2017/18",
+    "Bayern Munich",
+    "Schalke 04"
+   ],
+   [
+    "2016/17",
+    "Bayern Munich",
+    "RB Leipzig"
+   ],
+   [
+    "2015/16",
+    "Bayern Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "2014/15",
+    "Bayern Munich",
+    "VfL Wolfsburg"
+   ],
+   [
+    "2013/14",
+    "Bayern Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "2012/13",
+    "Bayern Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "2011/12",
+    "Borussia Dortmund",
+    "Bayern Munich"
+   ],
+   [
+    "2010/11",
+    "Borussia Dortmund",
+    "Bayer Leverkusen"
+   ],
+   [
+    "2009/10",
+    "Bayern Munich",
+    "Schalke 04"
+   ],
+   [
+    "2008/09",
+    "VfL Wolfsburg",
+    "Bayern Munich"
+   ],
+   [
+    "2007/08",
+    "Bayern Munich",
+    "Werder Bremen"
+   ],
+   [
+    "2006/07",
+    "VfB Stuttgart",
+    "Schalke 04"
+   ],
+   [
+    "2005/06",
+    "Bayern Munich",
+    "Werder Bremen"
+   ],
+   [
+    "2004/05",
+    "Bayern Munich",
+    "Schalke 04"
+   ],
+   [
+    "2003/04",
+    "Werder Bremen",
+    "Bayern Munich"
+   ],
+   [
+    "2002/03",
+    "Bayern Munich",
+    "VfB Stuttgart"
+   ],
+   [
+    "2001/02",
+    "Borussia Dortmund",
+    "Bayer Leverkusen"
+   ],
+   [
+    "2000/01",
+    "Bayern Munich",
+    "Schalke 04"
+   ],
+   [
+    "1999/00",
+    "Bayern Munich",
+    "Bayer Leverkusen"
+   ],
+   [
+    "1998/99",
+    "Bayern Munich",
+    "Bayer Leverkusen"
+   ],
+   [
+    "1997/98",
+    "1. FC Kaiserslautern",
+    "Bayern Munich"
+   ],
+   [
+    "1996/97",
+    "Bayern Munich",
+    "Bayer Leverkusen"
+   ],
+   [
+    "1995/96",
+    "Borussia Dortmund",
+    "Bayern Munich"
+   ],
+   [
+    "1994/95",
+    "Borussia Dortmund",
+    "Werder Bremen"
+   ],
+   [
+    "1993/94",
+    "Bayern Munich",
+    "1. FC Kaiserslautern"
+   ],
+   [
+    "1992/93",
+    "Werder Bremen",
+    "Bayern Munich"
+   ],
+   [
+    "1991/92",
+    "VfB Stuttgart",
+    "Borussia Dortmund"
+   ],
+   [
+    "1990/91",
+    "1. FC Kaiserslautern",
+    "Bayern Munich"
+   ],
+   [
+    "1989/90",
+    "Bayern Munich",
+    "1. FC Köln"
+   ],
+   [
+    "1988/89",
+    "Bayern Munich",
+    "1. FC Köln"
+   ],
+   [
+    "1987/88",
+    "Werder Bremen",
+    "Bayern Munich"
+   ],
+   [
+    "1986/87",
+    "Bayern Munich",
+    "Hamburger SV"
+   ],
+   [
+    "1985/86",
+    "Bayern Munich",
+    "Werder Bremen"
+   ],
+   [
+    "1984/85",
+    "Bayern Munich",
+    "Werder Bremen"
+   ],
+   [
+    "1983/84",
+    "VfB Stuttgart",
+    "Hamburger SV"
+   ],
+   [
+    "1982/83",
+    "Hamburger SV",
+    "Werder Bremen"
+   ],
+   [
+    "1981/82",
+    "Hamburger SV",
+    "1. FC Köln"
+   ],
+   [
+    "1980/81",
+    "Bayern Munich",
+    "Hamburger SV"
+   ],
+   [
+    "1979/80",
+    "Bayern Munich",
+    "Hamburger SV"
+   ],
+   [
+    "1978/79",
+    "Hamburger SV",
+    "VfB Stuttgart"
+   ],
+   [
+    "1977/78",
+    "1. FC Köln",
+    "Borussia Mönchengladbach"
+   ],
+   [
+    "1976/77",
+    "Borussia Mönchengladbach",
+    "Schalke 04"
+   ],
+   [
+    "1975/76",
+    "Borussia Mönchengladbach",
+    "Hamburger SV"
+   ],
+   [
+    "1974/75",
+    "Borussia Mönchengladbach",
+    "Hertha BSC"
+   ],
+   [
+    "1973/74",
+    "Bayern Munich",
+    "Borussia Mönchengladbach"
+   ],
+   [
+    "1972/73",
+    "Bayern Munich",
+    "1. FC Köln"
+   ],
+   [
+    "1971/72",
+    "Bayern Munich",
+    "Schalke 04"
+   ],
+   [
+    "1970/71",
+    "Borussia Mönchengladbach",
+    "Bayern Munich"
+   ],
+   [
+    "1969/70",
+    "Borussia Mönchengladbach",
+    "Bayern Munich"
+   ],
+   [
+    "1968/69",
+    "Bayern Munich",
+    "Alemannia Aachen"
+   ],
+   [
+    "1967/68",
+    "1. FC Nürnberg",
+    "Werder Bremen"
+   ],
+   [
+    "1966/67",
+    "Eintracht Braunschweig",
+    "TSV 1860 Munich"
+   ],
+   [
+    "1965/66",
+    "TSV 1860 Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "1964/65",
+    "Werder Bremen",
+    "1. FC Köln"
+   ],
+   [
+    "1963/64",
+    "1. FC Köln",
+    "Meidericher SV"
+   ]
+  ],
+  "fra.1": [
+   [
+    "2025/26",
+    "Paris Saint-Germain",
+    "Lens"
+   ],
+   [
+    "2024/25",
+    "Paris Saint-Germain",
+    "Marseille"
+   ],
+   [
+    "2023/24",
+    "Paris Saint-Germain",
+    "Monaco"
+   ],
+   [
+    "2022/23",
+    "Paris Saint-Germain",
+    "Lens"
+   ],
+   [
+    "2021/22",
+    "Paris Saint-Germain",
+    "Marseille"
+   ],
+   [
+    "2020/21",
+    "Lille",
+    "Paris Saint-Germain"
+   ],
+   [
+    "2019/20",
+    "Paris Saint-Germain",
+    "Marseille"
+   ],
+   [
+    "2018/19",
+    "Paris Saint-Germain",
+    "Lille"
+   ],
+   [
+    "2017/18",
+    "Paris Saint-Germain",
+    "Monaco"
+   ],
+   [
+    "2016/17",
+    "Monaco",
+    "Paris Saint-Germain"
+   ],
+   [
+    "2015/16",
+    "Paris Saint-Germain",
+    "Lyon"
+   ],
+   [
+    "2014/15",
+    "Paris Saint-Germain",
+    "Lyon"
+   ],
+   [
+    "2013/14",
+    "Paris Saint-Germain",
+    "Monaco"
+   ],
+   [
+    "2012/13",
+    "Paris Saint-Germain",
+    "Marseille"
+   ],
+   [
+    "2011/12",
+    "Montpellier",
+    "Paris Saint-Germain"
+   ],
+   [
+    "2010/11",
+    "Lille",
+    "Marseille"
+   ],
+   [
+    "2009/10",
+    "Marseille",
+    "Lyon"
+   ],
+   [
+    "2008/09",
+    "Bordeaux",
+    "Marseille"
+   ],
+   [
+    "2007/08",
+    "Lyon",
+    "Bordeaux"
+   ],
+   [
+    "2006/07",
+    "Lyon",
+    "Marseille"
+   ],
+   [
+    "2005/06",
+    "Lyon",
+    "Bordeaux"
+   ],
+   [
+    "2004/05",
+    "Lyon",
+    "Lille"
+   ],
+   [
+    "2003/04",
+    "Lyon",
+    "Paris Saint-Germain"
+   ],
+   [
+    "2002/03",
+    "Lyon",
+    "Monaco"
+   ],
+   [
+    "2001/02",
+    "Lyon",
+    "Lens"
+   ],
+   [
+    "2000/01",
+    "Nantes",
+    "Lyon"
+   ],
+   [
+    "1999/00",
+    "Monaco",
+    "Paris Saint-Germain"
+   ],
+   [
+    "1998/99",
+    "Bordeaux",
+    "Marseille"
+   ],
+   [
+    "1997/98",
+    "Lens",
+    "Metz"
+   ],
+   [
+    "1996/97",
+    "Monaco",
+    "Paris Saint-Germain"
+   ],
+   [
+    "1995/96",
+    "Auxerre",
+    "Paris Saint-Germain"
+   ],
+   [
+    "1994/95",
+    "Nantes",
+    "Lyon"
+   ],
+   [
+    "1993/94",
+    "Paris Saint-Germain",
+    "Marseille"
+   ],
+   [
+    "1992/93",
+    "—",
+    "Paris Saint-Germain"
+   ],
+   [
+    "1991/92",
+    "Marseille",
+    "Monaco"
+   ],
+   [
+    "1990/91",
+    "Marseille",
+    "Monaco"
+   ],
+   [
+    "1989/90",
+    "Marseille",
+    "Bordeaux"
+   ],
+   [
+    "1988/89",
+    "Marseille",
+    "Paris Saint-Germain"
+   ],
+   [
+    "1987/88",
+    "Monaco",
+    "Bordeaux"
+   ],
+   [
+    "1986/87",
+    "Bordeaux",
+    "Marseille"
+   ],
+   [
+    "1985/86",
+    "Paris Saint-Germain",
+    "Nantes"
+   ],
+   [
+    "1984/85",
+    "Bordeaux",
+    "Nantes"
+   ],
+   [
+    "1983/84",
+    "Bordeaux",
+    "Monaco"
+   ],
+   [
+    "1982/83",
+    "Nantes",
+    "Bordeaux"
+   ],
+   [
+    "1981/82",
+    "Monaco",
+    "Saint-Étienne"
+   ],
+   [
+    "1980/81",
+    "Saint-Étienne",
+    "Nantes"
+   ],
+   [
+    "1979/80",
+    "Nantes",
+    "Sochaux"
+   ],
+   [
+    "1978/79",
+    "Strasbourg",
+    "Nantes"
+   ],
+   [
+    "1977/78",
+    "Monaco",
+    "Nantes"
+   ],
+   [
+    "1976/77",
+    "Nantes",
+    "Lens"
+   ],
+   [
+    "1975/76",
+    "Saint-Étienne",
+    "Nice"
+   ],
+   [
+    "1974/75",
+    "Saint-Étienne",
+    "Marseille"
+   ],
+   [
+    "1973/74",
+    "Saint-Étienne",
+    "Nantes"
+   ],
+   [
+    "1972/73",
+    "Nantes",
+    "Nice"
+   ],
+   [
+    "1971/72",
+    "Marseille",
+    "Nîmes"
+   ],
+   [
+    "1970/71",
+    "Marseille",
+    "Saint-Étienne"
+   ],
+   [
+    "1969/70",
+    "Saint-Étienne",
+    "Marseille"
+   ],
+   [
+    "1968/69",
+    "Saint-Étienne",
+    "Bordeaux"
+   ],
+   [
+    "1967/68",
+    "Saint-Étienne",
+    "Nice"
+   ],
+   [
+    "1966/67",
+    "Saint-Étienne",
+    "Nantes"
+   ],
+   [
+    "1965/66",
+    "Nantes",
+    "Bordeaux"
+   ],
+   [
+    "1964/65",
+    "Nantes",
+    "Bordeaux"
+   ],
+   [
+    "1963/64",
+    "Saint-Étienne",
+    "Monaco"
+   ],
+   [
+    "1962/63",
+    "Monaco",
+    "Reims"
+   ],
+   [
+    "1961/62",
+    "Reims",
+    "RC Paris"
+   ],
+   [
+    "1960/61",
+    "Monaco",
+    "RC Paris"
+   ],
+   [
+    "1959/60",
+    "Reims",
+    "Nîmes"
+   ],
+   [
+    "1958/59",
+    "Nice",
+    "Nîmes"
+   ],
+   [
+    "1957/58",
+    "Reims",
+    "Nîmes"
+   ],
+   [
+    "1956/57",
+    "Saint-Étienne",
+    "Lens"
+   ],
+   [
+    "1955/56",
+    "Nice",
+    "Lens"
+   ],
+   [
+    "1954/55",
+    "Reims",
+    "Toulouse"
+   ],
+   [
+    "1953/54",
+    "Lille",
+    "Reims"
+   ],
+   [
+    "1952/53",
+    "Reims",
+    "Sochaux"
+   ],
+   [
+    "1951/52",
+    "Nice",
+    "Bordeaux"
+   ],
+   [
+    "1950/51",
+    "Nice",
+    "Lille"
+   ],
+   [
+    "1949/50",
+    "Bordeaux",
+    "Lille"
+   ],
+   [
+    "1948/49",
+    "Reims",
+    "Lille"
+   ],
+   [
+    "1947/48",
+    "Marseille",
+    "Lille"
+   ],
+   [
+    "1946/47",
+    "Roubaix–Tourcoing",
+    "Reims"
+   ],
+   [
+    "1945/46",
+    "Lille",
+    "Saint-Étienne"
+   ],
+   [
+    "1938/39",
+    "Sète",
+    "Marseille"
+   ],
+   [
+    "1937/38",
+    "Sochaux",
+    "Marseille"
+   ],
+   [
+    "1936/37",
+    "Marseille",
+    "Sochaux"
+   ],
+   [
+    "1935/36",
+    "RC Paris",
+    "Olympique Lillois"
+   ],
+   [
+    "1934/35",
+    "Sochaux",
+    "Strasbourg"
+   ],
+   [
+    "1933/34",
+    "Sète",
+    "Fives"
+   ],
+   [
+    "1932/33",
+    "Olympique Lillois",
+    "Cannes"
+   ]
+  ],
+  "por.1": [
+   [
+    "2025/26",
+    "FC Porto",
+    "Sporting CP"
+   ],
+   [
+    "2024/25",
+    "Sporting CP",
+    "Benfica"
+   ],
+   [
+    "2023/24",
+    "Sporting CP",
+    "Benfica"
+   ],
+   [
+    "2022/23",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "2021/22",
+    "FC Porto",
+    "Sporting CP"
+   ],
+   [
+    "2020/21",
+    "Sporting CP",
+    "FC Porto"
+   ],
+   [
+    "2019/20",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "2018/19",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "2017/18",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "2016/17",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "2015/16",
+    "Benfica",
+    "Sporting CP"
+   ],
+   [
+    "2014/15",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "2013/14",
+    "Benfica",
+    "Sporting CP"
+   ],
+   [
+    "2012/13",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "2011/12",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "2010/11",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "2009/10",
+    "Benfica",
+    "Braga"
+   ],
+   [
+    "2008/09",
+    "FC Porto",
+    "Sporting CP"
+   ],
+   [
+    "2007/08",
+    "FC Porto",
+    "Sporting CP"
+   ],
+   [
+    "2006/07",
+    "FC Porto",
+    "Sporting CP"
+   ],
+   [
+    "2005/06",
+    "FC Porto",
+    "Sporting CP"
+   ],
+   [
+    "2004/05",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "2003/04",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "2002/03",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "2001/02",
+    "Sporting CP",
+    "Boavista"
+   ],
+   [
+    "2000/01",
+    "Boavista",
+    "FC Porto"
+   ],
+   [
+    "1999/00",
+    "Sporting CP",
+    "FC Porto"
+   ],
+   [
+    "1998/99",
+    "FC Porto",
+    "Boavista"
+   ],
+   [
+    "1997/98",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "1996/97",
+    "FC Porto",
+    "Sporting CP"
+   ],
+   [
+    "1995/96",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "1994/95",
+    "FC Porto",
+    "Sporting CP"
+   ],
+   [
+    "1993/94",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1992/93",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "1991/92",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "1990/91",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1989/90",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "1988/89",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1987/88",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "1986/87",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1985/86",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "1984/85",
+    "FC Porto",
+    "Sporting CP"
+   ],
+   [
+    "1983/84",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1982/83",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1981/82",
+    "Sporting CP",
+    "Benfica"
+   ],
+   [
+    "1980/81",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1979/80",
+    "Sporting CP",
+    "FC Porto"
+   ],
+   [
+    "1978/79",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "1977/78",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "1976/77",
+    "Benfica",
+    "Sporting CP"
+   ],
+   [
+    "1975/76",
+    "Benfica",
+    "Boavista"
+   ],
+   [
+    "1974/75",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1973/74",
+    "Sporting CP",
+    "Benfica"
+   ],
+   [
+    "1972/73",
+    "Benfica",
+    "Belenenses"
+   ],
+   [
+    "1971/72",
+    "Benfica",
+    "Vitória de Setúbal"
+   ],
+   [
+    "1970/71",
+    "Benfica",
+    "Sporting CP"
+   ],
+   [
+    "1969/70",
+    "Sporting CP",
+    "Benfica"
+   ],
+   [
+    "1968/69",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1967/68",
+    "Benfica",
+    "Sporting CP"
+   ],
+   [
+    "1966/67",
+    "Benfica",
+    "Académica de Coimbra"
+   ],
+   [
+    "1965/66",
+    "Sporting CP",
+    "Benfica"
+   ],
+   [
+    "1964/65",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1963/64",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1962/63",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1961/62",
+    "Sporting CP",
+    "FC Porto"
+   ],
+   [
+    "1960/61",
+    "Benfica",
+    "Sporting CP"
+   ],
+   [
+    "1959/60",
+    "Benfica",
+    "Sporting CP"
+   ],
+   [
+    "1958/59",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "1957/58",
+    "Sporting CP",
+    "FC Porto"
+   ],
+   [
+    "1956/57",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1955/56",
+    "FC Porto",
+    "Benfica"
+   ],
+   [
+    "1954/55",
+    "Benfica",
+    "Belenenses"
+   ],
+   [
+    "1953/54",
+    "Sporting CP",
+    "FC Porto"
+   ],
+   [
+    "1952/53",
+    "Sporting CP",
+    "Benfica"
+   ],
+   [
+    "1951/52",
+    "Sporting CP",
+    "Benfica"
+   ],
+   [
+    "1950/51",
+    "Sporting CP",
+    "FC Porto"
+   ],
+   [
+    "1949/50",
+    "Benfica",
+    "Sporting CP"
+   ],
+   [
+    "1948/49",
+    "Sporting CP",
+    "Benfica"
+   ],
+   [
+    "1947/48",
+    "Sporting CP",
+    "Benfica"
+   ],
+   [
+    "1946/47",
+    "Sporting CP",
+    "Benfica"
+   ],
+   [
+    "1945/46",
+    "Belenenses",
+    "Benfica"
+   ],
+   [
+    "1944/45",
+    "Benfica",
+    "Belenenses"
+   ],
+   [
+    "1943/44",
+    "Sporting CP",
+    "Benfica"
+   ],
+   [
+    "1942/43",
+    "Benfica",
+    "Sporting CP"
+   ],
+   [
+    "1941/42",
+    "Benfica",
+    "Sporting CP"
+   ],
+   [
+    "1940/41",
+    "Sporting CP",
+    "FC Porto"
+   ],
+   [
+    "1939/40",
+    "FC Porto",
+    "Sporting CP"
+   ],
+   [
+    "1938/39",
+    "FC Porto",
+    "Sporting CP"
+   ],
+   [
+    "1937/38",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1936/37",
+    "Benfica",
+    "Belenenses"
+   ],
+   [
+    "1935/36",
+    "Benfica",
+    "FC Porto"
+   ],
+   [
+    "1934/35",
+    "FC Porto",
+    "Sporting CP"
+   ]
+  ],
+  "uefa.champions": [
+   [
+    "2025/26",
+    "Paris Saint-Germain",
+    "Arsenal"
+   ],
+   [
+    "2024/25",
+    "Paris Saint-Germain",
+    "Inter"
+   ],
+   [
+    "2023/24",
+    "Real Madrid",
+    "Borussia Dortmund"
+   ],
+   [
+    "2022/23",
+    "Manchester City",
+    "Inter"
+   ],
+   [
+    "2021/22",
+    "Real Madrid",
+    "Liverpool"
+   ],
+   [
+    "2020/21",
+    "Chelsea",
+    "Manchester City"
+   ],
+   [
+    "2019/20",
+    "Bayern Munich",
+    "Paris Saint-Germain"
+   ],
+   [
+    "2018/19",
+    "Liverpool",
+    "Tottenham Hotspur"
+   ],
+   [
+    "2017/18",
+    "Real Madrid",
+    "Liverpool"
+   ],
+   [
+    "2016/17",
+    "Real Madrid",
+    "Juventus"
+   ],
+   [
+    "2015/16",
+    "Real Madrid",
+    "Atlético Madrid"
+   ],
+   [
+    "2014/15",
+    "Barcelona",
+    "Juventus"
+   ],
+   [
+    "2013/14",
+    "Real Madrid",
+    "Atlético Madrid"
+   ],
+   [
+    "2012/13",
+    "Bayern Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "2011/12",
+    "Chelsea",
+    "Bayern Munich"
+   ],
+   [
+    "2010/11",
+    "Barcelona",
+    "Manchester United"
+   ],
+   [
+    "2009/10",
+    "Inter",
+    "Bayern Munich"
+   ],
+   [
+    "2008/09",
+    "Barcelona",
+    "Manchester United"
+   ],
+   [
+    "2007/08",
+    "Manchester United",
+    "Chelsea"
+   ],
+   [
+    "2006/07",
+    "AC Milan",
+    "Liverpool"
+   ],
+   [
+    "2005/06",
+    "Barcelona",
+    "Arsenal"
+   ],
+   [
+    "2004/05",
+    "Liverpool",
+    "AC Milan"
+   ],
+   [
+    "2003/04",
+    "FC Porto",
+    "Monaco"
+   ],
+   [
+    "2002/03",
+    "AC Milan",
+    "Juventus"
+   ],
+   [
+    "2001/02",
+    "Real Madrid",
+    "Bayer Leverkusen"
+   ],
+   [
+    "2000/01",
+    "Bayern Munich",
+    "Valencia"
+   ],
+   [
+    "1999/00",
+    "Real Madrid",
+    "Valencia"
+   ],
+   [
+    "1998/99",
+    "Manchester United",
+    "Bayern Munich"
+   ],
+   [
+    "1997/98",
+    "Real Madrid",
+    "Juventus"
+   ],
+   [
+    "1996/97",
+    "Borussia Dortmund",
+    "Juventus"
+   ],
+   [
+    "1995/96",
+    "Juventus",
+    "Ajax"
+   ],
+   [
+    "1994/95",
+    "Ajax",
+    "AC Milan"
+   ],
+   [
+    "1993/94",
+    "AC Milan",
+    "Barcelona"
+   ],
+   [
+    "1992/93",
+    "Marseille",
+    "AC Milan"
+   ],
+   [
+    "1991/92",
+    "Barcelona",
+    "Sampdoria"
+   ],
+   [
+    "1990/91",
+    "Red Star Belgrade",
+    "Marseille"
+   ],
+   [
+    "1989/90",
+    "AC Milan",
+    "Benfica"
+   ],
+   [
+    "1988/89",
+    "AC Milan",
+    "Steaua București"
+   ],
+   [
+    "1987/88",
+    "PSV Eindhoven",
+    "Benfica"
+   ],
+   [
+    "1986/87",
+    "FC Porto",
+    "Bayern Munich"
+   ],
+   [
+    "1985/86",
+    "Steaua București",
+    "Barcelona"
+   ],
+   [
+    "1984/85",
+    "Juventus",
+    "Liverpool"
+   ],
+   [
+    "1983/84",
+    "Liverpool",
+    "Roma"
+   ],
+   [
+    "1982/83",
+    "Hamburger SV",
+    "Juventus"
+   ],
+   [
+    "1981/82",
+    "Aston Villa",
+    "Bayern Munich"
+   ],
+   [
+    "1980/81",
+    "Liverpool",
+    "Real Madrid"
+   ],
+   [
+    "1979/80",
+    "Nottingham Forest",
+    "Hamburger SV"
+   ],
+   [
+    "1978/79",
+    "Nottingham Forest",
+    "Malmö FF"
+   ],
+   [
+    "1977/78",
+    "Liverpool",
+    "Club Brugge"
+   ],
+   [
+    "1976/77",
+    "Liverpool",
+    "Borussia Mönchengladbach"
+   ],
+   [
+    "1975/76",
+    "Bayern Munich",
+    "Saint-Étienne"
+   ],
+   [
+    "1974/75",
+    "Bayern Munich",
+    "Leeds United"
+   ],
+   [
+    "1973/74",
+    "Bayern Munich",
+    "Atlético Madrid"
+   ],
+   [
+    "1972/73",
+    "Ajax",
+    "Juventus"
+   ],
+   [
+    "1971/72",
+    "Ajax",
+    "Inter"
+   ],
+   [
+    "1970/71",
+    "Ajax",
+    "Panathinaikos"
+   ],
+   [
+    "1969/70",
+    "Feyenoord",
+    "Celtic"
+   ],
+   [
+    "1968/69",
+    "AC Milan",
+    "Ajax"
+   ],
+   [
+    "1967/68",
+    "Manchester United",
+    "Benfica"
+   ],
+   [
+    "1966/67",
+    "Celtic",
+    "Inter"
+   ],
+   [
+    "1965/66",
+    "Real Madrid",
+    "Partizan"
+   ],
+   [
+    "1964/65",
+    "Inter",
+    "Benfica"
+   ],
+   [
+    "1963/64",
+    "Inter",
+    "Real Madrid"
+   ],
+   [
+    "1962/63",
+    "AC Milan",
+    "Benfica"
+   ],
+   [
+    "1961/62",
+    "Benfica",
+    "Real Madrid"
+   ],
+   [
+    "1960/61",
+    "Benfica",
+    "Barcelona"
+   ],
+   [
+    "1959/60",
+    "Real Madrid",
+    "Eintracht Frankfurt"
+   ],
+   [
+    "1958/59",
+    "Real Madrid",
+    "Reims"
+   ],
+   [
+    "1957/58",
+    "Real Madrid",
+    "AC Milan"
+   ],
+   [
+    "1956/57",
+    "Real Madrid",
+    "Fiorentina"
+   ],
+   [
+    "1955/56",
+    "Real Madrid",
+    "Reims"
+   ]
+  ],
+  "uefa.europa": [
+   [
+    "2025/26",
+    "Aston Villa",
+    "SC Freiburg"
+   ],
+   [
+    "2024/25",
+    "Tottenham Hotspur",
+    "Manchester United"
+   ],
+   [
+    "2023/24",
+    "Atalanta",
+    "Bayer Leverkusen"
+   ],
+   [
+    "2022/23",
+    "Sevilla",
+    "Roma"
+   ],
+   [
+    "2021/22",
+    "Eintracht Frankfurt",
+    "Rangers"
+   ],
+   [
+    "2020/21",
+    "Villarreal",
+    "Manchester United"
+   ],
+   [
+    "2019/20",
+    "Sevilla",
+    "Inter"
+   ],
+   [
+    "2018/19",
+    "Chelsea",
+    "Arsenal"
+   ],
+   [
+    "2017/18",
+    "Atlético Madrid",
+    "Marseille"
+   ],
+   [
+    "2016/17",
+    "Manchester United",
+    "Ajax"
+   ],
+   [
+    "2015/16",
+    "Sevilla",
+    "Liverpool"
+   ],
+   [
+    "2014/15",
+    "Sevilla",
+    "Dnipro Dnipropetrovsk"
+   ],
+   [
+    "2013/14",
+    "Sevilla",
+    "Benfica"
+   ],
+   [
+    "2012/13",
+    "Chelsea",
+    "Benfica"
+   ],
+   [
+    "2011/12",
+    "Atlético Madrid",
+    "Athletic Bilbao"
+   ],
+   [
+    "2010/11",
+    "FC Porto",
+    "Braga"
+   ],
+   [
+    "2009/10",
+    "Atlético Madrid",
+    "Fulham"
+   ],
+   [
+    "2008/09",
+    "Shakhtar Donetsk",
+    "Werder Bremen"
+   ],
+   [
+    "2007/08",
+    "Zenit Saint Petersburg",
+    "Rangers"
+   ],
+   [
+    "2006/07",
+    "Sevilla",
+    "Espanyol"
+   ],
+   [
+    "2005/06",
+    "Sevilla",
+    "Middlesbrough"
+   ],
+   [
+    "2004/05",
+    "CSKA Moscow",
+    "Sporting CP"
+   ],
+   [
+    "2003/04",
+    "Valencia",
+    "Marseille"
+   ],
+   [
+    "2002/03",
+    "FC Porto",
+    "Celtic"
+   ],
+   [
+    "2001/02",
+    "Feyenoord",
+    "Borussia Dortmund"
+   ],
+   [
+    "2000/01",
+    "Liverpool",
+    "Alavés"
+   ],
+   [
+    "1999/00",
+    "Galatasaray",
+    "Arsenal"
+   ],
+   [
+    "1998/99",
+    "Parma",
+    "Marseille"
+   ],
+   [
+    "1997/98",
+    "Inter",
+    "Lazio"
+   ],
+   [
+    "1996/97",
+    "Schalke 04",
+    "Inter"
+   ],
+   [
+    "1995/96",
+    "Bayern Munich",
+    "Bordeaux"
+   ],
+   [
+    "1994/95",
+    "Parma",
+    "Juventus"
+   ],
+   [
+    "1993/94",
+    "Inter",
+    "Austria Salzburg"
+   ],
+   [
+    "1992/93",
+    "Juventus",
+    "Borussia Dortmund"
+   ],
+   [
+    "1991/92",
+    "Ajax #",
+    "Torino"
+   ],
+   [
+    "1990/91",
+    "Inter",
+    "Roma"
+   ],
+   [
+    "1989/90",
+    "Juventus",
+    "Fiorentina"
+   ],
+   [
+    "1988/89",
+    "Napoli",
+    "VfB Stuttgart"
+   ],
+   [
+    "1987/88",
+    "Bayer Leverkusen",
+    "Espanyol"
+   ],
+   [
+    "1986/87",
+    "IFK Göteborg",
+    "Dundee United"
+   ],
+   [
+    "1985/86",
+    "Real Madrid",
+    "1. FC Köln"
+   ],
+   [
+    "1984/85",
+    "Real Madrid",
+    "Videoton"
+   ],
+   [
+    "1983/84",
+    "Tottenham Hotspur",
+    "Anderlecht"
+   ],
+   [
+    "1982/83",
+    "Anderlecht",
+    "Benfica"
+   ],
+   [
+    "1981/82",
+    "IFK Göteborg",
+    "Hamburger SV"
+   ],
+   [
+    "1980/81",
+    "Ipswich Town",
+    "AZ Alkmaar"
+   ],
+   [
+    "1979/80",
+    "Eintracht Frankfurt #",
+    "Borussia Mönchengladbach"
+   ],
+   [
+    "1978/79",
+    "Borussia Mönchengladbach",
+    "Red Star Belgrade"
+   ],
+   [
+    "1977/78",
+    "PSV Eindhoven",
+    "Bastia"
+   ],
+   [
+    "1976/77",
+    "Juventus #",
+    "Athletic Bilbao"
+   ],
+   [
+    "1975/76",
+    "Liverpool",
+    "Club Brugge"
+   ],
+   [
+    "1974/75",
+    "Borussia Mönchengladbach",
+    "FC Twente"
+   ],
+   [
+    "1973/74",
+    "Feyenoord",
+    "Tottenham Hotspur"
+   ],
+   [
+    "1972/73",
+    "Liverpool",
+    "Borussia Mönchengladbach"
+   ],
+   [
+    "1971/72",
+    "Tottenham Hotspur",
+    "Wolverhampton Wanderers"
+   ]
+  ],
+  "ned.1": [
+   [
+    "2025/26",
+    "PSV Eindhoven",
+    "Feyenoord"
+   ],
+   [
+    "2024/25",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "2023/24",
+    "PSV Eindhoven",
+    "Feyenoord"
+   ],
+   [
+    "2022/23",
+    "Feyenoord",
+    "PSV Eindhoven"
+   ],
+   [
+    "2021/22",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   [
+    "2020/21",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   [
+    "2019/20",
+    "—",
+    "—"
+   ],
+   [
+    "2018/19",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   [
+    "2017/18",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "2016/17",
+    "Feyenoord",
+    "Ajax"
+   ],
+   [
+    "2015/16",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "2014/15",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "2013/14",
+    "Ajax",
+    "Feyenoord"
+   ],
+   [
+    "2012/13",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   [
+    "2011/12",
+    "Ajax",
+    "Feyenoord"
+   ],
+   [
+    "2010/11",
+    "Ajax",
+    "FC Twente"
+   ],
+   [
+    "2009/10",
+    "FC Twente",
+    "Ajax"
+   ],
+   [
+    "2008/09",
+    "AZ Alkmaar",
+    "FC Twente"
+   ],
+   [
+    "2007/08",
+    "PSV Eindhoven",
+    "FC Twente"
+   ],
+   [
+    "2006/07",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "2005/06",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "2004/05",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "2003/04",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   [
+    "2002/03",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "2001/02",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   [
+    "2000/01",
+    "PSV Eindhoven",
+    "Feyenoord"
+   ],
+   [
+    "1999/00",
+    "PSV Eindhoven",
+    "Heerenveen"
+   ],
+   [
+    "1998/99",
+    "Feyenoord",
+    "Willem II"
+   ],
+   [
+    "1997/98",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   [
+    "1996/97",
+    "PSV Eindhoven",
+    "Feyenoord"
+   ],
+   [
+    "1995/96",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   [
+    "1994/95",
+    "Ajax",
+    "Roda JC"
+   ],
+   [
+    "1993/94",
+    "Ajax",
+    "Feyenoord"
+   ],
+   [
+    "1992/93",
+    "Feyenoord",
+    "PSV Eindhoven"
+   ],
+   [
+    "1991/92",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "1990/91",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "1989/90",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   [
+    "1988/89",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "1987/88",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "1986/87",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "1985/86",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "1984/85",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   [
+    "1983/84",
+    "Feyenoord",
+    "PSV Eindhoven"
+   ],
+   [
+    "1982/83",
+    "Ajax",
+    "Feyenoord"
+   ],
+   [
+    "1981/82",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   [
+    "1980/81",
+    "AZ Alkmaar",
+    "Ajax"
+   ],
+   [
+    "1979/80",
+    "Ajax",
+    "AZ Alkmaar"
+   ],
+   [
+    "1978/79",
+    "Ajax",
+    "Feyenoord"
+   ],
+   [
+    "1977/78",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "1976/77",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   [
+    "1975/76",
+    "PSV Eindhoven",
+    "Feyenoord"
+   ],
+   [
+    "1974/75",
+    "PSV Eindhoven",
+    "Feyenoord"
+   ],
+   [
+    "1973/74",
+    "Feyenoord",
+    "FC Twente"
+   ],
+   [
+    "1972/73",
+    "Ajax",
+    "Feyenoord"
+   ],
+   [
+    "1971/72",
+    "Ajax",
+    "Feyenoord"
+   ],
+   [
+    "1970/71",
+    "Feyenoord",
+    "Ajax"
+   ],
+   [
+    "1969/70",
+    "Ajax",
+    "Feyenoord"
+   ],
+   [
+    "1968/69",
+    "Feyenoord",
+    "Ajax"
+   ],
+   [
+    "1967/68",
+    "Ajax",
+    "Feyenoord"
+   ],
+   [
+    "1966/67",
+    "Ajax",
+    "Feyenoord"
+   ],
+   [
+    "1965/66",
+    "Ajax",
+    "Feyenoord"
+   ],
+   [
+    "1964/65",
+    "Feyenoord",
+    "DWS Amsterdam"
+   ],
+   [
+    "1963/64",
+    "DWS Amsterdam",
+    "PSV Eindhoven"
+   ],
+   [
+    "1962/63",
+    "PSV Eindhoven",
+    "Ajax"
+   ],
+   [
+    "1961/62",
+    "Feyenoord",
+    "PSV Eindhoven"
+   ],
+   [
+    "1960/61",
+    "Feyenoord",
+    "Ajax"
+   ],
+   [
+    "1959/60",
+    "Ajax",
+    "Feyenoord"
+   ],
+   [
+    "1958/59",
+    "Sparta Rotterdam",
+    "Rapid JC"
+   ],
+   [
+    "1957/58",
+    "D.O.S.",
+    "SC Enschede"
+   ],
+   [
+    "1956/57",
+    "Ajax",
+    "Fortuna '54"
+   ]
+  ],
+  "eng.2": [
+   [
+    "2024/25",
+    "Leeds United",
+    "Burnley"
+   ],
+   [
+    "2023/24",
+    "Leicester City",
+    "Ipswich Town"
+   ],
+   [
+    "2022/23",
+    "Burnley",
+    "Sheffield United"
+   ],
+   [
+    "2021/22",
+    "Fulham",
+    "AFC Bournemouth"
+   ],
+   [
+    "2020/21",
+    "Norwich City",
+    "Watford"
+   ],
+   [
+    "2019/20",
+    "Leeds United",
+    "West Bromwich Albion"
+   ],
+   [
+    "2018/19",
+    "Norwich City",
+    "Sheffield United"
+   ],
+   [
+    "2017/18",
+    "Wolverhampton Wanderers",
+    "Cardiff City"
+   ],
+   [
+    "2016/17",
+    "Newcastle United",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "2015/16",
+    "Burnley",
+    "Middlesbrough"
+   ],
+   [
+    "2014/15",
+    "AFC Bournemouth",
+    "Watford"
+   ],
+   [
+    "2013/14",
+    "Leicester City",
+    "Burnley"
+   ],
+   [
+    "2012/13",
+    "Cardiff City",
+    "Hull City"
+   ],
+   [
+    "2011/12",
+    "Reading",
+    "Southampton"
+   ],
+   [
+    "2010/11",
+    "Queens Park Rangers",
+    "Norwich City"
+   ],
+   [
+    "2009/10",
+    "Newcastle United",
+    "West Bromwich Albion"
+   ],
+   [
+    "2008/09",
+    "Wolverhampton Wanderers",
+    "Birmingham City"
+   ],
+   [
+    "2007/08",
+    "West Bromwich Albion",
+    "Stoke City"
+   ],
+   [
+    "2006/07",
+    "Sunderland",
+    "Birmingham City"
+   ],
+   [
+    "2005/06",
+    "Reading",
+    "Sheffield United"
+   ],
+   [
+    "2004/05",
+    "Sunderland",
+    "Wigan Athletic"
+   ],
+   [
+    "2003/04",
+    "Norwich City",
+    "West Bromwich Albion"
+   ],
+   [
+    "2002/03",
+    "Portsmouth",
+    "Leicester City"
+   ]
+  ],
+  "sco.1": [
+   [
+    "2024/25",
+    "Celtic",
+    "Rangers"
+   ],
+   [
+    "2023/24",
+    "Celtic",
+    "Rangers"
+   ],
+   [
+    "2022/23",
+    "Celtic",
+    "Rangers"
+   ],
+   [
+    "2021/22",
+    "Celtic",
+    "Rangers"
+   ],
+   [
+    "2020/21",
+    "Rangers",
+    "Celtic"
+   ],
+   [
+    "2019/20",
+    "Celtic",
+    "Rangers"
+   ],
+   [
+    "2018/19",
+    "Celtic",
+    "Rangers"
+   ],
+   [
+    "2017/18",
+    "Celtic",
+    "Aberdeen"
+   ],
+   [
+    "2016/17",
+    "Celtic",
+    "Aberdeen"
+   ],
+   [
+    "2015/16",
+    "Celtic",
+    "Aberdeen"
+   ],
+   [
+    "2014/15",
+    "Celtic",
+    "Aberdeen"
+   ],
+   [
+    "2013/14",
+    "Celtic",
+    "Motherwell"
+   ],
+   [
+    "2012/13",
+    "Celtic",
+    "Motherwell"
+   ],
+   [
+    "2011/12",
+    "Celtic",
+    "Rangers"
+   ],
+   [
+    "2010/11",
+    "Rangers",
+    "Celtic"
+   ],
+   [
+    "2009/10",
+    "Rangers",
+    "Celtic"
+   ],
+   [
+    "2008/09",
+    "Rangers",
+    "Celtic"
+   ],
+   [
+    "2007/08",
+    "Celtic",
+    "Rangers"
+   ],
+   [
+    "2006/07",
+    "Celtic",
+    "Rangers"
+   ],
+   [
+    "2005/06",
+    "Celtic",
+    "Heart of Midlothian"
+   ],
+   [
+    "2004/05",
+    "Rangers",
+    "Celtic"
+   ],
+   [
+    "2003/04",
+    "Celtic",
+    "Rangers"
+   ],
+   [
+    "2002/03",
+    "Rangers",
+    "Celtic"
+   ]
+  ],
+  "tur.1": [
+   [
+    "2024/25",
+    "Galatasaray",
+    "Fenerbahce"
+   ],
+   [
+    "2023/24",
+    "Galatasaray",
+    "Fenerbahce"
+   ],
+   [
+    "2022/23",
+    "Galatasaray",
+    "Fenerbahce"
+   ],
+   [
+    "2021/22",
+    "Trabzonspor",
+    "Fenerbahce"
+   ],
+   [
+    "2020/21",
+    "Besiktas",
+    "Galatasaray"
+   ],
+   [
+    "2019/20",
+    "Istanbul Basaksehir",
+    "Trabzonspor"
+   ],
+   [
+    "2018/19",
+    "Galatasaray",
+    "Istanbul Basaksehir"
+   ],
+   [
+    "2017/18",
+    "Galatasaray",
+    "Fenerbahce"
+   ],
+   [
+    "2016/17",
+    "Besiktas",
+    "Istanbul Basaksehir"
+   ],
+   [
+    "2015/16",
+    "Besiktas",
+    "Fenerbahce"
+   ],
+   [
+    "2014/15",
+    "Galatasaray",
+    "Fenerbahce"
+   ],
+   [
+    "2013/14",
+    "Fenerbahce",
+    "Galatasaray"
+   ],
+   [
+    "2012/13",
+    "Galatasaray",
+    "Fenerbahce"
+   ],
+   [
+    "2011/12",
+    "Galatasaray",
+    "Fenerbahce"
+   ],
+   [
+    "2009/10",
+    "Bursaspor",
+    "Fenerbahce"
+   ],
+   [
+    "2008/09",
+    "Besiktas",
+    "Sivasspor"
+   ],
+   [
+    "2007/08",
+    "Galatasaray",
+    "Fenerbahce"
+   ],
+   [
+    "2006/07",
+    "Fenerbahce",
+    "Besiktas"
+   ]
+  ],
+  "sui.1": [
+   [
+    "2022/23",
+    "Young Boys",
+    "Servette"
+   ],
+   [
+    "2021/22",
+    "FC Zürich",
+    "FC Basel"
+   ],
+   [
+    "2020/21",
+    "Young Boys",
+    "FC Basel"
+   ],
+   [
+    "2019/20",
+    "Young Boys",
+    "St. Gallen"
+   ],
+   [
+    "2018/19",
+    "Young Boys",
+    "FC Basel"
+   ],
+   [
+    "2017/18",
+    "Young Boys",
+    "FC Basel"
+   ],
+   [
+    "2016/17",
+    "FC Basel",
+    "Young Boys"
+   ],
+   [
+    "2015/16",
+    "FC Basel",
+    "Young Boys"
+   ],
+   [
+    "2014/15",
+    "FC Basel",
+    "Young Boys"
+   ],
+   [
+    "2013/14",
+    "FC Basel",
+    "Grasshoppers"
+   ],
+   [
+    "2012/13",
+    "FC Basel",
+    "Grasshoppers"
+   ],
+   [
+    "2011/12",
+    "FC Basel",
+    "FC Luzern"
+   ],
+   [
+    "2009/10",
+    "FC Basel",
+    "Young Boys"
+   ],
+   [
+    "2008/09",
+    "FC Zürich",
+    "Young Boys"
+   ],
+   [
+    "2006/07",
+    "FC Zürich",
+    "FC Basel"
+   ]
+  ],
+  "nor.1": [
+   [
+    "2024/25",
+    "Bodo/Glimt",
+    "SK Brann"
+   ],
+   [
+    "2023/24",
+    "Bodo/Glimt",
+    "SK Brann"
+   ],
+   [
+    "2022/23",
+    "Molde",
+    "Bodo/Glimt"
+   ],
+   [
+    "2021/22",
+    "Bodo/Glimt",
+    "Molde"
+   ],
+   [
+    "2020/21",
+    "Bodo/Glimt",
+    "Molde"
+   ],
+   [
+    "2019/20",
+    "Molde",
+    "Bodo/Glimt"
+   ],
+   [
+    "2018/19",
+    "Rosenborg",
+    "Molde"
+   ],
+   [
+    "2017/18",
+    "Rosenborg",
+    "Molde"
+   ],
+   [
+    "2016/17",
+    "Rosenborg",
+    "SK Brann"
+   ],
+   [
+    "2015/16",
+    "Rosenborg",
+    "Stromsgodset"
+   ],
+   [
+    "2013/14",
+    "Stromsgodset",
+    "Rosenborg"
+   ],
+   [
+    "2012/13",
+    "Molde",
+    "Stromsgodset"
+   ],
+   [
+    "2011/12",
+    "Odds BK",
+    "Rosenborg"
+   ],
+   [
+    "2010/11",
+    "Rosenborg",
+    "Vålerenga"
+   ],
+   [
+    "2008/09",
+    "Stabaek",
+    "Fredrikstad"
+   ]
+  ],
+  "swe.1": [
+   [
+    "2024/25",
+    "Malmö FF",
+    "Hammarby IF"
+   ],
+   [
+    "2023/24",
+    "Malmö FF",
+    "IF Elfsborg"
+   ],
+   [
+    "2022/23",
+    "BK Häcken",
+    "Djurgården"
+   ],
+   [
+    "2021/22",
+    "Malmö FF",
+    "AIK"
+   ],
+   [
+    "2020/21",
+    "Malmö FF",
+    "IF Elfsborg"
+   ],
+   [
+    "2019/20",
+    "Djurgården",
+    "Malmö FF"
+   ],
+   [
+    "2018/19",
+    "AIK",
+    "IFK Norrköping"
+   ],
+   [
+    "2017/18",
+    "Malmö FF",
+    "AIK"
+   ],
+   [
+    "2016/17",
+    "Malmö FF",
+    "AIK"
+   ],
+   [
+    "2015/16",
+    "IFK Norrköping",
+    "IFK Göteborg"
+   ],
+   [
+    "2014/15",
+    "Malmö FF",
+    "IFK Göteborg"
+   ],
+   [
+    "2013/14",
+    "Malmö FF",
+    "AIK"
+   ],
+   [
+    "2012/13",
+    "IF Elfsborg",
+    "BK Häcken"
+   ],
+   [
+    "2011/12",
+    "Helsingborg",
+    "AIK"
+   ],
+   [
+    "2010/11",
+    "Malmö FF",
+    "Helsingborg"
+   ],
+   [
+    "2009/10",
+    "AIK",
+    "IFK Göteborg"
+   ],
+   [
+    "2008/09",
+    "Kalmar FF",
+    "IF Elfsborg"
+   ]
+  ],
+  "bra.1": [
+   [
+    "2024/25",
+    "Botafogo",
+    "Palmeiras"
+   ],
+   [
+    "2023/24",
+    "Palmeiras",
+    "Grêmio"
+   ],
+   [
+    "2022/23",
+    "Palmeiras",
+    "Internacional"
+   ],
+   [
+    "2021/22",
+    "Atlético-MG",
+    "Flamengo"
+   ],
+   [
+    "2020/21",
+    "Flamengo",
+    "Internacional"
+   ],
+   [
+    "2019/20",
+    "Flamengo",
+    "Santos"
+   ],
+   [
+    "2018/19",
+    "Palmeiras",
+    "Flamengo"
+   ],
+   [
+    "2017/18",
+    "Corinthians",
+    "Palmeiras"
+   ],
+   [
+    "2016/17",
+    "Palmeiras",
+    "Santos"
+   ],
+   [
+    "2015/16",
+    "Corinthians",
+    "Atlético-MG"
+   ],
+   [
+    "2014/15",
+    "Cruzeiro",
+    "São Paulo"
+   ],
+   [
+    "2013/14",
+    "Cruzeiro",
+    "Grêmio"
+   ],
+   [
+    "2012/13",
+    "Fluminense",
+    "Atlético-MG"
+   ],
+   [
+    "2011/12",
+    "Corinthians",
+    "Vasco da Gama"
+   ],
+   [
+    "2010/11",
+    "Fluminense",
+    "Cruzeiro"
+   ],
+   [
+    "2009/10",
+    "Flamengo",
+    "Internacional"
+   ],
+   [
+    "2008/09",
+    "São Paulo",
+    "Grêmio"
+   ],
+   [
+    "2007/08",
+    "São Paulo",
+    "Santos"
+   ],
+   [
+    "2006/07",
+    "São Paulo",
+    "Internacional"
+   ]
+  ],
+  "arg.1": [
+   [
+    "2024/25",
+    "Vélez Sarsfield",
+    "Talleres (Córdoba)"
+   ],
+   [
+    "2023/24",
+    "River Plate",
+    "Talleres (Córdoba)"
+   ],
+   [
+    "2022/23",
+    "Boca Juniors",
+    "Racing Club"
+   ],
+   [
+    "2021/22",
+    "River Plate",
+    "Defensa y Justicia"
+   ],
+   [
+    "2019/20",
+    "Boca Juniors",
+    "River Plate"
+   ],
+   [
+    "2018/19",
+    "Racing Club",
+    "Defensa y Justicia"
+   ],
+   [
+    "2017/18",
+    "Boca Juniors",
+    "Godoy Cruz Antonio Tomba"
+   ],
+   [
+    "2016/17",
+    "Boca Juniors",
+    "River Plate"
+   ],
+   [
+    "2015/16",
+    "Boca Juniors",
+    "San Lorenzo"
+   ],
+   [
+    "2014/15",
+    "Racing Club",
+    "River Plate"
+   ],
+   [
+    "2013/14",
+    "River Plate",
+    "Boca Juniors"
+   ],
+   [
+    "2012/13",
+    "Newell's Old Boys",
+    "River Plate"
+   ],
+   [
+    "2011/12",
+    "Arsenal Sarandi",
+    "Tigre"
+   ],
+   [
+    "2010/11",
+    "Vélez Sarsfield",
+    "Lanús"
+   ],
+   [
+    "2009/10",
+    "Argentinos Juniors",
+    "Estudiantes de La Plata"
+   ],
+   [
+    "2008/09",
+    "Vélez Sarsfield",
+    "Huracán"
+   ],
+   [
+    "2007/08",
+    "River Plate",
+    "Boca Juniors"
+   ],
+   [
+    "2006/07",
+    "San Lorenzo",
+    "Boca Juniors"
+   ],
+   [
+    "2005/06",
+    "Boca Juniors",
+    "Lanús"
+   ],
+   [
+    "2004/05",
+    "Vélez Sarsfield",
+    "Banfield"
+   ],
+   [
+    "2003/04",
+    "River Plate",
+    "Boca Juniors"
+   ]
+  ],
+  "mex.1": [
+   [
+    "2024/25",
+    "Toluca",
+    "América"
+   ],
+   [
+    "2023/24",
+    "América",
+    "Cruz Azul"
+   ],
+   [
+    "2022/23",
+    "Monterrey",
+    "América"
+   ],
+   [
+    "2021/22",
+    "América",
+    "Atlas"
+   ],
+   [
+    "2020/21",
+    "León",
+    "Pumas UNAM"
+   ],
+   [
+    "2019/20",
+    "Santos",
+    "León"
+   ],
+   [
+    "2018/19",
+    "Cruz Azul",
+    "América"
+   ],
+   [
+    "2017/18",
+    "Monterrey",
+    "Tigres UANL"
+   ],
+   [
+    "2016/17",
+    "Tijuana",
+    "Pachuca"
+   ],
+   [
+    "2015/16",
+    "Pumas UNAM",
+    "Toluca"
+   ],
+   [
+    "2014/15",
+    "América",
+    "Tigres UANL"
+   ],
+   [
+    "2013/14",
+    "América",
+    "Santos"
+   ],
+   [
+    "2012/13",
+    "Toluca",
+    "Tijuana"
+   ],
+   [
+    "2011/12",
+    "Guadalajara",
+    "Cruz Azul"
+   ]
+  ],
+  "ksa.1": [
+   [
+    "2024/25",
+    "Al Ittihad",
+    "Al Hilal"
+   ],
+   [
+    "2023/24",
+    "Al Hilal",
+    "Al Nassr"
+   ],
+   [
+    "2022/23",
+    "Al Ittihad",
+    "Al Nassr"
+   ]
+  ],
+  "jpn.1": [
+   [
+    "2024/25",
+    "Vissel Kobe",
+    "Sanfrecce Hiroshima"
+   ],
+   [
+    "2023/24",
+    "Vissel Kobe",
+    "Yokohama F. Marinos"
+   ],
+   [
+    "2022/23",
+    "Yokohama F. Marinos",
+    "Kawasaki Frontale"
+   ],
+   [
+    "2021/22",
+    "Kawasaki Frontale",
+    "Yokohama F. Marinos"
+   ],
+   [
+    "2020/21",
+    "Kawasaki Frontale",
+    "Gamba Osaka"
+   ],
+   [
+    "2019/20",
+    "Yokohama F. Marinos",
+    "FC Tokyo"
+   ],
+   [
+    "2018/19",
+    "Kawasaki Frontale",
+    "Sanfrecce Hiroshima"
+   ],
+   [
+    "2017/18",
+    "Kawasaki Frontale",
+    "Kashima Antlers"
+   ],
+   [
+    "2014/15",
+    "Gamba Osaka",
+    "Urawa Red Diamonds"
+   ],
+   [
+    "2013/14",
+    "Sanfrecce Hiroshima",
+    "Yokohama F. Marinos"
+   ],
+   [
+    "2012/13",
+    "Sanfrecce Hiroshima",
+    "Vegalta Sendai"
+   ],
+   [
+    "2011/12",
+    "Kashiwa Reysol",
+    "Nagoya Grampus"
+   ],
+   [
+    "2010/11",
+    "Nagoya Grampus",
+    "Gamba Osaka"
+   ],
+   [
+    "2009/10",
+    "Kashima Antlers",
+    "Kawasaki Frontale"
+   ],
+   [
+    "2008/09",
+    "Kashima Antlers",
+    "Kawasaki Frontale"
+   ],
+   [
+    "2007/08",
+    "Kashima Antlers",
+    "Urawa Red Diamonds"
+   ],
+   [
+    "2006/07",
+    "Urawa Red Diamonds",
+    "Kawasaki Frontale"
+   ]
+  ],
+  "aus.1": [
+   [
+    "2024/25",
+    "Auckland FC",
+    "Melbourne City FC"
+   ],
+   [
+    "2023/24",
+    "Wellington Phoenix",
+    "Central Coast Mariners FC"
+   ],
+   [
+    "2022/23",
+    "Melbourne City FC",
+    "Central Coast Mariners FC"
+   ],
+   [
+    "2021/22",
+    "Melbourne City FC",
+    "Melbourne Victory"
+   ],
+   [
+    "2020/21",
+    "Melbourne City FC",
+    "Sydney FC"
+   ],
+   [
+    "2019/20",
+    "Sydney FC",
+    "Melbourne City FC"
+   ],
+   [
+    "2018/19",
+    "Perth Glory FC",
+    "Sydney FC"
+   ],
+   [
+    "2017/18",
+    "Sydney FC",
+    "Newcastle Jets"
+   ],
+   [
+    "2016/17",
+    "Sydney FC",
+    "Melbourne Victory"
+   ],
+   [
+    "2015/16",
+    "Adelaide United FC",
+    "Western Sydney Wanderers FC"
+   ],
+   [
+    "2014/15",
+    "Melbourne Victory",
+    "Sydney FC"
+   ],
+   [
+    "2013/14",
+    "Brisbane Roar FC",
+    "Western Sydney Wanderers FC"
+   ],
+   [
+    "2012/13",
+    "Western Sydney Wanderers FC",
+    "Central Coast Mariners FC"
+   ],
+   [
+    "2011/12",
+    "Central Coast Mariners FC",
+    "Brisbane Roar FC"
+   ],
+   [
+    "2010/11",
+    "Brisbane Roar FC",
+    "Central Coast Mariners FC"
+   ],
+   [
+    "2009/10",
+    "Sydney FC",
+    "Melbourne Victory"
+   ],
+   [
+    "2008/09",
+    "Melbourne Victory",
+    "Adelaide United FC"
+   ],
+   [
+    "2007/08",
+    "Central Coast Mariners FC",
+    "Newcastle Jets"
+   ],
+   [
+    "2006/07",
+    "Melbourne Victory",
+    "Adelaide United FC"
+   ],
+   [
+    "2005/06",
+    "Adelaide United FC",
+    "Sydney FC"
+   ]
+  ],
+  "chn.1": [
+   [
+    "2024/25",
+    "Shanghai Port FC",
+    "Shanghai Shenhua FC"
+   ],
+   [
+    "2023/24",
+    "Shanghai Port FC",
+    "Shandong Taishan"
+   ],
+   [
+    "2022/23",
+    "Wuhan Three Towns",
+    "Shandong Taishan"
+   ],
+   [
+    "2019/20",
+    "Guangzhou",
+    "Beijing Guoan"
+   ],
+   [
+    "2018/19",
+    "Shanghai Port FC",
+    "Guangzhou"
+   ],
+   [
+    "2017/18",
+    "Guangzhou",
+    "Shanghai Port FC"
+   ],
+   [
+    "2016/17",
+    "Guangzhou",
+    "Jiangsu Suning"
+   ]
+  ],
+  "ind.1": [
+   [
+    "2024/25",
+    "Mohun Bagan Super Giant",
+    "FC GOA"
+   ],
+   [
+    "2023/24",
+    "Mohun Bagan Super Giant",
+    "Mumbai City FC"
+   ],
+   [
+    "2022/23",
+    "Mumbai City FC",
+    "Hyderabad"
+   ],
+   [
+    "2021/22",
+    "Jamshedpur FC",
+    "Hyderabad"
+   ],
+   [
+    "2020/21",
+    "Mumbai City FC",
+    "Mohun Bagan Super Giant"
+   ],
+   [
+    "2019/20",
+    "FC GOA",
+    "ATK"
+   ],
+   [
+    "2018/19",
+    "Bengaluru FC",
+    "FC GOA"
+   ],
+   [
+    "2017/18",
+    "Bengaluru FC",
+    "Chennaiyin FC"
+   ],
+   [
+    "2016/17",
+    "Mumbai City FC",
+    "Kerala Blasters FC"
+   ],
+   [
+    "2015/16",
+    "FC GOA",
+    "ATK"
+   ]
+  ],
+  "uefa.europa.conf": [
+   [
+    "2024/25",
+    "Chelsea",
+    "Vitória de Guimaraes"
+   ]
+  ],
+  "eng.3": [
+   [
+    "2024/25",
+    "Birmingham City",
+    "Wrexham"
+   ],
+   [
+    "2023/24",
+    "Portsmouth",
+    "Derby County"
+   ],
+   [
+    "2022/23",
+    "Plymouth Argyle",
+    "Ipswich Town"
+   ],
+   [
+    "2021/22",
+    "Wigan Athletic",
+    "Rotherham United"
+   ],
+   [
+    "2020/21",
+    "Hull City",
+    "Peterborough United"
+   ],
+   [
+    "2019/20",
+    "Coventry City",
+    "Rotherham United"
+   ],
+   [
+    "2018/19",
+    "Luton Town",
+    "Barnsley"
+   ],
+   [
+    "2017/18",
+    "Wigan Athletic",
+    "Blackburn Rovers"
+   ],
+   [
+    "2016/17",
+    "Sheffield United",
+    "Bolton Wanderers"
+   ],
+   [
+    "2015/16",
+    "Wigan Athletic",
+    "Burton Albion"
+   ],
+   [
+    "2014/15",
+    "Bristol City",
+    "Milton Keynes Dons"
+   ],
+   [
+    "2013/14",
+    "Wolverhampton Wanderers",
+    "Brentford"
+   ],
+   [
+    "2012/13",
+    "Doncaster Rovers",
+    "AFC Bournemouth"
+   ],
+   [
+    "2011/12",
+    "Charlton Athletic",
+    "Sheffield Wednesday"
+   ],
+   [
+    "2010/11",
+    "Brighton & Hove Albion",
+    "Southampton"
+   ],
+   [
+    "2009/10",
+    "Norwich City",
+    "Leeds United"
+   ],
+   [
+    "2008/09",
+    "Leicester City",
+    "Peterborough United"
+   ],
+   [
+    "2007/08",
+    "Swansea City",
+    "Nottingham Forest"
+   ],
+   [
+    "2006/07",
+    "Scunthorpe United",
+    "Bristol City"
+   ],
+   [
+    "2005/06",
+    "Southend United",
+    "Colchester United"
+   ],
+   [
+    "2004/05",
+    "Luton Town",
+    "Hull City"
+   ],
+   [
+    "2003/04",
+    "Plymouth Argyle",
+    "Queens Park Rangers"
+   ],
+   [
+    "2002/03",
+    "Wigan Athletic",
+    "Crewe Alexandra"
+   ]
+  ],
+  "eng.4": [
+   [
+    "2024/25",
+    "Doncaster Rovers",
+    "Port Vale"
+   ],
+   [
+    "2023/24",
+    "Stockport County",
+    "Wrexham"
+   ],
+   [
+    "2022/23",
+    "Leyton Orient",
+    "Stevenage"
+   ],
+   [
+    "2021/22",
+    "Forest Green Rovers",
+    "Exeter City"
+   ],
+   [
+    "2020/21",
+    "Cheltenham Town",
+    "Cambridge United"
+   ],
+   [
+    "2019/20",
+    "Swindon Town",
+    "Crewe Alexandra"
+   ],
+   [
+    "2018/19",
+    "Lincoln City",
+    "Bury"
+   ],
+   [
+    "2017/18",
+    "Accrington Stanley",
+    "Luton Town"
+   ],
+   [
+    "2016/17",
+    "Portsmouth",
+    "Plymouth Argyle"
+   ],
+   [
+    "2015/16",
+    "Northampton Town",
+    "Oxford United"
+   ],
+   [
+    "2014/15",
+    "Burton Albion",
+    "Shrewsbury Town"
+   ],
+   [
+    "2013/14",
+    "Chesterfield",
+    "Scunthorpe United"
+   ],
+   [
+    "2012/13",
+    "Gillingham",
+    "Rotherham United"
+   ],
+   [
+    "2011/12",
+    "Swindon Town",
+    "Shrewsbury Town"
+   ],
+   [
+    "2010/11",
+    "Chesterfield",
+    "Bury"
+   ],
+   [
+    "2009/10",
+    "Notts County",
+    "AFC Bournemouth"
+   ],
+   [
+    "2008/09",
+    "Brentford",
+    "Exeter City"
+   ],
+   [
+    "2007/08",
+    "Milton Keynes Dons",
+    "Peterborough United"
+   ],
+   [
+    "2006/07",
+    "Walsall",
+    "Hartlepool United"
+   ],
+   [
+    "2005/06",
+    "Carlisle United",
+    "Northampton Town"
+   ],
+   [
+    "2004/05",
+    "Yeovil Town",
+    "Scunthorpe United"
+   ],
+   [
+    "2003/04",
+    "Doncaster Rovers",
+    "Hull City"
+   ],
+   [
+    "2002/03",
+    "Rushden & Diamonds",
+    "Hartlepool United"
+   ]
+  ],
+  "esp.2": [
+   [
+    "2024/25",
+    "Levante",
+    "Elche"
+   ],
+   [
+    "2023/24",
+    "Leganés",
+    "Real Valladolid"
+   ],
+   [
+    "2022/23",
+    "Granada",
+    "Las Palmas"
+   ],
+   [
+    "2021/22",
+    "Almería",
+    "Real Valladolid"
+   ],
+   [
+    "2020/21",
+    "Espanyol",
+    "Mallorca"
+   ],
+   [
+    "2019/20",
+    "Huesca",
+    "Cádiz"
+   ],
+   [
+    "2018/19",
+    "Osasuna",
+    "Granada"
+   ],
+   [
+    "2017/18",
+    "Rayo Vallecano",
+    "Huesca"
+   ],
+   [
+    "2016/17",
+    "Levante",
+    "Girona"
+   ],
+   [
+    "2015/16",
+    "Alavés",
+    "Leganés"
+   ],
+   [
+    "2014/15",
+    "Real Betis",
+    "Sporting Gijón"
+   ],
+   [
+    "2013/14",
+    "Eibar",
+    "Deportivo"
+   ],
+   [
+    "2012/13",
+    "Elche",
+    "Villarreal"
+   ],
+   [
+    "2011/12",
+    "Deportivo",
+    "Celta Vigo"
+   ],
+   [
+    "2010/11",
+    "Real Betis",
+    "Rayo Vallecano"
+   ],
+   [
+    "2009/10",
+    "Real Sociedad",
+    "Hercules"
+   ],
+   [
+    "2008/09",
+    "Xerez",
+    "Real Zaragoza"
+   ],
+   [
+    "2007/08",
+    "Numancia",
+    "Málaga"
+   ],
+   [
+    "2006/07",
+    "Real Valladolid",
+    "Almería"
+   ]
+  ],
+  "ita.2": [
+   [
+    "2024/25",
+    "Sassuolo",
+    "Pisa"
+   ],
+   [
+    "2023/24",
+    "Parma",
+    "Como"
+   ],
+   [
+    "2022/23",
+    "Frosinone",
+    "Genoa"
+   ],
+   [
+    "2021/22",
+    "Lecce",
+    "Cremonese"
+   ],
+   [
+    "2020/21",
+    "Empoli",
+    "Salernitana"
+   ],
+   [
+    "2019/20",
+    "Benevento",
+    "Crotone"
+   ],
+   [
+    "2018/19",
+    "Brescia",
+    "Lecce"
+   ],
+   [
+    "2017/18",
+    "Empoli",
+    "Parma"
+   ],
+   [
+    "2016/17",
+    "SPAL",
+    "Hellas Verona"
+   ],
+   [
+    "2015/16",
+    "Cagliari",
+    "Crotone"
+   ],
+   [
+    "2014/15",
+    "Carpi",
+    "Frosinone"
+   ],
+   [
+    "2013/14",
+    "Palermo",
+    "Empoli"
+   ],
+   [
+    "2012/13",
+    "Sassuolo",
+    "Hellas Verona"
+   ],
+   [
+    "2011/12",
+    "Pescara",
+    "Torino"
+   ],
+   [
+    "2010/11",
+    "Atalanta",
+    "Siena"
+   ],
+   [
+    "2009/10",
+    "Lecce",
+    "Cesena"
+   ],
+   [
+    "2008/09",
+    "Bari",
+    "Parma"
+   ],
+   [
+    "2007/08",
+    "Chievo Verona",
+    "Bologna"
+   ],
+   [
+    "2006/07",
+    "Juventus",
+    "Napoli"
+   ]
+  ],
+  "ger.2": [
+   [
+    "2024/25",
+    "FC Cologne",
+    "Hamburg SV"
+   ],
+   [
+    "2023/24",
+    "St. Pauli",
+    "Holstein Kiel"
+   ],
+   [
+    "2022/23",
+    "1. FC Heidenheim 1846",
+    "SV Darmstadt 98"
+   ],
+   [
+    "2021/22",
+    "Schalke 04",
+    "Werder Bremen"
+   ],
+   [
+    "2020/21",
+    "VfL Bochum",
+    "SpVgg Greuther Fürth"
+   ],
+   [
+    "2019/20",
+    "Arminia Bielefeld",
+    "VfB Stuttgart"
+   ],
+   [
+    "2018/19",
+    "FC Cologne",
+    "SC Paderborn 07"
+   ],
+   [
+    "2017/18",
+    "Fortuna Düsseldorf",
+    "1. FC Nürnberg"
+   ],
+   [
+    "2016/17",
+    "VfB Stuttgart",
+    "Hannover 96"
+   ],
+   [
+    "2015/16",
+    "SC Freiburg",
+    "RB Leipzig"
+   ],
+   [
+    "2014/15",
+    "FC Ingolstadt 04",
+    "SV Darmstadt 98"
+   ],
+   [
+    "2013/14",
+    "FC Cologne",
+    "SC Paderborn 07"
+   ],
+   [
+    "2012/13",
+    "Hertha Berlin",
+    "TSV Eintracht Braunschweig"
+   ],
+   [
+    "2011/12",
+    "SpVgg Greuther Fürth",
+    "Eintracht Frankfurt"
+   ],
+   [
+    "2010/11",
+    "Hertha Berlin",
+    "FC Augsburg"
+   ],
+   [
+    "2009/10",
+    "Kaiserslautern",
+    "St. Pauli"
+   ],
+   [
+    "2008/09",
+    "SC Freiburg",
+    "Mainz"
+   ],
+   [
+    "2007/08",
+    "Borussia Mönchengladbach",
+    "TSG Hoffenheim"
+   ],
+   [
+    "2006/07",
+    "Karlsruher SC",
+    "Hansa Rostock"
+   ]
+  ],
+  "fra.2": [
+   [
+    "2024/25",
+    "Lorient",
+    "Paris FC"
+   ],
+   [
+    "2023/24",
+    "AJ Auxerre",
+    "Angers"
+   ],
+   [
+    "2022/23",
+    "Le Havre AC",
+    "Metz"
+   ],
+   [
+    "2021/22",
+    "Toulouse",
+    "AC Ajaccio"
+   ],
+   [
+    "2020/21",
+    "Troyes",
+    "Clermont Foot"
+   ],
+   [
+    "2019/20",
+    "Lorient",
+    "Lens"
+   ],
+   [
+    "2018/19",
+    "Metz",
+    "Brest"
+   ],
+   [
+    "2017/18",
+    "Stade de Reims",
+    "Nimes"
+   ],
+   [
+    "2016/17",
+    "Strasbourg",
+    "SC Amiens"
+   ],
+   [
+    "2015/16",
+    "AS Nancy Lorraine",
+    "Dijon FCO"
+   ],
+   [
+    "2014/15",
+    "Troyes",
+    "GFC Ajaccio"
+   ],
+   [
+    "2013/14",
+    "Metz",
+    "Lens"
+   ],
+   [
+    "2012/13",
+    "AS Monaco",
+    "Guingamp"
+   ],
+   [
+    "2011/12",
+    "Bastia",
+    "Stade de Reims"
+   ],
+   [
+    "2010/11",
+    "Evian Thonon Gaillard",
+    "AC Ajaccio"
+   ],
+   [
+    "2009/10",
+    "Caen",
+    "Brest"
+   ],
+   [
+    "2008/09",
+    "Lens",
+    "Montpellier"
+   ],
+   [
+    "2007/08",
+    "Le Havre AC",
+    "Nantes"
+   ],
+   [
+    "2006/07",
+    "Metz",
+    "Caen"
+   ]
+  ],
+  "ned.2": [
+   [
+    "2024/25",
+    "FC Volendam",
+    "Excelsior"
+   ],
+   [
+    "2023/24",
+    "Willem II",
+    "FC Groningen"
+   ],
+   [
+    "2022/23",
+    "Heracles Almelo",
+    "PEC Zwolle"
+   ],
+   [
+    "2021/22",
+    "FC Emmen",
+    "FC Volendam"
+   ],
+   [
+    "2020/21",
+    "SC Cambuur",
+    "Go Ahead Eagles"
+   ],
+   [
+    "2019/20",
+    "SC Cambuur",
+    "De Graafschap"
+   ],
+   [
+    "2018/19",
+    "FC Twente",
+    "Sparta Rotterdam"
+   ],
+   [
+    "2017/18",
+    "Jong Ajax",
+    "Fortuna Sittard"
+   ],
+   [
+    "2016/17",
+    "VVV-Venlo",
+    "Jong Ajax"
+   ],
+   [
+    "2015/16",
+    "Sparta Rotterdam",
+    "VVV-Venlo"
+   ],
+   [
+    "2014/15",
+    "NEC Nijmegen",
+    "FC Eindhoven"
+   ],
+   [
+    "2013/14",
+    "Willem II",
+    "FC Dordrecht"
+   ],
+   [
+    "2012/13",
+    "SC Cambuur",
+    "FC Volendam"
+   ],
+   [
+    "2011/12",
+    "PEC Zwolle",
+    "Sparta Rotterdam"
+   ],
+   [
+    "2010/11",
+    "RKC Waalwijk",
+    "PEC Zwolle"
+   ],
+   [
+    "2009/10",
+    "De Graafschap",
+    "SC Cambuur"
+   ],
+   [
+    "2008/09",
+    "VVV-Venlo",
+    "RKC Waalwijk"
+   ],
+   [
+    "2007/08",
+    "FC Volendam",
+    "RKC Waalwijk"
+   ],
+   [
+    "2006/07",
+    "De Graafschap",
+    "VVV-Venlo"
+   ]
+  ],
+  "sco.2": [
+   [
+    "2024/25",
+    "Falkirk",
+    "Livingston"
+   ],
+   [
+    "2023/24",
+    "Dundee United",
+    "Raith Rovers"
+   ],
+   [
+    "2022/23",
+    "Dundee",
+    "Ayr United"
+   ],
+   [
+    "2021/22",
+    "Kilmarnock",
+    "Arbroath"
+   ],
+   [
+    "2020/21",
+    "Heart of Midlothian",
+    "Dundee"
+   ],
+   [
+    "2019/20",
+    "Dundee United",
+    "Inverness Caledonian Thistle"
+   ],
+   [
+    "2018/19",
+    "Ross County",
+    "Dundee United"
+   ],
+   [
+    "2017/18",
+    "St Mirren",
+    "Livingston"
+   ],
+   [
+    "2016/17",
+    "Hibernian",
+    "Falkirk"
+   ],
+   [
+    "2015/16",
+    "Rangers",
+    "Falkirk"
+   ],
+   [
+    "2014/15",
+    "Heart of Midlothian",
+    "Hibernian"
+   ],
+   [
+    "2013/14",
+    "Dundee",
+    "Hamilton Academical"
+   ],
+   [
+    "2012/13",
+    "Partick Thistle",
+    "Greenock Morton"
+   ],
+   [
+    "2011/12",
+    "Ross County",
+    "Dundee"
+   ],
+   [
+    "2010/11",
+    "Dunfermline Athletic",
+    "Raith Rovers"
+   ],
+   [
+    "2009/10",
+    "Inverness Caledonian Thistle",
+    "Dundee"
+   ],
+   [
+    "2008/09",
+    "St Johnstone",
+    "Partick Thistle"
+   ],
+   [
+    "2007/08",
+    "Hamilton Academical",
+    "Dundee"
+   ],
+   [
+    "2006/07",
+    "Gretna",
+    "St Johnstone"
+   ],
+   [
+    "2005/06",
+    "St Mirren",
+    "St Johnstone"
+   ],
+   [
+    "2004/05",
+    "Falkirk",
+    "St Mirren"
+   ],
+   [
+    "2003/04",
+    "Inverness Caledonian Thistle",
+    "Clyde"
+   ],
+   [
+    "2002/03",
+    "Falkirk",
+    "Clyde"
+   ]
+  ],
+  "rus.1": [
+   [
+    "2024/25",
+    "Krasnodar",
+    "Zenit St Petersburg"
+   ],
+   [
+    "2023/24",
+    "Zenit St Petersburg",
+    "Krasnodar"
+   ],
+   [
+    "2022/23",
+    "Zenit St Petersburg",
+    "CSKA Moscow"
+   ],
+   [
+    "2021/22",
+    "Zenit St Petersburg",
+    "Sochi"
+   ],
+   [
+    "2020/21",
+    "Zenit St Petersburg",
+    "Spartak Moscow"
+   ],
+   [
+    "2019/20",
+    "Zenit St Petersburg",
+    "Lokomotiv Moscow"
+   ],
+   [
+    "2018/19",
+    "Zenit St Petersburg",
+    "Lokomotiv Moscow"
+   ],
+   [
+    "2016/17",
+    "Spartak Moscow",
+    "CSKA Moscow"
+   ],
+   [
+    "2015/16",
+    "CSKA Moscow",
+    "Rostov"
+   ],
+   [
+    "2014/15",
+    "Zenit St Petersburg",
+    "CSKA Moscow"
+   ],
+   [
+    "2013/14",
+    "CSKA Moscow",
+    "Zenit St Petersburg"
+   ],
+   [
+    "2012/13",
+    "CSKA Moscow",
+    "Zenit St Petersburg"
+   ],
+   [
+    "2011/12",
+    "Zenit St Petersburg",
+    "Spartak Moscow"
+   ],
+   [
+    "2010/11",
+    "Zenit St Petersburg",
+    "CSKA Moscow"
+   ],
+   [
+    "2009/10",
+    "Rubin Kazan",
+    "Spartak Moscow"
+   ],
+   [
+    "2008/09",
+    "Rubin Kazan",
+    "CSKA Moscow"
+   ],
+   [
+    "2007/08",
+    "Zenit St Petersburg",
+    "Spartak Moscow"
+   ],
+   [
+    "2006/07",
+    "CSKA Moscow",
+    "Spartak Moscow"
+   ]
+  ],
+  "irl.1": [
+   [
+    "2024/25",
+    "Shelbourne",
+    "Shamrock Rovers"
+   ],
+   [
+    "2023/24",
+    "Shamrock Rovers",
+    "Derry City"
+   ],
+   [
+    "2022/23",
+    "Shamrock Rovers",
+    "Derry City"
+   ],
+   [
+    "2021/22",
+    "Shamrock Rovers",
+    "St Patrick's Athletic"
+   ],
+   [
+    "2020/21",
+    "Shamrock Rovers",
+    "Bohemians"
+   ],
+   [
+    "2019/20",
+    "Dundalk",
+    "Shamrock Rovers"
+   ],
+   [
+    "2018/19",
+    "Dundalk",
+    "Cork"
+   ],
+   [
+    "2017/18",
+    "Cork",
+    "Dundalk"
+   ],
+   [
+    "2016/17",
+    "Dundalk",
+    "Cork"
+   ],
+   [
+    "2015/16",
+    "Dundalk",
+    "Cork"
+   ],
+   [
+    "2014/15",
+    "Cork",
+    "Dundalk"
+   ],
+   [
+    "2013/14",
+    "St Patrick's Athletic",
+    "Dundalk"
+   ],
+   [
+    "2012/13",
+    "Sligo Rovers",
+    "Drogheda United"
+   ],
+   [
+    "2011/12",
+    "Shamrock Rovers",
+    "Sligo Rovers"
+   ],
+   [
+    "2010/11",
+    "Shamrock Rovers",
+    "Bohemians"
+   ],
+   [
+    "2009/10",
+    "Bohemians",
+    "Shamrock Rovers"
+   ]
+  ],
+  "nir.1": [
+   [
+    "2021/22",
+    "Linfield",
+    "Cliftonville"
+   ],
+   [
+    "2019/20",
+    "Linfield",
+    "Coleraine"
+   ],
+   [
+    "2018/19",
+    "Linfield",
+    "Ballymena"
+   ],
+   [
+    "2017/18",
+    "Crusaders",
+    "Coleraine"
+   ],
+   [
+    "2016/17",
+    "Linfield",
+    "Crusaders"
+   ],
+   [
+    "2015/16",
+    "Crusaders",
+    "Linfield"
+   ],
+   [
+    "2014/15",
+    "Crusaders",
+    "Linfield"
+   ],
+   [
+    "2013/14",
+    "Cliftonville",
+    "Linfield"
+   ],
+   [
+    "2012/13",
+    "Cliftonville",
+    "Crusaders"
+   ],
+   [
+    "2011/12",
+    "Linfield",
+    "Portadown"
+   ],
+   [
+    "2010/11",
+    "Linfield",
+    "Crusaders"
+   ],
+   [
+    "2009/10",
+    "Linfield",
+    "Cliftonville"
+   ],
+   [
+    "2008/09",
+    "Glentoran",
+    "Linfield"
+   ]
+  ],
+  "wal.1": [
+   [
+    "2021/22",
+    "The New Saints",
+    "Bala Town"
+   ],
+   [
+    "2020/21",
+    "Connah's Quay",
+    "The New Saints"
+   ],
+   [
+    "2019/20",
+    "Connah's Quay",
+    "The New Saints"
+   ],
+   [
+    "2018/19",
+    "The New Saints",
+    "Connah's Quay"
+   ],
+   [
+    "2017/18",
+    "The New Saints",
+    "Bangor City"
+   ],
+   [
+    "2016/17",
+    "The New Saints",
+    "Connah's Quay"
+   ],
+   [
+    "2015/16",
+    "The New Saints",
+    "Bala Town"
+   ],
+   [
+    "2014/15",
+    "The New Saints",
+    "Bala Town"
+   ],
+   [
+    "2013/14",
+    "The New Saints",
+    "Airbus UK"
+   ],
+   [
+    "2012/13",
+    "The New Saints",
+    "Airbus UK"
+   ],
+   [
+    "2011/12",
+    "The New Saints",
+    "Bangor City"
+   ],
+   [
+    "2010/11",
+    "Bangor City",
+    "The New Saints"
+   ],
+   [
+    "2009/10",
+    "The New Saints",
+    "Llanelli"
+   ],
+   [
+    "2008/09",
+    "Rhyl",
+    "Llanelli"
+   ]
+  ],
+  "mex.2": [
+   [
+    "2024/25",
+    "Leones Negros",
+    "Atlante"
+   ],
+   [
+    "2023/24",
+    "Venados FC",
+    "Leones Negros"
+   ],
+   [
+    "2022/23",
+    "Celaya",
+    "Tapatío"
+   ],
+   [
+    "2021/22",
+    "Alebrijes de Oaxaca",
+    "Leones Negros"
+   ],
+   [
+    "2020/21",
+    "Club Atlético Morelia",
+    "Celaya"
+   ],
+   [
+    "2019/20",
+    "Mineros de Zacatecas",
+    "Correcaminos UAT"
+   ],
+   [
+    "2018/19",
+    "Atlético de San Luis",
+    "Mineros de Zacatecas"
+   ],
+   [
+    "2017/18",
+    "Mineros de Zacatecas",
+    "Dorados de Sinaloa"
+   ],
+   [
+    "2015/16",
+    "Leones Negros",
+    "Necaxa"
+   ],
+   [
+    "2014/15",
+    "Dorados de Sinaloa",
+    "Atlético de San Luis"
+   ],
+   [
+    "2013/14",
+    "Correcaminos UAT",
+    "Estudiantes Tecos"
+   ],
+   [
+    "2012/13",
+    "Leones Negros",
+    "Correcaminos UAT"
+   ],
+   [
+    "2011/12",
+    "León",
+    "Venados FC"
+   ],
+   [
+    "2010/11",
+    "León",
+    "Club Deportivo Irapuato"
+   ],
+   [
+    "2009/10",
+    "León",
+    "Necaxa"
+   ]
+  ],
+  "bra.2": [
+   [
+    "2024/25",
+    "Santos",
+    "Mirassol"
+   ],
+   [
+    "2023/24",
+    "Vitória",
+    "Juventude"
+   ],
+   [
+    "2022/23",
+    "Cruzeiro",
+    "Grêmio"
+   ],
+   [
+    "2021/22",
+    "Botafogo",
+    "Goiás"
+   ],
+   [
+    "2020/21",
+    "Chapecoense",
+    "América Mineiro"
+   ],
+   [
+    "2019/20",
+    "Red Bull Bragantino",
+    "Sport"
+   ],
+   [
+    "2018/19",
+    "Fortaleza",
+    "CSA"
+   ],
+   [
+    "2017/18",
+    "América Mineiro",
+    "Internacional"
+   ],
+   [
+    "2016/17",
+    "Atlético Goianiense",
+    "Avaí"
+   ],
+   [
+    "2015/16",
+    "Botafogo",
+    "Santa Cruz"
+   ],
+   [
+    "2014/15",
+    "Joinville",
+    "Ponte Preta"
+   ],
+   [
+    "2013/14",
+    "Palmeiras",
+    "Chapecoense"
+   ],
+   [
+    "2012/13",
+    "Goiás",
+    "Criciúma"
+   ],
+   [
+    "2011/12",
+    "Ponte Preta",
+    "Paraná"
+   ],
+   [
+    "2010/11",
+    "Coritiba",
+    "Figueirense"
+   ],
+   [
+    "2009/10",
+    "Vasco da Gama",
+    "Guarani SP"
+   ],
+   [
+    "2008/09",
+    "Corinthians",
+    "Esporte Clube Santo André"
+   ]
+  ],
+  "arg.2": [
+   [
+    "2022/23",
+    "Almagro",
+    "Belgrano (Córdoba)"
+   ]
+  ],
+  "chi.1": [
+   [
+    "2024/25",
+    "Colo Colo",
+    "Universidad de Chile"
+   ],
+   [
+    "2023/24",
+    "Huachipato",
+    "Cobresal"
+   ],
+   [
+    "2021/22",
+    "Universidad Católica",
+    "Colo Colo"
+   ],
+   [
+    "2020/21",
+    "Universidad Católica",
+    "Unión La Calera"
+   ],
+   [
+    "2019/20",
+    "Universidad Católica",
+    "Colo Colo"
+   ],
+   [
+    "2018/19",
+    "Universidad Católica",
+    "Universidad de Concepción"
+   ],
+   [
+    "2017/18",
+    "Colo Colo",
+    "Unión Española"
+   ],
+   [
+    "2016/17",
+    "Universidad de Chile",
+    "Colo Colo"
+   ],
+   [
+    "2015/16",
+    "Universidad Católica",
+    "Colo Colo"
+   ],
+   [
+    "2014/15",
+    "Cobresal",
+    "Colo Colo"
+   ],
+   [
+    "2012/13",
+    "Colo Colo",
+    "Universidad de Chile"
+   ],
+   [
+    "2011/12",
+    "Universidad de Chile",
+    "Cobreloa"
+   ],
+   [
+    "2009/10",
+    "Universidad Católica",
+    "Cobreloa"
+   ]
+  ],
+  "per.1": [
+   [
+    "2024/25",
+    "Universitario",
+    "Alianza Lima"
+   ],
+   [
+    "2023/24",
+    "Universitario",
+    "Melgar"
+   ],
+   [
+    "2022/23",
+    "Alianza Lima",
+    "Sporting Cristal"
+   ],
+   [
+    "2021/22",
+    "Alianza Lima",
+    "Sporting Cristal"
+   ],
+   [
+    "2019/20",
+    "Alianza Lima",
+    "Universitario"
+   ],
+   [
+    "2018/19",
+    "Melgar",
+    "Alianza Lima"
+   ],
+   [
+    "2017/18",
+    "Alianza Lima",
+    "Cusco FC"
+   ],
+   [
+    "2016/17",
+    "Sporting Cristal",
+    "Melgar"
+   ],
+   [
+    "2015/16",
+    "Melgar",
+    "Cusco FC"
+   ],
+   [
+    "2014/15",
+    "Sporting Cristal",
+    "Alianza Lima"
+   ],
+   [
+    "2011/12",
+    "Juan Aurich",
+    "Alianza Lima"
+   ],
+   [
+    "2008/09",
+    "San Martin",
+    "Sporting Cristal"
+   ],
+   [
+    "2007/08",
+    "Bolognesi",
+    "Universitario"
+   ],
+   [
+    "2006/07",
+    "Universitario",
+    "Club Sportivo Cienciano"
+   ],
+   [
+    "2005/06",
+    "Sporting Cristal",
+    "San Martin"
+   ]
+  ],
+  "uru.1": [
+   [
+    "2024/25",
+    "Peñarol",
+    "Nacional"
+   ],
+   [
+    "2023/24",
+    "Liverpool",
+    "Peñarol"
+   ],
+   [
+    "2022/23",
+    "Nacional",
+    "River Plate"
+   ],
+   [
+    "2021/22",
+    "Peñarol",
+    "Nacional"
+   ],
+   [
+    "2020/21",
+    "Liverpool",
+    "Peñarol"
+   ],
+   [
+    "2019/20",
+    "Nacional",
+    "Peñarol"
+   ],
+   [
+    "2018/19",
+    "Peñarol",
+    "Nacional"
+   ],
+   [
+    "2017/18",
+    "Peñarol",
+    "Defensor Sporting"
+   ],
+   [
+    "2016/17",
+    "Nacional",
+    "Montevideo Wanderers"
+   ],
+   [
+    "2013/14",
+    "Montevideo Wanderers",
+    "Peñarol"
+   ],
+   [
+    "2012/13",
+    "Defensor Sporting",
+    "Peñarol"
+   ],
+   [
+    "2011/12",
+    "Defensor Sporting",
+    "Nacional"
+   ],
+   [
+    "2010/11",
+    "Nacional",
+    "Defensor Sporting"
+   ],
+   [
+    "2008/09",
+    "Defensor Sporting",
+    "River Plate"
+   ],
+   [
+    "2007/08",
+    "River Plate",
+    "Peñarol"
+   ],
+   [
+    "2006/07",
+    "Danubio",
+    "Peñarol"
+   ],
+   [
+    "2005/06",
+    "Nacional",
+    "Defensor Sporting"
+   ]
+  ],
+  "ecu.1": [
+   [
+    "2024/25",
+    "Liga de Quito",
+    "Independiente del Valle"
+   ],
+   [
+    "2023/24",
+    "Liga de Quito",
+    "Barcelona SC"
+   ],
+   [
+    "2022/23",
+    "Aucas",
+    "Independiente del Valle"
+   ],
+   [
+    "2021/22",
+    "Independiente del Valle",
+    "9 de Octubre"
+   ],
+   [
+    "2020/21",
+    "Barcelona SC",
+    "Emelec"
+   ],
+   [
+    "2019/20",
+    "Macará",
+    "Barcelona SC"
+   ],
+   [
+    "2018/19",
+    "Emelec",
+    "Macará"
+   ],
+   [
+    "2017/18",
+    "Emelec",
+    "El Nacional"
+   ],
+   [
+    "2016/17",
+    "Barcelona SC",
+    "Emelec"
+   ],
+   [
+    "2015/16",
+    "Emelec",
+    "Liga de Quito"
+   ],
+   [
+    "2014/15",
+    "Barcelona SC",
+    "Independiente del Valle"
+   ],
+   [
+    "2013/14",
+    "Emelec",
+    "Universidad Católica (Quito)"
+   ],
+   [
+    "2012/13",
+    "Barcelona SC",
+    "Emelec"
+   ],
+   [
+    "2011/12",
+    "Deportivo Quito",
+    "Barcelona SC"
+   ],
+   [
+    "2008/09",
+    "Deportivo Quito",
+    "Liga de Quito"
+   ],
+   [
+    "2007/08",
+    "Liga de Quito",
+    "Deportivo Cuenca"
+   ],
+   [
+    "2006/07",
+    "El Nacional",
+    "Emelec"
+   ],
+   [
+    "2005/06",
+    "El Nacional",
+    "Deportivo Cuenca"
+   ]
+  ],
+  "par.1": [
+   [
+    "2024/25",
+    "Club Olimpia",
+    "Guaraní"
+   ],
+   [
+    "2023/24",
+    "Libertad",
+    "Cerro Porteño"
+   ],
+   [
+    "2022/23",
+    "Club Olimpia",
+    "Cerro Porteño"
+   ],
+   [
+    "2021/22",
+    "Cerro Porteño",
+    "Guaraní"
+   ],
+   [
+    "2020/21",
+    "12 de Octubre",
+    "Nacional Asunción"
+   ],
+   [
+    "2019/20",
+    "Club Olimpia",
+    "Libertad"
+   ],
+   [
+    "2018/19",
+    "Club Olimpia",
+    "Cerro Porteño"
+   ],
+   [
+    "2017/18",
+    "Cerro Porteño",
+    "Club Olimpia"
+   ],
+   [
+    "2016/17",
+    "Guaraní",
+    "Club Olimpia"
+   ],
+   [
+    "2015/16",
+    "Club Olimpia",
+    "Cerro Porteño"
+   ],
+   [
+    "2014/15",
+    "Libertad",
+    "Cerro Porteño"
+   ],
+   [
+    "2013/14",
+    "Cerro Porteño",
+    "Libertad"
+   ],
+   [
+    "2012/13",
+    "Libertad",
+    "Nacional Asunción"
+   ],
+   [
+    "2011/12",
+    "Club Olimpia",
+    "Cerro Porteño"
+   ],
+   [
+    "2010/11",
+    "Libertad",
+    "Cerro Porteño"
+   ],
+   [
+    "2009/10",
+    "Nacional Asunción",
+    "Libertad"
+   ],
+   [
+    "2008/09",
+    "Libertad",
+    "Guaraní"
+   ],
+   [
+    "2007/08",
+    "Libertad",
+    "Cerro Porteño"
+   ],
+   [
+    "2006/07",
+    "Cerro Porteño",
+    "Libertad"
+   ],
+   [
+    "2005/06",
+    "Cerro Porteño",
+    "Club Olimpia"
+   ]
+  ],
+  "bol.1": [
+   [
+    "2024/25",
+    "Bolívar",
+    "The Strongest"
+   ],
+   [
+    "2023/24",
+    "The Strongest",
+    "Bolívar"
+   ],
+   [
+    "2022/23",
+    "The Strongest",
+    "Always Ready"
+   ],
+   [
+    "2021/22",
+    "Independiente Petrolero",
+    "Always Ready"
+   ],
+   [
+    "2019/20",
+    "Wilstermann",
+    "The Strongest"
+   ],
+   [
+    "2018/19",
+    "San José",
+    "Royal Pari"
+   ],
+   [
+    "2016/17",
+    "Bolívar",
+    "The Strongest"
+   ],
+   [
+    "2015/16",
+    "Wilstermann",
+    "The Strongest"
+   ],
+   [
+    "2014/15",
+    "Bolívar",
+    "The Strongest"
+   ],
+   [
+    "2012/13",
+    "Bolívar",
+    "Oriente Petrolero"
+   ],
+   [
+    "2010/11",
+    "Oriente Petrolero",
+    "Bolívar"
+   ],
+   [
+    "2007/08",
+    "La Paz",
+    "San José"
+   ],
+   [
+    "2006/07",
+    "Wilstermann",
+    "Real Potosí"
+   ],
+   [
+    "2005/06",
+    "Blooming",
+    "Bolívar"
+   ]
+  ],
+  "ven.1": [
+   [
+    "2023/24",
+    "Caracas FC",
+    "Deportivo Táchira"
+   ]
+  ],
+  "crc.1": [
+   [
+    "2024/25",
+    "Herediano",
+    "Alajuelense"
+   ],
+   [
+    "2023/24",
+    "Saprissa",
+    "Herediano"
+   ],
+   [
+    "2022/23",
+    "Saprissa",
+    "Alajuelense"
+   ],
+   [
+    "2021/22",
+    "Alajuelense",
+    "Herediano"
+   ],
+   [
+    "2020/21",
+    "Alajuelense",
+    "Santos"
+   ],
+   [
+    "2019/20",
+    "Saprissa",
+    "Herediano"
+   ],
+   [
+    "2018/19",
+    "AD San Carlos",
+    "Saprissa"
+   ],
+   [
+    "2015/16",
+    "Herediano",
+    "Saprissa"
+   ],
+   [
+    "2012/13",
+    "Saprissa",
+    "AD San Carlos"
+   ],
+   [
+    "2011/12",
+    "Saprissa",
+    "AD San Carlos"
+   ]
+  ],
+  "hon.1": [
+   [
+    "2024/25",
+    "Club Deportivo Olimpia",
+    "Real España"
+   ],
+   [
+    "2023/24",
+    "Club Deportivo Marathón",
+    "FC Motagua"
+   ],
+   [
+    "2022/23",
+    "Club Deportivo Olimpia",
+    "Olancho FC"
+   ],
+   [
+    "2021/22",
+    "Real España",
+    "Club Deportivo Olimpia"
+   ],
+   [
+    "2018/19",
+    "Club Deportivo Olimpia",
+    "Club Deportivo Marathón"
+   ],
+   [
+    "2017/18",
+    "Club Deportivo Marathón",
+    "FC Motagua"
+   ],
+   [
+    "2016/17",
+    "Club Deportivo Olimpia",
+    "FC Motagua"
+   ],
+   [
+    "2015/16",
+    "Club Deportivo Olimpia",
+    "C.D.Real Sociedad"
+   ],
+   [
+    "2014/15",
+    "FC Motagua",
+    "Club Deportivo Olimpia"
+   ],
+   [
+    "2013/14",
+    "Club Deportivo Olimpia",
+    "C.D.Real Sociedad"
+   ],
+   [
+    "2012/13",
+    "Club Deportivo Olimpia",
+    "C.D.Real Sociedad"
+   ],
+   [
+    "2011/12",
+    "Club Deportivo Olimpia",
+    "FC Motagua"
+   ],
+   [
+    "2010/11",
+    "Club Deportivo Olimpia",
+    "FC Motagua"
+   ],
+   [
+    "2009/10",
+    "FC Motagua",
+    "Club Deportivo Olimpia"
+   ],
+   [
+    "2008/09",
+    "Club Deportivo Olimpia",
+    "Club Deportivo Marathón"
+   ],
+   [
+    "2007/08",
+    "Club Deportivo Olimpia",
+    "Real España"
+   ],
+   [
+    "2006/07",
+    "Real España",
+    "Club Deportivo Marathón"
+   ]
+  ],
+  "gua.1": [
+   [
+    "2024/25",
+    "Municipal",
+    "Comunicaciones"
+   ],
+   [
+    "2023/24",
+    "Municipal",
+    "Antigua GFC"
+   ],
+   [
+    "2022/23",
+    "Comunicaciones",
+    "Municipal"
+   ],
+   [
+    "2021/22",
+    "Comunicaciones",
+    "Municipal"
+   ],
+   [
+    "2019/20",
+    "Comunicaciones",
+    "Municipal"
+   ],
+   [
+    "2018/19",
+    "Antigua GFC",
+    "Cobán Imperial"
+   ],
+   [
+    "2017/18",
+    "Sanarate",
+    "Cobán Imperial"
+   ],
+   [
+    "2016/17",
+    "Municipal",
+    "CD Guastatoya"
+   ],
+   [
+    "2015/16",
+    "Suchitepequez",
+    "Municipal"
+   ],
+   [
+    "2014/15",
+    "Comunicaciones",
+    "Municipal"
+   ],
+   [
+    "2013/14",
+    "Heredia",
+    "Suchitepequez"
+   ],
+   [
+    "2012/13",
+    "Comunicaciones",
+    "Heredia"
+   ],
+   [
+    "2011/12",
+    "Comunicaciones",
+    "Marquense"
+   ],
+   [
+    "2010/11",
+    "Municipal",
+    "Heredia"
+   ],
+   [
+    "2009/10",
+    "Comunicaciones",
+    "Xelajú MC"
+   ],
+   [
+    "2008/09",
+    "Municipal",
+    "Heredia"
+   ],
+   [
+    "2007/08",
+    "Comunicaciones",
+    "Municipal"
+   ],
+   [
+    "2006/07",
+    "Municipal",
+    "Petapa"
+   ]
+  ],
+  "tha.1": [
+   [
+    "2024/25",
+    "Buriram United",
+    "Bangkok United"
+   ],
+   [
+    "2023/24",
+    "Buriram United",
+    "Bangkok United"
+   ],
+   [
+    "2022/23",
+    "Buriram United",
+    "Bangkok United"
+   ],
+   [
+    "2021/22",
+    "Buriram United",
+    "BG Pathum United"
+   ],
+   [
+    "2020/21",
+    "BG Pathum United",
+    "Buriram United"
+   ],
+   [
+    "2019/20",
+    "Chiangrai United",
+    "Buriram United"
+   ],
+   [
+    "2018/19",
+    "Buriram United",
+    "Bangkok United"
+   ],
+   [
+    "2017/18",
+    "Buriram United",
+    "Muangthong United"
+   ],
+   [
+    "2016/17",
+    "Muangthong United",
+    "Bangkok United"
+   ],
+   [
+    "2015/16",
+    "Buriram United",
+    "Muangthong United"
+   ]
+  ],
+  "idn.1": [
+   [
+    "2024/25",
+    "Persib Bandung",
+    "Dewa United"
+   ],
+   [
+    "2023/24",
+    "Borneo FC",
+    "Persib Bandung"
+   ],
+   [
+    "2022/23",
+    "PSM Makassar",
+    "Persija"
+   ],
+   [
+    "2021/22",
+    "Bali United",
+    "Persib Bandung"
+   ],
+   [
+    "2019/20",
+    "Bali United",
+    "Persebaya Surabaya"
+   ],
+   [
+    "2018/19",
+    "Persija",
+    "PSM Makassar"
+   ],
+   [
+    "2017/18",
+    "Bali United",
+    "Bhayangkara Presisi"
+   ]
+  ],
+  "mys.1": [
+   [
+    "2024/25",
+    "Johor Darul Ta'zim",
+    "Selangor FC"
+   ],
+   [
+    "2023/24",
+    "Johor Darul Ta'zim",
+    "Selangor FC"
+   ],
+   [
+    "2022/23",
+    "Johor Darul Ta'zim",
+    "Terengganu FC"
+   ],
+   [
+    "2021/22",
+    "Johor Darul Ta'zim",
+    "Kedah"
+   ],
+   [
+    "2020/21",
+    "Johor Darul Ta'zim",
+    "Kedah"
+   ],
+   [
+    "2019/20",
+    "Johor Darul Ta'zim",
+    "Pahang"
+   ],
+   [
+    "2018/19",
+    "Johor Darul Ta'zim",
+    "Perak"
+   ],
+   [
+    "2017/18",
+    "Johor Darul Ta'zim",
+    "Pahang"
+   ],
+   [
+    "2016/17",
+    "Johor Darul Ta'zim",
+    "KL Felda United"
+   ],
+   [
+    "2015/16",
+    "Johor Darul Ta'zim",
+    "Pahang"
+   ]
+  ],
+  "sgp.1": [
+   [
+    "2024/25",
+    "Lion City Sailors FC",
+    "Tampines Rovers FC"
+   ],
+   [
+    "2023/24",
+    "Albirex Niigata FC",
+    "Lion City Sailors FC"
+   ],
+   [
+    "2022/23",
+    "Albirex Niigata FC",
+    "Lion City Sailors FC"
+   ],
+   [
+    "2021/22",
+    "Lion City Sailors FC",
+    "Albirex Niigata FC"
+   ],
+   [
+    "2020/21",
+    "Albirex Niigata FC",
+    "Tampines Rovers FC"
+   ],
+   [
+    "2019/20",
+    "Brunei DPMM FC",
+    "Tampines Rovers FC"
+   ],
+   [
+    "2018/19",
+    "Albirex Niigata FC",
+    "Lion City Sailors FC"
+   ],
+   [
+    "2017/18",
+    "Albirex Niigata FC",
+    "Tampines Rovers FC"
+   ],
+   [
+    "2016/17",
+    "Albirex Niigata FC",
+    "Tampines Rovers FC"
+   ],
+   [
+    "2015/16",
+    "Brunei DPMM FC",
+    "Tampines Rovers FC"
+   ]
+  ],
+  "rsa.1": [
+   [
+    "2024/25",
+    "Mamelodi Sundowns",
+    "Orlando Pirates"
+   ],
+   [
+    "2023/24",
+    "Mamelodi Sundowns",
+    "Orlando Pirates"
+   ],
+   [
+    "2022/23",
+    "Mamelodi Sundowns",
+    "Orlando Pirates"
+   ],
+   [
+    "2021/22",
+    "Mamelodi Sundowns",
+    "Cape Town City FC"
+   ],
+   [
+    "2020/21",
+    "Mamelodi Sundowns",
+    "AmaZulu"
+   ],
+   [
+    "2019/20",
+    "Mamelodi Sundowns",
+    "Kaizer Chiefs"
+   ]
+  ],
+  "nga.1": [
+   [
+    "2021/22",
+    "Rivers United FC",
+    "Plateau United"
+   ],
+   [
+    "2020/21",
+    "Akwa United",
+    "Enyimba"
+   ],
+   [
+    "2019/20",
+    "Plateau United",
+    "Rivers United FC"
+   ],
+   [
+    "2017/18",
+    "Plateau United",
+    "MFM FC"
+   ],
+   [
+    "2016/17",
+    "Rangers International",
+    "Rivers United FC"
+   ],
+   [
+    "2015/16",
+    "Enyimba",
+    "Warri Wolves"
+   ]
+  ],
+  "gha.1": [
+   [
+    "2024/25",
+    "Bibiani Gold Stars",
+    "Heart of Lions"
+   ],
+   [
+    "2023/24",
+    "Samartex",
+    "Accra Lions"
+   ],
+   [
+    "2022/23",
+    "Medeama",
+    "Aduana Stars"
+   ],
+   [
+    "2021/22",
+    "Asante Kotoko",
+    "Medeama"
+   ],
+   [
+    "2020/21",
+    "Hearts of Oak",
+    "Asante Kotoko"
+   ],
+   [
+    "2019/20",
+    "Medeama",
+    "Aduana Stars"
+   ],
+   [
+    "2018/19",
+    "Medeama",
+    "Ashanti Gold"
+   ],
+   [
+    "2017/18",
+    "Aduana Stars",
+    "WAFA"
+   ]
+  ],
+  "ken.1": [
+   [
+    "2024/25",
+    "Kenya Police",
+    "Gor Mahia"
+   ],
+   [
+    "2023/24",
+    "Gor Mahia",
+    "Tusker FC"
+   ],
+   [
+    "2022/23",
+    "Gor Mahia",
+    "Tusker FC"
+   ],
+   [
+    "2021/22",
+    "Tusker FC",
+    "Kakamega Homeboyz"
+   ],
+   [
+    "2020/21",
+    "Tusker FC",
+    "KCB"
+   ],
+   [
+    "2019/20",
+    "Gor Mahia",
+    "Kakamega Homeboyz"
+   ],
+   [
+    "2018/19",
+    "Gor Mahia",
+    "Bandari Mtwara"
+   ],
+   [
+    "2017/18",
+    "Gor Mahia",
+    "Sofapaka"
+   ]
+  ],
+  "zam.1": [
+   [
+    "2024/25",
+    "Power Dynamos",
+    "ZESCO United"
+   ],
+   [
+    "2023/24",
+    "Red Arrows",
+    "ZESCO United"
+   ],
+   [
+    "2022/23",
+    "Power Dynamos",
+    "Maestro United Zambia"
+   ],
+   [
+    "2021/22",
+    "Red Arrows",
+    "ZESCO United"
+   ],
+   [
+    "2020/21",
+    "ZESCO United",
+    "Zanaco"
+   ],
+   [
+    "2019/20",
+    "Nkana",
+    "Forest Rangers"
+   ],
+   [
+    "2018/19",
+    "ZESCO United",
+    "Nkana"
+   ],
+   [
+    "2017/18",
+    "ZESCO United",
+    "Zanaco"
+   ]
+  ],
+  "eng.w.1": [
+   [
+    "2024/25",
+    "Chelsea",
+    "Arsenal"
+   ],
+   [
+    "2023/24",
+    "Chelsea",
+    "Manchester City"
+   ],
+   [
+    "2022/23",
+    "Chelsea",
+    "Manchester United"
+   ],
+   [
+    "2021/22",
+    "Chelsea",
+    "Arsenal"
+   ],
+   [
+    "2020/21",
+    "Chelsea",
+    "Manchester City"
+   ],
+   [
+    "2019/20",
+    "Chelsea",
+    "Manchester City"
+   ],
+   [
+    "2018/19",
+    "Arsenal",
+    "Manchester City"
+   ]
+  ],
+  "esp.w.1": [
+   [
+    "2024/25",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2023/24",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2022/23",
+    "Barcelona",
+    "Real Madrid"
+   ]
+  ],
+  "eng.5": [
+   [
+    "2024/25",
+    "Barnet",
+    "York City"
+   ],
+   [
+    "2023/24",
+    "Chesterfield",
+    "Barnet"
+   ],
+   [
+    "2022/23",
+    "Wrexham",
+    "Notts County"
+   ],
+   [
+    "2021/22",
+    "Stockport County",
+    "Wrexham"
+   ],
+   [
+    "2020/21",
+    "Sutton United",
+    "Torquay United"
+   ],
+   [
+    "2019/20",
+    "Barrow",
+    "Harrogate Town"
+   ],
+   [
+    "2018/19",
+    "Leyton Orient",
+    "Solihull Moors"
+   ],
+   [
+    "2017/18",
+    "Macclesfield Town",
+    "Tranmere Rovers"
+   ],
+   [
+    "2016/17",
+    "Lincoln City",
+    "Tranmere Rovers"
+   ],
+   [
+    "2015/16",
+    "Cheltenham Town",
+    "Forest Green Rovers"
+   ],
+   [
+    "2014/15",
+    "Barnet",
+    "Bristol Rovers"
+   ],
+   [
+    "2013/14",
+    "Luton Town",
+    "Cambridge United"
+   ],
+   [
+    "2012/13",
+    "Mansfield Town",
+    "Kidderminster Harriers"
+   ],
+   [
+    "2011/12",
+    "Fleetwood Town",
+    "Wrexham"
+   ],
+   [
+    "2010/11",
+    "Crawley Town",
+    "AFC Wimbledon"
+   ],
+   [
+    "2009/10",
+    "Stevenage",
+    "Luton Town"
+   ],
+   [
+    "2008/09",
+    "Burton Albion",
+    "Cambridge United"
+   ],
+   [
+    "2007/08",
+    "Aldershot Town",
+    "Cambridge United"
+   ],
+   [
+    "2006/07",
+    "Dagenham & Redbridge",
+    "Oxford United"
+   ],
+   [
+    "2005/06",
+    "Accrington Stanley",
+    "Hereford United"
+   ],
+   [
+    "2004/05",
+    "Barnet",
+    "Hereford United"
+   ],
+   [
+    "2003/04",
+    "Chester FC",
+    "Hereford United"
+   ],
+   [
+    "2002/03",
+    "Yeovil Town",
+    "Morecambe"
+   ]
+  ],
+  "usa.nwsl": [
+   [
+    "2024/25",
+    "Orlando Pride",
+    "Washington Spirit"
+   ],
+   [
+    "2023/24",
+    "San Diego Wave FC",
+    "Portland Thorns FC"
+   ],
+   [
+    "2022/23",
+    "Seattle Reign FC",
+    "Portland Thorns FC"
+   ],
+   [
+    "2021/22",
+    "Portland Thorns FC",
+    "Seattle Reign FC"
+   ],
+   [
+    "2019/20",
+    "North Carolina Courage",
+    "Chicago Stars FC"
+   ],
+   [
+    "2018/19",
+    "North Carolina Courage",
+    "Portland Thorns FC"
+   ],
+   [
+    "2017/18",
+    "North Carolina Courage",
+    "Portland Thorns FC"
+   ],
+   [
+    "2016/17",
+    "Portland Thorns FC",
+    "Washington Spirit"
+   ],
+   [
+    "2015/16",
+    "Seattle Reign FC",
+    "Chicago Stars FC"
+   ],
+   [
+    "2014/15",
+    "Seattle Reign FC",
+    "FC Kansas City"
+   ]
+  ],
+  "zim.1": [
+   [
+    "2024/25",
+    "Simba Bhora",
+    "Platinum"
+   ],
+   [
+    "2023/24",
+    "Ngezi Platinum",
+    "Manica Diamonds F.C."
+   ],
+   [
+    "2021/22",
+    "Platinum",
+    "Chicken Inn"
+   ],
+   [
+    "2019/20",
+    "Platinum",
+    "Chicken Inn"
+   ],
+   [
+    "2018/19",
+    "Platinum",
+    "Ngezi Platinum"
+   ],
+   [
+    "2017/18",
+    "Platinum",
+    "Dynamos"
+   ]
+  ],
+  "uga.1": [
+   [
+    "2024/25",
+    "Vipers SC",
+    "NEC FC"
+   ],
+   [
+    "2023/24",
+    "SC Villa",
+    "BUL FC"
+   ],
+   [
+    "2022/23",
+    "Vipers SC",
+    "KCCA FC"
+   ],
+   [
+    "2021/22",
+    "Vipers SC",
+    "KCCA FC"
+   ],
+   [
+    "2020/21",
+    "Express FC",
+    "URA FC"
+   ],
+   [
+    "2019/20",
+    "Vipers SC",
+    "KCCA FC"
+   ],
+   [
+    "2018/19",
+    "KCCA FC",
+    "Vipers SC"
+   ],
+   [
+    "2017/18",
+    "Vipers SC",
+    "KCCA FC"
+   ],
+   [
+    "2016/17",
+    "KCCA FC",
+    "SC Villa"
+   ]
+  ],
+  "mlt.1": [
+   [
+    "2023/24",
+    "Hamrun Spartans",
+    "Floriana FC"
+   ],
+   [
+    "2022/23",
+    "Hamrun Spartans",
+    "Birkirkara"
+   ],
+   [
+    "2020/21",
+    "Hamrun Spartans",
+    "Hibernians"
+   ],
+   [
+    "2019/20",
+    "Floriana FC",
+    "Valletta"
+   ],
+   [
+    "2018/19",
+    "Valletta",
+    "Hibernians"
+   ],
+   [
+    "2017/18",
+    "Valletta",
+    "Balzan FC"
+   ],
+   [
+    "2016/17",
+    "Hibernians",
+    "Balzan FC"
+   ]
+  ],
+  "ned.3": [
+   [
+    "2024/25",
+    "Quick Boys",
+    "Rijnsburgse Boys"
+   ],
+   [
+    "2023/24",
+    "Spakenburg",
+    "De Treffers"
+   ],
+   [
+    "2022/23",
+    "VV Katwijk",
+    "Rijnsburgse Boys"
+   ],
+   [
+    "2021/22",
+    "VV Katwijk",
+    "HHC Hardenberg"
+   ],
+   [
+    "2020/21",
+    "AFC",
+    "ASWH"
+   ]
+  ],
+  "sco.3": [
+   [
+    "2024/25",
+    "Arbroath",
+    "Cove Rangers"
+   ],
+   [
+    "2023/24",
+    "Falkirk",
+    "Hamilton Academical"
+   ],
+   [
+    "2022/23",
+    "Dunfermline Athletic",
+    "Falkirk"
+   ],
+   [
+    "2021/22",
+    "Cove Rangers",
+    "Airdrieonians"
+   ],
+   [
+    "2020/21",
+    "Partick Thistle",
+    "Airdrieonians"
+   ],
+   [
+    "2019/20",
+    "Raith Rovers",
+    "Falkirk"
+   ],
+   [
+    "2018/19",
+    "Arbroath",
+    "Forfar Athletic"
+   ],
+   [
+    "2017/18",
+    "Ayr United",
+    "Raith Rovers"
+   ],
+   [
+    "2016/17",
+    "Livingston",
+    "Alloa Athletic"
+   ],
+   [
+    "2015/16",
+    "Dunfermline Athletic",
+    "Peterhead"
+   ],
+   [
+    "2014/15",
+    "Greenock Morton",
+    "Stranraer"
+   ],
+   [
+    "2013/14",
+    "Rangers",
+    "Dunfermline Athletic"
+   ],
+   [
+    "2012/13",
+    "Queen of the South",
+    "Alloa Athletic"
+   ],
+   [
+    "2011/12",
+    "Cowdenbeath",
+    "Arbroath"
+   ],
+   [
+    "2010/11",
+    "Livingston",
+    "Ayr United"
+   ],
+   [
+    "2009/10",
+    "Stirling Albion",
+    "Alloa Athletic"
+   ],
+   [
+    "2008/09",
+    "Raith Rovers",
+    "Ayr United"
+   ],
+   [
+    "2007/08",
+    "Ross County",
+    "Airdrieonians"
+   ],
+   [
+    "2006/07",
+    "Greenock Morton",
+    "Stirling Albion"
+   ],
+   [
+    "2005/06",
+    "Gretna",
+    "Greenock Morton"
+   ],
+   [
+    "2004/05",
+    "Brechin City",
+    "Stranraer"
+   ],
+   [
+    "2003/04",
+    "Airdrieonians",
+    "Hamilton Academical"
+   ],
+   [
+    "2002/03",
+    "Raith Rovers",
+    "Brechin City"
+   ],
+   [
+    "2001/02",
+    "Queen of the South",
+    "Alloa Athletic"
+   ]
+  ],
+  "sco.4": [
+   [
+    "2024/25",
+    "Peterhead",
+    "East Fife"
+   ],
+   [
+    "2023/24",
+    "Stenhousemuir",
+    "Peterhead"
+   ],
+   [
+    "2022/23",
+    "Stirling Albion",
+    "Dumbarton"
+   ],
+   [
+    "2021/22",
+    "Kelty Hearts",
+    "Forfar Athletic"
+   ],
+   [
+    "2020/21",
+    "Queen's Park",
+    "Edinburgh City"
+   ],
+   [
+    "2019/20",
+    "Cove Rangers",
+    "Edinburgh City"
+   ],
+   [
+    "2018/19",
+    "Peterhead",
+    "Clyde"
+   ],
+   [
+    "2017/18",
+    "Montrose",
+    "Peterhead"
+   ],
+   [
+    "2016/17",
+    "Arbroath",
+    "Forfar Athletic"
+   ],
+   [
+    "2015/16",
+    "East Fife",
+    "Elgin City"
+   ],
+   [
+    "2014/15",
+    "Albion Rovers",
+    "Queen's Park"
+   ],
+   [
+    "2013/14",
+    "Peterhead",
+    "Annan Athletic"
+   ],
+   [
+    "2012/13",
+    "Rangers",
+    "Peterhead"
+   ],
+   [
+    "2011/12",
+    "Alloa Athletic",
+    "Queen's Park"
+   ],
+   [
+    "2010/11",
+    "Arbroath",
+    "Albion Rovers"
+   ],
+   [
+    "2009/10",
+    "Livingston",
+    "Forfar Athletic"
+   ],
+   [
+    "2008/09",
+    "Dumbarton",
+    "Cowdenbeath"
+   ],
+   [
+    "2007/08",
+    "East Fife",
+    "Stranraer"
+   ],
+   [
+    "2006/07",
+    "Berwick Rangers",
+    "Arbroath"
+   ],
+   [
+    "2005/06",
+    "Cowdenbeath",
+    "Berwick Rangers"
+   ],
+   [
+    "2004/05",
+    "Gretna",
+    "Peterhead"
+   ],
+   [
+    "2003/04",
+    "Stranraer",
+    "Stirling Albion"
+   ],
+   [
+    "2002/03",
+    "Greenock Morton",
+    "East Fife"
+   ],
+   [
+    "2001/02",
+    "Brechin City",
+    "Dumbarton"
+   ]
+  ],
+  "fra.w.1": [
+   [
+    "2024/25",
+    "OL Lyonnes",
+    "Paris Saint-Germain"
+   ],
+   [
+    "2023/24",
+    "OL Lyonnes",
+    "Paris Saint-Germain"
+   ],
+   [
+    "2022/23",
+    "OL Lyonnes",
+    "Paris Saint-Germain"
+   ]
+  ],
+  "ned.w.1": [
+   [
+    "2024/25",
+    "FC Twente",
+    "PSV Eindhoven"
+   ],
+   [
+    "2023/24",
+    "FC Twente",
+    "Ajax Amsterdam"
+   ]
+  ],
+  "aus.w.1": [
+   [
+    "2024/25",
+    "Melbourne City",
+    "Melbourne Victory "
+   ],
+   [
+    "2023/24",
+    "Melbourne City",
+    "Sydney FC "
+   ],
+   [
+    "2022/23",
+    "Sydney FC ",
+    "Western United"
+   ],
+   [
+    "2021/22",
+    "Sydney FC ",
+    "Melbourne City"
+   ],
+   [
+    "2020/21",
+    "Sydney FC ",
+    "Brisbane Roar"
+   ],
+   [
+    "2019/20",
+    "Melbourne City",
+    "Melbourne Victory "
+   ]
+  ],
+  "arg.3": [
+   [
+    "2024/25",
+    "Colegiales",
+    "Deportivo Armenio"
+   ],
+   [
+    "2023/24",
+    "Talleres de Remedios",
+    "San Miguel"
+   ],
+   [
+    "2022/23",
+    "Deportivo Armenio",
+    "Colegiales"
+   ],
+   [
+    "2021/22",
+    "Flandria",
+    "Colegiales"
+   ],
+   [
+    "2018/19",
+    "Barracas Central",
+    "Atlanta"
+   ],
+   [
+    "2017/18",
+    "Platense",
+    "Estudiantes (Buenos Aires)"
+   ],
+   [
+    "2015/16",
+    "Brown de Adrogué",
+    "Estudiantes (Buenos Aires)"
+   ],
+   [
+    "2013/14",
+    "Nueva Chicago",
+    "Temperley"
+   ],
+   [
+    "2012/13",
+    "Villa San Carlos",
+    "Platense"
+   ],
+   [
+    "2011/12",
+    "Sarmiento (Junín)",
+    "Colegiales"
+   ],
+   [
+    "2010/11",
+    "Atlanta",
+    "Estudiantes de Buenos Aires"
+   ],
+   [
+    "2009/10",
+    "Almirante Brown",
+    "Sarmiento (Junín)"
+   ],
+   [
+    "2008/09",
+    "Sportivo Italiano",
+    "Nueva Chicago"
+   ]
+  ],
+  "arg.4": [
+   [
+    "2024/25",
+    "Real Pilar",
+    "Deportivo Español"
+   ],
+   [
+    "2023/24",
+    "Excursionistas",
+    "San Martín (Burzaco)"
+   ],
+   [
+    "2022/23",
+    "Argentino de Merlo",
+    "Deportivo Español"
+   ],
+   [
+    "2021/22",
+    "Berazategui",
+    "Ituzaingó"
+   ],
+   [
+    "2018/19",
+    "Argentino de Quilmes",
+    "Deportivo Armenio"
+   ],
+   [
+    "2017/18",
+    "Defensores Unidos",
+    "Central Córdoba (Rosario)"
+   ],
+   [
+    "2015/16",
+    "San Telmo",
+    "Talleres de Remedios"
+   ],
+   [
+    "2013/14",
+    "Luján",
+    "Cambaceres"
+   ],
+   [
+    "2012/13",
+    "FC Urquiza",
+    "Laferrere"
+   ],
+   [
+    "2011/12",
+    "Villa Dálmine",
+    "FC Urquiza"
+   ],
+   [
+    "2010/11",
+    "Lamadrid",
+    "Argentino de Merlo"
+   ],
+   [
+    "2009/10",
+    "Barracas Central",
+    "Excursionistas"
+   ],
+   [
+    "2008/09",
+    "Villa San Carlos",
+    "Berazategui"
+   ]
+  ],
+  "slv.1": [
+   [
+    "2024/25",
+    "Águila",
+    "Luis Ángel Firpo"
+   ],
+   [
+    "2023/24",
+    "Alianza FC",
+    "Luis Ángel Firpo"
+   ],
+   [
+    "2022/23",
+    "Águila",
+    "Alianza FC"
+   ],
+   [
+    "2019/20",
+    "Alianza FC",
+    "CD FAS"
+   ],
+   [
+    "2018/19",
+    "Alianza FC",
+    "Santa Tecla"
+   ],
+   [
+    "2017/18",
+    "Alianza FC",
+    "Santa Tecla"
+   ],
+   [
+    "2016/17",
+    "CD Sonsonate",
+    "Águila"
+   ],
+   [
+    "2015/16",
+    "Isidro Metapán",
+    "Águila"
+   ],
+   [
+    "2014/15",
+    "Santa Tecla",
+    "CD FAS"
+   ],
+   [
+    "2013/14",
+    "Atletico Marte",
+    "Juventud Independiente"
+   ],
+   [
+    "2012/13",
+    "CD FAS",
+    "Isidro Metapán"
+   ],
+   [
+    "2011/12",
+    "Isidro Metapán",
+    "CD FAS"
+   ],
+   [
+    "2010/11",
+    "Alianza FC",
+    "Isidro Metapán"
+   ],
+   [
+    "2009/10",
+    "CD FAS",
+    "Águila"
+   ],
+   [
+    "2008/09",
+    "Águila",
+    "Isidro Metapán"
+   ],
+   [
+    "2007/08",
+    "CD Municipal Limeño",
+    "CD FAS"
+   ],
+   [
+    "2006/07",
+    "CD FAS",
+    "Águila"
+   ]
+  ],
+  "rsa.2": [
+   [
+    "2024/25",
+    "Durban City",
+    "Orbit College"
+   ],
+   [
+    "2023/24",
+    "Magesi FC",
+    "University of Pretoria"
+   ],
+   [
+    "2022/23",
+    "Polokwane City FC",
+    "Cape Town Spurs FC"
+   ],
+   [
+    "2021/22",
+    "Richards Bay FC",
+    "University of Pretoria"
+   ],
+   [
+    "2020/21",
+    "Royal AM",
+    "Sekhukhune United FC"
+   ],
+   [
+    "2019/20",
+    "Moroka Swallows",
+    "Cape Town Spurs FC"
+   ],
+   [
+    "2018/19",
+    "Stellenbosch",
+    "Royal Eagles"
+   ],
+   [
+    "2017/18",
+    "Highlands Park",
+    "Black Leopards"
+   ],
+   [
+    "2016/17",
+    "Thanda Royal Zulu",
+    "Black Leopards"
+   ]
+  ],
+  "fifa.worldq.conmebol": [
+   [
+    "2023/24",
+    "Argentina",
+    "Ecuador"
+   ],
+   [
+    "2020/21",
+    "Brazil",
+    "Argentina"
+   ]
+  ],
+  "fifa.worldq.concacaf": [
+   [
+    "2020/21",
+    "Mexico",
+    "Canada"
+   ]
+  ],
+  "arg.5": [
+   [
+    "2023/24",
+    "Centro Español",
+    "Argentino (Rosario)"
+   ],
+   [
+    "2022/23",
+    "Yupanqui",
+    "Lugano"
+   ],
+   [
+    "2021/22",
+    "Liniers",
+    "Cambaceres"
+   ]
+  ]
+ }
+}
