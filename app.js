@@ -1661,6 +1661,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ${tr('ဟိုက်လိုက် ဗီဒီယိုများ', 'Highlight videos')}</h2><p class="hl-note">${tr('ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ', 'If a video will not play, try a VPN')}</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "5DjPAucW8uI", title: "Inter Lazio 1-2 Extended Highlights | Supercoppa Italiana Final", channel: "Goal Storm Goals", date: "Dec 22, 2026" },
 { id: "Bok8A8zRau0", title: "Chelsea 0-2 Aston Villa | HIGHLIGHTS | Premier League 2026/27", channel: "Chelsea Football Club", date: "Dec 21, 2026" },
 { id: "Y4707hCQ3as", title: "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 20, 2026" },
 { id: "GMQVzvfaQkw", title: "Points Shared In Four-Goal Thriller | ATALANTA-NAPOLI | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 20, 2026" },
@@ -1690,7 +1691,6 @@ async function renderHighlights() {
 { id: "tGEOYB4YY2s", title: "PALACE DEFEAT UNITED 🦅 | Crystal Palace 2-1 Manchester United | Premier League Highlights", channel: "Crystal Palace FC", date: "Dec 13, 2026" },
 { id: "Aw18JRIHk30", title: "Kofane & Moreira send Bayer second! | WERDER BREMEN - BAYER LEVERKUSEN | HL | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
 { id: "LoYdn68O2Vc", title: "HLOZEK Strikes Twice To Stun Bayern! | HOFFENHEIM - FC BAYERN | Highlights | MD 13 – Bundesliga", channel: "Bundesliga", date: "Dec 13, 2026" },
-{ id: "uwP_SngAgT4", title: "ODEGAARD, HAVERTZ & BRUNO SEND US SIX POINTS CLEAR | HIGHLIGHTS | Arsenal vs Bournemouth (4-1) | PL", channel: "Arsenal", date: "Dec 13, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
