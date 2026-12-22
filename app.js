@@ -1667,7 +1667,7 @@ async function renderHighlights() {
 { id: "q8cYJ7AG1v8", title: "Arsenal 3-2 Man Utd | Highlights", channel: "Manchester United", date: "Dec 20, 2026" },
 { id: "4YJIo8-_ikU", title: "CELTA 0 - 2 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 20, 2026" },
 { id: "dnrP90hkw84", title: "FC BARCELONA 3 vs 0 REAL SOCIEDAD | LALIGA 2026/27 MD17", channel: "FC Barcelona", date: "Dec 19, 2026" },
-{ id: "DRkPbLWzwuU", title: "Saint Pierre Milizac vs PSG 0-6 Highlights | Coupe de France 2026/27", channel: "Cric7 Cool", date: "Dec 19, 2026" },
+{ id: "8KjY0XMO2aw", title: "Saint Pierre Milizac 0-6 PSG | HIGHLIGHTS | Coupe de France 2026/27", channel: "PSG - Paris Saint-Germain", date: "Dec 19, 2026" },
 { id: "Ra8aiwdMw6A", title: "Juve Strikers Sink Roma | ROMA-JUVENTUS | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 19, 2026" },
 { id: "x-60PtVXA_U", title: "Nkunku stars as Leipzig knock Dortmund off top spot! | RB LEIPZIG - BORUSSIA DORTMUND | Highlights", channel: "Bundesliga", date: "Dec 19, 2026" },
 { id: "4k06BmzjORg", title: "Liverpool 2-1 Tottenham | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 19, 2026" },
