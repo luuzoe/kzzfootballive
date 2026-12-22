@@ -1093,17 +1093,17 @@
    },
    {
     "rank": 2,
-    "player": "Chiquinho",
-    "team": "အဲလ်ဗာကာ",
-    "assists": 6,
-    "pid": "321359"
-   },
-   {
-    "rank": 3,
     "player": "Näis Djouahra",
     "team": "အာရူကာ",
     "assists": 6,
     "pid": "281113"
+   },
+   {
+    "rank": 3,
+    "player": "Chiquinho",
+    "team": "အဲလ်ဗာကာ",
+    "assists": 6,
+    "pid": "321359"
    },
    {
     "rank": 4,
@@ -1114,38 +1114,38 @@
    },
    {
     "rank": 5,
-    "player": "Andreas Schjelderup",
-    "team": "ဘန်ဖီကာ",
-    "assists": 5,
-    "pid": "313415"
-   },
-   {
-    "rank": 6,
     "player": "Gabri Veiga",
     "team": "ပေါ်တို",
     "assists": 5,
     "pid": "307381"
    },
    {
+    "rank": 6,
+    "player": "Andreas Schjelderup",
+    "team": "ဘန်ဖီကာ",
+    "assists": 5,
+    "pid": "313415"
+   },
+   {
     "rank": 7,
-    "player": "Claudio Echeverri",
+    "player": "Gianluca Prestianni",
     "team": "ဘန်ဖီကာ",
     "assists": 4,
-    "pid": "361355"
+    "pid": "339191"
    },
    {
     "rank": 8,
-    "player": "Mathias De Amorim",
-    "team": "ဖာမလီကောင်",
+    "player": "Murilo",
+    "team": "ဂီလ်ဗီဆင်တေး",
     "assists": 4,
-    "pid": "368008"
+    "pid": "172285"
    },
    {
     "rank": 9,
-    "player": "Clément Lenglet",
-    "team": "ဘန်ဖီကာ",
+    "player": "Iván Fresneda",
+    "team": "စပေါ်တင်း",
     "assists": 4,
-    "pid": "193917"
+    "pid": "333209"
    },
    {
     "rank": 10,
