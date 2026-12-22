@@ -1088,71 +1088,71 @@
     "rank": 1,
     "player": "Pepê",
     "team": "ပေါ်တို",
-    "assists": 7,
+    "assists": 8,
     "pid": "256909"
    },
    {
     "rank": 2,
-    "player": "Näis Djouahra",
-    "team": "အာရူကာ",
-    "assists": 6,
-    "pid": "281113"
-   },
-   {
-    "rank": 3,
     "player": "Chiquinho",
     "team": "အဲလ်ဗာကာ",
     "assists": 6,
     "pid": "321359"
    },
    {
+    "rank": 3,
+    "player": "Näis Djouahra",
+    "team": "အာရူကာ",
+    "assists": 6,
+    "pid": "281113"
+   },
+   {
     "rank": 4,
+    "player": "Vangelis Pavlidis",
+    "team": "ဘန်ဖီကာ",
+    "assists": 5,
+    "pid": "220819"
+   },
+   {
+    "rank": 5,
     "player": "Andreas Schjelderup",
     "team": "ဘန်ဖီကာ",
     "assists": 5,
     "pid": "313415"
    },
    {
-    "rank": 5,
-    "player": "Gianluca Prestianni",
-    "team": "ဘန်ဖီကာ",
-    "assists": 4,
-    "pid": "339191"
-   },
-   {
     "rank": 6,
-    "player": "Vangelis Pavlidis",
-    "team": "ဘန်ဖီကာ",
-    "assists": 4,
-    "pid": "220819"
+    "player": "Gabri Veiga",
+    "team": "ပေါ်တို",
+    "assists": 5,
+    "pid": "307381"
    },
    {
     "rank": 7,
-    "player": "Murilo",
-    "team": "ဂီလ်ဗီဆင်တေး",
+    "player": "Claudio Echeverri",
+    "team": "ဘန်ဖီကာ",
     "assists": 4,
-    "pid": "172285"
+    "pid": "361355"
    },
    {
     "rank": 8,
-    "player": "Iván Fresneda",
-    "team": "စပေါ်တင်း",
+    "player": "Mathias De Amorim",
+    "team": "ဖာမလီကောင်",
     "assists": 4,
-    "pid": "333209"
+    "pid": "368008"
    },
    {
     "rank": 9,
+    "player": "Clément Lenglet",
+    "team": "ဘန်ဖီကာ",
+    "assists": 4,
+    "pid": "193917"
+   },
+   {
+    "rank": 10,
     "player": "Cihan Kahraman",
     "team": "ဗီဆူး",
     "assists": 4,
     "pid": "233987"
-   },
-   {
-    "rank": 10,
-    "player": "Gabri Veiga",
-    "team": "ပေါ်တို",
-    "assists": 4,
-    "pid": "307381"
    }
   ],
   "uefa.champions": [
