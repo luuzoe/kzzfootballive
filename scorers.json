@@ -487,22 +487,22 @@
     "rank": 8,
     "player": "Pau Víctor",
     "team": "ဘရာဂါ",
-    "goals": 7,
+    "goals": 6,
     "pid": "303808"
    },
    {
     "rank": 9,
-    "player": "André Clóvis",
-    "team": "ဗီဆူး",
-    "goals": 6,
-    "pid": "270648"
-   },
-   {
-    "rank": 10,
     "player": "Leandro Antonetti",
     "team": "အက်စ်ထရီလာ",
     "goals": 6,
     "pid": "332252"
+   },
+   {
+    "rank": 10,
+    "player": "Dawda Camara",
+    "team": "အဲလ်ဗာကာ",
+    "goals": 6,
+    "pid": "329667"
    }
   ],
   "uefa.champions": [
@@ -1014,73 +1014,73 @@
   "ned.1": [
    {
     "rank": 1,
-    "player": "Sondre Ørjasaeter",
-    "team": "ထွမ်တေး",
-    "assists": 9,
-    "pid": "379956"
-   },
-   {
-    "rank": 2,
     "player": "Oscar Gloukh",
     "team": "အေဂျက်စ်",
     "assists": 9,
     "pid": "325609"
    },
    {
-    "rank": 3,
-    "player": "Levi Smans",
-    "team": "ဟီရန်ဗိန်း",
-    "assists": 7,
-    "pid": "324739"
+    "rank": 2,
+    "player": "Sondre Ørjasaeter",
+    "team": "ထွမ်တေး",
+    "assists": 9,
+    "pid": "379956"
    },
    {
-    "rank": 4,
+    "rank": 3,
     "player": "Irakli Yegoian",
     "team": "အက်ဆဲလ်ရှာ",
     "assists": 7,
     "pid": "343207"
    },
    {
-    "rank": 5,
+    "rank": 4,
     "player": "Givairo Read",
     "team": "ဖီယင်နော့",
-    "assists": 7,
+    "assists": 6,
     "pid": "337084"
    },
    {
-    "rank": 6,
-    "player": "Esmir Bajraktarevic",
-    "team": "ပီအက်စ်ဗီ",
+    "rank": 5,
+    "player": "Levi Smans",
+    "team": "ဟီရန်ဗိန်း",
     "assists": 6,
-    "pid": "325410"
+    "pid": "324739"
+   },
+   {
+    "rank": 6,
+    "player": "Thom Van Bergen",
+    "team": "ဂရိုနင်ဂန်",
+    "assists": 5,
+    "pid": "351290"
    },
    {
     "rank": 7,
-    "player": "Patrick Brouwer",
-    "team": "တဲလ်စတာ",
-    "assists": 6,
-    "pid": "306445"
+    "player": "Jacob Trenskow",
+    "team": "ဟီရန်ဗိန်း",
+    "assists": 5,
+    "pid": "308051"
    },
    {
     "rank": 8,
-    "player": "Ruben Van Bommel",
-    "team": "ပီအက်စ်ဗီ",
-    "assists": 6,
-    "pid": "340252"
+    "player": "Rafik El Arguioui",
+    "team": "ကမ်ဘူး",
+    "assists": 5,
+    "pid": "337056"
    },
    {
     "rank": 9,
-    "player": "Younes Taha",
-    "team": "ထွမ်တေး",
+    "player": "Mathis Suray",
+    "team": "ဂိုးအဟက်အီးဂဲလ်",
     "assists": 5,
-    "pid": "324583"
+    "pid": "308091"
    },
    {
     "rank": 10,
-    "player": "Evan Rottier",
-    "team": "ဒန်ဟက်",
+    "player": "Mateo Chávez",
+    "team": "အဲဇက်အယ်လ်ခ်မား",
     "assists": 5,
-    "pid": "304576"
+    "pid": "379193"
    }
   ],
   "por.1": [
