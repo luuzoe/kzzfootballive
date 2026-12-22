@@ -438,7 +438,7 @@
     "rank": 1,
     "player": "Vangelis Pavlidis",
     "team": "ဘန်ဖီကာ",
-    "goals": 16,
+    "goals": 18,
     "pid": "220819"
    },
    {
@@ -450,52 +450,52 @@
    },
    {
     "rank": 3,
-    "player": "Barbero",
-    "team": "အာရူကာ",
-    "goals": 8,
-    "pid": "5334947"
-   },
-   {
-    "rank": 4,
     "player": "Gianluca Prestianni",
     "team": "ဘန်ဖီကာ",
     "goals": 8,
     "pid": "339191"
    },
    {
+    "rank": 4,
+    "player": "Borja Sainz",
+    "team": "ပေါ်တို",
+    "goals": 8,
+    "pid": "292268"
+   },
+   {
     "rank": 5,
+    "player": "Barbero",
+    "team": "အာရူကာ",
+    "goals": 8,
+    "pid": "5334947"
+   },
+   {
+    "rank": 6,
     "player": "Georgios Koutsias",
     "team": "ဖာမလီကောင်",
     "goals": 8,
     "pid": "304317"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Gabri Veiga",
     "team": "ပေါ်တို",
     "goals": 7,
     "pid": "307381"
    },
    {
-    "rank": 7,
-    "player": "Borja Sainz",
-    "team": "ပေါ်တို",
-    "goals": 7,
-    "pid": "292268"
-   },
-   {
     "rank": 8,
-    "player": "Leandro Antonetti",
-    "team": "အက်စ်ထရီလာ",
-    "goals": 6,
-    "pid": "332252"
-   },
-   {
-    "rank": 9,
     "player": "Pau Víctor",
     "team": "ဘရာဂါ",
     "goals": 6,
     "pid": "303808"
+   },
+   {
+    "rank": 9,
+    "player": "Leandro Antonetti",
+    "team": "အက်စ်ထရီလာ",
+    "goals": 6,
+    "pid": "332252"
    },
    {
     "rank": 10,
