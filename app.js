@@ -1661,7 +1661,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ${tr('ဟိုက်လိုက် ဗီဒီယိုများ', 'Highlight videos')}</h2><p class="hl-note">${tr('ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ', 'If a video will not play, try a VPN')}</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "y-M5ZV1b3ec", title: "Lazio End Trophy Drought! | INTER-LAZIO | HIGHLIGHTS | EA SPORTS FC SUPERCUP 2026/27", channel: "Serie A", date: "Dec 22, 2026" },
+{ id: "_sA3AZMIEBE", title: "INTER FALL TO LAZIO AT SAN SIRO IN SUPERCOPPA FINAL | INTER 1-2 LAZIO | HIGHLIGHTS", channel: "Inter", date: "Dec 22, 2026" },
 { id: "Bok8A8zRau0", title: "Chelsea 0-2 Aston Villa | HIGHLIGHTS | Premier League 2026/27", channel: "Chelsea Football Club", date: "Dec 21, 2026" },
 { id: "Y4707hCQ3as", title: "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 20, 2026" },
 { id: "GMQVzvfaQkw", title: "Points Shared In Four-Goal Thriller | ATALANTA-NAPOLI | HIGHLIGHTS | Serie A 2026/27", channel: "Serie A", date: "Dec 20, 2026" },

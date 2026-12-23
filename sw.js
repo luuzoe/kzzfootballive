@@ -3,11 +3,11 @@
    (fresh online, last saved data offline). Static assets: stale-while-revalidate.
    ESPN/Sofascore API GETs: network-first, cache fallback, so live scores stay
    fresh online and the last fetched data shows offline. Navigation: network-first. */
-const CACHE = 'kzz-v829';
+const CACHE = 'kzz-v830';
 /* Perf 2026-12-21: precache was 1.64MB (squads/analyses/player-photos
    alone ~685KB) competing with first paint. Shell + small JSON only;
    big JSONs are still runtime-cached network-first on first use. */
-const STATICS = ['./', './index.html', './app.js?v=825', './styles.css?v=796', './manifest.json',
+const STATICS = ['./', './index.html', './app.js?v=826', './styles.css?v=797', './manifest.json',
   './icon-192.png', './favicon.ico',
   './teams_mm.json', './team_info.json', './news.json', './transfers.json',
   './predictions.json', './scorers.json', './previews.json'];
