@@ -8394,6 +8394,1623 @@
     "Liniers",
     "Cambaceres"
    ]
+  ],
+  "eng.fa": [
+   [
+    "2025/26",
+    "Manchester City",
+    "Chelsea"
+   ],
+   [
+    "2024/25",
+    "Crystal Palace",
+    "Manchester City"
+   ],
+   [
+    "2023/24",
+    "Manchester United",
+    "Manchester City"
+   ],
+   [
+    "2022/23",
+    "Manchester City",
+    "Manchester United"
+   ],
+   [
+    "2021/22",
+    "Liverpool",
+    "Chelsea"
+   ],
+   [
+    "2020/21",
+    "Leicester City",
+    "Chelsea"
+   ],
+   [
+    "2019/20",
+    "Arsenal",
+    "Chelsea"
+   ],
+   [
+    "2018/19",
+    "Manchester City",
+    "Watford"
+   ],
+   [
+    "2017/18",
+    "Chelsea",
+    "Manchester United"
+   ],
+   [
+    "2016/17",
+    "Arsenal",
+    "Chelsea"
+   ],
+   [
+    "2015/16",
+    "Manchester United",
+    "Crystal Palace"
+   ],
+   [
+    "2014/15",
+    "Arsenal",
+    "Aston Villa"
+   ],
+   [
+    "2013/14",
+    "Arsenal",
+    "Hull City"
+   ],
+   [
+    "2012/13",
+    "Wigan Athletic",
+    "Manchester City"
+   ],
+   [
+    "2011/12",
+    "Chelsea",
+    "Liverpool"
+   ],
+   [
+    "2010/11",
+    "Manchester City",
+    "Stoke City"
+   ],
+   [
+    "2009/10",
+    "Chelsea",
+    "Portsmouth"
+   ],
+   [
+    "2008/09",
+    "Chelsea",
+    "Everton"
+   ],
+   [
+    "2007/08",
+    "Portsmouth",
+    "Cardiff City"
+   ]
+  ],
+  "eng.league_cup": [
+   [
+    "2025/26",
+    "Manchester City",
+    "Arsenal"
+   ],
+   [
+    "2024/25",
+    "Newcastle United",
+    "Liverpool"
+   ],
+   [
+    "2023/24",
+    "Liverpool",
+    "Chelsea"
+   ],
+   [
+    "2022/23",
+    "Manchester United",
+    "Newcastle United"
+   ],
+   [
+    "2021/22",
+    "Liverpool",
+    "Chelsea"
+   ],
+   [
+    "2019/20",
+    "Manchester City",
+    "Aston Villa"
+   ],
+   [
+    "2018/19",
+    "Manchester City",
+    "Chelsea"
+   ],
+   [
+    "2017/18",
+    "Manchester City",
+    "Arsenal"
+   ],
+   [
+    "2015/16",
+    "Manchester City",
+    "Liverpool"
+   ],
+   [
+    "2012/13",
+    "Swansea City",
+    "Bradford City"
+   ],
+   [
+    "2010/11",
+    "Birmingham City",
+    "Arsenal"
+   ],
+   [
+    "2009/10",
+    "Manchester United",
+    "Aston Villa"
+   ],
+   [
+    "2007/08",
+    "Tottenham Hotspur",
+    "Chelsea"
+   ]
+  ],
+  "eng.trophy": [
+   [
+    "2025/26",
+    "Luton Town",
+    "Stockport County"
+   ],
+   [
+    "2024/25",
+    "Peterborough United",
+    "Birmingham City"
+   ],
+   [
+    "2021/22",
+    "Rotherham United",
+    "Sutton United"
+   ],
+   [
+    "2020/21",
+    "Sunderland",
+    "Tranmere Rovers"
+   ],
+   [
+    "2019/20",
+    "Salford City",
+    "Portsmouth"
+   ],
+   [
+    "2018/19",
+    "Portsmouth",
+    "Sunderland"
+   ],
+   [
+    "2017/18",
+    "Lincoln City",
+    "Shrewsbury Town"
+   ],
+   [
+    "2016/17",
+    "Coventry City",
+    "Oxford United"
+   ],
+   [
+    "2015/16",
+    "Barnsley",
+    "Oxford United"
+   ]
+  ],
+  "eng.w.fa": [
+   [
+    "2025/26",
+    "Manchester City",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "2024/25",
+    "Chelsea",
+    "Manchester United"
+   ],
+   [
+    "2023/24",
+    "Manchester United",
+    "Tottenham Hotspur"
+   ],
+   [
+    "2022/23",
+    "Chelsea",
+    "Manchester United"
+   ],
+   [
+    "2021/22",
+    "Chelsea",
+    "Manchester City"
+   ],
+   [
+    "2020/21",
+    "Chelsea",
+    "Arsenal"
+   ]
+  ],
+  "esp.copa_del_rey": [
+   [
+    "2025/26",
+    "Real Sociedad",
+    "Atlético Madrid"
+   ],
+   [
+    "2024/25",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2023/24",
+    "Athletic Club",
+    "Mallorca"
+   ],
+   [
+    "2021/22",
+    "Real Betis",
+    "Valencia"
+   ],
+   [
+    "2020/21",
+    "Barcelona",
+    "Athletic Club"
+   ],
+   [
+    "2017/18",
+    "Barcelona",
+    "Sevilla"
+   ],
+   [
+    "2016/17",
+    "Barcelona",
+    "Alavés"
+   ],
+   [
+    "2015/16",
+    "Barcelona",
+    "Sevilla"
+   ],
+   [
+    "2014/15",
+    "Barcelona",
+    "Athletic Club"
+   ],
+   [
+    "2013/14",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "2010/11",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "2007/08",
+    "Valencia",
+    "Getafe"
+   ],
+   [
+    "2006/07",
+    "Sevilla",
+    "Getafe"
+   ]
+  ],
+  "esp.super_cup": [
+   [
+    "2025/26",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2024/25",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2023/24",
+    "Real Madrid",
+    "Barcelona"
+   ],
+   [
+    "2022/23",
+    "Barcelona",
+    "Real Madrid"
+   ],
+   [
+    "2021/22",
+    "Real Madrid",
+    "Athletic Club"
+   ],
+   [
+    "2020/21",
+    "Athletic Club",
+    "Barcelona"
+   ]
+  ],
+  "ita.coppa_italia": [
+   [
+    "2025/26",
+    "Internazionale",
+    "Lazio"
+   ],
+   [
+    "2024/25",
+    "Bologna",
+    "AC Milan"
+   ],
+   [
+    "2022/23",
+    "Internazionale",
+    "Fiorentina"
+   ],
+   [
+    "2021/22",
+    "Internazionale",
+    "Juventus"
+   ],
+   [
+    "2019/20",
+    "Napoli",
+    "Juventus"
+   ],
+   [
+    "2018/19",
+    "Lazio",
+    "Atalanta"
+   ],
+   [
+    "2017/18",
+    "Juventus",
+    "AC Milan"
+   ],
+   [
+    "2016/17",
+    "Juventus",
+    "Lazio"
+   ],
+   [
+    "2013/14",
+    "Napoli",
+    "Fiorentina"
+   ],
+   [
+    "2012/13",
+    "Lazio",
+    "AS Roma"
+   ],
+   [
+    "2011/12",
+    "Napoli",
+    "Juventus"
+   ],
+   [
+    "2010/11",
+    "Internazionale",
+    "Palermo"
+   ],
+   [
+    "2009/10",
+    "Internazionale",
+    "AS Roma"
+   ],
+   [
+    "2007/08",
+    "AS Roma",
+    "Internazionale"
+   ]
+  ],
+  "ita.super_cup": [
+   [
+    "2025/26",
+    "Napoli",
+    "Bologna"
+   ],
+   [
+    "2024/25",
+    "AC Milan",
+    "Internazionale"
+   ],
+   [
+    "2023/24",
+    "Internazionale",
+    "Napoli"
+   ]
+  ],
+  "ger.dfb_pokal": [
+   [
+    "2025/26",
+    "Bayern Munich",
+    "VfB Stuttgart"
+   ],
+   [
+    "2024/25",
+    "VfB Stuttgart",
+    "Arminia Bielefeld"
+   ],
+   [
+    "2023/24",
+    "Bayer Leverkusen",
+    "Kaiserslautern"
+   ],
+   [
+    "2022/23",
+    "RB Leipzig",
+    "Eintracht Frankfurt"
+   ],
+   [
+    "2021/22",
+    "RB Leipzig",
+    "SC Freiburg"
+   ],
+   [
+    "2020/21",
+    "Borussia Dortmund",
+    "RB Leipzig"
+   ],
+   [
+    "2019/20",
+    "Bayern Munich",
+    "Bayer Leverkusen"
+   ],
+   [
+    "2018/19",
+    "Bayern Munich",
+    "RB Leipzig"
+   ],
+   [
+    "2017/18",
+    "Eintracht Frankfurt",
+    "Bayern Munich"
+   ],
+   [
+    "2016/17",
+    "Borussia Dortmund",
+    "Eintracht Frankfurt"
+   ],
+   [
+    "2015/16",
+    "Bayern Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "2014/15",
+    "VfL Wolfsburg",
+    "Borussia Dortmund"
+   ],
+   [
+    "2013/14",
+    "Bayern Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "2012/13",
+    "Bayern Munich",
+    "VfB Stuttgart"
+   ],
+   [
+    "2011/12",
+    "Borussia Dortmund",
+    "Bayern Munich"
+   ],
+   [
+    "2010/11",
+    "Schalke 04",
+    "MSV Duisburg"
+   ],
+   [
+    "2009/10",
+    "Bayern Munich",
+    "Werder Bremen"
+   ],
+   [
+    "2008/09",
+    "Werder Bremen",
+    "Bayer Leverkusen"
+   ],
+   [
+    "2007/08",
+    "Bayern Munich",
+    "Borussia Dortmund"
+   ],
+   [
+    "2006/07",
+    "1. FC Nürnberg",
+    "VfB Stuttgart"
+   ]
+  ],
+  "fra.coupe_de_france": [
+   [
+    "2025/26",
+    "Lens",
+    "Nice"
+   ],
+   [
+    "2024/25",
+    "Paris Saint-Germain",
+    "Stade de Reims"
+   ],
+   [
+    "2023/24",
+    "Paris Saint-Germain",
+    "Lyon"
+   ],
+   [
+    "2022/23",
+    "Toulouse",
+    "Nantes"
+   ],
+   [
+    "2021/22",
+    "Nantes",
+    "Nice"
+   ],
+   [
+    "2020/21",
+    "Paris Saint-Germain",
+    "AS Monaco"
+   ],
+   [
+    "2017/18",
+    "Paris Saint-Germain",
+    "Les Herbiers"
+   ],
+   [
+    "2016/17",
+    "Paris Saint-Germain",
+    "Angers"
+   ],
+   [
+    "2015/16",
+    "Paris Saint-Germain",
+    "Marseille"
+   ],
+   [
+    "2014/15",
+    "Paris Saint-Germain",
+    "AJ Auxerre"
+   ],
+   [
+    "2013/14",
+    "Guingamp",
+    "Stade Rennais"
+   ],
+   [
+    "2012/13",
+    "Bordeaux",
+    "Evian Thonon Gaillard"
+   ],
+   [
+    "2011/12",
+    "Lyon",
+    "US Quevilly"
+   ],
+   [
+    "2010/11",
+    "Lille",
+    "Paris Saint-Germain"
+   ],
+   [
+    "2009/10",
+    "Paris Saint-Germain",
+    "AS Monaco"
+   ],
+   [
+    "2008/09",
+    "Guingamp",
+    "Stade Rennais"
+   ],
+   [
+    "2007/08",
+    "Lyon",
+    "Paris Saint-Germain"
+   ]
+  ],
+  "ned.cup": [
+   [
+    "2025/26",
+    "AZ Alkmaar",
+    "NEC Nijmegen"
+   ],
+   [
+    "2024/25",
+    "Go Ahead Eagles",
+    "AZ Alkmaar"
+   ],
+   [
+    "2023/24",
+    "Feyenoord Rotterdam",
+    "NEC Nijmegen"
+   ],
+   [
+    "2022/23",
+    "PSV Eindhoven",
+    "Ajax Amsterdam"
+   ],
+   [
+    "2021/22",
+    "PSV Eindhoven",
+    "Ajax Amsterdam"
+   ],
+   [
+    "2020/21",
+    "Ajax Amsterdam",
+    "Vitesse"
+   ],
+   [
+    "2018/19",
+    "Ajax Amsterdam",
+    "Willem II"
+   ],
+   [
+    "2017/18",
+    "Feyenoord Rotterdam",
+    "AZ Alkmaar"
+   ],
+   [
+    "2016/17",
+    "Vitesse",
+    "AZ Alkmaar"
+   ],
+   [
+    "2014/15",
+    "FC Groningen",
+    "PEC Zwolle"
+   ],
+   [
+    "2013/14",
+    "PEC Zwolle",
+    "Ajax Amsterdam"
+   ],
+   [
+    "2012/13",
+    "AZ Alkmaar",
+    "PSV Eindhoven"
+   ],
+   [
+    "2011/12",
+    "PSV Eindhoven",
+    "Heracles Almelo"
+   ],
+   [
+    "2010/11",
+    "FC Twente",
+    "Ajax Amsterdam"
+   ],
+   [
+    "2009/10",
+    "Ajax Amsterdam",
+    "Feyenoord Rotterdam"
+   ],
+   [
+    "2007/08",
+    "Feyenoord Rotterdam",
+    "Roda JC Kerkrade"
+   ]
+  ],
+  "usa.open": [
+   [
+    "2025/26",
+    "Nashville SC",
+    "Austin FC"
+   ],
+   [
+    "2024/25",
+    "LAFC",
+    "Sporting Kansas City"
+   ],
+   [
+    "2023/24",
+    "Houston Dynamo FC",
+    "Inter Miami CF"
+   ],
+   [
+    "2019/20",
+    "Atlanta United FC",
+    "Minnesota United FC"
+   ],
+   [
+    "2018/19",
+    "Houston Dynamo FC",
+    "Philadelphia Union"
+   ],
+   [
+    "2017/18",
+    "Sporting Kansas City",
+    "Red Bull New York"
+   ],
+   [
+    "2016/17",
+    "FC Dallas",
+    "New England Revolution"
+   ],
+   [
+    "2015/16",
+    "Sporting Kansas City",
+    "Philadelphia Union"
+   ],
+   [
+    "2014/15",
+    "Seattle Sounders FC",
+    "Philadelphia Union"
+   ],
+   [
+    "2007/08",
+    "New England Revolution",
+    "FC Dallas"
+   ]
+  ],
+  "sco.challenge": [
+   [
+    "2025/26",
+    "Raith Rovers",
+    "Inverness Caledonian Thistle"
+   ],
+   [
+    "2023/24",
+    "Airdrieonians",
+    "The New Saints"
+   ],
+   [
+    "2022/23",
+    "Hamilton Academical",
+    "Raith Rovers"
+   ],
+   [
+    "2021/22",
+    "Raith Rovers",
+    "Queen of the South"
+   ],
+   [
+    "2018/19",
+    "Ross County",
+    "Connah's Quay"
+   ],
+   [
+    "2017/18",
+    "Inverness Caledonian Thistle",
+    "Dumbarton"
+   ],
+   [
+    "2016/17",
+    "Dundee United",
+    "St Mirren"
+   ]
+  ],
+  "arg.copa": [
+   [
+    "2024/25",
+    "Central Córdoba (Santiago del Estero)",
+    "Vélez Sarsfield"
+   ],
+   [
+    "2023/24",
+    "Estudiantes de La Plata",
+    "Defensa y Justicia"
+   ],
+   [
+    "2022/23",
+    "Patronato",
+    "Talleres (Córdoba)"
+   ]
+  ],
+  "col.copa": [
+   [
+    "2025/26",
+    "Atlético Nacional",
+    "Independiente Medellín"
+   ],
+   [
+    "2024/25",
+    "Atlético Nacional",
+    "América de Cali"
+   ],
+   [
+    "2023/24",
+    "Atlético Nacional",
+    "Millonarios"
+   ],
+   [
+    "2022/23",
+    "Atlético Junior",
+    "Millonarios"
+   ],
+   [
+    "2021/22",
+    "Atlético Nacional",
+    "Deportivo Pereira"
+   ],
+   [
+    "2019/20",
+    "Independiente Medellín",
+    "Deportivo Cali"
+   ],
+   [
+    "2018/19",
+    "Atlético Nacional",
+    "Once Caldas"
+   ],
+   [
+    "2017/18",
+    "Atlético Junior",
+    "Independiente Medellín"
+   ],
+   [
+    "2016/17",
+    "Atlético Nacional",
+    "Atlético Junior"
+   ],
+   [
+    "2015/16",
+    "Atlético Junior",
+    "Independiente Santa Fe"
+   ],
+   [
+    "2014/15",
+    "Deportes Tolima",
+    "Independiente Santa Fe"
+   ]
+  ],
+  "bol.copa": [
+   [
+    "2025/26",
+    "Bolívar",
+    "Nacional Potosí"
+   ]
+  ],
+  "concacaf.champions": [
+   [
+    "2025/26",
+    "Cruz Azul",
+    "Vancouver Whitecaps"
+   ],
+   [
+    "2024/25",
+    "Pachuca",
+    "Columbus Crew"
+   ],
+   [
+    "2023/24",
+    "León",
+    "LAFC"
+   ],
+   [
+    "2022/23",
+    "Seattle Sounders FC",
+    "Pumas UNAM"
+   ],
+   [
+    "2021/22",
+    "Monterrey",
+    "América"
+   ],
+   [
+    "2020/21",
+    "Tigres UANL",
+    "LAFC"
+   ],
+   [
+    "2019/20",
+    "Monterrey",
+    "Tigres UANL"
+   ],
+   [
+    "2018/19",
+    "Guadalajara",
+    "Toronto FC"
+   ],
+   [
+    "2016/17",
+    "Pachuca",
+    "Tigres UANL"
+   ],
+   [
+    "2015/16",
+    "América",
+    "Tigres UANL"
+   ],
+   [
+    "2014/15",
+    "América",
+    "CF Montréal"
+   ],
+   [
+    "2012/13",
+    "Monterrey",
+    "Santos"
+   ],
+   [
+    "2011/12",
+    "Monterrey",
+    "Santos"
+   ],
+   [
+    "2010/11",
+    "Monterrey",
+    "Real Salt Lake"
+   ],
+   [
+    "2009/10",
+    "Cruz Azul",
+    "Pachuca"
+   ],
+   [
+    "2008/09",
+    "Atlante",
+    "Cruz Azul"
+   ]
+  ],
+  "concacaf.leagues.cup": [
+   [
+    "2025/26",
+    "Seattle Sounders FC",
+    "Inter Miami CF"
+   ],
+   [
+    "2024/25",
+    "Columbus Crew",
+    "LAFC"
+   ],
+   [
+    "2023/24",
+    "Inter Miami CF",
+    "Nashville SC"
+   ],
+   [
+    "2021/22",
+    "León",
+    "Seattle Sounders FC"
+   ],
+   [
+    "2019/20",
+    "Cruz Azul",
+    "Tigres UANL"
+   ]
+  ],
+  "concacaf.central.american.cup": [
+   [
+    "2025/26",
+    "Alajuelense",
+    "Xelajú MC"
+   ],
+   [
+    "2024/25",
+    "Alajuelense",
+    "Real Estelí"
+   ]
+  ],
+  "uefa.w.europa": [
+   [
+    "2025/26",
+    "BK Häcken",
+    "Hammarby IF"
+   ]
+  ],
+  "fifa.world": [
+   [
+    "2022",
+    "Argentina",
+    "France"
+   ],
+   [
+    "2018",
+    "France",
+    "Croatia"
+   ],
+   [
+    "2014",
+    "Germany",
+    "Argentina"
+   ],
+   [
+    "2010",
+    "Spain",
+    "Netherlands"
+   ],
+   [
+    "2006",
+    "Italy",
+    "France"
+   ],
+   [
+    "2002",
+    "Brazil",
+    "Germany"
+   ]
+  ],
+  "fifa.wwc": [
+   [
+    "2023",
+    "Spain",
+    "England"
+   ],
+   [
+    "2019",
+    "United States",
+    "Netherlands"
+   ],
+   [
+    "2015",
+    "United States",
+    "Japan"
+   ],
+   [
+    "2011",
+    "Japan",
+    "United States"
+   ],
+   [
+    "2007",
+    "Germany",
+    "Brazil"
+   ],
+   [
+    "2003",
+    "Germany",
+    "Sweden"
+   ]
+  ],
+  "uefa.euro": [
+   [
+    "2024",
+    "Spain",
+    "England"
+   ],
+   [
+    "2020",
+    "Italy",
+    "England"
+   ],
+   [
+    "2016",
+    "Portugal",
+    "France"
+   ],
+   [
+    "2012",
+    "Spain",
+    "Italy"
+   ],
+   [
+    "2008",
+    "Spain",
+    "Germany"
+   ]
+  ],
+  "uefa.weuro": [
+   [
+    "2025",
+    "England",
+    "Spain"
+   ],
+   [
+    "2022",
+    "England",
+    "Germany"
+   ],
+   [
+    "2017",
+    "Netherlands",
+    "Denmark"
+   ]
+  ],
+  "uefa.wchampions": [
+   [
+    "2025/26",
+    "Barcelona",
+    "OL Lyonnes"
+   ],
+   [
+    "2024/25",
+    "Arsenal",
+    "Barcelona"
+   ],
+   [
+    "2023/24",
+    "Barcelona",
+    "OL Lyonnes"
+   ],
+   [
+    "2022/23",
+    "Barcelona",
+    "VfL Wolfsburg"
+   ],
+   [
+    "2021/22",
+    "OL Lyonnes",
+    "Barcelona"
+   ],
+   [
+    "2020/21",
+    "Barcelona",
+    "Chelsea"
+   ],
+   [
+    "2019/20",
+    "OL Lyonnes",
+    "VfL Wolfsburg"
+   ]
+  ],
+  "conmebol.america": [
+   [
+    "2024",
+    "Argentina",
+    "Colombia"
+   ],
+   [
+    "2020",
+    "Argentina",
+    "Brazil"
+   ],
+   [
+    "2019",
+    "Brazil",
+    "Peru"
+   ],
+   [
+    "2016",
+    "Chile",
+    "Argentina"
+   ],
+   [
+    "2015",
+    "Chile",
+    "Argentina"
+   ],
+   [
+    "2011",
+    "Uruguay",
+    "Paraguay"
+   ],
+   [
+    "2007",
+    "Brazil",
+    "Argentina"
+   ]
+  ],
+  "afc.asian.cup": [
+   [
+    "2023",
+    "Qatar",
+    "Jordan"
+   ],
+   [
+    "2019",
+    "Qatar",
+    "Japan"
+   ],
+   [
+    "2015",
+    "Australia",
+    "South Korea"
+   ],
+   [
+    "2011",
+    "Japan",
+    "Australia"
+   ],
+   [
+    "2007",
+    "Iraq",
+    "Saudi Arabia"
+   ]
+  ],
+  "caf.nations": [
+   [
+    "2025",
+    "Senegal",
+    "Morocco"
+   ],
+   [
+    "2023",
+    "Ivory Coast",
+    "Nigeria"
+   ],
+   [
+    "2021",
+    "Senegal",
+    "Egypt"
+   ],
+   [
+    "2019",
+    "Algeria",
+    "Senegal"
+   ],
+   [
+    "2017",
+    "Cameroon",
+    "Egypt"
+   ],
+   [
+    "2015",
+    "Ivory Coast",
+    "Ghana"
+   ],
+   [
+    "2013",
+    "Nigeria",
+    "Burkina Faso"
+   ],
+   [
+    "2010",
+    "Egypt",
+    "Ghana"
+   ],
+   [
+    "2008",
+    "Egypt",
+    "Cameroon"
+   ],
+   [
+    "2004",
+    "Tunisia",
+    "Morocco"
+   ]
+  ],
+  "concacaf.gold": [
+   [
+    "2025",
+    "Mexico",
+    "United States"
+   ],
+   [
+    "2023",
+    "Mexico",
+    "Panama"
+   ],
+   [
+    "2021",
+    "United States",
+    "Mexico"
+   ],
+   [
+    "2019",
+    "Mexico",
+    "United States"
+   ],
+   [
+    "2017",
+    "United States",
+    "Jamaica"
+   ],
+   [
+    "2015",
+    "Mexico",
+    "Jamaica"
+   ],
+   [
+    "2013",
+    "United States",
+    "Panama"
+   ]
+  ],
+  "conmebol.libertadores": [
+   [
+    "2025/26",
+    "Flamengo",
+    "Palmeiras"
+   ],
+   [
+    "2024/25",
+    "Botafogo",
+    "Atlético-MG"
+   ],
+   [
+    "2023/24",
+    "Fluminense",
+    "Boca Juniors"
+   ],
+   [
+    "2022/23",
+    "Flamengo",
+    "Athletico-PR"
+   ],
+   [
+    "2021/22",
+    "Palmeiras",
+    "Flamengo"
+   ],
+   [
+    "2020/21",
+    "Palmeiras",
+    "Santos"
+   ],
+   [
+    "2019/20",
+    "Flamengo",
+    "River Plate"
+   ],
+   [
+    "2018/19",
+    "River Plate",
+    "Boca Juniors"
+   ],
+   [
+    "2017/18",
+    "Grêmio",
+    "Lanús"
+   ],
+   [
+    "2016/17",
+    "Atlético Nacional",
+    "Independiente del Valle"
+   ],
+   [
+    "2014/15",
+    "River Plate",
+    "Tigres UANL"
+   ],
+   [
+    "2013/14",
+    "San Lorenzo",
+    "Nacional Asunción"
+   ],
+   [
+    "2012/13",
+    "Club Olimpia",
+    "Atlético-MG"
+   ],
+   [
+    "2011/12",
+    "Corinthians",
+    "Boca Juniors"
+   ],
+   [
+    "2010/11",
+    "Santos",
+    "Peñarol"
+   ],
+   [
+    "2008/09",
+    "Estudiantes de La Plata",
+    "Cruzeiro"
+   ],
+   [
+    "2007/08",
+    "Liga de Quito",
+    "Fluminense"
+   ]
+  ],
+  "conmebol.sudamericana": [
+   [
+    "2025/26",
+    "Lanús",
+    "Atlético-MG"
+   ],
+   [
+    "2024/25",
+    "Racing Club",
+    "Cruzeiro"
+   ],
+   [
+    "2023/24",
+    "Liga de Quito",
+    "Fortaleza"
+   ],
+   [
+    "2022/23",
+    "Independiente del Valle",
+    "São Paulo"
+   ],
+   [
+    "2021/22",
+    "Athletico-PR",
+    "Red Bull Bragantino"
+   ],
+   [
+    "2020/21",
+    "Defensa y Justicia",
+    "Lanús"
+   ],
+   [
+    "2018/19",
+    "Athletico-PR",
+    "Atlético Junior"
+   ],
+   [
+    "2017/18",
+    "Independiente",
+    "Flamengo"
+   ],
+   [
+    "2015/16",
+    "Independiente Santa Fe",
+    "Huracán"
+   ],
+   [
+    "2014/15",
+    "River Plate",
+    "Atlético Nacional"
+   ]
+  ],
+  "afc.champions": [
+   [
+    "2025/26",
+    "Al Ahli",
+    "Machida Zelvia"
+   ],
+   [
+    "2024/25",
+    "Al Ahli",
+    "Kawasaki Frontale"
+   ],
+   [
+    "2023/24",
+    "Yokohama F. Marinos",
+    "Al Ain"
+   ],
+   [
+    "2021/22",
+    "Al Hilal",
+    "Pohang Steelers"
+   ],
+   [
+    "2020/21",
+    "Ulsan HD",
+    "Persepolis"
+   ],
+   [
+    "2019/20",
+    "Al Hilal",
+    "Urawa Red Diamonds"
+   ],
+   [
+    "2018/19",
+    "Kashima Antlers",
+    "Persepolis"
+   ],
+   [
+    "2017/18",
+    "Urawa Red Diamonds",
+    "Al Hilal"
+   ],
+   [
+    "2016/17",
+    "Jeonbuk Hyundai Motors",
+    "Al Ain"
+   ]
+  ],
+  "afc.cup": [
+   [
+    "2025/26",
+    "Gamba Osaka",
+    "Al Nassr"
+   ],
+   [
+    "2024/25",
+    "Sharjah",
+    "Lion City Sailors FC"
+   ],
+   [
+    "2023/24",
+    "Central Coast Mariners FC",
+    "Al Ahed"
+   ],
+   [
+    "2022/23",
+    "Al-Seeb Club",
+    "Kuala Lumpur City FC"
+   ],
+   [
+    "2021/22",
+    "Al-Muharraq SC",
+    "FC Nasaf"
+   ]
+  ],
+  "caf.champions": [
+   [
+    "2025/26",
+    "Mamelodi Sundowns",
+    "AS FAR"
+   ],
+   [
+    "2023/24",
+    "Al Ahly",
+    "Esperance Sportive de Tunis"
+   ],
+   [
+    "2022/23",
+    "Al Ahly",
+    "Wydad AC"
+   ],
+   [
+    "2021/22",
+    "Wydad AC",
+    "Al Ahly"
+   ],
+   [
+    "2020/21",
+    "Al Ahly",
+    "Kaizer Chiefs"
+   ],
+   [
+    "2019/20",
+    "Al Ahly",
+    "Zamalek"
+   ],
+   [
+    "2018/19",
+    "Al Ahly",
+    "Esperance Sportive de Tunis"
+   ],
+   [
+    "2017/18",
+    "Wydad AC",
+    "Al Ahly"
+   ]
+  ],
+  "caf.confed": [
+   [
+    "2025/26",
+    "USM Alger",
+    "Zamalek"
+   ],
+   [
+    "2024/25",
+    "RSB Berkane",
+    "Simba SC"
+   ],
+   [
+    "2023/24",
+    "RSB Berkane",
+    "Zamalek"
+   ],
+   [
+    "2022/23",
+    "USM Alger",
+    "Young Africans"
+   ],
+   [
+    "2021/22",
+    "RSB Berkane",
+    "Orlando Pirates"
+   ],
+   [
+    "2020/21",
+    "Raja Casablanca",
+    "JS Kabylie"
+   ],
+   [
+    "2019/20",
+    "RSB Berkane",
+    "Zamalek"
+   ],
+   [
+    "2018/19",
+    "Raja Casablanca",
+    "AS Vita Club"
+   ],
+   [
+    "2017/18",
+    "TP Mazembe",
+    "SuperSport United"
+   ]
+  ],
+  "uefa.nations": [
+   [
+    "2022",
+    "Spain",
+    "Croatia"
+   ],
+   [
+    "2020",
+    "France",
+    "Spain"
+   ],
+   [
+    "2018",
+    "Portugal",
+    "Netherlands"
+   ]
   ]
  }
 }
