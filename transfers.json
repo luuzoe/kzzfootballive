@@ -1,6 +1,14 @@
 {
   "transfers": [
     {
+      "id": "2026-12-25-nusa-arsenal-price-rumour",
+      "title_mm": "လိုက်ပ်ဇစ်က Nusa ဈေးလျှော့ — ယူရို သန်း ၁၀၀ နီးပါးဆို စဉ်းစားမယ်၊ Arsenal ပစ်မှတ် (ကောလာဟလ)",
+      "body_mm": "RB Leipzig က Arsenal ရဲ့ ပစ်မှတ် Antonio Nusa အတွက် တောင်းဆိုဈေးကို လျှော့ချလိုက်ပြီး ယူရို သန်း ၁၀၀ (ပေါင် ၈၄ သန်း) နီးပါး ကမ်းလှမ်းမှုတွေကို စဉ်းစားပေးမယ်လို့ BBC Sport Friday gossip မှာ Kicker ကို ကိုးကား ဖော်ပြထားပါတယ်။ အသက် ၂၁ နှစ်အရွယ် နော်ဝေ တောင်ပံကစားသမားအတွက် သဘောတူညီမှု မရှိသေးဘဲ ကောလာဟလအဆင့်သာ ဖြစ်ပါတယ်။",
+      "source": "BBC Sport Friday gossip https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o (Kicker via Standard ကို ကိုးကား)",
+      "published": "2026-12-25T06:00:36+06:30",
+      "fb_url": ""
+    },
+    {
       "id": "2026-12-25-gittens-roma-rumour",
       "title_mm": "Roma က Chelsea တောင်ပံကစားသမား Jamie Gittens ကို စိတ်ဝင်စားနေ (ကောလာဟလ)",
       "body_mm": "အီတလီကလပ် Roma က Chelsea တောင်ပံကစားသမား Jamie Gittens ကို ခေါ်ယူဖို့ စိတ်ဝင်စားနေတယ်လို့ BBC Sport ရဲ့ Friday gossip မှာ ဖော်ပြထားပါတယ်။ ဒါဟာ ကောလာဟလသာ ဖြစ်ပြီး အတည်ပြုထားတဲ့ သဘောတူညီချက် မရှိသေးပါဘူး။",
@@ -187,16 +195,6 @@
       "fb_url": "",
       "title_en": "Bayern Munich, Barcelona and PSG monitoring Aston Villa midfielder Johan Manzambi (rumour)",
       "body_en": "Paris St-Germain have joined Bayern Munich and Barcelona in monitoring Aston Villa and Switzerland midfielder Johan Manzambi (21), BBC Sport's Wednesday gossip reports citing Teamtalk. All three clubs sent scouts to watch him against Chelsea on Monday, when Villa won 2-0. Manzambi is contracted at Villa until 2031 and Villa are in no hurry to sell. No confirmed offer has been reported - rumour only."
-    },
-    {
-      "id": "2026-12-23-osimhen-manutd-rumour",
-      "title_mm": "Galatasaray တိုက်စစ်မှူး Victor Osimhen က Manchester United ကို ပြောင်းချင်၊ ဒါပေမဲ့ မန်ယူက စိတ်မဝင်စားဟု သတင်းဖော်ပြ (ကောလာဟလ)",
-      "body_mm": "Galatasaray နဲ့ နိုင်ဂျီးရီးယား တိုက်စစ်မှူး Victor Osimhen (အသက် ၂၇ နှစ်) ဟာ Old Trafford ကို ပြောင်းရွှေ့ဖို့ စိတ်ဝင်စားနေပေမဲ့ တန်းဆင်းအန္တရာယ်ရှိနေတဲ့ Manchester United ကတော့ သူ့ကို Premier League ကို ခေါ်ယူဖို့ စိတ်ဝင်စားမှု မပြသေးဘူးလို့ BBC Sport ရဲ့ Wednesday gossip က Talksport ကို ကိုးကား ဖော်ပြပါတယ်။ အတည်ပြုထားတဲ့ ကမ်းလှမ်းချက် ဒါမှမဟုတ် သဘောတူညီချက် မရှိသေးဘဲ ကောလာဟလ အဆင့်သာ ဖြစ်ပါတယ်။",
-      "source": "BBC Sport Wednesday gossip https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o (Talksport ကို ကိုးကား)",
-      "published": "2026-12-23T12:00:36+06:30",
-      "fb_url": "https://facebook.com/61595814553978/posts/pfbid0HuwjfGQsLwjshnrmNF7Hj6SJo6grJTdEg3j39FtJ3261V7XXDqDRuoe5qjQdUA7Jl/",
-      "title_en": "Galatasaray striker Victor Osimhen keen on Manchester United move, but United show no interest - report (rumour)",
-      "body_en": "Galatasaray and Nigeria striker Victor Osimhen (27) is keen to move to Old Trafford, but relegation-threatened Manchester United have shown no interest in bringing him to the Premier League, BBC Sport's Wednesday gossip reports citing Talksport. No confirmed offer or agreement - rumour only."
     }
   ]
 }
