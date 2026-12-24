@@ -1107,52 +1107,52 @@
    },
    {
     "rank": 4,
+    "player": "Cihan Kahraman",
+    "team": "ဗီဆူး",
+    "assists": 5,
+    "pid": "233987"
+   },
+   {
+    "rank": 5,
     "player": "Vangelis Pavlidis",
     "team": "ဘန်ဖီကာ",
     "assists": 5,
     "pid": "220819"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player": "Andreas Schjelderup",
     "team": "ဘန်ဖီကာ",
     "assists": 5,
     "pid": "313415"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Gabri Veiga",
     "team": "ပေါ်တို",
     "assists": 5,
     "pid": "307381"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Claudio Echeverri",
     "team": "ဘန်ဖီကာ",
     "assists": 4,
     "pid": "361355"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Mathias De Amorim",
     "team": "ဖာမလီကောင်",
     "assists": 4,
     "pid": "368008"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Clément Lenglet",
     "team": "ဘန်ဖီကာ",
     "assists": 4,
     "pid": "193917"
-   },
-   {
-    "rank": 10,
-    "player": "Cihan Kahraman",
-    "team": "ဗီဆူး",
-    "assists": 4,
-    "pid": "233987"
    }
   ],
   "uefa.champions": [
