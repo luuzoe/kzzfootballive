@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T15:58:41+06:30",
+ "updated": "2026-12-25T15:23:34+06:30",
  "summary": {
-  "resolved": 489,
+  "resolved": 490,
   "correct": 256,
-  "wrong": 233,
-  "accuracy_pct": 52.4,
+  "wrong": 234,
+  "accuracy_pct": 52.2,
   "not_found": 5
  },
  "results": [
@@ -4471,6 +4471,15 @@
    "pick_en": "Athletic Club win",
    "score": "2-1",
    "outcome": "correct"
+  },
+  {
+   "date": "2026-12-23",
+   "home": "Olympiacos",
+   "away": "AEK Athens",
+   "league": "Greek Super League",
+   "pick_en": "Olympiacos win",
+   "score": "1-1",
+   "outcome": "wrong"
   }
  ]
 }
