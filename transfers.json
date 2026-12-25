@@ -1,6 +1,16 @@
 {
   "transfers": [
     {
+      "id": "2026-12-26-mateta-manutd-rumour",
+      "title_mm": "Crystal Palace တိုက်စစ်မှူး Mateta က Manchester United ကို ပြောင်းဖို့ အလွန် စိတ်ဝင်စား (ကောလာဟလ)",
+      "body_mm": "Manchester United ဟာ Crystal Palace တိုက်စစ်မှူး Jean-Philippe Mateta ရဲ့ အဖွဲ့နဲ့ စကားပြောထားပြီး ကစားသမားကိုယ်တိုင်ကလည်း ပြောင်းရွှေ့ဖို့ အလွန် စိတ်ဝင်စားနေတယ်လို့ Sky Sports က The Sun ကို ကိုးကား ဖော်ပြထားပါတယ်။ သဘောတူညီချက် မရသေးဘဲ ဒါဟာ ကောလာဟလသာ ဖြစ်ပါတယ်။",
+      "title_en": "Crystal Palace striker Jean-Philippe Mateta 'very open' to joining Manchester United (rumour)",
+      "body_en": "Manchester United have held talks with Crystal Palace striker Jean-Philippe Mateta's camp and the striker is 'very open' to joining, Sky Sports reports, citing The Sun. No agreement has been reached; this is a rumour only.",
+      "source": "Sky Sports Paper Talk https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk (The Sun ကို ကိုးကား)",
+      "published": "2026-12-26T02:00:36+06:30",
+      "fb_url": ""
+    },
+    {
       "id": "2026-12-26-balogun-manutd-rumour",
       "title_mm": "Manchester United က Monaco တိုက်စစ်မှူး Folarin Balogun ကို ဇန်နဝါရီမှာ ခေါ်ဖို့ စိတ်ဝင်စား (ကောလာဟလ)",
       "body_mm": "Manchester United ဟာ ဇန်နဝါရီ အပြောင်းအရွှေ့ကာလမှာ နည်းပြ Mauricio Pochettino နဲ့ Monaco တိုက်စစ်မှူး Folarin Balogun ကို ပြန်လည် တွဲဖက်ပေးဖို့ စိတ်ဝင်စားနေတယ်လို့ Sky Sports က Daily Mirror ကို ကိုးကား ဖော်ပြထားပါတယ်။ သဘောတူညီချက် မရသေးဘဲ ဒါဟာ ကောလာဟလသာ ဖြစ်ပါတယ်။",
@@ -185,16 +195,6 @@
       "fb_url": "",
       "title_en": "Man Utd boss Pochettino pushing for January Darwin Nunez deal (rumour)",
       "body_en": "Manchester United head coach Mauricio Pochettino is pushing for a January deal to sign Uruguay striker Darwin Nunez, 27, who is on loan at Saudi Pro League club Al-Diriyah from Al-Hilal, BBC Sport's Thursday gossip column reports, citing Football Insider. No fee, confirmed bid or agreement has been reported. This is a rumour only."
-    },
-    {
-      "id": "2026-12-24-schade-arsenal-rumour",
-      "title_mm": "Brentford က Arsenal ပစ်မှတ် Kevin Schade ကို ဇန်နဝါရီမှာ သင့်တော်တဲ့ဈေးရရင် ရောင်းဖို့ စဉ်းစားနိုင် (ကောလာဟလ)",
-      "body_mm": "Brentford ဟာ Arsenal ရဲ့ ပစ်မှတ်ဖြစ်တဲ့ ဂျာမနီ တောင်ပံကစားသမား Kevin Schade (အသက် ၂၅ နှစ်) ကို ဇန်နဝါရီမှာ သင့်တော်တဲ့ ဈေးရရင် ရောင်းချဖို့ စဉ်းစားနိုင်တယ်လို့ BBC Sport က Standard ကို ကိုးကား ဖော်ပြပါတယ်။ စာချုပ်သက်တမ်းတိုး ဆွေးနွေးမှုတွေ ရပ်တန့်နေတဲ့အတွက် ဒီအခြေအနေ ဖြစ်လာတာလို့ ဆိုပါတယ်။ အပြောင်းအရွှေ့ကြေး၊ အတည်ပြုထားတဲ့ ကမ်းလှမ်းချက် ဒါမှမဟုတ် သဘောတူညီချက် ဖော်ပြထားခြင်း မရှိသေးပါဘူး။ ဒါဟာ ကောလာဟလသာ ဖြစ်ပါတယ်။",
-      "title_en": "Brentford would consider selling Arsenal target Kevin Schade in January for the right price (rumour)",
-      "body_en": "Brentford would consider selling Germany winger Kevin Schade, 25, who is a target for Arsenal, for the right price in January amid stalling contract talks, BBC Sport reported, citing the Standard. No fee, confirmed bid or agreement has been reported. This is a rumour only.",
-      "source": "BBC Sport Thursday gossip (Standard ကို ကိုးကား) https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo",
-      "published": "2026-12-24T08:00:36+06:30",
-      "fb_url": "https://facebook.com/61595814553978/posts/pfbid02goq3iHLPxhzaUqwVLwUyd23TMAYubWcXfwZgJcPS1Ebqy9uxeBEXpvLiNJduCKDil/"
     }
   ]
 }
