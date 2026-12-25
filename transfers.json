@@ -1,6 +1,16 @@
 {
   "transfers": [
     {
+      "id": "2026-12-25-elliott-valencia-loan-rumour",
+      "title_mm": "Harvey Elliott က Valencia အငှားကနေ ဇန်နဝါရီမှာ ထွက်ဖို့ အသင့်ရှိ၊ Liverpool ပြန်ဖို့ မဖြစ်နိုင်သလောက် (ကောလာဟလ)",
+      "body_mm": "အင်္ဂလန် ကွင်းလယ်လူ Harvey Elliott (အသက် ၂၃ နှစ်) ဟာ Valencia မှာ အငှားကစားနေတာကနေ ဇန်နဝါရီမှာ ထွက်ခွာဖို့ အသင့်ရှိပေမယ့် မိခင်ကလပ် Liverpool ကို ပြန်သွားဖို့ကတော့ မဖြစ်နိုင်သလောက် ရှိတယ်လို့ BBC Sport ရဲ့ Friday gossip မှာ Fabrizio Romano ကို ကိုးကားပြီး ဖော်ပြထားပါတယ်။ ဒါဟာ ကောလာဟလအဆင့်သာ ဖြစ်ပြီး အတည်ပြုထားတဲ့ အပြောင်းအရွှေ့ မဟုတ်သေးပါဘူး။",
+      "title_en": "Harvey Elliott open to leaving Valencia loan in January, Liverpool return unlikely (rumour)",
+      "body_en": "English midfielder Harvey Elliott, 23, is open to leaving his loan at Valencia in January, but a return to parent club Liverpool is unlikely, BBC Sport's Friday gossip reports, citing Fabrizio Romano. This is a rumour only, not a confirmed move.",
+      "source": "BBC Sport Friday gossip https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o (Fabrizio Romano ကို ကိုးကား)",
+      "published": "2026-12-25T10:00:36+06:30",
+      "fb_url": ""
+    },
+    {
       "id": "2026-12-25-kaio-jorge-manutd-rumour",
       "title_mm": "Man Utd က Cruzeiro တိုက်စစ်မှူး Kaio Jorge ကို ခေါ်ဖို့ ချဉ်းကပ်ထား (ကောလာဟလ)",
       "body_mm": "Manchester United ဟာ ဇန်နဝါရီ အပြောင်းအရွှေ့ကာလမှာ တိုက်စစ်မှူးသစ် ရှာဖွေမှုကို တိုးချဲ့တဲ့အနေနဲ့ Cruzeiro ရဲ့ ဘရာဇီးလ် တိုက်စစ်မှူး Kaio Jorge (အသက် ၂၄ နှစ်) ကို ခေါ်ယူဖို့ ချဉ်းကပ်ထားတယ်လို့ BBC Sport ရဲ့ Friday gossip မှာ Metro ကို ကိုးကားပြီး ဖော်ပြထားပါတယ်။ အပြောင်းအရွှေ့ကြေး ဒါမှမဟုတ် သဘောတူညီချက် ဖော်ပြထားခြင်း မရှိသေးဘဲ ဒါဟာ ကောလာဟလအဆင့်သာ ဖြစ်ပါတယ်။",
@@ -185,16 +195,6 @@
       "fb_url": "",
       "title_en": "Manchester United among clubs interested in Monaco striker Folarin Balogun, Monaco open to €40–50m January exit (rumour)",
       "body_en": "Manchester United, AC Milan and Juventus are interested in signing Monaco striker Folarin Balogun in January, and Monaco are willing to sanction the 25-year-old United States international's departure for a fee of between €40 million and €50 million, ESPN's Transfer Talk reports citing L'Équipe. Balogun has scored four goals in 10 Ligue 1 appearances this season. No confirmed bid or agreement has been reported - this is a rumour only."
-    },
-    {
-      "id": "2026-12-23-tornike-kvaratskhelia-chelsea-bayern-rumour",
-      "title_mm": "PSG ကြယ်ပွင့် Khvicha ရဲ့ ညီ Tornike Kvaratskhelia ကို Chelsea နဲ့ Bayern Munich စောင့်ကြည့်နေ (ကောလာဟလ)",
-      "body_mm": "Dinamo Tbilisi ကစားသမား Tornike Kvaratskhelia ကို Chelsea နဲ့ Bayern Munich တို့က စောင့်ကြည့်နေတယ်လို့ ESPN ရဲ့ Transfer Talk က Sacha Tavolieri ကို ကိုးကား ဖော်ပြပါတယ်။ Tornike ဟာ Paris St-Germain တောင်ပံကစားသမား Khvicha Kvaratskhelia ရဲ့ ညီဖြစ်ပါတယ်။ အပြောင်းအရွှေ့ကြေး၊ အတည်ပြုထားတဲ့ ကမ်းလှမ်းချက် ဒါမှမဟုတ် သဘောတူညီချက် ဖော်ပြထားခြင်း မရှိသေးဘဲ စောင့်ကြည့်နေတဲ့ အဆင့်သာ ဖြစ်တဲ့ ကောလာဟလပါ။",
-      "source": "ESPN Transfer Talk https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt (Sacha Tavolieri ကို ကိုးကား)",
-      "published": "2026-12-23T16:00:36+06:30",
-      "fb_url": "",
-      "title_en": "Chelsea and Bayern Munich keeping tabs on Tornike Kvaratskhelia, brother of PSG star Khvicha (rumour)",
-      "body_en": "Chelsea and Bayern Munich are keeping tabs on Dinamo Tbilisi player Tornike Kvaratskhelia, ESPN's Transfer Talk reports citing Sacha Tavolieri. Tornike is the brother of Paris St-Germain winger Khvicha Kvaratskhelia. No fee, confirmed bid or agreement has been reported - this is monitoring stage only, a rumour."
     }
   ]
 }
