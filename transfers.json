@@ -1,6 +1,14 @@
 {
   "transfers": [
     {
+      "id": "2026-12-26-botman-newcastle-stay-rumour",
+      "title_mm": "Newcastle နောက်ခံလူ Sven Botman ဇန်နဝါရီမှာ မထွက်ဘဲ ဆက်နေမယ်လို့ နည်းပြ Jaissle ပြော (ကောလာဟလ)",
+      "body_mm": "Newcastle United နည်းပြ Matthias Jaissle က စိတ်ပျက်နေတဲ့ နောက်ခံလူ Sven Botman ဟာ ဇန်နဝါရီမှာ အသင်းက ထွက်မှာမဟုတ်ဘဲ သူ့နေရာအတွက် ဆက်လက် ကြိုးစားသွားမယ်လို့ ပြောထားတယ်လို့ ESPN က Sky Sports ကို ကိုးကား ဖော်ပြထားပါတယ်။ ဒါဟာ ကောလာဟလ အဆင့်သာ ဖြစ်ပြီး အပြောင်းအရွှေ့ သဘောတူညီချက် မရှိသေးပါ။",
+      "source": "ESPN Transfer Talk https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid (Sky Sports ကို ကိုးကား)",
+      "published": "2026-12-26T10:00:36+06:30",
+      "fb_url": ""
+    },
+    {
       "id": "2026-12-26-boey-bayern-exit-rumour",
       "title_mm": "Bayern Munich နောက်ခံလူ Sacha Boey က ဇန်နဝါရီမှာ အသင်းက ထွက်ဖို့ အသင့်ရှိ (ကောလာဟလ)",
       "body_mm": "ပြင်သစ် ညာနောက်ခံလူ Sacha Boey ဟာ ဇန်နဝါရီမှာ Bayern Munich ကနေ ထွက်ဖို့ အသင့်ရှိတယ်လို့ ESPN က Nicolo Schira ကို ကိုးကား ဖော်ပြထားပါတယ်။ ပြောင်းမယ့်အသင်း ဒါမှမဟုတ် သဘောတူညီချက် မဖော်ပြထားသေးဘဲ ဒါဟာ ကောလာဟလသာ ဖြစ်ပါတယ်။",
@@ -185,16 +193,6 @@
       "fb_url": "",
       "title_en": "Barcelona defender Alejandro Balde prefers Liverpool move over Manchester United (rumour)",
       "body_en": "Barcelona defender Alejandro Balde is said to prefer a move to Liverpool over struggling Manchester United, Sky Sports' Paper Talk reports, citing Spanish outlet Sport. No fee, confirmed bid or agreement has been reported. This is a rumour only."
-    },
-    {
-      "id": "2026-12-24-alex-scott-arsenal-rumour",
-      "title_mm": "Arsenal က Alex Scott ကို Chelsea နဲ့ Liverpool ထက် အရင် ခေါ်ဖို့ ကွင်းလယ်ပိုင်း ပြောင်းလဲဖို့အထိ ဆန္ဒရှိ (ကောလာဟလ)",
-      "body_mm": "Arsenal ဟာ Bournemouth ကွင်းလယ်လူ Alex Scott (အသက် ၂၃ နှစ်) ကို Chelsea နဲ့ Liverpool ထက် အရင် ခေါ်ယူနိုင်ဖို့ ကွင်းလယ်ပိုင်းကို ပြောင်းလဲမှုတွေ လုပ်ဖို့အထိ ဆန္ဒရှိနေတယ်လို့ Sky Sports News က ဖော်ပြပါတယ်။ ဇန်နဝါရီမှာ ဖြစ်ဖြစ် နောက်နွေရာသီမှာ ဖြစ်ဖြစ် ဒီအပြောင်းအရွှေ့ ဖြစ်လာဖို့ Arsenal ဘက်က လက်ရှိကွင်းလယ်လူ အနည်းဆုံး တစ်ယောက်ကို ရောင်းချရနိုင်ပြီး ကစားခွင့်နည်းနေတဲ့ Martin Zubimendi ကို တခြားအသင်းတွေ စိတ်ဝင်စားနေတယ်လို့ ဆိုပါတယ်။ ဒါဟာ အတည်ပြုပြီးသား အပြောင်းအရွှေ့ မဟုတ်ဘဲ ကောလာဟလသာ ဖြစ်ပါတယ်။",
-      "source": "Sky Sports https://www.skysports.com/football/live-blog/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts?postid=11535436",
-      "published": "2026-12-24T12:00:36+06:30",
-      "fb_url": "https://facebook.com/61595814553978/posts/pfbid0QDMwxdPsWSWszKGuDRjmMBcYxCMLzTRmX5pPcVrxiD24SsZo6suwYZxDTZbeoC4cl/",
-      "title_en": "Arsenal willing to make midfield changes to beat Chelsea and Liverpool to Alex Scott (rumour)",
-      "body_en": "Arsenal would be willing to make midfield changes to beat Chelsea and Liverpool to Bournemouth midfielder Alex Scott, 23, Sky Sports News understands. They are believed to need to sell at least one midfielder for a move to happen in January or next summer, with Martin Zubimendi of interest to other clubs after struggling for game time this season. This is a rumour, not a confirmed deal."
     }
   ]
 }
