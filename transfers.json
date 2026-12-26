@@ -1,6 +1,16 @@
 {
   "transfers": [
     {
+      "id": "2026-12-26-boey-bayern-exit-rumour",
+      "title_mm": "Bayern Munich နောက်ခံလူ Sacha Boey က ဇန်နဝါရီမှာ အသင်းက ထွက်ဖို့ အသင့်ရှိ (ကောလာဟလ)",
+      "body_mm": "ပြင်သစ် ညာနောက်ခံလူ Sacha Boey ဟာ ဇန်နဝါရီမှာ Bayern Munich ကနေ ထွက်ဖို့ အသင့်ရှိတယ်လို့ ESPN က Nicolo Schira ကို ကိုးကား ဖော်ပြထားပါတယ်။ ပြောင်းမယ့်အသင်း ဒါမှမဟုတ် သဘောတူညီချက် မဖော်ပြထားသေးဘဲ ဒါဟာ ကောလာဟလသာ ဖြစ်ပါတယ်။",
+      "title_en": "Bayern Munich right-back Sacha Boey ready to leave in January (rumour)",
+      "body_en": "French right-back/right wing-back Sacha Boey is ready to leave Bayern Munich in January, ESPN reports, citing Nicolo Schira. No destination club or agreement has been reported; this is a rumour only.",
+      "source": "ESPN Transfer Talk https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid (Nicolo Schira ကို ကိုးကား)",
+      "published": "2026-12-26T08:00:36+06:30",
+      "fb_url": ""
+    },
+    {
       "id": "2026-12-26-mateta-manutd-rumour",
       "title_mm": "Crystal Palace တိုက်စစ်မှူး Mateta က Manchester United ကို ပြောင်းဖို့ အလွန် စိတ်ဝင်စား (ကောလာဟလ)",
       "body_mm": "Manchester United ဟာ Crystal Palace တိုက်စစ်မှူး Jean-Philippe Mateta ရဲ့ အဖွဲ့နဲ့ စကားပြောထားပြီး ကစားသမားကိုယ်တိုင်ကလည်း ပြောင်းရွှေ့ဖို့ အလွန် စိတ်ဝင်စားနေတယ်လို့ Sky Sports က The Sun ကို ကိုးကား ဖော်ပြထားပါတယ်။ သဘောတူညီချက် မရသေးဘဲ ဒါဟာ ကောလာဟလသာ ဖြစ်ပါတယ်။",
@@ -185,16 +195,6 @@
       "fb_url": "https://facebook.com/61595814553978/posts/pfbid0QDMwxdPsWSWszKGuDRjmMBcYxCMLzTRmX5pPcVrxiD24SsZo6suwYZxDTZbeoC4cl/",
       "title_en": "Arsenal willing to make midfield changes to beat Chelsea and Liverpool to Alex Scott (rumour)",
       "body_en": "Arsenal would be willing to make midfield changes to beat Chelsea and Liverpool to Bournemouth midfielder Alex Scott, 23, Sky Sports News understands. They are believed to need to sell at least one midfielder for a move to happen in January or next summer, with Martin Zubimendi of interest to other clubs after struggling for game time this season. This is a rumour, not a confirmed deal."
-    },
-    {
-      "id": "2026-12-24-nunez-manutd-rumour",
-      "title_mm": "Manchester United နည်းပြ Pochettino က Darwin Nunez ကို ဇန်နဝါရီမှာ ခေါ်ဖို့ တွန်းအားပေးနေ (ကောလာဟလ)",
-      "body_mm": "Manchester United နည်းပြ Mauricio Pochettino ဟာ Al-Hilal ကနေ Al-Diriyah ကို အငှားထွက်ကစားနေတဲ့ ဥရုဂွေး တိုက်စစ်မှူး Darwin Nunez (အသက် ၂၇ နှစ်) ကို ဇန်နဝါရီ အပြောင်းအရွှေ့ကာလမှာ ခေါ်ယူဖို့ အသင်းတာဝန်ရှိသူတွေကို တွန်းအားပေးနေတယ်လို့ BBC Sport ရဲ့ ကြာသပတေးနေ့ ကောလာဟလ စုစည်းမှုက Football Insider ကို ကိုးကား ဖော်ပြပါတယ်။ အပြောင်းအရွှေ့ကြေး၊ အတည်ပြုထားတဲ့ ကမ်းလှမ်းချက် ဒါမှမဟုတ် သဘောတူညီချက် ဖော်ပြထားခြင်း မရှိသေးပါဘူး။ ဒါဟာ ကောလာဟလသာ ဖြစ်ပါတယ်။",
-      "source": "BBC Sport Thursday gossip (Football Insider ကို ကိုးကား) https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo",
-      "published": "2026-12-24T10:00:36+06:30",
-      "fb_url": "",
-      "title_en": "Man Utd boss Pochettino pushing for January Darwin Nunez deal (rumour)",
-      "body_en": "Manchester United head coach Mauricio Pochettino is pushing for a January deal to sign Uruguay striker Darwin Nunez, 27, who is on loan at Saudi Pro League club Al-Diriyah from Al-Hilal, BBC Sport's Thursday gossip column reports, citing Football Insider. No fee, confirmed bid or agreement has been reported. This is a rumour only."
     }
   ]
 }
