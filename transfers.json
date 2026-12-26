@@ -1,6 +1,16 @@
 {
   "transfers": [
     {
+      "id": "2026-12-27-garnacho-villa-january-exit",
+      "title_mm": "Aston Villa တောင်ပံလူ Alejandro Garnacho ဇန်နဝါရီမှာ အသင်းက ထွက်ချင်တယ်လို့ နည်းပြ Emery အတည်ပြု",
+      "body_mm": "Aston Villa နည်းပြ Unai Emery က Chelsea ကနေ အငှားလာကစားနေတဲ့ တောင်ပံလူ Alejandro Garnacho ဟာ ဇန်နဝါရီအပြောင်းအရွှေ့မှာ အသင်းက ထွက်ချင်နေတယ်လို့ BBC Sport က ဖော်ပြပါတယ်။ Garnacho ဟာ ဒီရာသီ Premier League မှာ ၃၄ မိနစ်သာ ကစားခွင့်ရထားပြီး Leeds ကို ၂-၀ နဲ့ နိုင်တဲ့ပွဲဟာ သူ လူစာရင်းမှာ မပါဝင်တာ ၈ ပွဲဆက်တိုက် ဖြစ်ပါတယ်။ လာမယ့်လ မိခင်အသင်းဆီ ပြန်မလားလို့ မေးတဲ့အခါ Emery က ရှင်းပါတယ်၊ သူထွက်ချင်တယ်လို့ ဖြေခဲ့ပါတယ်။ အငှားစာချုပ်ဟာ သတ်မှတ်ချက်တွေ ပြည့်မီရင် ပေါင် ၄၃ သန်းနဲ့ အပြီးသတ် ပြောင်းရွှေ့ဖို့ စီစဉ်ထားတာဖြစ်ပေမယ့် ဇန်နဝါရီမှာ ထွက်ဖို့ သဘောတူညီချက် ရပြီလို့တော့ မဖော်ပြထားသေးပါဘူး။",
+      "title_en": "Aston Villa winger Alejandro Garnacho wants to leave in January, manager Emery confirms",
+      "body_en": "Aston Villa manager Unai Emery says on-loan Chelsea winger Alejandro Garnacho wants to leave the club in the January transfer window, BBC Sport reports. Garnacho has played just 34 minutes in the Premier League this season, and the 2-0 win over Leeds was the eighth successive match in which he did not feature in the squad. Asked if he would return to his parent club next month, Emery said it is clear he wants to leave. The loan was planned to become permanent for £43m if certain criteria were met, but no agreement for a January exit has been reported yet.",
+      "source": "BBC Sport https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo",
+      "published": "2026-12-27T00:00:36+06:30",
+      "fb_url": ""
+    },
+    {
       "id": "2026-12-26-quansah-manutd-rumour",
       "title_mm": "Manchester United က Bayer Leverkusen နောက်ခံလူ Jarell Quansah ကို ဇန်နဝါရီမှာ ပစ်မှတ်ထား၊ Arsenal လည်း စိတ်ဝင်စား (ကောလာဟလ)",
       "body_mm": "Manchester United ဟာ Bayer Leverkusen နောက်ခံလူ Jarell Quansah ကို ဇန်နဝါရီအပြောင်းအရွှေ့အတွက် ပစ်မှတ်ထားနေပြီး Arsenal ကလည်း အသက် ၂၃ နှစ်အရွယ် အင်္ဂလန်နောက်ခံလူကို စိတ်ဝင်စားနေတယ်လို့ BBC Sport ရဲ့ စနေနေ့ ကောလာဟလ စုစည်းမှုမှာ Football365 ကို ကိုးကား ဖော်ပြထားပါတယ်။ Leverkusen ကတော့ သူ့ကို ဆက်ထိန်းထားဖို့ ပြတ်သားနေတယ်လို့ ဆိုထားပြီး ဒါဟာ ကောလာဟလသာ ဖြစ်ကာ သဘောတူညီချက် မရှိသေးပါဘူး။",
@@ -182,14 +192,6 @@
       "body_mm": "RB Leipzig က Arsenal ရဲ့ ပစ်မှတ် Antonio Nusa အတွက် တောင်းဆိုဈေးကို လျှော့ချလိုက်ပြီး ယူရို သန်း ၁၀၀ (ပေါင် ၈၄ သန်း) နီးပါး ကမ်းလှမ်းမှုတွေကို စဉ်းစားပေးမယ်လို့ BBC Sport Friday gossip မှာ Kicker ကို ကိုးကား ဖော်ပြထားပါတယ်။ အသက် ၂၁ နှစ်အရွယ် နော်ဝေ တောင်ပံကစားသမားအတွက် သဘောတူညီမှု မရှိသေးဘဲ ကောလာဟလအဆင့်သာ ဖြစ်ပါတယ်။",
       "source": "BBC Sport Friday gossip https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o (Kicker via Standard ကို ကိုးကား)",
       "published": "2026-12-25T06:00:36+06:30",
-      "fb_url": ""
-    },
-    {
-      "id": "2026-12-25-gittens-roma-rumour",
-      "title_mm": "Roma က Chelsea တောင်ပံကစားသမား Jamie Gittens ကို စိတ်ဝင်စားနေ (ကောလာဟလ)",
-      "body_mm": "အီတလီကလပ် Roma က Chelsea တောင်ပံကစားသမား Jamie Gittens ကို ခေါ်ယူဖို့ စိတ်ဝင်စားနေတယ်လို့ BBC Sport ရဲ့ Friday gossip မှာ ဖော်ပြထားပါတယ်။ ဒါဟာ ကောလာဟလသာ ဖြစ်ပြီး အတည်ပြုထားတဲ့ သဘောတူညီချက် မရှိသေးပါဘူး။",
-      "source": "BBC Sport Friday gossip",
-      "published": "2026-12-25T04:00:36+06:30",
       "fb_url": ""
     }
   ]
