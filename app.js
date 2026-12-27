@@ -1661,7 +1661,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ${tr('ဟိုက်လိုက် ဗီဒီယိုများ', 'Highlight videos')}</h2><p class="hl-note">${tr('ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ', 'If a video will not play, try a VPN')}</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "7z6t7MjDgcU", title: "Crystal Palace vs Arsenal 1-1 HIGHLIGHTS • Havertz & Disasi Goals! Premier League 2026/27", channel: "Dollar VFX", date: "Dec 27, 2026" },
+{ id: "QXABracOe8s", title: "DENIED BY DISASI ⛔️ | Crystal Palace 1-1 Arsenal | Premier League Highlights", channel: "Crystal Palace FC", date: "Dec 27, 2026" },
 { id: "ndTP6hbgmmY", title: "Man Utd 2-0 Nott'm Forest | Highlights", channel: "Manchester United", date: "Dec 27, 2026" },
 { id: "-IgTphoEyoo", title: "Coventry City vs Chelsea 1-3 HIGHLIGHTS • João Pedro Hat-Trick! • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 27, 2026" },
 { id: "bvarMS5Eyd4", title: "HIGHLIGHTS | Newcastle 1-2 Man City | Haaland and Doku on target in Boxing Day victory!", channel: "Man City", date: "Dec 26, 2026" },
