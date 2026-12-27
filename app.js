@@ -1661,8 +1661,8 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ${tr('ဟိုက်လိုက် ဗီဒီယိုများ', 'Highlight videos')}</h2><p class="hl-note">${tr('ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ', 'If a video will not play, try a VPN')}</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
-{ id: "XUokl6G4q6Q", title: "Newcastle vs Manchester City 1-2 HIGHLIGHTS • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 26, 2026" },
-{ id: "rVFSJ53_mxk", title: "Hull City vs Liverpool 1-1 HIGHLIGHTS • Mac Allister & John Egan Goals! Premier League 2026/27", channel: "Dollar VFX", date: "Dec 26, 2026" },
+{ id: "bvarMS5Eyd4", title: "HIGHLIGHTS | Newcastle 1-2 Man City | Haaland and Doku on target in Boxing Day victory!", channel: "Man City", date: "Dec 26, 2026" },
+{ id: "vkwF2yyyL3E", title: "SUPER John Egan Brings Tigers Level Against Liverpool! Hull City 1-1 Liverpool", channel: "Hull City", date: "Dec 26, 2026" },
 { id: "9aBysHOLm3w", title: "Maddison scores again! 🎯 | Tottenham 1-0 Bournemouth", channel: "Tottenham Hotspur", date: "Dec 26, 2026" },
 { id: "_sA3AZMIEBE", title: "INTER FALL TO LAZIO AT SAN SIRO IN SUPERCOPPA FINAL | INTER 1-2 LAZIO | HIGHLIGHTS", channel: "Inter", date: "Dec 22, 2026" },
 { id: "Bok8A8zRau0", title: "Chelsea 0-2 Aston Villa | HIGHLIGHTS | Premier League 2026/27", channel: "Chelsea Football Club", date: "Dec 21, 2026" },
