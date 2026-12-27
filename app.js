@@ -1661,6 +1661,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ${tr('ဟိုက်လိုက် ဗီဒီယိုများ', 'Highlight videos')}</h2><p class="hl-note">${tr('ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ', 'If a video will not play, try a VPN')}</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "pr1zYNrjNxc", title: "Manchester United vs Nottingham Forest 2-0 HIGHLIGHTS • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 27, 2026" },
 { id: "-IgTphoEyoo", title: "Coventry City vs Chelsea 1-3 HIGHLIGHTS • João Pedro Hat-Trick! • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 27, 2026" },
 { id: "bvarMS5Eyd4", title: "HIGHLIGHTS | Newcastle 1-2 Man City | Haaland and Doku on target in Boxing Day victory!", channel: "Man City", date: "Dec 26, 2026" },
 { id: "vkwF2yyyL3E", title: "SUPER John Egan Brings Tigers Level Against Liverpool! Hull City 1-1 Liverpool", channel: "Hull City", date: "Dec 26, 2026" },
@@ -1690,7 +1691,6 @@ async function renderHighlights() {
 { id: "-XmpvJdJ5uU", title: "HIGHLIGHTS | ZARAGOZA 0 vs 3 FC BARCELONA | COPA DEL REY 🔵🔴", channel: "FC Barcelona", date: "Dec 15, 2026" },
 { id: "-H0R6mmfA80", title: "Hull City 2-0 Tottenham | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 14, 2026" },
 { id: "sY1g9Q2PDw4", title: "HIGHLIGHTS Juventus-Monza 1-2 | Serie A", channel: "Juventus", date: "Dec 14, 2026" },
-{ id: "an9PI50Rtns", title: "HIGHLIGHTS | Real Madrid 5-0 Osasuna | LaLiga", channel: "Real Madrid", date: "Dec 13, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
