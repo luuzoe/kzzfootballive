@@ -1662,7 +1662,7 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "7z6t7MjDgcU", title: "Crystal Palace vs Arsenal 1-1 HIGHLIGHTS • Havertz & Disasi Goals! Premier League 2026/27", channel: "Dollar VFX", date: "Dec 27, 2026" },
-{ id: "pr1zYNrjNxc", title: "Manchester United vs Nottingham Forest 2-0 HIGHLIGHTS • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 27, 2026" },
+{ id: "ndTP6hbgmmY", title: "Man Utd 2-0 Nott'm Forest | Highlights", channel: "Manchester United", date: "Dec 27, 2026" },
 { id: "-IgTphoEyoo", title: "Coventry City vs Chelsea 1-3 HIGHLIGHTS • João Pedro Hat-Trick! • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 27, 2026" },
 { id: "bvarMS5Eyd4", title: "HIGHLIGHTS | Newcastle 1-2 Man City | Haaland and Doku on target in Boxing Day victory!", channel: "Man City", date: "Dec 26, 2026" },
 { id: "vkwF2yyyL3E", title: "SUPER John Egan Brings Tigers Level Against Liverpool! Hull City 1-1 Liverpool", channel: "Hull City", date: "Dec 26, 2026" },
