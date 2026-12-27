@@ -1,6 +1,14 @@
 {
   "transfers": [
     {
+      "id": "2026-12-27-luke-shaw-manutd-exit-rumour",
+      "title_mm": "Luke Shaw ဇန်နဝါရီမှာ Man United က ထွက်နိုင်ပြီး Rennes နောက်ခံလူ Mahamadou Nagida ကို ပစ်မှတ်ထားနေ (ကောလာဟလ)",
+      "body_mm": "Manchester United နည်းပြ Mauricio Pochettino ဟာ ဘယ်နောက်ခံလူ Luke Shaw ကို ဇန်နဝါရီမှာ ထွက်ခွာခွင့်ပေးနိုင်ပြီး Rennes ရဲ့ Mahamadou Nagida ကို စောင့်ကြည့်နေတယ်လို့ ESPN က The Guardian သတင်းကို ကိုးကားဖော်ပြထားပါတယ်။ အသက် ၃၁ နှစ်အရွယ် Shaw ဟာ ဒီရာသီ ဒဏ်ရာကြောင့် ၂ လခန့် လွဲချော်ခဲ့ပြီး ဒါဟာ ကောလာဟလအဆင့်သာဖြစ်ကာ သဘောတူညီချက် ရပြီလို့ မဖော်ပြထားသေးပါဘူး။",
+      "source": "ESPN Transfer Talk (The Guardian ကို ကိုးကား) https://www.espn.ph/football/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "published": "2026-12-27T16:00:36+06:30",
+      "fb_url": ""
+    },
+    {
       "id": "2026-12-27-newcastle-ebnoutalib-beljo-rumour",
       "title_mm": "Newcastle က Frankfurt တိုက်စစ်မှူး Younes Ebnoutalib နဲ့ Dinamo Zagreb တိုက်စစ်မှူး Dion Drena Beljo ကို စောင့်ကြည့်နေ (ကောလာဟလ)",
       "body_mm": "Newcastle United ဟာ Eintracht Frankfurt ရဲ့ အသက် ၂၃ နှစ်အရွယ် ဂျာမနီတိုက်စစ်မှူး Younes Ebnoutalib နဲ့ Dinamo Zagreb ရဲ့ အသက် ၂၄ နှစ်အရွယ် ခရိုအေးရှားတိုက်စစ်မှူး Dion Drena Beljo တို့ကို စောင့်ကြည့်နေတယ်လို့ BBC Sport Sunday gossip မှာ The Athletic သတင်းကို ကိုးကားဖော်ပြထားပါတယ်။ ဒါဟာ ကောလာဟလအဆင့်သာဖြစ်ပြီး ကမ်းလှမ်းချက်၊ ပြောင်းရွှေ့ကြေး ဒါမှမဟုတ် သဘောတူညီချက် ရပြီလို့ မဖော်ပြထားသေးပါဘူး။",
@@ -183,16 +191,6 @@
       "source": "ESPN Transfer Talk https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid (The Sun ကို ကိုးကား)",
       "published": "2026-12-25T22:00:36+06:30",
       "fb_url": ""
-    },
-    {
-      "id": "2026-12-25-luis-suarez-everton-rumour",
-      "title_mm": "Everton က Sporting တိုက်စစ်မှူး Luis Suarez ကို ခေါ်ဖို့ ကနဦး ချဉ်းကပ်မှု ပယ်ချခံရ (ကောလာဟလ)",
-      "body_mm": "Everton ဟာ Sporting နဲ့ ကိုလံဘီယာ တိုက်စစ်မှူး Luis Suarez (၂၉ နှစ်) ကို ခေါ်ယူဖို့ ကနဦး ချဉ်းကပ်မှုကို ပယ်ချခံခဲ့ရတယ်လို့ BBC Sport က The Athletic ကို ကိုးကား ဖော်ပြထားပါတယ်။ Sky Sports ကလည်း Everton က ဇန်နဝါရီမှာ တိုက်စစ်မှူး ရှာဖွေနေပြီး Suarez ကို စိတ်ဝင်စားနေတယ်လို့ ဆိုပါတယ်။ သဘောတူညီချက် မရသေးဘဲ ဒါဟာ ကောလာဟလသာ ဖြစ်ပါတယ်။",
-      "title_en": "Everton have initial approach for Sporting striker Luis Suarez rejected (rumour)",
-      "body_en": "Everton have had an initial transfer approach for 29-year-old Sporting and Colombia striker Luis Suarez rejected, BBC Sport reports, citing The Athletic. Sky Sports also reports Everton are interested in Suarez as they look to sign a striker in January. No agreement has been reached; this is a rumour only.",
-      "source": "BBC Sport https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o (The Athletic ကို ကိုးကား) + Sky Sports Transfer Centre",
-      "published": "2026-12-25T20:00:36+06:30",
-      "fb_url": "https://facebook.com/61595814553978/posts/pfbid02P7h7BimJX1Se951ZXxS3cQUhqJERC4o5Vk3CLmYBkmfK2SMRV57MucDun5bvXyBhl/"
     }
   ]
 }
