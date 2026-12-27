@@ -1663,7 +1663,7 @@ async function renderHighlights() {
   const videos = [
 { id: "XUokl6G4q6Q", title: "Newcastle vs Manchester City 1-2 HIGHLIGHTS • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 26, 2026" },
 { id: "rVFSJ53_mxk", title: "Hull City vs Liverpool 1-1 HIGHLIGHTS • Mac Allister & John Egan Goals! Premier League 2026/27", channel: "Dollar VFX", date: "Dec 26, 2026" },
-{ id: "7ggGhBFbwo0", title: "Tottenham vs Bournemouth 1-0 HIGHLIGHTS • James Maddison GOAL! • Premier League 2026/27", channel: "Dollar VFX", date: "Dec 26, 2026" },
+{ id: "9aBysHOLm3w", title: "Maddison scores again! 🎯 | Tottenham 1-0 Bournemouth", channel: "Tottenham Hotspur", date: "Dec 26, 2026" },
 { id: "_sA3AZMIEBE", title: "INTER FALL TO LAZIO AT SAN SIRO IN SUPERCOPPA FINAL | INTER 1-2 LAZIO | HIGHLIGHTS", channel: "Inter", date: "Dec 22, 2026" },
 { id: "Bok8A8zRau0", title: "Chelsea 0-2 Aston Villa | HIGHLIGHTS | Premier League 2026/27", channel: "Chelsea Football Club", date: "Dec 21, 2026" },
 { id: "Y4707hCQ3as", title: "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Dec 20, 2026" },
