@@ -25,52 +25,52 @@
    },
    {
     "rank": 4,
+    "player": "João Pedro",
+    "team": "ချယ်လ်ဆီး",
+    "goals": 8,
+    "pid": "284960"
+   },
+   {
+    "rank": 5,
     "player": "Harvey Barnes",
     "team": "နယူးကာဆယ်",
     "goals": 8,
     "pid": "243386"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "player": "Alysson",
     "team": "အက်စတွန်ဗီလာ",
     "goals": 8,
     "pid": "382839"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Bruno Fernandes",
     "team": "မန်ယူ",
     "goals": 7,
     "pid": "124091"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Oliver McBurnie",
     "team": "ဟားလ်စီးတီး",
     "goals": 7,
     "pid": "193010"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Thierno Barry",
     "team": "အဲဗာတန်",
     "goals": 7,
     "pid": "301166"
    },
    {
-    "rank": 9,
-    "player": "Alexander Isak",
-    "team": "လီဗာပူး",
-    "goals": 7,
-    "pid": "235662"
-   },
-   {
     "rank": 10,
-    "player": "Evanilson",
-    "team": "ဘုန်းမောက်",
-    "goals": 6,
-    "pid": "102368"
+    "player": "Kai Havertz",
+    "team": "အာဆင်နယ်",
+    "goals": 7,
+    "pid": "231182"
    }
   ],
   "esp.1": [
@@ -689,38 +689,38 @@
    },
    {
     "rank": 6,
+    "player": "Bruno Fernandes",
+    "team": "မန်ယူ",
+    "assists": 5,
+    "pid": "124091"
+   },
+   {
+    "rank": 7,
     "player": "Evanilson",
     "team": "ဘုန်းမောက်",
     "assists": 5,
     "pid": "102368"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "player": "Pedro Neto",
     "team": "ချယ်လ်ဆီး",
     "assists": 5,
     "pid": "256115"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "John McGinn",
     "team": "အက်စတွန်ဗီလာ",
     "assists": 5,
     "pid": "162843"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "player": "Bradley Barcola",
     "team": "လီဗာပူး",
     "assists": 5,
     "pid": "328238"
-   },
-   {
-    "rank": 10,
-    "player": "Ben White",
-    "team": "အာဆင်နယ်",
-    "assists": 5,
-    "pid": "241077"
    }
   ],
   "esp.1": [
