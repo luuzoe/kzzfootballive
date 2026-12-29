@@ -1,6 +1,14 @@
 {
   "transfers": [
     {
+      "id": "2026-12-30-gloukh-tottenham-newcastle-rumour",
+      "title_mm": "Tottenham နဲ့ Newcastle က Ajax ကွင်းလယ်လူ Oscar Gloukh ကို စောင့်ကြည့်နေ (ကောလာဟလ)",
+      "body_mm": "BBC Sport ရဲ့ Wednesday gossip အရ Tottenham နဲ့ Newcastle ဟာ Ajax ရဲ့ အစ္စရေးတိုက်စစ်ကွင်းလယ်လူ Oscar Gloukh (၂၂ နှစ်) ကို စောင့်ကြည့်နေတဲ့ Premier League အသင်းတွေထဲမှာ ပါဝင်နေပါတယ်။ ဒီသတင်းကို Teamtalk ကို ကိုးကားပြီး BBC က ဖော်ပြထားတာ ဖြစ်ပါတယ်။ ဒါဟာ ကောလာဟလအဆင့်ပဲ ဖြစ်ပြီး အတည်ပြုထားတဲ့ အပြောင်းအရွှေ့ မဟုတ်သေးပါ။",
+      "source": "BBC Sport (Teamtalk ကို ကိုးကား) https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo",
+      "published": "2026-12-30T04:00:36+06:30",
+      "fb_url": ""
+    },
+    {
       "id": "2026-12-30-fofana-chelsea-sale-rumour",
       "title_mm": "Chelsea က Wesley Fofana ကို ရောင်းချဖို့ ပွင့်လင်းနေ၊ အငှားတော့ ခွင့်မပြု (ကောလာဟလ)",
       "body_mm": "BBC Sport ရဲ့ Wednesday gossip အရ Chelsea ဟာ အသင်းမှာ နေရာမရဖြစ်နေတဲ့ ပြင်သစ်နောက်ခံလူ Wesley Fofana (၂၆ နှစ်) အတွက် အပြီးသတ် ပြောင်းရွှေ့မယ့် ကမ်းလှမ်းမှုတွေကို လက်ခံဖို့ ပွင့်လင်းနေပါတယ်။ ဒါပေမယ့် အငှားနဲ့ ထွက်ခွာခွင့်ကိုတော့ ခွင့်ပြုမှာ မဟုတ်ဘူးလို့ Standard ကို ကိုးကားပြီး BBC က ဖော်ပြထားပါတယ်။ ဒါဟာ ကောလာဟလအဆင့်ပဲ ဖြစ်ပြီး အတည်ပြုထားတဲ့ အပြောင်းအရွှေ့ မဟုတ်သေးပါ။",
@@ -175,16 +183,6 @@
       "source": "BBC Sport Monday gossip (talkSPORT ကို ကိုးကား) https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no",
       "published": "2026-12-28T14:00:36+06:30",
       "fb_url": ""
-    },
-    {
-      "id": "2026-12-28-balde-liverpool-rumour",
-      "title_mm": "Barcelona နောက်ခံလူ Alejandro Balde ကို Liverpool ခေါ်ယူဖို့ စိတ်ဝင်စား၊ ကစားသမားလည်း ပြောင်းဖို့ စိတ်ဝင်စားနေ (ကောလာဟလ)",
-      "body_mm": "Barcelona ရဲ့ အသက် ၂၃ နှစ်အရွယ် ဘယ်နောက်ခံလူ Alejandro Balde ဟာ Liverpool ကို ပြောင်းဖို့ စိတ်ဝင်စားနေပြီး Liverpool ကလည်း စိတ်ဝင်စားမှု ပြထားကာ သူ့ agent နဲ့ လာမယ့်ရက်တွေမှာ ဆွေးနွေးဖို့ စီစဉ်ထားတယ်လို့ BBC Sport ရဲ့ Monday gossip က Foot Mercato သတင်းကို ကိုးကားဖော်ပြထားပါတယ်။ ESPN ကတော့ Liverpool က အငှား + ဝယ်ယူခွင့် ပုံစံကို လိုချင်ပြီး Barcelona က ယူရို သန်း ၃၀ ဝန်းကျင်နဲ့ အပြီးသတ်ရောင်းချင်တယ်လို့ Nico Schira ကို ကိုးကားဖော်ပြထားပါတယ်။ တရားဝင် သဘောတူညီချက် မရသေးပါဘူး။ ဒါဟာ ကောလာဟလအဆင့်သာ ဖြစ်ပါတယ်။",
-      "title_en": "Liverpool interested in Barcelona defender Alejandro Balde, player open to move (rumour)",
-      "body_en": "Barcelona's 23-year-old left-back Alejandro Balde is open to joining Liverpool, who have expressed an interest and are set to open talks with his agent in the coming days, BBC Sport's Monday gossip reports, citing Foot Mercato. ESPN reports, citing Nico Schira, that Liverpool favour a loan with an option to buy while Barcelona would prefer a permanent sale for around 30 million euros. No agreement has been reached yet. This is a rumour only.",
-      "source": "BBC Sport Monday gossip (Foot Mercato ကို ကိုးကား) https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no ; ESPN Transfer Talk (Nico Schira ကို ကိုးကား) https://www.espn.ph/football/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-      "published": "2026-12-28T12:00:36+06:30",
-      "fb_url": "https://facebook.com/61595814553978/posts/pfbid02dGBvW51NsugoBZD8jegSQGH4ZEDdKGZ9FnLTUFEb8XGNeDvgoanPuAmHw9yjvENpl/"
     }
   ]
 }
