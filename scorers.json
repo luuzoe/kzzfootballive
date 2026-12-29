@@ -1142,17 +1142,17 @@
    },
    {
     "rank": 9,
+    "player": "Gianluca Prestianni",
+    "team": "ဘန်ဖီကာ",
+    "assists": 5,
+    "pid": "339191"
+   },
+   {
+    "rank": 10,
     "player": "Mathias De Amorim",
     "team": "ဖာမလီကောင်",
     "assists": 4,
     "pid": "368008"
-   },
-   {
-    "rank": 10,
-    "player": "Clément Lenglet",
-    "team": "ဘန်ဖီကာ",
-    "assists": 4,
-    "pid": "193917"
    }
   ],
   "uefa.champions": [
