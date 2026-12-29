@@ -1662,7 +1662,7 @@ async function renderHighlights() {
   html += `<div class="highlights-grid">`;
   const videos = [
 { id: "eYNaQXBXQ3c", title: "Everton 0-0 Manchester City | Match Highlights | Premier League 2026/27", channel: "fotbal Tefo", date: "Dec 29, 2026" },
-{ id: "RwcEqUo6Cpg", title: "Tottenham vs Brighton HIGHLIGHTS", channel: "Footballia", date: "Dec 29, 2026" },
+{ id: "UMA3ALFxkQI", title: "Marmoush strikes! | Tottenham 1-1 Brighton | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 29, 2026" },
 { id: "QXABracOe8s", title: "DENIED BY DISASI ⛔️ | Crystal Palace 1-1 Arsenal | Premier League Highlights", channel: "Crystal Palace FC", date: "Dec 27, 2026" },
 { id: "ndTP6hbgmmY", title: "Man Utd 2-0 Nott'm Forest | Highlights", channel: "Manchester United", date: "Dec 27, 2026" },
 { id: "Nu9nbWH9OVA", title: "Coventry City 1-3 Chelsea | HIGHLIGHTS | Premier League 26/27", channel: "Chelsea Football Club", date: "Dec 27, 2026" },
