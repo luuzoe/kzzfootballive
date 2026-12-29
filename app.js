@@ -1661,6 +1661,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ${tr('ဟိုက်လိုက် ဗီဒီယိုများ', 'Highlight videos')}</h2><p class="hl-note">${tr('ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ', 'If a video will not play, try a VPN')}</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "eYNaQXBXQ3c", title: "Everton 0-0 Manchester City | Match Highlights | Premier League 2026/27", channel: "fotbal Tefo", date: "Dec 29, 2026" },
 { id: "RwcEqUo6Cpg", title: "Tottenham vs Brighton HIGHLIGHTS", channel: "Footballia", date: "Dec 29, 2026" },
 { id: "QXABracOe8s", title: "DENIED BY DISASI ⛔️ | Crystal Palace 1-1 Arsenal | Premier League Highlights", channel: "Crystal Palace FC", date: "Dec 27, 2026" },
 { id: "ndTP6hbgmmY", title: "Man Utd 2-0 Nott'm Forest | Highlights", channel: "Manchester United", date: "Dec 27, 2026" },
@@ -1690,7 +1691,6 @@ async function renderHighlights() {
 { id: "SfWftUSoXCc", title: "Highlights: Liverpool 4-2 Bournemouth | Munoz double, McConnell & Nyoni send Reds into semi-final", channel: "Liverpool FC", date: "Dec 16, 2026" },
 { id: "nk832jDMHfI", title: "Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026", channel: "FIFA", date: "Dec 16, 2026" },
 { id: "81mM0qnHxno", title: "MATCH HIGHLIGHTS: Manchester City v Bradford City", channel: "Bradford City AFC", date: "Dec 15, 2026" },
-{ id: "-XmpvJdJ5uU", title: "HIGHLIGHTS | ZARAGOZA 0 vs 3 FC BARCELONA | COPA DEL REY 🔵🔴", channel: "FC Barcelona", date: "Dec 15, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
