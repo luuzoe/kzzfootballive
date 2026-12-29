@@ -443,24 +443,24 @@
    },
    {
     "rank": 2,
-    "player": "Borja Sainz",
-    "team": "ပေါ်တို",
-    "goals": 9,
-    "pid": "292268"
-   },
-   {
-    "rank": 3,
     "player": "Luis Suárez",
     "team": "စပေါ်တင်း",
     "goals": 9,
     "pid": "272722"
    },
    {
-    "rank": 4,
+    "rank": 3,
     "player": "Gianluca Prestianni",
     "team": "ဘန်ဖီကာ",
     "goals": 8,
     "pid": "339191"
+   },
+   {
+    "rank": 4,
+    "player": "Georgios Koutsias",
+    "team": "ဖာမလီကောင်",
+    "goals": 8,
+    "pid": "304317"
    },
    {
     "rank": 5,
@@ -471,38 +471,38 @@
    },
    {
     "rank": 6,
-    "player": "Georgios Koutsias",
-    "team": "ဖာမလီကောင်",
+    "player": "Borja Sainz",
+    "team": "ပေါ်တို",
     "goals": 8,
-    "pid": "304317"
+    "pid": "292268"
    },
    {
     "rank": 7,
-    "player": "Gabri Veiga",
-    "team": "ပေါ်တို",
-    "goals": 7,
-    "pid": "307381"
-   },
-   {
-    "rank": 8,
     "player": "Pau Víctor",
     "team": "ဘရာဂါ",
     "goals": 7,
     "pid": "303808"
    },
    {
-    "rank": 9,
-    "player": "Rodrigo Zalazar",
-    "team": "စပေါ်တင်း",
-    "goals": 6,
-    "pid": "287494"
+    "rank": 8,
+    "player": "Gabri Veiga",
+    "team": "ပေါ်တို",
+    "goals": 7,
+    "pid": "307381"
    },
    {
-    "rank": 10,
+    "rank": 9,
     "player": "Leandro Antonetti",
     "team": "အက်စ်ထရီလာ",
     "goals": 6,
     "pid": "332252"
+   },
+   {
+    "rank": 10,
+    "player": "André Clóvis",
+    "team": "ဗီဆူး",
+    "goals": 6,
+    "pid": "270648"
    }
   ],
   "uefa.champions": [
