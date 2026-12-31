@@ -18,52 +18,52 @@
    },
    {
     "rank": 3,
+    "player": "Harvey Barnes",
+    "team": "နယူးကာဆယ်",
+    "goals": 10,
+    "pid": "243386"
+   },
+   {
+    "rank": 4,
     "player": "Nicolas Jackson",
     "team": "အက်စတွန်ဗီလာ",
     "goals": 10,
     "pid": "308524"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player": "João Pedro",
     "team": "ချယ်လ်ဆီး",
-    "goals": 8,
+    "goals": 9,
     "pid": "284960"
    },
    {
-    "rank": 5,
-    "player": "Harvey Barnes",
-    "team": "နယူးကာဆယ်",
+    "rank": 6,
+    "player": "Bruno Fernandes",
+    "team": "မန်ယူ",
     "goals": 8,
-    "pid": "243386"
+    "pid": "124091"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "player": "Alysson",
     "team": "အက်စတွန်ဗီလာ",
     "goals": 8,
     "pid": "382839"
    },
    {
-    "rank": 7,
-    "player": "Bruno Fernandes",
-    "team": "မန်ယူ",
+    "rank": 8,
+    "player": "Morgan Rogers",
+    "team": "ချယ်လ်ဆီး",
     "goals": 7,
-    "pid": "124091"
+    "pid": "265653"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "player": "Oliver McBurnie",
     "team": "ဟားလ်စီးတီး",
     "goals": 7,
     "pid": "193010"
-   },
-   {
-    "rank": 9,
-    "player": "Thierno Barry",
-    "team": "အဲဗာတန်",
-    "goals": 7,
-    "pid": "301166"
    },
    {
     "rank": 10,
@@ -654,17 +654,17 @@
   "eng.1": [
    {
     "rank": 1,
+    "player": "Florian Wirtz",
+    "team": "လီဗာပူး",
+    "assists": 8,
+    "pid": "303748"
+   },
+   {
+    "rank": 2,
     "player": "Johan Manzambi",
     "team": "အက်စတွန်ဗီလာ",
     "assists": 8,
     "pid": "386992"
-   },
-   {
-    "rank": 2,
-    "player": "Florian Wirtz",
-    "team": "လီဗာပူး",
-    "assists": 6,
-    "pid": "303748"
    },
    {
     "rank": 3,
@@ -1093,17 +1093,17 @@
    },
    {
     "rank": 2,
+    "player": "Chiquinho",
+    "team": "အဲလ်ဗာကာ",
+    "assists": 7,
+    "pid": "321359"
+   },
+   {
+    "rank": 3,
     "player": "Gabri Veiga",
     "team": "ပေါ်တို",
     "assists": 7,
     "pid": "307381"
-   },
-   {
-    "rank": 3,
-    "player": "Chiquinho",
-    "team": "အဲလ်ဗာကာ",
-    "assists": 6,
-    "pid": "321359"
    },
    {
     "rank": 4,
