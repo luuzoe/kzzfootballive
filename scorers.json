@@ -450,24 +450,24 @@
    },
    {
     "rank": 3,
+    "player": "Georgios Koutsias",
+    "team": "ဖာမလီကောင်",
+    "goals": 9,
+    "pid": "304317"
+   },
+   {
+    "rank": 4,
     "player": "Luis Suárez",
     "team": "စပေါ်တင်း",
     "goals": 9,
     "pid": "272722"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "player": "Borja Sainz",
     "team": "ပေါ်တို",
     "goals": 9,
     "pid": "292268"
-   },
-   {
-    "rank": 5,
-    "player": "Georgios Koutsias",
-    "team": "ဖာမလီကောင်",
-    "goals": 9,
-    "pid": "304317"
    },
    {
     "rank": 6,
@@ -478,17 +478,17 @@
    },
    {
     "rank": 7,
-    "player": "Gabri Veiga",
-    "team": "ပေါ်တို",
-    "goals": 7,
-    "pid": "307381"
-   },
-   {
-    "rank": 8,
     "player": "Pau Víctor",
     "team": "ဘရာဂါ",
     "goals": 7,
     "pid": "303808"
+   },
+   {
+    "rank": 8,
+    "player": "Gabri Veiga",
+    "team": "ပေါ်တို",
+    "goals": 7,
+    "pid": "307381"
    },
    {
     "rank": 9,
