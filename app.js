@@ -1665,7 +1665,7 @@ async function renderHighlights() {
 { id: "8vxCm-74A6o", title: "Ipswich Town 0-4 Chelsea | HIGHLIGHTS | Premier League 26/27", channel: "Chelsea Football Club", date: "Dec 30, 2026" },
 { id: "PlKcAH2O8y4", title: "Fulham vs Arsenal 1-2 | Extended Highlights & All Goals | Premier League 2026/27", channel: "الهاني فون - ELHanyfon", date: "Dec 30, 2026" },
 { id: "Z3gnMuCjVRg", title: "Defeat at Old Trafford | Manchester United 2-0 Sunderland AFC | Premier League Highlights", channel: "Sunderland AFC", date: "Dec 30, 2026" },
-{ id: "eYNaQXBXQ3c", title: "Everton 0-0 Manchester City | Match Highlights | Premier League 2026/27", channel: "fotbal Tefo", date: "Dec 29, 2026" },
+{ id: "HusKiIGRLXc", title: "EXTENDED HIGHLIGHTS | Everton 0-0 Man City | 2026 rounded off with a point!", channel: "Man City", date: "Dec 29, 2026" },
 { id: "UMA3ALFxkQI", title: "Marmoush strikes! | Tottenham 1-1 Brighton | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 29, 2026" },
 { id: "QXABracOe8s", title: "DENIED BY DISASI ⛔️ | Crystal Palace 1-1 Arsenal | Premier League Highlights", channel: "Crystal Palace FC", date: "Dec 27, 2026" },
 { id: "ndTP6hbgmmY", title: "Man Utd 2-0 Nott'm Forest | Highlights", channel: "Manchester United", date: "Dec 27, 2026" },
