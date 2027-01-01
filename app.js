@@ -1661,6 +1661,10 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ${tr('ဟိုက်လိုက် ဗီဒီယိုများ', 'Highlight videos')}</h2><p class="hl-note">${tr('ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ', 'If a video will not play, try a VPN')}</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "LF7igwAX98g", title: "Villa 2-5 Liverpool | Premier League Highlights", channel: "Aston Villa Football Club", date: "Dec 30, 2026" },
+{ id: "8vxCm-74A6o", title: "Ipswich Town 0-4 Chelsea | HIGHLIGHTS | Premier League 26/27", channel: "Chelsea Football Club", date: "Dec 30, 2026" },
+{ id: "PlKcAH2O8y4", title: "Fulham vs Arsenal 1-2 | Extended Highlights & All Goals | Premier League 2026/27", channel: "الهاني فون - ELHanyfon", date: "Dec 30, 2026" },
+{ id: "Z3gnMuCjVRg", title: "Defeat at Old Trafford | Manchester United 2-0 Sunderland AFC | Premier League Highlights", channel: "Sunderland AFC", date: "Dec 30, 2026" },
 { id: "eYNaQXBXQ3c", title: "Everton 0-0 Manchester City | Match Highlights | Premier League 2026/27", channel: "fotbal Tefo", date: "Dec 29, 2026" },
 { id: "UMA3ALFxkQI", title: "Marmoush strikes! | Tottenham 1-1 Brighton | Premier League Highlights", channel: "Tottenham Hotspur", date: "Dec 29, 2026" },
 { id: "QXABracOe8s", title: "DENIED BY DISASI ⛔️ | Crystal Palace 1-1 Arsenal | Premier League Highlights", channel: "Crystal Palace FC", date: "Dec 27, 2026" },
@@ -1687,10 +1691,6 @@ async function renderHighlights() {
 { id: "AQIZOXaqyMU", title: "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga", channel: "Bundesliga", date: "Dec 18, 2026" },
 { id: "Ctf6TQh-rXI", title: "HIGHLIGHTS | Real Ávila 1-3 Real Madrid | Copa del Rey", channel: "Real Madrid", date: "Dec 17, 2026" },
 { id: "sVlNAUUq-2I", title: "Highlights Coppa Italia: Napoli - Fiorentina 1 - 1 (5 - 6 d.c.r.)", channel: "ACF Fiorentina", date: "Dec 16, 2026" },
-{ id: "_dJPjHHiXKo", title: "Arosa 0-5 Atlético de Madrid | ⚽ ARNAU ORTIZ'S POKER & Romero | HIGHLIGHTS, 2026/27 King's Cup", channel: "Atlético de Madrid", date: "Dec 16, 2026" },
-{ id: "SfWftUSoXCc", title: "Highlights: Liverpool 4-2 Bournemouth | Munoz double, McConnell & Nyoni send Reds into semi-final", channel: "Liverpool FC", date: "Dec 16, 2026" },
-{ id: "nk832jDMHfI", title: "Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026", channel: "FIFA", date: "Dec 16, 2026" },
-{ id: "81mM0qnHxno", title: "MATCH HIGHLIGHTS: Manchester City v Bradford City", channel: "Bradford City AFC", date: "Dec 15, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
