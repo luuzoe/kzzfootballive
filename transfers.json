@@ -1,6 +1,14 @@
 {
   "transfers": [
     {
+      "id": "2027-01-02-chiesa-liverpool-exit-rumour",
+      "title_mm": "Federico Chiesa ဇန်နဝါရီမှာ Liverpool ကနေ ထွက်ခွာနိုင်ခြေရှိ၊ Serie A ပြန်ဖို့ ချိတ်ဆက်ဖော်ပြ (ကောလာဟလ)",
+      "body_mm": "Liverpool နည်းပြ Andoni Iraola က Aston Villa နဲ့ပွဲမှာ လူစားဝင်ပြီး ပထမထိချက်နဲ့ ဂိုးသွင်းခဲ့ပေမယ့် အီတလီ တိုက်စစ်မှူး Federico Chiesa (၂၉ နှစ်) ဟာ ဒီဇန်နဝါရီမှာ အသင်းကနေ ထွက်ခွာနိုင်သေးကြောင်း ပြောထားပါတယ်။ ဒီရာသီ တတိယအကြိမ်သာ ပါဝင်ခွင့်ရထားတဲ့ Chiesa က ကစားချိန် ပိုလိုချင်နေပြီး အီတလီကလပ်တွေရဲ့ စိတ်ဝင်စားမှုရှိကာ Serie A ကို ပြန်သွားဖို့နဲ့ ချိတ်ဆက်ဖော်ပြထားပါတယ်။ အပြောင်းအရွှေ့ အတည်ပြုထားတာ မဟုတ်သေးပါဘူး — ကောလာဟလအဆင့်ပဲ ဖြစ်ပါတယ်။",
+      "source": "ESPN https://www.espn.com/soccer/story/_/id/50937712/federico-chiesa-liverpool-leave ; BBC Sport Saturday gossip (Liverpool Echo ကို ကိုးကား) https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po",
+      "published": "2027-01-02T06:00:36+06:30",
+      "fb_url": ""
+    },
+    {
       "id": "2027-01-02-quansah-manutd-leverkusen-reject-rumour",
       "title_mm": "Bayer Leverkusen က Manchester United ရဲ့ Jarell Quansah အတွက် စုံစမ်းမှုတွေကို ပယ်ချထား (ကောလာဟလ)",
       "body_mm": "Bayer Leverkusen က အင်္ဂလန် နောက်ခံလူ Jarell Quansah (၂၃ နှစ်) အတွက် Manchester United ရဲ့ စုံစမ်းမေးမြန်းမှုတွေကို ပယ်ချထားတယ်လို့ BBC Sport Saturday gossip က Teamtalk ကို ကိုးကားပြီး ဖော်ပြထားပါတယ်။ အပြောင်းအရွှေ့ အတည်ပြုထားတာ မဟုတ်သေးပါဘူး — ကောလာဟလအဆင့်ပဲ ဖြစ်ပါတယ်။",
@@ -158,16 +166,6 @@
       "body_en": "Manchester United want a number nine and are known to be interested in England striker Ivan Toney, 30, BBC Sport reports. Toney scored 36 goals in 83 Premier League appearances for Brentford and is currently the Saudi league's top scorer with 20 goals, seven clear of Cristiano Ronaldo. This is interest only, not a confirmed deal.",
       "source": "BBC Sport https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo",
       "published": "2026-12-29T16:00:36+06:30",
-      "fb_url": ""
-    },
-    {
-      "id": "2026-12-29-arsenal-nusa-boly-emeka-tracking-rumour",
-      "title_mm": "Arsenal က Antonio Nusa ကို ဆက်လိုက်နေပြီး PSG နောက်ခံလူ David Boly နဲ့ Granada တိုက်စစ်မှူး Owen Emeka ကိုပါ စောင့်ကြည့်နေ (ကောလာဟလ)",
-      "body_mm": "Arsenal ဟာ RB Leipzig တောင်ပံကစားသမား Antonio Nusa (၂၁ နှစ်) ကို ခေါ်ယူဖို့ ဆက်လက် ကြိုးစားနေပေမယ့် Leipzig က ယူရို သန်း ၁၀၀ ကျော် တန်ကြေးသတ်မှတ်ထားပြီး လက်ရှိ ရောင်းဖို့ ဆန္ဒမရှိတာက အဓိက အတားအဆီး ဖြစ်နေတယ်လို့ BBC Sport က ဖော်ပြပါတယ်။ Arsenal ဟာ အသင်းပျမ်းမျှအသက် လျှော့ချဖို့ PSG နောက်ခံလူ David Boly (၁၇ နှစ်) နဲ့ Granada တိုက်စစ်မှူး Owen Emeka (၁၇ နှစ်) အပါအဝင် လူငယ်ကစားသမားတွေကိုလည်း စောင့်ကြည့်နေပါတယ်။ ဒါဟာ ကောလာဟလအဆင့်ပဲ ဖြစ်ပြီး အတည်ပြုထားတဲ့ အပြောင်းအရွှေ့ မဟုတ်သေးပါ။",
-      "title_en": "Arsenal still pursuing Antonio Nusa and tracking PSG defender David Boly and Granada attacker Owen Emeka (rumour)",
-      "body_en": "Arsenal are still pursuing RB Leipzig winger Antonio Nusa, 21, but Leipzig value him at over 100m euros and their current unwillingness to do business is the main hurdle, BBC Sport reports. Arsenal are also tracking younger players including Paris St-Germain defender David Boly, 17, and Granada attacker Owen Emeka, 17, as they look to lower the squad's average age. This is a rumour, not a confirmed deal.",
-      "source": "BBC Sport https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o",
-      "published": "2026-12-29T14:00:36+06:30",
       "fb_url": ""
     }
   ]
