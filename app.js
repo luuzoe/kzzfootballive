@@ -1661,6 +1661,7 @@ async function renderHighlights() {
   let html = `<h2 class="section-title">🎬 ${tr('ဟိုက်လိုက် ဗီဒီယိုများ', 'Highlight videos')}</h2><p class="hl-note">${tr('ဗီဒီယိုများ ကြည့်မရပါက VPN ခံ ကြည့်ပါ', 'If a video will not play, try a VPN')}</p>`;
   html += `<div class="highlights-grid">`;
   const videos = [
+{ id: "ShkDJshylGk", title: "RAYO VALLECANO 1 - 2 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS", channel: "LALIGA EA SPORTS", date: "Jan 2, 2027" },
 { id: "Im0zmR07clk", title: "Brighton vs Manchester United 4-2 HIGHLIGHTS & All Goals • Premier League 2027", channel: "Dollar VFX", date: "Jan 2, 2027" },
 { id: "LF7igwAX98g", title: "Villa 2-5 Liverpool | Premier League Highlights", channel: "Aston Villa Football Club", date: "Dec 30, 2026" },
 { id: "8vxCm-74A6o", title: "Ipswich Town 0-4 Chelsea | HIGHLIGHTS | Premier League 26/27", channel: "Chelsea Football Club", date: "Dec 30, 2026" },
@@ -1690,7 +1691,6 @@ async function renderHighlights() {
 { id: "qqgTYCGf1Hk", title: "Leverkusen Run Riot! | BAYER 04 LEVERKUSEN - EINTRACHT FRANKFURT | Highlights | MD 14 – Bundesliga", channel: "Bundesliga", date: "Dec 19, 2026" },
 { id: "Te7ACU8AeI8", title: "INTER DOMINATE LECCE WITH A 1-5 WIN 💫 | LECCE 1-5 INTER | HIGHLIGHTS 📹🖤💙", channel: "Inter", date: "Dec 18, 2026" },
 { id: "AQIZOXaqyMU", title: "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga", channel: "Bundesliga", date: "Dec 18, 2026" },
-{ id: "Ctf6TQh-rXI", title: "HIGHLIGHTS | Real Ávila 1-3 Real Madrid | Copa del Rey", channel: "Real Madrid", date: "Dec 17, 2026" },
 { id: "lfEnsErFD8o", title: "Best of: Mo Salah 2019/20 | Premier League Champion", channel: "Liverpool FC", date: "Classic" },
 { id: "STsFQj4aZM0", title: "Mo Salah's 100 Liverpool goals | Chelsea screamer, Man Utd celebration & penalty in Madrid", channel: "Liverpool FC", date: "Classic" },
 { id: "cGJBKbManZE", title: "Mo Salah's 100 Liverpool Premier League goals", channel: "Liverpool FC", date: "Classic" },
