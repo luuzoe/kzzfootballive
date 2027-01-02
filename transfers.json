@@ -1,6 +1,14 @@
 {
   "transfers": [
     {
+      "id": "2027-01-03-vinicius-realmadrid-stay",
+      "title_mm": "Vinícius Júnior Real Madrid မှာ ဆက်နေမယ်၊ Mourinho က ဇန်နဝါရီ ထွက်ခွာမှုကို ပိတ်ပင်",
+      "body_mm": "Real Madrid နည်းပြ José Mourinho က Vinícius Júnior ဟာ ဒီလ ဇန်နဝါရီမှာ အသင်းကနေ ထွက်မှာ မဟုတ်ဘူးလို့ အတည်ပြု ပြောကြားလိုက်ပါတယ်။ Christmas အားလပ်ရက်က ပြန်လာပြီးနောက် Vinícius ဟာ ပျော်ရွှင်နေပြီး ကစားဖို့ အဆင်သင့်ဖြစ်နေတယ်လို့ ဆိုပါတယ်။ Manchester United ကနေ ရောက်လာတဲ့ အသက် ၁၆ နှစ် JJ Gabriel ကိုလည်း ပထမအသင်းမှာ ကစားခွင့် ပေးနိုင်ခြေကို Mourinho က မပယ်ချထားပါဘူး။ ဒါဟာ ကောလာဟလ မဟုတ်ဘဲ နည်းပြကိုယ်တိုင် ပြောကြားချက် ဖြစ်ပါတယ်။",
+      "source": "ESPN https://www.espn.com/soccer/story/_/id/50943900/real-madrid-jose-mourinho-vinicius-junior-transfer-window",
+      "published": "2027-01-03T00:00:36+06:30",
+      "fb_url": ""
+    },
+    {
       "id": "2027-01-02-leif-davis-forest-bid-rejected-rumour",
       "title_mm": "Nottingham Forest ရဲ့ Leif Davis အတွက် ပေါင် သန်း ၂၀ ကျော် ကမ်းလှမ်းမှုကို Ipswich ပယ်ချ (ကောလာဟလ)",
       "body_mm": "Ipswich Town ဟာ နောက်ခံလူ Leif Davis အတွက် Nottingham Forest ရဲ့ ပေါင် သန်း ၂၀ ကျော် ကမ်းလှမ်းမှုကို ပယ်ချလိုက်တယ်လို့ BBC Sport က ဖော်ပြထားပါတယ်။ ဒါဟာ အတည်ပြုပြီးသား အပြောင်းအရွှေ့ မဟုတ်ဘဲ ကမ်းလှမ်းမှု ပယ်ချခံရတဲ့ သတင်းသာ ဖြစ်ပါတယ်။",
@@ -150,14 +158,6 @@
       "body_mm": "Crystal Palace က Galatasaray ရဲ့ တူရကီ တောင်ပံလူ Barış Alper Yılmaz ကို ခေါ်ယူဖို့ စိတ်ဝင်စားနေတယ်လို့ Sky Sports ကို ကိုးကားပြီး BBC Sport က ဖော်ပြထားပါတယ်။ အသက် ၂၆ နှစ်အရွယ် Yılmaz အတွက် ဒါက ကောလာဟလအဆင့်ပဲ ရှိသေးပြီး အတည်ပြုထားတဲ့ သဘောတူညီချက် မဟုတ်ပါဘူး။",
       "source": "BBC Sport Wednesday gossip (Sky Sports ကို ကိုးကား) https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo",
       "published": "2026-12-30T10:00:36+06:30",
-      "fb_url": ""
-    },
-    {
-      "id": "2026-12-30-frimpong-dortmund-loan-rumour",
-      "title_mm": "Borussia Dortmund က Liverpool နောက်ခံလူ Jeremie Frimpong ကို ဇန်နဝါရီမှာ အငှားခေါ်ဖို့ စဉ်းစားနေ (ကောလာဟလ)",
-      "body_mm": "Borussia Dortmund က Liverpool နောက်ခံလူ Jeremie Frimpong ကို ဇန်နဝါရီလမှာ အငှားခေါ်ယူဖို့ စဉ်းစားနေတယ်လို့ Daily Mirror ကို ကိုးကားပြီး Sky Sports က ဖော်ပြထားပါတယ်။ Frimpong ဟာ ခံစစ်ပိုင်းမှာ ဝေဖန်မှုတွေ ဆက်ရှိနေသူဖြစ်ပြီး ဒါဟာ ကောလာဟလအဆင့်ပဲ ရှိသေးကာ အတည်ပြုထားတဲ့ သဘောတူညီချက် မဟုတ်ပါဘူး။",
-      "source": "Sky Sports (Daily Mirror ကို ကိုးကား) https://www.skysports.com/football/news/12040/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
-      "published": "2026-12-30T08:00:36+06:30",
       "fb_url": ""
     }
   ]
