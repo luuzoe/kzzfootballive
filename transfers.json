@@ -1,6 +1,14 @@
 {
   "transfers": [
     {
+      "id": "2027-01-02-ait-nouri-mancity-interest-rumour",
+      "title_mm": "Manchester City နောက်ခံလူ Rayan Ait-Nouri ကို Al Ittihad၊ Juventus၊ Roma နဲ့ Atlético Madrid တို့ စိတ်ဝင်စား (ကောလာဟလ)",
+      "body_mm": "BBC Sport ရဲ့ Saturday gossip အရ Manchester City ရဲ့ အသက် ၂၅ နှစ် အယ်လ်ဂျီးရီးယား ဘယ်နောက်ခံလူ Rayan Ait-Nouri ဟာ အသင်းက ထွက်ခွာဖို့ အလားအလာ ရှိနေပြီး Al Ittihad အပြင် Juventus၊ Roma နဲ့ Atlético Madrid တို့ရဲ့ စိတ်ဝင်စားမှုကို ရရှိနေပါတယ်။ ဒါဟာ Mail သတင်းကို ကိုးကားဖော်ပြထားတဲ့ ကောလာဟလအဆင့်သာ ဖြစ်ပြီး အတည်ပြုထားတဲ့ အပြောင်းအရွှေ့ မဟုတ်သေးပါဘူး။",
+      "source": "BBC Sport (Mail ကို ကိုးကား) https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po",
+      "published": "2027-01-02T12:03:55+06:30",
+      "fb_url": ""
+    },
+    {
       "id": "2027-01-02-lisandro-martinez-atletico-rumour",
       "title_mm": "Lisandro Martínez ရဲ့ နောက်ထပ်အသင်းအဖြစ် အကြိုက်ဆုံးက Atlético Madrid (ကောလာဟလ)",
       "body_mm": "Manchester United နောက်ခံလူ Lisandro Martínez ရဲ့ နောက်ထပ်အသင်းအဖြစ် အကြိုက်ဆုံးရွေးချယ်မှုက Atlético Madrid ဖြစ်တယ်လို့ Sky Sports က The Times ကို ကိုးကားပြီး ဖော်ပြထားပါတယ်။ သူ့စာချုပ်က ဒီနွေရာသီမှာ ကုန်ဆုံးမှာဖြစ်ပြီး ဒါဟာ အတည်ပြုပြီးသား အပြောင်းအရွှေ့ မဟုတ်သေးဘဲ ကောလာဟလ အဆင့်သာ ဖြစ်ပါတယ်။",
@@ -153,16 +161,6 @@
       "source": "ESPN",
       "published": "2026-12-29T22:00:36+06:30",
       "fb_url": ""
-    },
-    {
-      "id": "2026-12-29-bassey-manutd-top-target-rumour",
-      "title_mm": "Fulham နောက်ခံလူ Calvin Bassey က Manchester United ရဲ့ ဇန်နဝါရီ ထိပ်တန်းပစ်မှတ်တွေထဲ ပါဝင် (ကောလာဟလ)",
-      "body_mm": "ESPN ရဲ့ Manchester United ဇန်နဝါရီ အပြောင်းအရွှေ့ သုံးသပ်ချက်အရ Fulham နောက်ခံလူ Calvin Bassey (၂၆ နှစ်) ဟာ United ရဲ့ ထိပ်တန်းပစ်မှတ်တွေထဲမှာ ပါဝင်နေပါတယ်။ Nigeria လက်ရွေးစင်ဟာ Premier League အတွေ့အကြုံရှိပြီး centre-back ရော left-back ပါ ကစားနိုင်တာကြောင့် United အတွက် သင့်တော်တယ်လို့ ဆိုပါတယ်။ ဒါပေမယ့် Fulham ကိုယ်တိုင် တန်းဆင်းဇုန်တိုက်ပွဲ ဆင်နွှဲနေရတာကြောင့် ဇန်နဝါရီမှာ ရောင်းချဖို့ သဘောတူမလား မသေချာသေးဘဲ၊ Ayden Heaven ကို အလဲအထပ် ထည့်သွင်းနိုင်တယ်ဆိုတဲ့ ပြောဆိုမှုတွေလည်း ရှိနေပါတယ်။ ဒါဟာ ကောလာဟလအဆင့်ပဲ ဖြစ်ပြီး အတည်ပြုထားတဲ့ အပြောင်းအရွှေ့ မဟုတ်သေးပါ။",
-      "source": "ESPN",
-      "published": "2026-12-29T20:00:36+06:30",
-      "fb_url": "",
-      "title_en": "Fulham defender Calvin Bassey among Manchester United's top January targets (rumour)",
-      "body_en": "According to ESPN's Manchester United January transfer analysis, Fulham defender Calvin Bassey (26) is among United's top targets. The Nigeria international has Premier League experience and can play at centre-back and left-back. However, with Fulham fighting relegation themselves, it is unclear whether they would agree to a January sale, and there has been talk United could offer Ayden Heaven in part-exchange. This is only a rumour, not a confirmed transfer."
     }
   ]
 }
