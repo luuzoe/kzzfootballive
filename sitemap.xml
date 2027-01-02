@@ -25,18 +25,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://luuzoe.github.io/kzzfootballive/news/2027-01-02-yamal-barcelona-espanyol-return-espn.html</loc>
-    <lastmod>2027-01-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://luuzoe.github.io/kzzfootballive/news/2027-01-02-arthur-sales-dies-sundowns-bbc.html</loc>
-    <lastmod>2027-01-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://luuzoe.github.io/kzzfootballive/news/2027-01-02-fabregas-como-dreamer-bbc.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
@@ -134,6 +122,18 @@
   </url>
   <url>
     <loc>https://luuzoe.github.io/kzzfootballive/news/2027-01-02-alexis-sanchez-montreal-contract-terminated-espn.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luuzoe.github.io/kzzfootballive/news/2027-01-02-ronaldo-alnassr-alhilal-derby-loss.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luuzoe.github.io/kzzfootballive/news/2027-01-02-middlesbrough-preston-7-1-championship-guardian.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
