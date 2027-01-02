@@ -392,31 +392,31 @@
    },
    {
     "rank": 5,
-    "player": "Milan Zonneveld",
-    "team": "စပါတာရော့တာဒမ်",
-    "goals": 9,
-    "pid": "324585"
-   },
-   {
-    "rank": 6,
     "player": "Julian Brandt",
     "team": "အေဂျက်စ်",
     "goals": 9,
     "pid": "197628"
    },
    {
-    "rank": 7,
-    "player": "Tolu Arokodare",
-    "team": "အေဂျက်စ်",
-    "goals": 9,
-    "pid": "305372"
-   },
-   {
-    "rank": 8,
+    "rank": 6,
     "player": "Wout Weghorst",
     "team": "ထွမ်တေး",
     "goals": 9,
     "pid": "177042"
+   },
+   {
+    "rank": 7,
+    "player": "Milan Zonneveld",
+    "team": "စပါတာရော့တာဒမ်",
+    "goals": 9,
+    "pid": "324585"
+   },
+   {
+    "rank": 8,
+    "player": "Tolu Arokodare",
+    "team": "အေဂျက်စ်",
+    "goals": 9,
+    "pid": "305372"
    },
    {
     "rank": 9,
@@ -427,10 +427,10 @@
    },
    {
     "rank": 10,
-    "player": "Mexx Meerdink",
-    "team": "အဲဇက်အယ်လ်ခ်မား",
+    "player": "Guus Til",
+    "team": "ပီအက်စ်ဗီ",
     "goals": 8,
-    "pid": "332465"
+    "pid": "240965"
    }
   ],
   "por.1": [
